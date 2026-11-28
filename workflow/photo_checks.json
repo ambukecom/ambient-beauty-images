@@ -98,13 +98,13 @@
  },
  "3666057165580": {
   "media": [
-   "75601863967060",
-   "75601863999828"
+   "75634415206740",
+   "75634415239508"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo: white box washed out in the cut-out, edges and text lost",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Clarins Ombre Skin Eyeshadow 1.5g - 04 Matte Rosewood"
  },
  "6294015176100": {
@@ -185,12 +185,13 @@
  },
  "6293708007479": {
   "media": [
-   "75253471674708"
+   "75634397512020",
+   "75634397544788"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Only a box photo; the white bottle is washed out in the cut-out. No main photo",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Ajmal Cuir Musc Eau de Parfum 100ml"
  },
  "3474636976058": {
@@ -302,13 +303,13 @@
  },
  "0810101500060": {
   "media": [
-   "75601861968212",
-   "75601862000980"
+   "75634398167380",
+   "75634398200148"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo: box cut-out broken, only a faint outline of the box is left",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Ariana Grande MOD Blush Eau de Parfum 100ml"
  },
  "4051395412110": {
@@ -441,13 +442,13 @@
  },
  "3423473997658": {
   "media": [
-   "75601859903828",
-   "75601859936596"
+   "75634415337812",
+   "75634415370580"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo: cap ragged/pixelated in the cut-out; box photo washed out",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Elie Saab Le Parfum in White Eau de Parfum 90ml"
  },
  "3423222010492": {
@@ -1167,5 +1168,240 @@
   "reason": "",
   "date": "28/11/2026",
   "title": "Roberto Cavalli Paradiso Assoluto Eau de Parfum 100ml"
+ },
+ "0085715169563": {
+  "media": [
+   "75634396954964",
+   "75634396987732"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Abercrombie & Fitch Fierce Eau de Cologne 30ml"
+ },
+ "0085715169570": {
+  "media": [
+   "75634397249876",
+   "75634397282644"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Abercrombie & Fitch Fierce Eau de Cologne 50ml"
+ },
+ "0085715167507": {
+  "media": [
+   "75634397315412",
+   "75634397348180"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Abercrombie & Fitch First Instinct Extreme Eau de Parfum 100ml"
+ },
+ "6293708018901": {
+  "media": [
+   "75634397610324",
+   "75634397643092"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Ajmal My Stellar Eau de Parfum 100ml"
+ },
+ "8411061081846": {
+  "media": [
+   "75634397675860",
+   "75634397708628"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Antonio Banderas Queen of Seduction Eau de Toilette 80ml"
+ },
+ "6295156400215": {
+  "media": [
+   "75634397774164"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main uploaded; box photo rejected – box cut-out ragged, bottom-left edge of the box cut off",
+  "date": "28/11/2026",
+  "title": "Arabiyat Prestige Marasi For Him Eau de Parfum 100ml"
+ },
+ "6290361912348": {
+  "media": [
+   "75634397970772",
+   "75634398003540"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Arabiyat Prestige Marwa Eau de Parfum 100ml"
+ },
+ "0812256028611": {
+  "media": [
+   "75634398101844",
+   "75634398134612"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Ariana Grande Cloud 2.0 Intense Eau de Parfum 100ml"
+ },
+ "6294015102246": {
+  "media": [
+   "75634398363988",
+   "75634398396756"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Armaf Le Parfait Pour Femme Eau de Parfum 100ml"
+ },
+ "3614225358463": {
+  "media": [
+   "75634398429524",
+   "75634398462292"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Calvin Klein Women Eau de Parfum 100ml"
+ },
+ "8411061074855": {
+  "media": [
+   "75634398724436"
+  ],
+  "verdict": "one",
+  "issue": "Wrong product in photo",
+  "reason": "Box photo uploaded; main rejected – main shows a different 212 bottle (flat flask), not the roller-skate Heroes bottle in the box photo",
+  "date": "28/11/2026",
+  "title": "Carolina Herrera 212 Heroes Forever Young for Her Eau de Parfum 80ml Gift Set with 100ml Body Lotion"
+ },
+ "8054754400625": {
+  "media": [
+   "75634415272276",
+   "75634415305044"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Dolce & Gabbana K Eau de Parfum Intense 100ml Gift Set with 10ml Travel Spray"
+ },
+ "0085805255824": {
+  "media": [
+   "75634415403348"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached (set with box) – no box.jpg in folder; add a second angle if you have one",
+  "date": "28/11/2026",
+  "title": "Elizabeth Arden Sunflowers Eau de Toilette 100ml Gift Set with 100ml Body Lotion"
+ },
+ "0085805557379": {
+  "media": [
+   "75634415436116"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the second photo was the back label, not a with-box photo",
+  "date": "28/11/2026",
+  "title": "Elizabeth Arden White Tea Shower Gel 390ml"
+ },
+ "0719346158046": {
+  "media": [
+   "75634415468884",
+   "75634415501652"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Elizabeth Taylor Violet Eyes Eau de Parfum 100ml"
+ },
+ "3516642127120": {
+  "media": [
+   "75634415763796",
+   "75634415796564"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Franck Olivier Eau de Passion Men Eau de Toilette 75ml"
+ },
+ "3516642044328": {
+  "media": [
+   "75634415862100",
+   "75634415894868"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Franck Olivier Giorgia Eau de Parfum 75ml"
+ },
+ "3516642117312": {
+  "media": [
+   "75634416222548"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main uploaded; box photo washed out – green tint, box text faint",
+  "date": "28/11/2026",
+  "title": "Franck Olivier White Touch Eau de Parfum 100ml"
+ },
+ "3423222118341": {
+  "media": [
+   "75634416255316",
+   "75634416288084"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Issey Miyake L'Eau d'Issey Eau de Parfum Intense 100ml"
+ },
+ "3386460160193": {
+  "media": [
+   "75634416353620",
+   "75634416386388"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Karl Lagerfeld Jeans Urban Pink Eau de Parfum 100ml"
+ },
+ "5060426150005": {
+  "media": [
+   "75634416419156"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main uploaded; box photo washed out – bottle lost, only the cap shows next to the box",
+  "date": "28/11/2026",
+  "title": "Sarah Jessica Parker Lovely Eau de Parfum 100ml"
+ },
+ "7640496670139": {
+  "media": [
+   "75634416484692"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main uploaded; box photo washed out – bottle ghosted, shadow shows through it",
+  "date": "28/11/2026",
+  "title": "Tommy Hilfiger Tommy Girl Eau de Toilette 100ml"
  }
 }

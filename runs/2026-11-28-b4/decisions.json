@@ -1,0 +1,135 @@
+{
+"up": {
+"0085715169563": [
+"main",
+"box"
+],
+"0085715169570": [
+"main",
+"box"
+],
+"0085715167507": [
+"main",
+"box"
+],
+"6293708007479": [
+"main",
+"box"
+],
+"6293708018901": [
+"main",
+"box"
+],
+"8411061081846": [
+"main",
+"box"
+],
+"6295156400215": [
+"main"
+],
+"6290361912348": [
+"main",
+"box"
+],
+"0812256028611": [
+"main",
+"box"
+],
+"0810101500060": [
+"main",
+"box"
+],
+"6294015102246": [
+"main",
+"box"
+],
+"3614225358463": [
+"main",
+"box"
+],
+"8411061074855": [
+"box"
+],
+"3666057165580": [
+"main",
+"box"
+],
+"8054754400625": [
+"main",
+"box"
+],
+"3423473997658": [
+"main",
+"box"
+],
+"0085805255824": [
+"main"
+],
+"0085805557379": [
+"main"
+],
+"0719346158046": [
+"main",
+"box"
+],
+"3516642127120": [
+"main",
+"box"
+],
+"3516642044328": [
+"main",
+"box"
+],
+"3516642117312": [
+"main"
+],
+"3423222118341": [
+"main",
+"box"
+],
+"3386460160193": [
+"main",
+"box"
+]
+},
+"rej": {
+"6295156400215": {
+"box": "Box photo: box cut-out ragged, bottom-left edge of the box cut off"
+},
+"8411061074855": {
+"main": "Main photo shows a different 212 bottle (flat flask), not the roller-skate Heroes bottle in the box photo"
+},
+"0085805557379": {
+"box": "Second photo is the back label of the bottle, not a with-box photo \u2013 add a different angle or leave main only"
+},
+"3516642117312": {
+"box": "Box photo washed out \u2013 green tint, box text faint"
+}
+},
+"T": {
+"0085715169563": "Abercrombie & Fitch Fierce Eau de Cologne 30ml",
+"0085715169570": "Abercrombie & Fitch Fierce Eau de Cologne 50ml",
+"0085715167507": "Abercrombie & Fitch First Instinct Extreme Eau de Parfum 100ml",
+"6293708007479": "Ajmal Cuir Musc Eau de Parfum 100ml",
+"6293708018901": "Ajmal My Stellar Eau de Parfum 100ml",
+"8411061081846": "Antonio Banderas Queen of Seduction Eau de Toilette 80ml",
+"6295156400215": "Arabiyat Prestige Marasi For Him Eau de Parfum 100ml",
+"6290361912348": "Arabiyat Prestige Marwa Eau de Parfum 100ml",
+"0812256028611": "Ariana Grande Cloud 2.0 Intense Eau de Parfum 100ml",
+"0810101500060": "Ariana Grande MOD Blush Eau de Parfum 100ml",
+"6294015102246": "Armaf Le Parfait Pour Femme Eau de Parfum 100ml",
+"3614225358463": "Calvin Klein Women Eau de Parfum 100ml",
+"8411061074855": "Carolina Herrera 212 Heroes Forever Young for Her Eau de Parfum 80ml Gift Set with 100ml Body Lotion",
+"3666057165580": "Clarins Ombre Skin Eyeshadow 1.5g - 04 Matte Rosewood",
+"8054754400625": "Dolce & Gabbana K Eau de Parfum Intense 100ml Gift Set with 10ml Travel Spray",
+"3423473997658": "Elie Saab Le Parfum in White Eau de Parfum 90ml",
+"0085805255824": "Elizabeth Arden Sunflowers Eau de Toilette 100ml Gift Set with 100ml Body Lotion",
+"0085805557379": "Elizabeth Arden White Tea Shower Gel 390ml",
+"0719346158046": "Elizabeth Taylor Violet Eyes Eau de Parfum 100ml",
+"3516642127120": "Franck Olivier Eau de Passion Men Eau de Toilette 75ml",
+"3516642044328": "Franck Olivier Giorgia Eau de Parfum 75ml",
+"3516642117312": "Franck Olivier White Touch Eau de Parfum 100ml",
+"3423222118341": "Issey Miyake L'Eau d'Issey Eau de Parfum Intense 100ml",
+"3386460160193": "Karl Lagerfeld Jeans Urban Pink Eau de Parfum 100ml"
+}
+}
