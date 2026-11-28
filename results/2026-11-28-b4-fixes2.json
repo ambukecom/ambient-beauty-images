@@ -1,0 +1,334 @@
+{
+  "job_id": "2026-11-28-b4-fixes2",
+  "items": [
+    {
+      "barcode": "3274872472891",
+      "slug": "kenzo-flower-ikebana-sakura-eau-de-parfum-75ml-gift-set-with-10ml-travel-spray-and-75ml-body-lotion-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872472891/kenzo-flower-ikebana-sakura-eau-de-parfum-75ml-gift-set-with-10ml-travel-spray-and-75ml-body-lotion-fix20261128.jpg",
+          "path": "images/3274872472891/kenzo-flower-ikebana-sakura-eau-de-parfum-75ml-gift-set-with-10ml-travel-spray-and-75ml-body-lotion-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.49,
+          "product_share_of_source": 0.37,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872472891/kenzo-flower-ikebana-sakura-eau-de-parfum-75ml-gift-set-with-10ml-travel-spray-and-75ml-body-lotion-fix20261128-with-box.jpg",
+          "path": "images/3274872472891/kenzo-flower-ikebana-sakura-eau-de-parfum-75ml-gift-set-with-10ml-travel-spray-and-75ml-body-lotion-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640111499060",
+      "slug": "lalique-lamour-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.49,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111499060/lalique-lamour-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/7640111499060/lalique-lamour-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.45,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111499060/lalique-lamour-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/7640111499060/lalique-lamour-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3454960007468",
+      "slug": "lalique-pour-homme-lion-eau-de-parfum-125ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3454960007468/lalique-pour-homme-lion-eau-de-parfum-125ml-fix20261128.jpg",
+          "path": "images/3454960007468/lalique-pour-homme-lion-eau-de-parfum-125ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.46,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3454960007468/lalique-pour-homme-lion-eau-de-parfum-125ml-fix20261128-with-box.jpg",
+          "path": "images/3454960007468/lalique-pour-homme-lion-eau-de-parfum-125ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3454960024021",
+      "slug": "lalique-white-eau-de-toilette-125ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3454960024021/lalique-white-eau-de-toilette-125ml-fix20261128.jpg",
+          "path": "images/3454960024021/lalique-white-eau-de-toilette-125ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.45,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3454960024021/lalique-white-eau-de-toilette-125ml-fix20261128-with-box.jpg",
+          "path": "images/3454960024021/lalique-white-eau-de-toilette-125ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0856857007194",
+      "slug": "lamborghini-essenza-eau-de-toilette-125ml-fix20261128",
+      "images": {
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.46,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007194/lamborghini-essenza-eau-de-toilette-125ml-fix20261128-with-box.jpg",
+          "path": "images/0856857007194/lamborghini-essenza-eau-de-toilette-125ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 0856857007194"
+      ]
+    },
+    {
+      "barcode": "0856857007101",
+      "slug": "lamborghini-invincibile-eau-de-toilette-125ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007101/lamborghini-invincibile-eau-de-toilette-125ml-fix20261128.jpg",
+          "path": "images/0856857007101/lamborghini-invincibile-eau-de-toilette-125ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.46,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007101/lamborghini-invincibile-eau-de-toilette-125ml-fix20261128-with-box.jpg",
+          "path": "images/0856857007101/lamborghini-invincibile-eau-de-toilette-125ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298043160421",
+      "slug": "maison-alhambra-jean-lowe-fantasme-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043160421/maison-alhambra-jean-lowe-fantasme-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6298043160421/maison-alhambra-jean-lowe-fantasme-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043160421/maison-alhambra-jean-lowe-fantasme-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6298043160421/maison-alhambra-jean-lowe-fantasme-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3595471041012",
+      "slug": "mercedes-benz-club-eau-de-toilette-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.49,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471041012/mercedes-benz-club-eau-de-toilette-100ml-fix20261128.jpg",
+          "path": "images/3595471041012/mercedes-benz-club-eau-de-toilette-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.52,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471041012/mercedes-benz-club-eau-de-toilette-100ml-fix20261128-with-box.jpg",
+          "path": "images/3595471041012/mercedes-benz-club-eau-de-toilette-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0008080151445",
+      "slug": "molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0008080151445/molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261128.jpg",
+          "path": "images/0008080151445/molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261128.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0008080151445"
+      ]
+    },
+    {
+      "barcode": "3386460028394",
+      "slug": "mont-blanc-individuel-eau-de-toilette-75ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460028394/mont-blanc-individuel-eau-de-toilette-75ml-fix20261128.jpg",
+          "path": "images/3386460028394/mont-blanc-individuel-eau-de-toilette-75ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.42,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460028394/mont-blanc-individuel-eau-de-toilette-75ml-fix20261128-with-box.jpg",
+          "path": "images/3386460028394/mont-blanc-individuel-eau-de-toilette-75ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274797220",
+      "slug": "mugler-starlicious-pistachio-praline-eau-de-toilette-75ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274797220/mugler-starlicious-pistachio-praline-eau-de-toilette-75ml-fix20261128.jpg",
+          "path": "images/3614274797220/mugler-starlicious-pistachio-praline-eau-de-toilette-75ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274797220/mugler-starlicious-pistachio-praline-eau-de-toilette-75ml-fix20261128-with-box.jpg",
+          "path": "images/3614274797220/mugler-starlicious-pistachio-praline-eau-de-toilette-75ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0608940583562",
+      "slug": "paris-hilton-love-rush-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0608940583562/paris-hilton-love-rush-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/0608940583562/paris-hilton-love-rush-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0608940583562/paris-hilton-love-rush-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/0608940583562/paris-hilton-love-rush-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810912033672",
+      "slug": "sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261128.jpg",
+          "path": "images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261128.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912033672"
+      ]
+    },
+    {
+      "barcode": "6295124042799",
+      "slug": "swiss-arabian-spirit-of-valencia-extrait-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.51,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124042799/swiss-arabian-spirit-of-valencia-extrait-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6295124042799/swiss-arabian-spirit-of-valencia-extrait-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.51,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124042799/swiss-arabian-spirit-of-valencia-extrait-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6295124042799/swiss-arabian-spirit-of-valencia-extrait-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
