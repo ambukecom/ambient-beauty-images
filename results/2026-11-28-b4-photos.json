@@ -1,0 +1,64 @@
+{
+  "job_id": "2026-11-28-b4-photos",
+  "items": [
+    {
+      "barcode": "5060426150005",
+      "slug": "sarah-jessica-parker-lovely-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "520x520",
+          "method": "white-background cut-out",
+          "upscale": 4.8,
+          "product_share_of_source": 0.28,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml.jpg",
+          "path": "images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "960x772",
+          "method": "white-background cut-out",
+          "upscale": 2.63,
+          "product_share_of_source": 0.18,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670139",
+      "slug": "tommy-hilfiger-tommy-girl-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "521x521",
+          "method": "white-background cut-out",
+          "upscale": 3.31,
+          "product_share_of_source": 0.42,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml.jpg",
+          "path": "images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.84,
+          "product_share_of_source": 0.75,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602001472",
+      "slug": "police-contemporary-love-cherry-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 0679602001472",
+        "no box photo in folder 0679602001472"
+      ]
+    }
+  ]
+}

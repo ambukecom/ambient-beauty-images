@@ -1,0 +1,598 @@
+{
+  "job_id": "2026-11-28-b4-fixes",
+  "items": [
+    {
+      "barcode": "0085715169563",
+      "slug": "abercrombie-fitch-fierce-eau-de-cologne-30ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715169563/abercrombie-fitch-fierce-eau-de-cologne-30ml-fix20261128.jpg",
+          "path": "images/0085715169563/abercrombie-fitch-fierce-eau-de-cologne-30ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715169563/abercrombie-fitch-fierce-eau-de-cologne-30ml-fix20261128-with-box.jpg",
+          "path": "images/0085715169563/abercrombie-fitch-fierce-eau-de-cologne-30ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715169570",
+      "slug": "abercrombie-fitch-fierce-eau-de-cologne-50ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715169570/abercrombie-fitch-fierce-eau-de-cologne-50ml-fix20261128.jpg",
+          "path": "images/0085715169570/abercrombie-fitch-fierce-eau-de-cologne-50ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715169570/abercrombie-fitch-fierce-eau-de-cologne-50ml-fix20261128-with-box.jpg",
+          "path": "images/0085715169570/abercrombie-fitch-fierce-eau-de-cologne-50ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715167507",
+      "slug": "abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "transparent source",
+          "upscale": 2.27,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167507/abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/0085715167507/abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.6,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167507/abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/0085715167507/abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6293708007479",
+      "slug": "ajmal-cuir-musc-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.33,
+          "source_file": "MAIN.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6293708007479/ajmal-cuir-musc-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6293708007479/ajmal-cuir-musc-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.63,
+          "source_file": "BOX.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6293708007479/ajmal-cuir-musc-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6293708007479/ajmal-cuir-musc-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6293708018901",
+      "slug": "ajmal-my-stellar-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2100x2100",
+          "method": "white-background cut-out",
+          "upscale": 1.05,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6293708018901/ajmal-my-stellar-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6293708018901/ajmal-my-stellar-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "1081x1081",
+          "method": "transparent source",
+          "upscale": 1.66,
+          "product_share_of_source": 0.72,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6293708018901/ajmal-my-stellar-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6293708018901/ajmal-my-stellar-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061081846",
+      "slug": "antonio-banderas-queen-of-seduction-eau-de-toilette-80ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061081846/antonio-banderas-queen-of-seduction-eau-de-toilette-80ml-fix20261128.jpg",
+          "path": "images/8411061081846/antonio-banderas-queen-of-seduction-eau-de-toilette-80ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.95,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061081846/antonio-banderas-queen-of-seduction-eau-de-toilette-80ml-fix20261128-with-box.jpg",
+          "path": "images/8411061081846/antonio-banderas-queen-of-seduction-eau-de-toilette-80ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295156400215",
+      "slug": "arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.62,
+          "product_share_of_source": 0.18,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.4,
+          "product_share_of_source": 0.28,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290361912348",
+      "slug": "arabiyat-prestige-marwa-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290361912348/arabiyat-prestige-marwa-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6290361912348/arabiyat-prestige-marwa-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290361912348/arabiyat-prestige-marwa-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6290361912348/arabiyat-prestige-marwa-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0812256028611",
+      "slug": "ariana-grande-cloud-2-0-intense-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.67,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256028611/ariana-grande-cloud-2-0-intense-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/0812256028611/ariana-grande-cloud-2-0-intense-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.99,
+          "product_share_of_source": 0.38,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256028611/ariana-grande-cloud-2-0-intense-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/0812256028611/ariana-grande-cloud-2-0-intense-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810101500060",
+      "slug": "ariana-grande-mod-blush-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101500060/ariana-grande-mod-blush-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/0810101500060/ariana-grande-mod-blush-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101500060/ariana-grande-mod-blush-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/0810101500060/ariana-grande-mod-blush-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015102246",
+      "slug": "armaf-le-parfait-pour-femme-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015102246/armaf-le-parfait-pour-femme-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/6294015102246/armaf-le-parfait-pour-femme-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015102246/armaf-le-parfait-pour-femme-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/6294015102246/armaf-le-parfait-pour-femme-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614225358463",
+      "slug": "calvin-klein-women-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 3.33,
+          "product_share_of_source": 0.36,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614225358463/calvin-klein-women-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/3614225358463/calvin-klein-women-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614225358463/calvin-klein-women-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/3614225358463/calvin-klein-women-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061074855",
+      "slug": "carolina-herrera-212-heroes-forever-young-for-her-eau-de-parfum-80ml-gift-set-with-100ml-body-lotion-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061074855/carolina-herrera-212-heroes-forever-young-for-her-eau-de-parfum-80ml-gift-set-with-100ml-body-lotion-fix20261128.jpg",
+          "path": "images/8411061074855/carolina-herrera-212-heroes-forever-young-for-her-eau-de-parfum-80ml-gift-set-with-100ml-body-lotion-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.95,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061074855/carolina-herrera-212-heroes-forever-young-for-her-eau-de-parfum-80ml-gift-set-with-100ml-body-lotion-fix20261128-with-box.jpg",
+          "path": "images/8411061074855/carolina-herrera-212-heroes-forever-young-for-her-eau-de-parfum-80ml-gift-set-with-100ml-body-lotion-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3666057165580",
+      "slug": "clarins-ombre-skin-eyeshadow-04-matte-rosewood-1-5g-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.69,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057165580/clarins-ombre-skin-eyeshadow-04-matte-rosewood-1-5g-fix20261128.jpg",
+          "path": "images/3666057165580/clarins-ombre-skin-eyeshadow-04-matte-rosewood-1-5g-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057165580/clarins-ombre-skin-eyeshadow-04-matte-rosewood-1-5g-fix20261128-with-box.jpg",
+          "path": "images/3666057165580/clarins-ombre-skin-eyeshadow-04-matte-rosewood-1-5g-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8054754400625",
+      "slug": "dolce-gabbana-k-eau-de-parfum-intense-100ml-gift-set-with-10ml-travel-spray-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754400625/dolce-gabbana-k-eau-de-parfum-intense-100ml-gift-set-with-10ml-travel-spray-fix20261128.jpg",
+          "path": "images/8054754400625/dolce-gabbana-k-eau-de-parfum-intense-100ml-gift-set-with-10ml-travel-spray-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754400625/dolce-gabbana-k-eau-de-parfum-intense-100ml-gift-set-with-10ml-travel-spray-fix20261128-with-box.jpg",
+          "path": "images/8054754400625/dolce-gabbana-k-eau-de-parfum-intense-100ml-gift-set-with-10ml-travel-spray-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423473997658",
+      "slug": "elie-saab-le-parfum-in-white-eau-de-parfum-90ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423473997658/elie-saab-le-parfum-in-white-eau-de-parfum-90ml-fix20261128.jpg",
+          "path": "images/3423473997658/elie-saab-le-parfum-in-white-eau-de-parfum-90ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423473997658/elie-saab-le-parfum-in-white-eau-de-parfum-90ml-fix20261128-with-box.jpg",
+          "path": "images/3423473997658/elie-saab-le-parfum-in-white-eau-de-parfum-90ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805255824",
+      "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261128.jpg",
+          "path": "images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261128.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805255824"
+      ]
+    },
+    {
+      "barcode": "0085805557379",
+      "slug": "elizabeth-arden-white-tea-shower-gel-390ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261128.jpg",
+          "path": "images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.25,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261128-with-box.jpg",
+          "path": "images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346158046",
+      "slug": "elizabeth-taylor-violet-eyes-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346158046/elizabeth-taylor-violet-eyes-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/0719346158046/elizabeth-taylor-violet-eyes-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346158046/elizabeth-taylor-violet-eyes-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/0719346158046/elizabeth-taylor-violet-eyes-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516642127120",
+      "slug": "franck-olivier-eau-de-passion-men-eau-de-toilette-75ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642127120/franck-olivier-eau-de-passion-men-eau-de-toilette-75ml-fix20261128.jpg",
+          "path": "images/3516642127120/franck-olivier-eau-de-passion-men-eau-de-toilette-75ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642127120/franck-olivier-eau-de-passion-men-eau-de-toilette-75ml-fix20261128-with-box.jpg",
+          "path": "images/3516642127120/franck-olivier-eau-de-passion-men-eau-de-toilette-75ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516642044328",
+      "slug": "franck-olivier-giorgia-eau-de-parfum-75ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642044328/franck-olivier-giorgia-eau-de-parfum-75ml-fix20261128.jpg",
+          "path": "images/3516642044328/franck-olivier-giorgia-eau-de-parfum-75ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.88,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642044328/franck-olivier-giorgia-eau-de-parfum-75ml-fix20261128-with-box.jpg",
+          "path": "images/3516642044328/franck-olivier-giorgia-eau-de-parfum-75ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516642117312",
+      "slug": "franck-olivier-white-touch-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.05,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222118341",
+      "slug": "issey-miyake-leau-dissey-eau-de-parfum-intense-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222118341/issey-miyake-leau-dissey-eau-de-parfum-intense-100ml-fix20261128.jpg",
+          "path": "images/3423222118341/issey-miyake-leau-dissey-eau-de-parfum-intense-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222118341/issey-miyake-leau-dissey-eau-de-parfum-intense-100ml-fix20261128-with-box.jpg",
+          "path": "images/3423222118341/issey-miyake-leau-dissey-eau-de-parfum-intense-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460160193",
+      "slug": "karl-lagerfeld-jeans-urban-pink-eau-de-parfum-100ml-fix20261128",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460160193/karl-lagerfeld-jeans-urban-pink-eau-de-parfum-100ml-fix20261128.jpg",
+          "path": "images/3386460160193/karl-lagerfeld-jeans-urban-pink-eau-de-parfum-100ml-fix20261128.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460160193/karl-lagerfeld-jeans-urban-pink-eau-de-parfum-100ml-fix20261128-with-box.jpg",
+          "path": "images/3386460160193/karl-lagerfeld-jeans-urban-pink-eau-de-parfum-100ml-fix20261128-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
