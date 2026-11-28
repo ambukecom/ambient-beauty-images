@@ -1,0 +1,10 @@
+# 2026-11-28 batch 4 (18:10)
+Used plan rows 396–405 (made by b1). All 10 still in Fragrance Clean Variant with stock > 0; no Shopify duplicates (barcode incl. alt EANs + individual title searches; existing products are other sizes) → nothing skipped.
+Drafts (worksheet rows 510–519): SJP Lovely EDP 100ml, SJP Lovely You EDP 100ml, Shakira Dream EDT 50ml, Surrati Oud For Greatness Extrait 100ml (needs-review: retailers spell it "Grateness"; supplier form said EDP, listed Extrait), Ted Baker Original Skinwear EDT 200ml, Tommy Hilfiger Impact EDT 100ml, Impact Intense EDP 100ml, Tommy Forever EDT 100ml, Tommy Forever EDT 100ml + 100ml Body Wash gift set (needs-review: EAN not on any retailer page), Tommy Girl EDT 100ml.
+Research via 2 subagents. productSet / metafieldsSet / collections + publish: all userErrors empty; DRAFT. New brand collection Shakira (738904834388, 7 channels); BRAND_COL += Sarah Jessica Parker, Shakira.
+Records: Products A/C:Y 510–519, Website Stock 2201–2210, Drafts Stock and Price Changes 510–519, Daily Plan J:L(+M) 396–405.
+Step 6a: 24 ticked rows → job b4-fixes; 14 more ticked during the run → job b4-fixes2. Uploaded main+box for 31 products, partial for 7 (Marasi box, 212 Heroes main, White Tea box, White Touch box rejected; Sunflowers/Essenza/Molton/Sol no second photo in folder). Lamborghini Invincibile is ACTIVE – photos replaced at the owner's tick.
+Step 6: Lovely + Tommy Girl folders renamed → main attached, box rejected (washed out). Police Love Cherry folder still empty.
+Step 6c: full draft/unlisted state (148); one unchecked (Lacoste L.12.12 shower gel, 1 photo ok → 'one').
+Step 6b: picture_fixes.py with synthetic Products (K positions + X ids) → 87 rows (Photo missing 37, Only one 23, Cut-out 9, Too small 9, Wrong product 7, Not a product photo 2). 29 → Picture Fixes Verified rows 27–55. 40 Products Y notes updated.
+Left in Clean Variant: 12 Fragrance rows (Ted Baker Polly / Tailored Amber, 10 Tommy Hilfiger), other tabs empty. No plan for tomorrow yet (b1 makes it).

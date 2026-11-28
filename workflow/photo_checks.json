@@ -153,13 +153,13 @@
  },
  "6298043160421": {
   "media": [
-   "75228239659348",
-   "75228239692116"
+   "75634914459988",
+   "75634914492756"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo: top of the white box washed out in the cut-out",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Maison Alhambra Jean Lowe Fantasme Eau de Parfum 100ml"
  },
  "6298042001374": {
@@ -464,35 +464,35 @@
  },
  "3274872472891": {
   "media": [
-   "75601864032596",
-   "75601864065364"
+   "75634913378644",
+   "75634913411412"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo: cut-out lost the bottle, only the clear cap is left",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Kenzo Flower Ikebana Sakura Eau de Parfum 75ml Gift Set with 10ml Travel Spray and 75ml Body Lotion"
  },
  "3454960007468": {
   "media": [
-   "75601859969364",
-   "75601860002132"
+   "75634913575252",
+   "75634913608020"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo: cut-out lost the lion bottle, only the cap is left",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Lalique Pour Homme Lion Eau de Parfum 125ml"
  },
  "0856857007101": {
   "media": [
-   "75601860034900",
-   "75601860067668"
+   "75634913902932",
+   "75634913935700"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo: cut-out lost the bottle, only the cap is left",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Lamborghini Invincibile Eau de Toilette 125ml"
  },
  "0810876038119": {
@@ -661,13 +661,13 @@
  },
  "3595471041012": {
   "media": [
-   "75601860723028",
-   "75601860755796"
+   "75634914722132",
+   "75634914754900"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "White bottle and white box washed out in the cut-outs, edges lost",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Mercedes-Benz Club Eau de Toilette 100ml"
  },
  "3595471024718": {
@@ -980,13 +980,13 @@
  },
  "3614274797220": {
   "media": [
-   "75601863213396",
-   "75601863246164"
+   "75634914951508",
+   "75634914984276"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo: box washed out and the bottle in it barely visible",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
   "title": "Mugler Starlicious Pistachio Praline Eau de Toilette 75ml"
  },
  "3423222108373": {
@@ -1403,5 +1403,100 @@
   "reason": "Main uploaded; box photo washed out – bottle ghosted, shadow shows through it",
   "date": "28/11/2026",
   "title": "Tommy Hilfiger Tommy Girl Eau de Toilette 100ml"
+ },
+ "7640111499060": {
+  "media": [
+   "75634913476948",
+   "75634913509716"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Lalique L'Amour Eau de Parfum 100ml"
+ },
+ "3454960024021": {
+  "media": [
+   "75634913804628",
+   "75634913837396"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Lalique White Eau de Toilette 125ml"
+ },
+ "0856857007194": {
+  "media": [
+   "75634913870164"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached (bottle with box) – no main.jpg in folder; add the bottle on its own",
+  "date": "28/11/2026",
+  "title": "Lamborghini Essenza Eau de Toilette 125ml"
+ },
+ "0008080151445": {
+  "media": [
+   "75634914787668"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – no box.jpg in folder (shower gel, no box needed if none exists)",
+  "date": "28/11/2026",
+  "title": "Molton Brown Heavenly Gingerlily Bath & Shower Gel 300ml"
+ },
+ "3386460028394": {
+  "media": [
+   "75634914853204",
+   "75634914885972"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Mont Blanc Individuel Eau de Toilette 75ml"
+ },
+ "0608940583562": {
+  "media": [
+   "75634915017044",
+   "75634915049812"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Paris Hilton Love Rush Eau de Parfum 100ml"
+ },
+ "0810912033672": {
+  "media": [
+   "75634915082580"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – no box.jpg in folder",
+  "date": "28/11/2026",
+  "title": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Shampoo 90ml"
+ },
+ "6295124042799": {
+  "media": [
+   "75634915148116",
+   "75634915180884"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "28/11/2026",
+  "title": "Swiss Arabian Spirit of Valencia Extrait de Parfum 100ml"
+ },
+ "8005610477053": {
+  "media": [
+   "75253471969620"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached (tube on its own) – add box.jpg (or a second angle if it has no box)",
+  "date": "28/11/2026",
+  "title": "Lacoste L.12.12 Pour Elle Sparkling Shower Gel 150ml"
  }
 }
