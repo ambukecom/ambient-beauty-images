@@ -1,0 +1,7 @@
+# 2026-11-29 batch 2 (06:10)
+Plan already existed (Daily Plan rows 416–425). Step 2: all 10 still in Fragrance Clean Variant with stock > 0; no Shopify duplicates (barcode searches incl. no-leading-zero / alt EAN; title searches – only different sizes/sets exist: Happy Heart 50ml, Devotion Pour Homme EDP 100ml single, 212 Heroes Forever Young set).
+Research: 2 subagents. Drafts (worksheet rows 530–539): CK Women Miniature Gift Set 4 x 15ml; CH 212 Heroes EDT 90ml, 212 Sexy Men EDT 100ml, 212 VIP Black EDP 100ml, 212 VIP Black Elixir EDP 100ml, CH Pasión for Him EDP 100ml, Chic EDP 80ml, Chic for Men EDT 100ml; Clinique Happy Heart EDP 100ml (needs-review: supplier EAN not found, Superdrug lists 0020714881443); D&G Devotion Pour Homme EDP 100ml + 10ml set (needs-review: contents on one EAN source only). All userErrors empty; DRAFT.
+Records: Products A/C:Y 530–539, Website Stock 2226–2235, Drafts Stock and Price Changes 530–539, Daily Plan J:L 416–425.
+Step 6a: no ticked rows. Step 6: no newly renamed folders since b1 (barcode-only folders 8056860210853, 0679602161107, 0679602001472 unchanged since b1 found them empty). Step 6c: no workflow product changed since b1 – b1 state + 10 new drafts (0 media).
+Step 6b: picture_fixes.py on b1 inputs + today's 10 → 76 rows (Photo missing 31, Only one 22, Too small 11, Wrong product 8, Not a product photo 2, Can't confirm 1, Watermark 1); 0 verified; no new notes.
+Left in Fragrance Clean Variant: ~172 rows (20 planned for b3–b4); other tabs empty.
