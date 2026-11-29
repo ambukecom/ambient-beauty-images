@@ -1,0 +1,164 @@
+{
+  "job_id": "2026-11-29-b3-photos",
+  "items": [
+    {
+      "barcode": "0088300104406",
+      "slug": "calvin-klein-ck-be-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.47,
+          "product_share_of_source": 0.46,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300104406/calvin-klein-ck-be-eau-de-toilette-100ml.jpg",
+          "path": "images/0088300104406/calvin-klein-ck-be-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.16,
+          "product_share_of_source": 0.95,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300104406/calvin-klein-ck-be-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0088300104406/calvin-klein-ck-be-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3607342401341",
+      "slug": "calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "620x620",
+          "method": "white-background cut-out",
+          "upscale": 2.83,
+          "product_share_of_source": 0.45,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342401341/calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml.jpg",
+          "path": "images/3607342401341/calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.56,
+          "product_share_of_source": 0.93,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342401341/calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/3607342401341/calvin-klein-ck-one-shock-for-him-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616301838227",
+      "slug": "burberry-mr-burberry-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "430x800",
+          "method": "transparent source",
+          "upscale": 2.26,
+          "product_share_of_source": 0.88,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616301838227/burberry-mr-burberry-eau-de-parfum-50ml.jpg",
+          "path": "images/3616301838227/burberry-mr-burberry-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.69,
+          "product_share_of_source": 0.79,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616301838227/burberry-mr-burberry-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/3616301838227/burberry-mr-burberry-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061071601",
+      "slug": "carolina-herrera-chic-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.14,
+          "product_share_of_source": 0.61,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061071601/carolina-herrera-chic-eau-de-parfum-80ml.jpg",
+          "path": "images/8411061071601/carolina-herrera-chic-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.16,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061071601/carolina-herrera-chic-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/8411061071601/carolina-herrera-chic-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061954966",
+      "slug": "carolina-herrera-chic-for-men-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 8411061954966",
+        "no box photo in folder 8411061954966"
+      ]
+    },
+    {
+      "barcode": "8411061043844",
+      "slug": "carolina-herrera-212-vip-black-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061043844/carolina-herrera-212-vip-black-eau-de-parfum-100ml.jpg",
+          "path": "images/8411061043844/carolina-herrera-212-vip-black-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.82,
+          "product_share_of_source": 0.6,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061043844/carolina-herrera-212-vip-black-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8411061043844/carolina-herrera-212-vip-black-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971180547",
+      "slug": "dolce-gabbana-the-one-for-men-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "513x800",
+          "method": "transparent source",
+          "upscale": 2.25,
+          "product_share_of_source": 0.88,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml.jpg",
+          "path": "images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "640x482",
+          "method": "transparent source",
+          "upscale": 2.78,
+          "product_share_of_source": 0.84,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
