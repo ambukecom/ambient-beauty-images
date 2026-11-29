@@ -1,0 +1,255 @@
+{
+  "job_id": "2026-11-29-b4-photos",
+  "items": [
+    {
+      "barcode": "6290360376042",
+      "slug": "fragrance-world-olfactory-music-fest-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "569x1416",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 1.0,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360376042/fragrance-world-olfactory-music-fest-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360376042/fragrance-world-olfactory-music-fest-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "569x625",
+          "method": "white-background cut-out",
+          "upscale": 2.64,
+          "product_share_of_source": 1.0,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360376042/fragrance-world-olfactory-music-fest-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360376042/fragrance-world-olfactory-music-fest-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360378435",
+      "slug": "fragrance-world-whiskey-intense-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1023x1280",
+          "method": "white-background cut-out",
+          "upscale": 2.67,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360378435/fragrance-world-whiskey-intense-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360378435/fragrance-world-whiskey-intense-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1536x1536",
+          "method": "white-background cut-out",
+          "upscale": 1.3,
+          "product_share_of_source": 0.48,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360378435/fragrance-world-whiskey-intense-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360378435/fragrance-world-whiskey-intense-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360378145",
+      "slug": "french-avenue-an-equestrian-series-pierce-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "848x848",
+          "method": "white-background cut-out",
+          "upscale": 2.16,
+          "product_share_of_source": 0.3,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360378145/french-avenue-an-equestrian-series-pierce-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360378145/french-avenue-an-equestrian-series-pierce-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "750x750",
+          "method": "white-background cut-out",
+          "upscale": 3.06,
+          "product_share_of_source": 0.48,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360378145/french-avenue-an-equestrian-series-pierce-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360378145/french-avenue-an-equestrian-series-pierce-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360379142",
+      "slug": "french-avenue-elysia-lychee-fizz-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.42,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360379142/french-avenue-elysia-lychee-fizz-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360379142/french-avenue-elysia-lychee-fizz-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.9,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360379142/french-avenue-elysia-lychee-fizz-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360379142/french-avenue-elysia-lychee-fizz-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298042001879",
+      "slug": "french-avenue-obsidian-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.42,
+          "product_share_of_source": 0.18,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml.jpg",
+          "path": "images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.56,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360372730",
+      "slug": "french-avenue-spectre-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.05,
+          "product_share_of_source": 0.41,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360372730/french-avenue-spectre-eau-de-parfum-80ml.jpg",
+          "path": "images/6290360372730/french-avenue-spectre-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.54,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360372730/french-avenue-spectre-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/6290360372730/french-avenue-spectre-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362163275",
+      "slug": "gulf-orchid-cherry-kokomo-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 5.44,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml.jpg",
+          "path": "images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.75,
+          "product_share_of_source": 0.35,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362163350",
+      "slug": "gulf-orchid-marshmallow-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "582x582",
+          "method": "white-background cut-out",
+          "upscale": 11.67,
+          "product_share_of_source": 0.05,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163350/gulf-orchid-marshmallow-eau-de-parfum-100ml.jpg",
+          "path": "images/6290362163350/gulf-orchid-marshmallow-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "582x582",
+          "method": "white-background cut-out",
+          "upscale": 3.27,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163350/gulf-orchid-marshmallow-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290362163350/gulf-orchid-marshmallow-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616304697371",
+      "slug": "hugo-boss-hugo-intense-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.61,
+          "product_share_of_source": 0.46,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304697371/hugo-boss-hugo-intense-eau-de-parfum-75ml.jpg",
+          "path": "images/3616304697371/hugo-boss-hugo-intense-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.42,
+          "product_share_of_source": 0.75,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304697371/hugo-boss-hugo-intense-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/3616304697371/hugo-boss-hugo-intense-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616304062490",
+      "slug": "hugo-boss-hugo-jeans-eau-de-toilette-125ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.23,
+          "product_share_of_source": 0.43,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304062490/hugo-boss-hugo-jeans-eau-de-toilette-125ml.jpg",
+          "path": "images/3616304062490/hugo-boss-hugo-jeans-eau-de-toilette-125ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.45,
+          "product_share_of_source": 0.52,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304062490/hugo-boss-hugo-jeans-eau-de-toilette-125ml-with-box.jpg",
+          "path": "images/3616304062490/hugo-boss-hugo-jeans-eau-de-toilette-125ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

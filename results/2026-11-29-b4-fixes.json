@@ -1,0 +1,1405 @@
+{
+  "job_id": "2026-11-29-b4-fixes",
+  "items": [
+    {
+      "barcode": "3614226905062",
+      "slug": "burberry-brit-for-her-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "456x900",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.96,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905062/burberry-brit-for-her-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3614226905062/burberry-brit-for-her-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.69,
+          "product_share_of_source": 0.73,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905062/burberry-brit-for-her-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3614226905062/burberry-brit-for-her-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616307081108",
+      "slug": "burberry-hero-mini-gift-set-4-x-10ml-edt-edp-parfum-parfum-intense-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.72,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616307081108/burberry-hero-mini-gift-set-4-x-10ml-edt-edp-parfum-parfum-intense-fix20261129.jpg",
+          "path": "images/3616307081108/burberry-hero-mini-gift-set-4-x-10ml-edt-edp-parfum-parfum-intense-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616307081108"
+      ]
+    },
+    {
+      "barcode": "3614229829037",
+      "slug": "burberry-my-burberry-blush-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.59,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614229829037/burberry-my-burberry-blush-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3614229829037/burberry-my-burberry-blush-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.28,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614229829037/burberry-my-burberry-blush-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3614229829037/burberry-my-burberry-blush-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614227748606",
+      "slug": "burberry-touch-for-women-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 5.29,
+          "product_share_of_source": 0.16,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227748606/burberry-touch-for-women-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3614227748606/burberry-touch-for-women-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 3.03,
+          "product_share_of_source": 0.26,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227748606/burberry-touch-for-women-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3614227748606/burberry-touch-for-women-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614225671371",
+      "slug": "calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.74,
+          "product_share_of_source": 0.21,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614225671371/calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3614225671371/calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 3.04,
+          "product_share_of_source": 0.65,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614225671371/calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3614225671371/calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0088300606504",
+      "slug": "calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.56,
+          "product_share_of_source": 0.54,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300606504/calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261129.jpg",
+          "path": "images/0088300606504/calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.27,
+          "product_share_of_source": 0.79,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300606504/calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261129-with-box.jpg",
+          "path": "images/0088300606504/calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3607342306134",
+      "slug": "calvin-klein-sheer-beauty-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x900",
+          "method": "transparent source",
+          "upscale": 1.9,
+          "product_share_of_source": 0.59,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342306134/calvin-klein-sheer-beauty-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/3607342306134/calvin-klein-sheer-beauty-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1200x900",
+          "method": "transparent source",
+          "upscale": 1.9,
+          "product_share_of_source": 0.59,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342306134/calvin-klein-sheer-beauty-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/3607342306134/calvin-klein-sheer-beauty-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616303455378",
+      "slug": "calvin-klein-women-miniature-gift-set-4-x-15ml-eternity-ck-one-2-x-obsession-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.86,
+          "product_share_of_source": 0.52,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303455378/calvin-klein-women-miniature-gift-set-4-x-15ml-eternity-ck-one-2-x-obsession-fix20261129.jpg",
+          "path": "images/3616303455378/calvin-klein-women-miniature-gift-set-4-x-15ml-eternity-ck-one-2-x-obsession-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.98,
+          "product_share_of_source": 0.26,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303455378/calvin-klein-women-miniature-gift-set-4-x-15ml-eternity-ck-one-2-x-obsession-fix20261129-with-box.jpg",
+          "path": "images/3616303455378/calvin-klein-women-miniature-gift-set-4-x-15ml-eternity-ck-one-2-x-obsession-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061972656",
+      "slug": "carolina-herrera-212-heroes-eau-de-toilette-90ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.49,
+          "product_share_of_source": 0.55,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061972656/carolina-herrera-212-heroes-eau-de-toilette-90ml-fix20261129.jpg",
+          "path": "images/8411061972656/carolina-herrera-212-heroes-eau-de-toilette-90ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 3.49,
+          "product_share_of_source": 0.48,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061972656/carolina-herrera-212-heroes-eau-de-toilette-90ml-fix20261129-with-box.jpg",
+          "path": "images/8411061972656/carolina-herrera-212-heroes-eau-de-toilette-90ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061133019",
+      "slug": "carolina-herrera-212-sexy-men-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.52,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061133019/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/8411061133019/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.67,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061133019/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/8411061133019/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061105016",
+      "slug": "carolina-herrera-212-vip-black-elixir-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.58,
+          "product_share_of_source": 0.34,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061105016/carolina-herrera-212-vip-black-elixir-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/8411061105016/carolina-herrera-212-vip-black-elixir-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 4.05,
+          "product_share_of_source": 0.33,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061105016/carolina-herrera-212-vip-black-elixir-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/8411061105016/carolina-herrera-212-vip-black-elixir-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061055182",
+      "slug": "carolina-herrera-ch-pasion-for-him-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "976x976",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.59,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061055182/carolina-herrera-ch-pasion-for-him-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/8411061055182/carolina-herrera-ch-pasion-for-him-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.28,
+          "product_share_of_source": 0.76,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061055182/carolina-herrera-ch-pasion-for-him-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/8411061055182/carolina-herrera-ch-pasion-for-him-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061954966",
+      "slug": "carolina-herrera-chic-for-men-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.16,
+          "product_share_of_source": 0.24,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061954966/carolina-herrera-chic-for-men-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/8411061954966/carolina-herrera-chic-for-men-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.27,
+          "product_share_of_source": 0.4,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061954966/carolina-herrera-chic-for-men-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/8411061954966/carolina-herrera-chic-for-men-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0020714881429",
+      "slug": "clinique-happy-heart-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "521x521",
+          "method": "white-background cut-out",
+          "upscale": 3.41,
+          "product_share_of_source": 0.38,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714881429/clinique-happy-heart-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/0020714881429/clinique-happy-heart-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x626",
+          "method": "transparent source",
+          "upscale": 2.84,
+          "product_share_of_source": 0.77,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714881429/clinique-happy-heart-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/0020714881429/clinique-happy-heart-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8054754403527",
+      "slug": "dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.52,
+          "product_share_of_source": 0.6,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754403527/dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261129.jpg",
+          "path": "images/8054754403527/dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "521x521",
+          "method": "white-background cut-out",
+          "upscale": 3.37,
+          "product_share_of_source": 0.82,
+          "source_file": "box (2).webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754403527/dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261129-with-box.jpg",
+          "path": "images/8054754403527/dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971187997",
+      "slug": "dolce-gabbana-dolce-blue-jasmine-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.24,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971187997/dolce-gabbana-dolce-blue-jasmine-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/8057971187997/dolce-gabbana-dolce-blue-jasmine-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.66,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971187997/dolce-gabbana-dolce-blue-jasmine-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/8057971187997/dolce-gabbana-dolce-blue-jasmine-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8056669924050",
+      "slug": "dolce-gabbana-k-eau-de-parfum-100ml-gift-set-with-deodorant-stick-and-shower-gel-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 2.95,
+          "product_share_of_source": 0.83,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056669924050/dolce-gabbana-k-eau-de-parfum-100ml-gift-set-with-deodorant-stick-and-shower-gel-fix20261129.jpg",
+          "path": "images/8056669924050/dolce-gabbana-k-eau-de-parfum-100ml-gift-set-with-deodorant-stick-and-shower-gel-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.5,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056669924050/dolce-gabbana-k-eau-de-parfum-100ml-gift-set-with-deodorant-stick-and-shower-gel-fix20261129-with-box.jpg",
+          "path": "images/8056669924050/dolce-gabbana-k-eau-de-parfum-100ml-gift-set-with-deodorant-stick-and-shower-gel-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971182053",
+      "slug": "dolce-gabbana-limperatrice-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.04,
+          "product_share_of_source": 0.36,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971182053/dolce-gabbana-limperatrice-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/8057971182053/dolce-gabbana-limperatrice-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.08,
+          "product_share_of_source": 0.69,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971182053/dolce-gabbana-limperatrice-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/8057971182053/dolce-gabbana-limperatrice-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222015787",
+      "slug": "dolce-gabbana-the-one-gold-eau-de-parfum-intense-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.57,
+          "product_share_of_source": 0.7,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222015787/dolce-gabbana-the-one-gold-eau-de-parfum-intense-50ml-fix20261129.jpg",
+          "path": "images/3423222015787/dolce-gabbana-the-one-gold-eau-de-parfum-intense-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.47,
+          "product_share_of_source": 0.47,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222015787/dolce-gabbana-the-one-gold-eau-de-parfum-intense-50ml-fix20261129-with-box.jpg",
+          "path": "images/3423222015787/dolce-gabbana-the-one-gold-eau-de-parfum-intense-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614227293953",
+      "slug": "escada-magnetism-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "191x800",
+          "method": "white-background cut-out",
+          "upscale": 2.36,
+          "product_share_of_source": 0.91,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227293953/escada-magnetism-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3614227293953/escada-magnetism-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "443x800",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.36,
+          "product_share_of_source": 0.91,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227293953/escada-magnetism-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3614227293953/escada-magnetism-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0887167525559",
+      "slug": "estee-lauder-beautiful-magnolia-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "549x824",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.48,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0887167525559/estee-lauder-beautiful-magnolia-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/0887167525559/estee-lauder-beautiful-magnolia-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 3.37,
+          "product_share_of_source": 0.01,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0887167525559/estee-lauder-beautiful-magnolia-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/0887167525559/estee-lauder-beautiful-magnolia-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "6290360375038",
+      "slug": "fragrance-world-brown-sugar-artisan-perfumery-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.35,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375038/fragrance-world-brown-sugar-artisan-perfumery-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6290360375038/fragrance-world-brown-sugar-artisan-perfumery-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1920x1920",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.2,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375038/fragrance-world-brown-sugar-artisan-perfumery-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6290360375038/fragrance-world-brown-sugar-artisan-perfumery-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298042001954",
+      "slug": "fragrance-world-colosseum-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001954/fragrance-world-colosseum-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6298042001954/fragrance-world-colosseum-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "500x399",
+          "method": "white-background cut-out",
+          "upscale": 3.26,
+          "product_share_of_source": 0.97,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001954/fragrance-world-colosseum-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6298042001954/fragrance-world-colosseum-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360376349",
+      "slug": "fragrance-world-nudo-sweet-berries-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "750x1000",
+          "method": "transparent source",
+          "upscale": 2.02,
+          "product_share_of_source": 0.78,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360376349/fragrance-world-nudo-sweet-berries-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6290360376349/fragrance-world-nudo-sweet-berries-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.75,
+          "product_share_of_source": 0.67,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360376349/fragrance-world-nudo-sweet-berries-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6290360376349/fragrance-world-nudo-sweet-berries-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602549646",
+      "slug": "police-amber-gold-eau-de-toilette-100ml-gift-set-with-125ml-body-lotion-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.54,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602549646/police-amber-gold-eau-de-toilette-100ml-gift-set-with-125ml-body-lotion-fix20261129.jpg",
+          "path": "images/0679602549646/police-amber-gold-eau-de-toilette-100ml-gift-set-with-125ml-body-lotion-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.83,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602549646/police-amber-gold-eau-de-toilette-100ml-gift-set-with-125ml-body-lotion-fix20261129-with-box.jpg",
+          "path": "images/0679602549646/police-amber-gold-eau-de-toilette-100ml-gift-set-with-125ml-body-lotion-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602001472",
+      "slug": "police-contemporary-love-cherry-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.21,
+          "product_share_of_source": 0.19,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602001472/police-contemporary-love-cherry-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/0679602001472/police-contemporary-love-cherry-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.53,
+          "product_share_of_source": 0.67,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602001472/police-contemporary-love-cherry-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/0679602001472/police-contemporary-love-cherry-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602161107",
+      "slug": "police-dark-women-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "520x520",
+          "method": "white-background cut-out",
+          "upscale": 3.94,
+          "product_share_of_source": 0.22,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602161107/police-dark-women-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/0679602161107/police-dark-women-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602161107/police-dark-women-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/0679602161107/police-dark-women-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456101207",
+      "slug": "porsche-design-titan-eau-de-toilette-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.71,
+          "product_share_of_source": 0.02,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456101207/porsche-design-titan-eau-de-toilette-50ml-fix20261129.jpg",
+          "path": "images/5050456101207/porsche-design-titan-eau-de-toilette-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.04,
+          "product_share_of_source": 0.22,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456101207/porsche-design-titan-eau-de-toilette-50ml-fix20261129-with-box.jpg",
+          "path": "images/5050456101207/porsche-design-titan-eau-de-toilette-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "6297001571330",
+      "slug": "rayhaan-aquatica-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.14,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.75,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616303470654",
+      "slug": "roberto-cavalli-divine-oud-eau-de-parfum-intense-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303470654/roberto-cavalli-divine-oud-eau-de-parfum-intense-100ml-fix20261129.jpg",
+          "path": "images/3616303470654/roberto-cavalli-divine-oud-eau-de-parfum-intense-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.56,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303470654/roberto-cavalli-divine-oud-eau-de-parfum-intense-100ml-fix20261129-with-box.jpg",
+          "path": "images/3616303470654/roberto-cavalli-divine-oud-eau-de-parfum-intense-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616302038961",
+      "slug": "roberto-cavalli-magnetic-guaiac-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.31,
+          "product_share_of_source": 0.29,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038961/roberto-cavalli-magnetic-guaiac-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/3616302038961/roberto-cavalli-magnetic-guaiac-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.63,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038961/roberto-cavalli-magnetic-guaiac-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/3616302038961/roberto-cavalli-magnetic-guaiac-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8056860214660",
+      "slug": "roberto-cavalli-signature-verde-assoluto-eau-de-parfum-75ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 4.53,
+          "product_share_of_source": 0.17,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860214660/roberto-cavalli-signature-verde-assoluto-eau-de-parfum-75ml-fix20261129.jpg",
+          "path": "images/8056860214660/roberto-cavalli-signature-verde-assoluto-eau-de-parfum-75ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.58,
+          "product_share_of_source": 0.39,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860214660/roberto-cavalli-signature-verde-assoluto-eau-de-parfum-75ml-fix20261129-with-box.jpg",
+          "path": "images/8056860214660/roberto-cavalli-signature-verde-assoluto-eau-de-parfum-75ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8052086376496",
+      "slug": "salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.27,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpeg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052086376496/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/8052086376496/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "750x750",
+          "method": "white-background cut-out",
+          "upscale": 2.94,
+          "product_share_of_source": 0.46,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052086376496/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/8052086376496/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8052086376533",
+      "slug": "salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.82,
+          "product_share_of_source": 0.58,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052086376533/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion-fix20261129.jpg",
+          "path": "images/8052086376533/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.28,
+          "product_share_of_source": 0.16,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052086376533/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion-fix20261129-with-box.jpg",
+          "path": "images/8052086376533/salvatore-ferragamo-amo-ferragamo-flowerful-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8056860210853",
+      "slug": "salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.31,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860210853/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/8056860210853/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.01,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860210853/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/8056860210853/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715166708",
+      "slug": "abercrombie-fitch-100-passion-man-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "375x500",
+          "method": "transparent source",
+          "upscale": 3.68,
+          "product_share_of_source": 0.64,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715166708/abercrombie-fitch-100-passion-man-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/0085715166708/abercrombie-fitch-100-passion-man-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "528x528",
+          "method": "white-background cut-out",
+          "upscale": 3.24,
+          "product_share_of_source": 0.63,
+          "source_file": "BOX.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715166708/abercrombie-fitch-100-passion-man-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/0085715166708/abercrombie-fitch-100-passion-man-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0738678000991",
+      "slug": "american-crew-classic-daily-shampoo-450ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.92,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261129.jpg",
+          "path": "images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678000991"
+      ]
+    },
+    {
+      "barcode": "0738678001042",
+      "slug": "american-crew-daily-moisturizing-conditioner-1000ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "768x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.44,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678001042/american-crew-daily-moisturizing-conditioner-1000ml-fix20261129.jpg",
+          "path": "images/0738678001042/american-crew-daily-moisturizing-conditioner-1000ml-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678001042"
+      ]
+    },
+    {
+      "barcode": "8411061044995",
+      "slug": "antonio-banderas-diavolo-for-men-eau-de-toilette-50ml-gift-set-with-75ml-aftershave-balm-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.07,
+          "product_share_of_source": 0.53,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061044995/antonio-banderas-diavolo-for-men-eau-de-toilette-50ml-gift-set-with-75ml-aftershave-balm-fix20261129.jpg",
+          "path": "images/8411061044995/antonio-banderas-diavolo-for-men-eau-de-toilette-50ml-gift-set-with-75ml-aftershave-balm-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.64,
+          "product_share_of_source": 0.53,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061044995/antonio-banderas-diavolo-for-men-eau-de-toilette-50ml-gift-set-with-75ml-aftershave-balm-fix20261129-with-box.jpg",
+          "path": "images/8411061044995/antonio-banderas-diavolo-for-men-eau-de-toilette-50ml-gift-set-with-75ml-aftershave-balm-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "4051395412110",
+      "slug": "bugatti-dynamic-move-midnight-sky-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.71,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4051395412110/bugatti-dynamic-move-midnight-sky-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/4051395412110/bugatti-dynamic-move-midnight-sky-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.75,
+          "product_share_of_source": 0.76,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4051395412110/bugatti-dynamic-move-midnight-sky-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/4051395412110/bugatti-dynamic-move-midnight-sky-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971180547",
+      "slug": "dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "513x800",
+          "method": "transparent source",
+          "upscale": 2.25,
+          "product_share_of_source": 0.88,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.74,
+          "product_share_of_source": 0.65,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/8057971180547/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805255824",
+      "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261129.jpg",
+          "path": "images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261129-with-box.jpg",
+          "path": "images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805557379",
+      "slug": "elizabeth-arden-white-tea-shower-gel-390ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261129.jpg",
+          "path": "images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.25,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261129-with-box.jpg",
+          "path": "images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8005610477053",
+      "slug": "lacoste-l1212-pour-elle-sparkling-shower-gel-150ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.4,
+          "product_share_of_source": 0.43,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8005610477053/lacoste-l1212-pour-elle-sparkling-shower-gel-150ml-fix20261129.jpg",
+          "path": "images/8005610477053/lacoste-l1212-pour-elle-sparkling-shower-gel-150ml-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8005610477053"
+      ]
+    },
+    {
+      "barcode": "0856857007194",
+      "slug": "lamborghini-essenza-eau-de-toilette-125ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.78,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007194/lamborghini-essenza-eau-de-toilette-125ml-fix20261129.jpg",
+          "path": "images/0856857007194/lamborghini-essenza-eau-de-toilette-125ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.46,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007194/lamborghini-essenza-eau-de-toilette-125ml-fix20261129-with-box.jpg",
+          "path": "images/0856857007194/lamborghini-essenza-eau-de-toilette-125ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616305181473",
+      "slug": "marc-jacobs-perfect-eau-de-parfum-100ml-gift-set-with-75ml-body-lotion-fix20261129b",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.47,
+          "product_share_of_source": 0.65,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305181473/marc-jacobs-perfect-eau-de-parfum-100ml-gift-set-with-75ml-body-lotion-fix20261129b.jpg",
+          "path": "images/3616305181473/marc-jacobs-perfect-eau-de-parfum-100ml-gift-set-with-75ml-body-lotion-fix20261129b.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616305181473"
+      ]
+    },
+    {
+      "barcode": "0008080151445",
+      "slug": "molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0008080151445/molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261129.jpg",
+          "path": "images/0008080151445/molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0008080151445"
+      ]
+    },
+    {
+      "barcode": "3423222108373",
+      "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-30ml-gift-set-with-50ml-body-lotion-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1248x1248",
+          "method": "white-background cut-out",
+          "upscale": 1.37,
+          "product_share_of_source": 0.57,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222108373/narciso-rodriguez-all-of-me-eau-de-parfum-30ml-gift-set-with-50ml-body-lotion-fix20261129.jpg",
+          "path": "images/3423222108373/narciso-rodriguez-all-of-me-eau-de-parfum-30ml-gift-set-with-50ml-body-lotion-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222108373"
+      ]
+    },
+    {
+      "barcode": "3423222092528",
+      "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-50ml-gift-set-with-50ml-body-lotion-and-50ml-shower-gel-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222092528/narciso-rodriguez-all-of-me-eau-de-parfum-50ml-gift-set-with-50ml-body-lotion-and-50ml-shower-gel-fix20261129.jpg",
+          "path": "images/3423222092528/narciso-rodriguez-all-of-me-eau-de-parfum-50ml-gift-set-with-50ml-body-lotion-and-50ml-shower-gel-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222092528"
+      ]
+    },
+    {
+      "barcode": "3423222107611",
+      "slug": "narciso-rodriguez-for-her-musc-nude-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.37,
+          "source_file": "main (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222107611/narciso-rodriguez-for-her-musc-nude-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3423222107611/narciso-rodriguez-for-her-musc-nude-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222107611/narciso-rodriguez-for-her-musc-nude-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3423222107611/narciso-rodriguez-for-her-musc-nude-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0608940575307",
+      "slug": "paris-hilton-platinum-rush-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0608940575307/paris-hilton-platinum-rush-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/0608940575307/paris-hilton-platinum-rush-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.72,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0608940575307/paris-hilton-platinum-rush-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/0608940575307/paris-hilton-platinum-rush-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602793643",
+      "slug": "police-to-be-camouflage-eau-de-toilette-75ml-gift-set-with-100ml-shower-gel-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.56,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602793643/police-to-be-camouflage-eau-de-toilette-75ml-gift-set-with-100ml-shower-gel-fix20261129.jpg",
+          "path": "images/0679602793643/police-to-be-camouflage-eau-de-toilette-75ml-gift-set-with-100ml-shower-gel-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "500x296",
+          "method": "white-background cut-out",
+          "upscale": 3.37,
+          "product_share_of_source": 0.99,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602793643/police-to-be-camouflage-eau-de-toilette-75ml-gift-set-with-100ml-shower-gel-fix20261129-with-box.jpg",
+          "path": "images/0679602793643/police-to-be-camouflage-eau-de-toilette-75ml-gift-set-with-100ml-shower-gel-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8436581946253",
+      "slug": "reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.3,
+          "product_share_of_source": 0.4,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261129.jpg",
+          "path": "images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "960x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.86,
+          "product_share_of_source": 0.51,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261129-with-box.jpg",
+          "path": "images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616302038909",
+      "slug": "roberto-cavalli-bloodiris-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038909/roberto-cavalli-bloodiris-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/3616302038909/roberto-cavalli-bloodiris-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.59,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038909/roberto-cavalli-bloodiris-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/3616302038909/roberto-cavalli-bloodiris-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614228890137",
+      "slug": "roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.75,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614228890137/roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/3614228890137/roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "1066x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.85,
+          "product_share_of_source": 0.4,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614228890137/roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/3614228890137/roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810912033672",
+      "slug": "sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129b",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129b.jpg",
+          "path": "images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129b.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.29,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129b-with-box.jpg",
+          "path": "images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129b-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715167217",
+      "slug": "abercrombie-fitch-first-instinct-blue-for-her-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 12.08,
+          "product_share_of_source": 0.03,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167217/abercrombie-fitch-first-instinct-blue-for-her-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/0085715167217/abercrombie-fitch-first-instinct-blue-for-her-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 3.31,
+          "product_share_of_source": 0.44,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167217/abercrombie-fitch-first-instinct-blue-for-her-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/0085715167217/abercrombie-fitch-first-instinct-blue-for-her-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "0085715167828",
+      "slug": "abercrombie-fitch-naturally-fierce-eau-de-parfum-30ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "transparent source",
+          "upscale": 0.81,
+          "product_share_of_source": 0.83,
+          "source_file": "main.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167828/abercrombie-fitch-naturally-fierce-eau-de-parfum-30ml-fix20261129.jpg",
+          "path": "images/0085715167828/abercrombie-fitch-naturally-fierce-eau-de-parfum-30ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.86,
+          "product_share_of_source": 0.78,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167828/abercrombie-fitch-naturally-fierce-eau-de-parfum-30ml-fix20261129-with-box.jpg",
+          "path": "images/0085715167828/abercrombie-fitch-naturally-fierce-eau-de-parfum-30ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
