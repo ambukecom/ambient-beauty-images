@@ -1,0 +1,892 @@
+{
+"checks": {
+"3614226905062": {
+"media": [
+"75666824921428",
+"75666824954196"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Burberry Brit for Her Eau de Parfum 50ml"
+},
+"3616307081108": {
+"media": [
+"75666824986964"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"date": "29/11/2026",
+"title": "Burberry Hero Mini Gift Set 4 x 10ml EDT, EDP, Parfum & Parfum Intense"
+},
+"3614229829037": {
+"media": [
+"75666825019732"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo shows the 30ml box, listing is 50ml",
+"date": "29/11/2026",
+"title": "Burberry My Burberry Blush Eau de Parfum 50ml"
+},
+"3614225671371": {
+"media": [
+"75666825085268",
+"75666825118036"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Calvin Klein Eternity Flame for Women Eau de Parfum 50ml"
+},
+"0088300606504": {
+"media": [
+"75666825150804",
+"75666825183572"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Calvin Klein Obsession for Men Eau de Toilette 75ml"
+},
+"3607342306134": {
+"media": [
+"75666825216340",
+"75666825249108"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Calvin Klein Sheer Beauty Eau de Toilette 100ml"
+},
+"3616303455378": {
+"media": [
+"75666825281876",
+"75666825314644"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Calvin Klein Women Miniature Gift Set 4 x 15ml – Eternity, CK One & 2 x Obsession"
+},
+"8411061972656": {
+"media": [
+"75666825347412"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo is the 212 Men Heroes Forever Young box, not 212 Heroes",
+"date": "29/11/2026",
+"title": "Carolina Herrera 212 Heroes Eau de Toilette 90ml"
+},
+"8411061133019": {
+"media": [
+"75666825380180",
+"75666825412948"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Carolina Herrera 212 Sexy Men Eau de Toilette 100ml"
+},
+"8411061105016": {
+"media": [
+"75666825445716",
+"75666825478484"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Carolina Herrera 212 VIP Black Elixir Eau de Parfum 100ml"
+},
+"8411061055182": {
+"media": [
+"75666825642324",
+"75666825675092"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Carolina Herrera CH Pasión for Him Eau de Parfum 100ml"
+},
+"8411061954966": {
+"media": [
+"75666825740628"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – box partly washed out and bottle cropped",
+"date": "29/11/2026",
+"title": "Carolina Herrera Chic for Men Eau de Toilette 100ml"
+},
+"0020714881429": {
+"media": [
+"75666825773396",
+"75666825806164"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Clinique Happy Heart Eau de Parfum 100ml"
+},
+"8054754403527": {
+"media": [
+"75666825838932"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out messy – stray ribbon fragments around the open gift box",
+"date": "29/11/2026",
+"title": "Dolce & Gabbana Devotion Pour Homme Eau de Parfum 100ml Gift Set with 10ml Eau de Parfum"
+},
+"8057971187997": {
+"media": [
+"75666826002772",
+"75666826035540"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Dolce & Gabbana Dolce Blue Jasmine Eau de Parfum 50ml"
+},
+"8056669924050": {
+"media": [
+"75666826133844"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out ragged – white gift box edge torn and washed out",
+"date": "29/11/2026",
+"title": "Dolce & Gabbana K Eau de Parfum 100ml Gift Set with Deodorant Stick and Shower Gel"
+},
+"8057971182053": {
+"media": [
+"75666826166612"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – box washed out, only fragments left",
+"date": "29/11/2026",
+"title": "Dolce & Gabbana L'Imperatrice Eau de Toilette 100ml"
+},
+"3423222015787": {
+"media": [
+"75666826199380",
+"75666826232148"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Dolce & Gabbana The One Gold Eau de Parfum Intense 50ml"
+},
+"3614227293953": {
+"media": [
+"75666826297684",
+"75666826330452"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Escada Magnetism Eau de Parfum 50ml"
+},
+"6298042001954": {
+"media": [
+"75666826789204"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out washed out – box edges and bottle ragged",
+"date": "29/11/2026",
+"title": "Fragrance World Colosseum Eau de Parfum 100ml"
+},
+"6290360376349": {
+"media": [
+"75666837832020",
+"75666837864788"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Fragrance World Nudo Sweet Berries Eau de Parfum 100ml"
+},
+"0679602549646": {
+"media": [
+"75666838028628",
+"75666838061396"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Police Amber Gold Eau de Toilette 100ml Gift Set with 125ml Body Lotion"
+},
+"0679602001472": {
+"media": [
+"75666838094164",
+"75666838126932"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Police Contemporary Love Cherry Eau de Toilette 100ml"
+},
+"0679602161107": {
+"media": [
+"75666838159700",
+"75666838192468"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Police Dark Women Eau de Toilette 100ml"
+},
+"6297001571330": {
+"media": [
+"75666838225236",
+"75666838258004"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Rayhaan Aquatica Eau de Parfum 100ml"
+},
+"3616303470654": {
+"media": [
+"75666838290772",
+"75666838323540"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Roberto Cavalli Divine Oud Eau de Parfum Intense 100ml"
+},
+"3616302038961": {
+"media": [
+"75666838356308"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out has a black smudge across the box",
+"date": "29/11/2026",
+"title": "Roberto Cavalli Magnetic Guaiac Eau de Parfum 100ml"
+},
+"8056860214660": {
+"media": [
+"75666838421844",
+"75666838454612"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Roberto Cavalli Signature Verde Assoluto Eau de Parfum 75ml"
+},
+"8052086376533": {
+"media": [
+"75666838487380"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – box washed out and cropped",
+"date": "29/11/2026",
+"title": "Salvatore Ferragamo Amo Ferragamo Flowerful Eau de Toilette 50ml Gift Set with 100ml Body Lotion"
+},
+"8056860210853": {
+"media": [
+"75666838552916",
+"75666838585684"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Salvatore Ferragamo Ferragamo Intense Leather Eau de Parfum 100ml"
+},
+"0085715166708": {
+"media": [
+"75666838618452",
+"75666838651220"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Abercrombie & Fitch 100% Passion Man Eau de Toilette 100ml"
+},
+"0738678000991": {
+"media": [
+"75666838683988"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"date": "29/11/2026",
+"title": "American Crew Classic Daily Shampoo 450ml"
+},
+"0738678001042": {
+"media": [
+"75666838716756"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"date": "29/11/2026",
+"title": "American Crew Daily Moisturizing Conditioner 1000ml"
+},
+"8411061044995": {
+"media": [
+"75666838749524",
+"75666838782292"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Antonio Banderas Diavolo for Men Eau de Toilette 50ml Gift Set with 75ml Aftershave Balm"
+},
+"4051395412110": {
+"media": [
+"75666838815060",
+"75666838847828"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Bugatti Dynamic Move Midnight Sky Eau de Parfum 100ml"
+},
+"8057971180547": {
+"media": [
+"75666838880596",
+"75666838913364"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Dolce & Gabbana The One for Men Eau de Parfum 100ml"
+},
+"0085805255824": {
+"media": [
+"75666838946132",
+"75666838978900"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Elizabeth Arden Sunflowers Eau de Toilette 100ml Gift Set with 100ml Body Lotion"
+},
+"0085805557379": {
+"media": [
+"75666839011668"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo is the back label again, not a with-box photo",
+"date": "29/11/2026",
+"title": "Elizabeth Arden White Tea Shower Gel 390ml"
+},
+"8005610477053": {
+"media": [
+"75666839109972"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"date": "29/11/2026",
+"title": "Lacoste L.12.12 Pour Elle Sparkling Shower Gel 150ml"
+},
+"0856857007194": {
+"media": [
+"75666839142740",
+"75666839175508"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Lamborghini Essenza Eau de Toilette 125ml"
+},
+"3616305181473": {
+"media": [
+"75666852184404"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"date": "29/11/2026",
+"title": "Marc Jacobs Perfect Eau de Parfum 100ml Gift Set with 75ml Body Lotion"
+},
+"0008080151445": {
+"media": [
+"75666852217172"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"date": "29/11/2026",
+"title": "Molton Brown Heavenly Gingerlily Bath & Shower Gel 300ml"
+},
+"3423222108373": {
+"media": [
+"75601864098132",
+"75666852249940"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Narciso Rodriguez All Of Me Eau de Parfum 30ml Gift Set with 50ml Body Lotion"
+},
+"3423222092528": {
+"media": [
+"75601864360276"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the box photo is attached – main photo rejected: main photo cut-out broken – only small fragments of the set left",
+"date": "29/11/2026",
+"title": "Narciso Rodriguez All Of Me Eau de Parfum 50ml Gift Set with 50ml Body Lotion and 50ml Shower Gel"
+},
+"3423222107611": {
+"media": [
+"75666852315476",
+"75666852348244"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Narciso Rodriguez For Her Musc Nude Eau de Parfum 50ml"
+},
+"0608940575307": {
+"media": [
+"75666852512084",
+"75666852544852"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Paris Hilton Platinum Rush Eau de Parfum 100ml"
+},
+"0679602793643": {
+"media": [
+"75666852577620",
+"75666852610388"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Police To Be Camouflage Eau de Toilette 75ml Gift Set with 100ml Shower Gel"
+},
+"8436581946253": {
+"media": [
+"75666852708692",
+"75666852741460"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Reebok Inspire Your Mind Eau de Toilette 100ml Gift Set with 150ml Body Spray"
+},
+"3616302038909": {
+"media": [
+"75666852774228",
+"75666852806996"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Roberto Cavalli Bloodiris Eau de Parfum 100ml"
+},
+"3614228890137": {
+"media": [
+"75666852839764",
+"75666852872532"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Roberto Cavalli Sublime Tonka Eau de Parfum 100ml"
+},
+"0810912033672": {
+"media": [
+"75666852970836"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo is the back of the bottle again, not a with-box photo",
+"date": "29/11/2026",
+"title": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Shampoo 90ml"
+},
+"0085715167217": {
+"media": [
+"75666853003604"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the box photo is attached – main photo rejected: main photo is a close-up of the cap only",
+"date": "29/11/2026",
+"title": "Abercrombie & Fitch First Instinct Blue for Her Eau de Parfum 50ml"
+},
+"0085715167828": {
+"media": [
+"75666853036372",
+"75666853069140"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Abercrombie & Fitch Naturally Fierce Eau de Parfum 30ml"
+},
+"6290360376042": {
+"media": [
+"75666853101908",
+"75666853134676"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Fragrance World Olfactory Music Fest Eau de Parfum 100ml"
+},
+"6290360378435": {
+"media": [
+"75666853167444",
+"75666853200212"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Fragrance World Whiskey Intense Eau de Parfum 100ml"
+},
+"6290360378145": {
+"media": [
+"75666853232980"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out has a white fragment beside the bottle cap",
+"date": "29/11/2026",
+"title": "French Avenue An Equestrian Series Pierce Eau de Parfum 100ml"
+},
+"6290360379142": {
+"media": [
+"75666853298516",
+"75666853331284"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "French Avenue Elysia Lychee Fizz Eau de Parfum 100ml"
+},
+"6298042001879": {
+"media": [
+"75666853364052",
+"75666853396820"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "French Avenue Obsidian Eau de Parfum 100ml"
+},
+"6290362163275": {
+"media": [
+"75666853429588",
+"75666853462356"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Gulf Orchid Cherry Kokomo Eau de Parfum 100ml"
+},
+"3616304697371": {
+"media": [
+"75666853495124",
+"75666853527892"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Hugo Boss Hugo Intense Eau de Parfum 75ml"
+},
+"3616304062490": {
+"media": [
+"75666853560660",
+"75666853593428"
+],
+"verdict": "ok",
+"issue": "",
+"reason": "Main and box photos correct and clean",
+"date": "29/11/2026",
+"title": "Hugo Boss Hugo Jeans Eau de Toilette 125ml"
+},
+"3614226905192": {
+"media": [
+"75666903073108"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo shows the 30ml (1 fl oz) box, listing is 50ml",
+"date": "29/11/2026",
+"title": "Burberry London Eau de Parfum 50ml"
+},
+"5050456522781": {
+"media": [
+"75666903105876"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the box photo is attached – main photo rejected: main photo is a close-up of the cap only",
+"date": "29/11/2026",
+"title": "Cerruti 1881 Eau de Toilette 200ml"
+},
+"3666057157417": {
+"media": [
+"75666903171412"
+],
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo cut-out washed out – left side of the box faded",
+"date": "29/11/2026",
+"title": "Clarins Wonder Perfect Mascara 4D Waterproof 8ml - 01 Perfect Black"
+}
+},
+"K": {
+"3": "Rechecked 29/11: main + box uploaded",
+"4": "Rechecked 29/11: main uploaded; no box photo in folder",
+"5": "Rechecked 29/11: main uploaded; box photo shows the 30ml box, listing is 50ml – not uploaded",
+"6": "Rechecked 29/11: main photo is the cap only; box photo shows the box and the cap only, no bottle – nothing uploaded",
+"7": "Rechecked 29/11: main + box uploaded",
+"8": "Rechecked 29/11: main + box uploaded",
+"9": "Rechecked 29/11: main + box uploaded",
+"10": "Rechecked 29/11: main + box uploaded",
+"11": "Rechecked 29/11: main uploaded; box photo is the 212 Men Heroes Forever Young box, not 212 Heroes – not uploaded",
+"12": "Rechecked 29/11: main + box uploaded",
+"13": "Rechecked 29/11: main + box uploaded",
+"14": "Rechecked 29/11: main + box uploaded",
+"15": "Rechecked 29/11: main uploaded; box photo cut-out broken – box partly washed out and bottle cropped – not uploaded",
+"16": "Rechecked 29/11: main + box uploaded",
+"17": "Rechecked 29/11: main uploaded; box photo cut-out messy – stray ribbon fragments around the open gift box – not uploaded",
+"18": "Rechecked 29/11: main + box uploaded",
+"19": "Rechecked 29/11: main uploaded; box photo cut-out ragged – white gift box edge torn and washed out – not uploaded",
+"20": "Rechecked 29/11: main uploaded; box photo cut-out broken – box washed out, only fragments left – not uploaded",
+"21": "Rechecked 29/11: main + box uploaded",
+"22": "Rechecked 29/11: main + box uploaded",
+"23": "Rechecked 29/11: main photo is Beautiful Magnolia Intense (bottle reads 'Intense'), not the Eau de Parfum; box photo cut-out broken – only a thin line left – nothing uploaded",
+"24": "Rechecked 29/11: main photo cut-out broken – bottle body washed out, cap floating; box photo cropped – box text cut off at the right and bottle label washed out – nothing uploaded",
+"25": "Rechecked 29/11: main uploaded; box photo cut-out washed out – box edges and bottle ragged – not uploaded",
+"26": "Rechecked 29/11: main + box uploaded",
+"27": "Rechecked 29/11: main + box uploaded",
+"28": "Rechecked 29/11: main + box uploaded",
+"29": "Rechecked 29/11: main + box uploaded",
+"30": "Rechecked 29/11: main photo cut-out broken – only a thin black strip left; box photo cut-out broken – box washed out, bottle lost – nothing uploaded",
+"31": "Rechecked 29/11: main + box uploaded",
+"32": "Rechecked 29/11: main + box uploaded",
+"33": "Rechecked 29/11: main uploaded; box photo cut-out has a black smudge across the box – not uploaded",
+"34": "Rechecked 29/11: main + box uploaded",
+"35": "Rechecked 29/11: main photo shows Hugo Jeans, not Amo Ferragamo Flowerful; box photo shows Hugo Jeans and its box, not Amo Ferragamo Flowerful – nothing uploaded",
+"36": "Rechecked 29/11: main uploaded; box photo cut-out broken – box washed out and cropped – not uploaded",
+"37": "Rechecked 29/11: main + box uploaded",
+"38": "Rechecked 29/11: main + box uploaded",
+"39": "Rechecked 29/11: main uploaded; no box photo in folder",
+"40": "Rechecked 29/11: main uploaded; no box photo in folder",
+"41": "Rechecked 29/11: main + box uploaded",
+"42": "Rechecked 29/11: main + box uploaded",
+"43": "Rechecked 29/11: main + box uploaded",
+"44": "Rechecked 29/11: main + box uploaded",
+"45": "Rechecked 29/11: main uploaded; box photo is the back label again, not a with-box photo – not uploaded",
+"48": "Rechecked 29/11: main uploaded; no box photo in folder",
+"49": "Rechecked 29/11: main + box uploaded",
+"50": "Rechecked 29/11: main uploaded; no box photo in folder",
+"51": "Rechecked 29/11: main uploaded; no box photo in folder",
+"52": "Rechecked 29/11: main uploaded; no box photo in folder",
+"53": "Rechecked 29/11: main photo cut-out broken – only small fragments of the set left; no box.jpg in folder – nothing uploaded",
+"54": "Rechecked 29/11: main + box uploaded",
+"55": "Rechecked 29/11: main + box uploaded",
+"56": "Rechecked 29/11: main + box uploaded",
+"57": "Rechecked 29/11: main + box uploaded",
+"58": "Rechecked 29/11: main + box uploaded",
+"59": "Rechecked 29/11: main + box uploaded",
+"60": "Rechecked 29/11: main uploaded; box photo is the back of the bottle again, not a with-box photo – not uploaded",
+"61": "Rechecked 29/11: box uploaded; main photo is a close-up of the cap only – not uploaded",
+"62": "Rechecked 29/11: main + box uploaded",
+"63": "Rechecked 29/11: main uploaded; box photo shows the 30ml (1 fl oz) box, listing is 50ml – not uploaded",
+"64": "Rechecked 29/11: box uploaded; main photo is a close-up of the cap only – not uploaded",
+"65": "Rechecked 29/11: main uploaded; box photo cut-out washed out – left side of the box faded – not uploaded",
+"66": "Rechecked 29/11: main photo is a close-up of the pump, cut-out washed out; box photo shows the box and only the pump top, not the whole bottle – nothing uploaded"
+},
+"M": {
+"406": "attached",
+"407": "attached (main only) – no box.jpg in folder",
+"409": "attached (main only) – Box photo shows the 30ml box, listing is 50ml",
+"410": "rejected – Main photo is the cap only; Box photo shows the box and the cap only, no bottle",
+"413": "attached",
+"414": "attached",
+"415": "attached",
+"416": "attached",
+"417": "attached (main only) – Box photo is the 212 Men Heroes Forever Young box, not 212 Heroes",
+"418": "attached",
+"420": "attached",
+"421": "attached",
+"423": "attached (main only) – Box photo cut-out broken – box partly washed out and bottle cropped",
+"424": "attached",
+"425": "attached (main only) – Box photo cut-out messy – stray ribbon fragments around the open gift box",
+"426": "attached",
+"427": "attached (main only) – Box photo cut-out ragged – white gift box edge torn and washed out",
+"428": "attached (main only) – Box photo cut-out broken – box washed out, only fragments left",
+"430": "attached",
+"431": "attached",
+"432": "rejected – Main photo is Beautiful Magnolia Intense (bottle reads 'Intense'), not the Eau de Parfum; Box photo cut-out broken – only a thin line left",
+"433": "rejected – Main photo cut-out broken – bottle body washed out, cap floating; Box photo cropped – box text cut off at the right and bottle label washed out",
+"434": "attached (main only) – Box photo cut-out washed out – box edges and bottle ragged",
+"435": "attached",
+"366": "attached",
+"369": "attached",
+"370": "attached",
+"373": "rejected – Main photo cut-out broken – only a thin black strip left; Box photo cut-out broken – box washed out, bottle lost",
+"375": "attached",
+"379": "attached",
+"381": "attached (main only) – Box photo cut-out has a black smudge across the box",
+"385": "attached",
+"390": "rejected – Main photo shows Hugo Jeans, not Amo Ferragamo Flowerful; Box photo shows Hugo Jeans and its box, not Amo Ferragamo Flowerful",
+"391": "attached (main only) – Box photo cut-out broken – box washed out and cropped",
+"394": "attached",
+"64": "attached",
+"88": "attached",
+"102": "attached",
+"429": "attached",
+"126": "attached",
+"10": "attached (main only) – no box.jpg in folder",
+"299": "attached",
+"141": "attached (main only) – no box.jpg in folder",
+"11": "attached (main only) – no box.jpg in folder",
+"357": "attached",
+"358": "attached (box only) – Main photo cut-out broken – only small fragments of the set left; no box.jpg in folder",
+"360": "attached",
+"365": "attached",
+"63": "attached",
+"377": "attached",
+"378": "attached",
+"386": "attached",
+"199": "attached (box only) – Main photo is a close-up of the cap only",
+"201": "attached",
+"436": "attached",
+"437": "attached",
+"438": "attached (main only) – Box photo cut-out has a white fragment beside the bottle cap",
+"439": "attached",
+"440": "attached",
+"441": "rejected – Main photo shows Spectre Ghost ('GHOST' on the bottle), listing is plain Spectre; Box photo shows the Spectre Ghost bottle and box, listing is plain Spectre",
+"442": "attached",
+"443": "rejected – Main photo cut-out broken – only a washed-out cap left; Box photo shows Kayali Yum Boujee Marshmallow, not Gulf Orchid Marshmallow",
+"444": "attached",
+"445": "attached",
+"209": "attached (main only) – Box photo shows the 30ml (1 fl oz) box, listing is 50ml",
+"216": "attached (box only) – Main photo is a close-up of the cap only",
+"9": "attached (main only) – Box photo cut-out washed out – left side of the box faded"
+},
+"Y": {
+"520": "Photos attached 29/11.",
+"521": "Photos attached 29/11 (main only – no box.jpg in folder).",
+"523": "Photos attached 29/11 (main only – Box photo shows the 30ml box, listing is 50ml).",
+"524": "Photos rejected 29/11: Main photo is the cap only; Box photo shows the box and the cap only, no bottle.",
+"527": "Photos attached 29/11.",
+"528": "Photos attached 29/11.",
+"529": "Photos attached 29/11.",
+"530": "Photos attached 29/11.",
+"531": "Photos attached 29/11 (main only – Box photo is the 212 Men Heroes Forever Young box, not 212 Heroes).",
+"532": "Photos attached 29/11.",
+"534": "Photos attached 29/11.",
+"535": "Photos attached 29/11.",
+"537": "Photos attached 29/11 (main only – Box photo cut-out broken – box partly washed out and bottle cropped).",
+"538": "Photos attached 29/11.",
+"539": "Photos attached 29/11 (main only – Box photo cut-out messy – stray ribbon fragments around the open gift box).",
+"540": "Photos attached 29/11.",
+"541": "Photos attached 29/11 (main only – Box photo cut-out ragged – white gift box edge torn and washed out).",
+"542": "Photos attached 29/11 (main only – Box photo cut-out broken – box washed out, only fragments left).",
+"544": "Photos attached 29/11.",
+"545": "Photos attached 29/11.",
+"546": "Photos rejected 29/11: Main photo is Beautiful Magnolia Intense (bottle reads 'Intense'), not the Eau de Parfum; Box photo cut-out broken – only a thin line left.",
+"547": "Photos rejected 29/11: Main photo cut-out broken – bottle body washed out, cap floating; Box photo cropped – box text cut off at the right and bottle label washed out.",
+"548": "Photos attached 29/11 (main only – Box photo cut-out washed out – box edges and bottle ragged).",
+"549": "Photos attached 29/11.",
+"480": "Photos attached 29/11.",
+"483": "Photos attached 29/11.",
+"484": "Photos attached 29/11.",
+"487": "Photos rejected 29/11: Main photo cut-out broken – only a thin black strip left; Box photo cut-out broken – box washed out, bottle lost.",
+"489": "Photos attached 29/11.",
+"493": "Photos attached 29/11.",
+"495": "Photos attached 29/11 (main only – Box photo cut-out has a black smudge across the box).",
+"499": "Photos attached 29/11.",
+"504": "Photos rejected 29/11: Main photo shows Hugo Jeans, not Amo Ferragamo Flowerful; Box photo shows Hugo Jeans and its box, not Amo Ferragamo Flowerful.",
+"505": "Photos attached 29/11 (main only – Box photo cut-out broken – box washed out and cropped).",
+"508": "Photos attached 29/11.",
+"180": "Photos attached 29/11.",
+"14": "Photos attached 29/11 (main only – no box.jpg in folder).",
+"24": "Photos attached 29/11 (main only – no box.jpg in folder).",
+"204": "Photos attached 29/11.",
+"218": "Photos attached 29/11.",
+"543": "Photos attached 29/11.",
+"232": "Photos attached 29/11.",
+"48": "Photos attached 29/11 (main only – Box photo is the back label again, not a with-box photo).",
+"127": "Photos attached 29/11 (main only – no box.jpg in folder).",
+"415": "Photos attached 29/11.",
+"247": "Photos attached 29/11 (main only – no box.jpg in folder).",
+"128": "Photos attached 29/11 (main only – no box.jpg in folder).",
+"473": "Photos attached 29/11.",
+"474": "Photos attached 29/11 (box only – Main photo cut-out broken – only small fragments of the set left; no box.jpg in folder).",
+"476": "Photos attached 29/11.",
+"479": "Photos attached 29/11.",
+"179": "Photos attached 29/11.",
+"491": "Photos attached 29/11.",
+"492": "Photos attached 29/11.",
+"500": "Photos attached 29/11.",
+"116": "Photos attached 29/11 (main only – Box photo is the back of the bottle again, not a with-box photo).",
+"315": "Photos attached 29/11 (box only – Main photo is a close-up of the cap only).",
+"317": "Photos attached 29/11.",
+"550": "Photos attached 29/11.",
+"551": "Photos attached 29/11.",
+"552": "Photos attached 29/11 (main only – Box photo cut-out has a white fragment beside the bottle cap).",
+"553": "Photos attached 29/11.",
+"554": "Photos attached 29/11 (box reads 'extrait de parfum' – supports the Extrait/EDP doubt).",
+"555": "Photos rejected 29/11: Main photo shows Spectre Ghost ('GHOST' on the bottle), listing is plain Spectre; Box photo shows the Spectre Ghost bottle and box, listing is plain Spectre.",
+"556": "Photos attached 29/11.",
+"557": "Photos rejected 29/11: Main photo cut-out broken – only a washed-out cap left; Box photo shows Kayali Yum Boujee Marshmallow, not Gulf Orchid Marshmallow.",
+"558": "Photos attached 29/11.",
+"559": "Photos attached 29/11.",
+"325": "Photos attached 29/11 (main only – Box photo shows the 30ml (1 fl oz) box, listing is 50ml).",
+"332": "Photos attached 29/11 (box only – Main photo is a close-up of the cap only).",
+"126": "Photos attached 29/11 (main only – Box photo cut-out washed out – left side of the box faded).",
+"78": "Photos rejected 29/11: Main photo is a close-up of the pump, cut-out washed out; Box photo shows the box and only the pump top, not the whole bottle."
+}
+}

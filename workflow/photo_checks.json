@@ -34,12 +34,12 @@
  },
  "0738678000991": {
   "media": [
-   "75601859281236"
+   "75666838683988"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (label reads 'Daily Cleansing Shampoo') – add box.jpg",
-  "date": "27/11/2026",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "29/11/2026",
   "title": "American Crew Classic Daily Shampoo 450ml"
  },
  "6290360618135": {
@@ -88,12 +88,12 @@
  },
  "0738678001042": {
   "media": [
-   "75601859314004"
+   "75666838716756"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – add box.jpg",
-  "date": "27/11/2026",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "29/11/2026",
   "title": "American Crew Daily Moisturizing Conditioner 1000ml"
  },
  "3666057165580": {
@@ -229,22 +229,24 @@
  },
  "0679602793643": {
   "media": [
-   "75601861542228"
+   "75666852577620",
+   "75666852610388"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Police To Be Camouflage Eau de Toilette 75ml Gift Set with 100ml Shower Gel"
  },
  "0085715166708": {
   "media": [
-   "75316368671060"
+   "75666838618452",
+   "75666838651220"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Abercrombie & Fitch 100% Passion Man Eau de Toilette 100ml"
  },
  "0085715166494": {
@@ -282,12 +284,13 @@
  },
  "8411061044995": {
   "media": [
-   "75601863278932"
+   "75666838749524",
+   "75666838782292"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Antonio Banderas Diavolo for Men Eau de Toilette 50ml Gift Set with 75ml Aftershave Balm"
  },
  "8411061117071": {
@@ -314,12 +317,13 @@
  },
  "4051395412110": {
   "media": [
-   "75601859608916"
+   "75666838815060",
+   "75666838847828"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only one photo (bottle with box) is attached – add the other",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Bugatti Dynamic Move Midnight Sky Eau de Parfum 100ml"
  },
  "6291106484434": {
@@ -423,11 +427,11 @@
  },
  "5050456522781": {
   "media": [
-   "75643963048276"
+   "75666903105876"
   ],
   "verdict": "one",
-  "issue": "Product too small or cropped",
-  "reason": "Box uploaded; main photo is a close-up of the cap only",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo rejected: main photo is a close-up of the cap only",
   "date": "29/11/2026",
   "title": "Cerruti 1881 Eau de Toilette 200ml"
  },
@@ -994,12 +998,13 @@
  },
  "3423222108373": {
   "media": [
-   "75601864098132"
+   "75601864098132",
+   "75666852249940"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Narciso Rodriguez All Of Me Eau de Parfum 30ml Gift Set with 50ml Body Lotion"
  },
  "3423222092528": {
@@ -1008,8 +1013,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "reason": "Only the box photo is attached – main photo rejected: main photo cut-out broken – only small fragments of the set left",
+  "date": "29/11/2026",
   "title": "Narciso Rodriguez All Of Me Eau de Parfum 50ml Gift Set with 50ml Body Lotion and 50ml Shower Gel"
  },
  "3423478925557": {
@@ -1025,22 +1030,24 @@
  },
  "3423222107611": {
   "media": [
-   "75601864556884"
+   "75666852315476",
+   "75666852348244"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – add box.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Narciso Rodriguez For Her Musc Nude Eau de Parfum 50ml"
  },
  "0608940575307": {
   "media": [
-   "75601864589652"
+   "75666852512084",
+   "75666852544852"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Paris Hilton Platinum Rush Eau de Parfum 100ml"
  },
  "6298042001343": {
@@ -1305,22 +1312,23 @@
  },
  "0085805255824": {
   "media": [
-   "75634415403348"
+   "75666838946132",
+   "75666838978900"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only one photo attached (set with box) – no box.jpg in folder; add a second angle if you have one",
-  "date": "28/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Elizabeth Arden Sunflowers Eau de Toilette 100ml Gift Set with 100ml Body Lotion"
  },
  "0085805557379": {
   "media": [
-   "75634415436116"
+   "75666839011668"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only one photo attached – the second photo was the back label, not a with-box photo",
-  "date": "28/11/2026",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back label again, not a with-box photo",
+  "date": "29/11/2026",
   "title": "Elizabeth Arden White Tea Shower Gel 390ml"
  },
  "0719346158046": {
@@ -1435,22 +1443,23 @@
  },
  "0856857007194": {
   "media": [
-   "75634913870164"
+   "75666839142740",
+   "75666839175508"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only one photo attached (bottle with box) – no main.jpg in folder; add the bottle on its own",
-  "date": "28/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
   "title": "Lamborghini Essenza Eau de Toilette 125ml"
  },
  "0008080151445": {
   "media": [
-   "75634914787668"
+   "75666852217172"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only one photo attached – no box.jpg in folder (shower gel, no box needed if none exists)",
-  "date": "28/11/2026",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "29/11/2026",
   "title": "Molton Brown Heavenly Gingerlily Bath & Shower Gel 300ml"
  },
  "3386460028394": {
@@ -1477,11 +1486,11 @@
  },
  "0810912033672": {
   "media": [
-   "75643963081044"
+   "75666852970836"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Main uploaded; box.jpg is the back of the tube, not a with-box photo",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the bottle again, not a with-box photo",
   "date": "29/11/2026",
   "title": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Shampoo 90ml"
  },
@@ -1498,12 +1507,12 @@
  },
  "8005610477053": {
   "media": [
-   "75253471969620"
+   "75666839109972"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only one photo attached (tube on its own) – add box.jpg (or a second angle if it has no box)",
-  "date": "28/11/2026",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "29/11/2026",
   "title": "Lacoste L.12.12 Pour Elle Sparkling Shower Gel 150ml"
  },
  "8052464896868": {
@@ -1728,21 +1737,23 @@
  },
  "3616302038909": {
   "media": [
-   "75643962884436"
+   "75666852774228",
+   "75666852806996"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main.jpg in folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "29/11/2026",
   "title": "Roberto Cavalli Bloodiris Eau de Parfum 100ml"
  },
  "3614228890137": {
   "media": [
-   "75643962917204"
+   "75666852839764",
+   "75666852872532"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main.jpg in folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "29/11/2026",
   "title": "Roberto Cavalli Sublime Tonka Eau de Parfum 100ml"
  },
@@ -1758,11 +1769,12 @@
  },
  "8436581946253": {
   "media": [
-   "75643962982740"
+   "75666852708692",
+   "75666852741460"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "29/11/2026",
   "title": "Reebok Inspire Your Mind Eau de Toilette 100ml Gift Set with 150ml Body Spray"
  },
@@ -1790,11 +1802,11 @@
  },
  "3616305181473": {
   "media": [
-   "75643964064084"
+   "75666852184404"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Main (set) uploaded; no box.jpg in folder",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
   "date": "29/11/2026",
   "title": "Marc Jacobs Perfect Eau de Parfum 100ml Gift Set with 75ml Body Lotion"
  },
@@ -1866,12 +1878,471 @@
  },
  "8057971180547": {
   "media": [
-   "75658039591252"
+   "75666838880596",
+   "75666838913364"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana The One for Men Eau de Parfum 100ml"
+ },
+ "3614226905062": {
+  "media": [
+   "75666824921428",
+   "75666824954196"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Burberry Brit for Her Eau de Parfum 50ml"
+ },
+ "3616307081108": {
+  "media": [
+   "75666824986964"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box photo rejected: it shows the 2026 'enhanced fragrance' version, listing is the earlier EAN; add a box.jpg of the version in stock",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
   "date": "29/11/2026",
-  "title": "Dolce & Gabbana The One for Men Eau de Parfum 100ml"
+  "title": "Burberry Hero Mini Gift Set 4 x 10ml EDT, EDP, Parfum & Parfum Intense"
+ },
+ "3614229829037": {
+  "media": [
+   "75666825019732"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo shows the 30ml box, listing is 50ml",
+  "date": "29/11/2026",
+  "title": "Burberry My Burberry Blush Eau de Parfum 50ml"
+ },
+ "3614225671371": {
+  "media": [
+   "75666825085268",
+   "75666825118036"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Calvin Klein Eternity Flame for Women Eau de Parfum 50ml"
+ },
+ "0088300606504": {
+  "media": [
+   "75666825150804",
+   "75666825183572"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Calvin Klein Obsession for Men Eau de Toilette 75ml"
+ },
+ "3607342306134": {
+  "media": [
+   "75666825216340",
+   "75666825249108"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Calvin Klein Sheer Beauty Eau de Toilette 100ml"
+ },
+ "3616303455378": {
+  "media": [
+   "75666825281876",
+   "75666825314644"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Calvin Klein Women Miniature Gift Set 4 x 15ml – Eternity, CK One & 2 x Obsession"
+ },
+ "8411061972656": {
+  "media": [
+   "75666825347412"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the 212 Men Heroes Forever Young box, not 212 Heroes",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera 212 Heroes Eau de Toilette 90ml"
+ },
+ "8411061133019": {
+  "media": [
+   "75666825380180",
+   "75666825412948"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera 212 Sexy Men Eau de Toilette 100ml"
+ },
+ "8411061105016": {
+  "media": [
+   "75666825445716",
+   "75666825478484"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera 212 VIP Black Elixir Eau de Parfum 100ml"
+ },
+ "8411061055182": {
+  "media": [
+   "75666825642324",
+   "75666825675092"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera CH Pasión for Him Eau de Parfum 100ml"
+ },
+ "8411061954966": {
+  "media": [
+   "75666825740628"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – box partly washed out and bottle cropped",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera Chic for Men Eau de Toilette 100ml"
+ },
+ "0020714881429": {
+  "media": [
+   "75666825773396",
+   "75666825806164"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Clinique Happy Heart Eau de Parfum 100ml"
+ },
+ "8054754403527": {
+  "media": [
+   "75666825838932"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out messy – stray ribbon fragments around the open gift box",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana Devotion Pour Homme Eau de Parfum 100ml Gift Set with 10ml Eau de Parfum"
+ },
+ "8057971187997": {
+  "media": [
+   "75666826002772",
+   "75666826035540"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana Dolce Blue Jasmine Eau de Parfum 50ml"
+ },
+ "8056669924050": {
+  "media": [
+   "75666826133844"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out ragged – white gift box edge torn and washed out",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana K Eau de Parfum 100ml Gift Set with Deodorant Stick and Shower Gel"
+ },
+ "8057971182053": {
+  "media": [
+   "75666826166612"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – box washed out, only fragments left",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana L'Imperatrice Eau de Toilette 100ml"
+ },
+ "3423222015787": {
+  "media": [
+   "75666826199380",
+   "75666826232148"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana The One Gold Eau de Parfum Intense 50ml"
+ },
+ "3614227293953": {
+  "media": [
+   "75666826297684",
+   "75666826330452"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Escada Magnetism Eau de Parfum 50ml"
+ },
+ "6298042001954": {
+  "media": [
+   "75666826789204"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out washed out – box edges and bottle ragged",
+  "date": "29/11/2026",
+  "title": "Fragrance World Colosseum Eau de Parfum 100ml"
+ },
+ "6290360376349": {
+  "media": [
+   "75666837832020",
+   "75666837864788"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Fragrance World Nudo Sweet Berries Eau de Parfum 100ml"
+ },
+ "0679602549646": {
+  "media": [
+   "75666838028628",
+   "75666838061396"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Police Amber Gold Eau de Toilette 100ml Gift Set with 125ml Body Lotion"
+ },
+ "0679602001472": {
+  "media": [
+   "75666838094164",
+   "75666838126932"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Police Contemporary Love Cherry Eau de Toilette 100ml"
+ },
+ "0679602161107": {
+  "media": [
+   "75666838159700",
+   "75666838192468"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Police Dark Women Eau de Toilette 100ml"
+ },
+ "6297001571330": {
+  "media": [
+   "75666838225236",
+   "75666838258004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Rayhaan Aquatica Eau de Parfum 100ml"
+ },
+ "3616303470654": {
+  "media": [
+   "75666838290772",
+   "75666838323540"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Divine Oud Eau de Parfum Intense 100ml"
+ },
+ "3616302038961": {
+  "media": [
+   "75666838356308"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out has a black smudge across the box",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Magnetic Guaiac Eau de Parfum 100ml"
+ },
+ "8056860214660": {
+  "media": [
+   "75666838421844",
+   "75666838454612"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Signature Verde Assoluto Eau de Parfum 75ml"
+ },
+ "8052086376533": {
+  "media": [
+   "75666838487380"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – box washed out and cropped",
+  "date": "29/11/2026",
+  "title": "Salvatore Ferragamo Amo Ferragamo Flowerful Eau de Toilette 50ml Gift Set with 100ml Body Lotion"
+ },
+ "8056860210853": {
+  "media": [
+   "75666838552916",
+   "75666838585684"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Salvatore Ferragamo Ferragamo Intense Leather Eau de Parfum 100ml"
+ },
+ "0085715167217": {
+  "media": [
+   "75666853003604"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo rejected: main photo is a close-up of the cap only",
+  "date": "29/11/2026",
+  "title": "Abercrombie & Fitch First Instinct Blue for Her Eau de Parfum 50ml"
+ },
+ "0085715167828": {
+  "media": [
+   "75666853036372",
+   "75666853069140"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Abercrombie & Fitch Naturally Fierce Eau de Parfum 30ml"
+ },
+ "6290360376042": {
+  "media": [
+   "75666853101908",
+   "75666853134676"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Fragrance World Olfactory Music Fest Eau de Parfum 100ml"
+ },
+ "6290360378435": {
+  "media": [
+   "75666853167444",
+   "75666853200212"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Fragrance World Whiskey Intense Eau de Parfum 100ml"
+ },
+ "6290360378145": {
+  "media": [
+   "75666853232980"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out has a white fragment beside the bottle cap",
+  "date": "29/11/2026",
+  "title": "French Avenue An Equestrian Series Pierce Eau de Parfum 100ml"
+ },
+ "6290360379142": {
+  "media": [
+   "75666853298516",
+   "75666853331284"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "French Avenue Elysia Lychee Fizz Eau de Parfum 100ml"
+ },
+ "6298042001879": {
+  "media": [
+   "75666853364052",
+   "75666853396820"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "French Avenue Obsidian Eau de Parfum 100ml"
+ },
+ "6290362163275": {
+  "media": [
+   "75666853429588",
+   "75666853462356"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Gulf Orchid Cherry Kokomo Eau de Parfum 100ml"
+ },
+ "3616304697371": {
+  "media": [
+   "75666853495124",
+   "75666853527892"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Hugo Boss Hugo Intense Eau de Parfum 75ml"
+ },
+ "3616304062490": {
+  "media": [
+   "75666853560660",
+   "75666853593428"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "29/11/2026",
+  "title": "Hugo Boss Hugo Jeans Eau de Toilette 125ml"
+ },
+ "3614226905192": {
+  "media": [
+   "75666903073108"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo shows the 30ml (1 fl oz) box, listing is 50ml",
+  "date": "29/11/2026",
+  "title": "Burberry London Eau de Parfum 50ml"
+ },
+ "3666057157417": {
+  "media": [
+   "75666903171412"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out washed out – left side of the box faded",
+  "date": "29/11/2026",
+  "title": "Clarins Wonder Perfect Mascara 4D Waterproof 8ml - 01 Perfect Black"
+ },
+ "3423478501058": {
+  "media": [
+   "75377195909460"
+  ],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo cut-out lost the bottle – only the cap floats beside the body cream, stray fragments at the bottom",
+  "date": "29/11/2026",
+  "title": "Issey Miyake L'Eau d'Issey Eau de Toilette 100ml Gift Set with 75ml Body Lotion"
  }
 }
