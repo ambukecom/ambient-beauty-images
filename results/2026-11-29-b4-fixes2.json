@@ -1,0 +1,105 @@
+{
+  "job_id": "2026-11-29-b4-fixes2",
+  "items": [
+    {
+      "barcode": "3614226905192",
+      "slug": "burberry-london-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.39,
+          "product_share_of_source": 0.34,
+          "source_file": "MAIN.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905192/burberry-london-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/3614226905192/burberry-london-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "750x750",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.39,
+          "source_file": "BOX.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905192/burberry-london-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/3614226905192/burberry-london-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456522781",
+      "slug": "cerruti-1881-eau-de-toilette-200ml-fix20261129b",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 8.51,
+          "product_share_of_source": 0.11,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129b.jpg",
+          "path": "images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129b.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.44,
+          "product_share_of_source": 0.55,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129b-with-box.jpg",
+          "path": "images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129b-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3666057157417",
+      "slug": "clarins-wonder-perfect-mascara-4d-waterproof-8ml-01-perfect-black-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.55,
+          "product_share_of_source": 0.09,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057157417/clarins-wonder-perfect-mascara-4d-waterproof-8ml-01-perfect-black-fix20261129.jpg",
+          "path": "images/3666057157417/clarins-wonder-perfect-mascara-4d-waterproof-8ml-01-perfect-black-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.43,
+          "product_share_of_source": 0.42,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057157417/clarins-wonder-perfect-mascara-4d-waterproof-8ml-01-perfect-black-fix20261129-with-box.jpg",
+          "path": "images/3666057157417/clarins-wonder-perfect-mascara-4d-waterproof-8ml-01-perfect-black-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8435415082921",
+      "slug": "jean-paul-gaultier-divine-shower-gel-200ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 2.94,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415082921/jean-paul-gaultier-divine-shower-gel-200ml-fix20261129.jpg",
+          "path": "images/8435415082921/jean-paul-gaultier-divine-shower-gel-200ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.26,
+          "product_share_of_source": 0.19,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415082921/jean-paul-gaultier-divine-shower-gel-200ml-fix20261129-with-box.jpg",
+          "path": "images/8435415082921/jean-paul-gaultier-divine-shower-gel-200ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
