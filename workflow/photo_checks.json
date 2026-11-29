@@ -164,12 +164,12 @@
  },
  "6298042001374": {
   "media": [
-   "75229161849172"
+   "75643963113812"
   ],
   "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – add box.jpg",
-  "date": "27/11/2026",
+  "issue": "Low quality or watermark",
+  "reason": "Main uploaded; box photo has a perfume-click.co.uk watermark",
+  "date": "29/11/2026",
   "title": "Street Origins Berlin Bash Eau de Parfum 75ml"
  },
  "6298042001244": {
@@ -357,12 +357,13 @@
  },
  "6295124031298": {
   "media": [
-   "75440285253972"
+   "75643963212116",
+   "75643963244884"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Swiss Arabian Wajd Eau de Parfum 50ml"
  },
  "5060523017997": {
@@ -389,12 +390,13 @@
  },
  "6290171074168": {
   "media": [
-   "75440286007636"
+   "75643963375956",
+   "75643963408724"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – add box.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Zimaya Khafaya Pink Eau de Parfum 100ml"
  },
  "3614274026511": {
@@ -421,12 +423,12 @@
  },
  "5050456522781": {
   "media": [
-   "75516806660436"
+   "75643963048276"
   ],
   "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "issue": "Product too small or cropped",
+  "reason": "Box uploaded; main photo is a close-up of the cap only",
+  "date": "29/11/2026",
   "title": "Cerruti 1881 Eau de Toilette 200ml"
  },
  "7640233342565": {
@@ -530,12 +532,13 @@
  },
  "6281085031453": {
   "media": [
-   "75594695967060"
+   "75643963146580",
+   "75643963179348"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – add main.jpg",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Surrati Ambre Noir Extrait de Parfum 100ml"
  },
  "6290361915912": {
@@ -639,13 +642,13 @@
  },
  "3607349764289": {
   "media": [
-   "75601860493652",
-   "75601860526420"
+   "75643963670868",
+   "75643963703636"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo: cut-out lost the bottle body, only the cap and daisies are left",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Marc Jacobs Daisy Dream Eau de Toilette 50ml"
  },
  "3616302025930": {
@@ -1226,12 +1229,13 @@
  },
  "6295156400215": {
   "media": [
-   "75634397774164"
+   "75643963441492",
+   "75643963474260"
   ],
-  "verdict": "one",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main uploaded; box photo rejected – box cut-out ragged, bottom-left edge of the box cut off",
-  "date": "28/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Arabiyat Prestige Marasi For Him Eau de Parfum 100ml"
  },
  "6290361912348": {
@@ -1354,12 +1358,13 @@
  },
  "3516642117312": {
   "media": [
-   "75634416222548"
+   "75643963507028",
+   "75643963539796"
   ],
-  "verdict": "one",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main uploaded; box photo washed out – green tint, box text faint",
-  "date": "28/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Franck Olivier White Touch Eau de Parfum 100ml"
  },
  "3423222118341": {
@@ -1386,22 +1391,24 @@
  },
  "5060426150005": {
   "media": [
-   "75634416419156"
+   "75643964195156",
+   "75643964227924"
   ],
-  "verdict": "one",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main uploaded; box photo washed out – bottle lost, only the cap shows next to the box",
-  "date": "28/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Sarah Jessica Parker Lovely Eau de Parfum 100ml"
  },
  "7640496670139": {
   "media": [
-   "75634416484692"
+   "75643964358996",
+   "75643964391764"
   ],
-  "verdict": "one",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main uploaded; box photo washed out – bottle ghosted, shadow shows through it",
-  "date": "28/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
   "title": "Tommy Hilfiger Tommy Girl Eau de Toilette 100ml"
  },
  "7640111499060": {
@@ -1470,12 +1477,12 @@
  },
  "0810912033672": {
   "media": [
-   "75634915082580"
+   "75643963081044"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only one photo attached – no box.jpg in folder",
-  "date": "28/11/2026",
+  "reason": "Main uploaded; box.jpg is the back of the tube, not a with-box photo",
+  "date": "29/11/2026",
   "title": "Sol de Janeiro Brazilian Joia Strengthening + Smoothing Shampoo 90ml"
  },
  "6295124042799": {
@@ -1498,5 +1505,308 @@
   "reason": "Only one photo attached (tube on its own) – add box.jpg (or a second angle if it has no box)",
   "date": "28/11/2026",
   "title": "Lacoste L.12.12 Pour Elle Sparkling Shower Gel 150ml"
+ },
+ "8052464896868": {
+  "media": [
+   "75643959935316",
+   "75643959968084"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Paradiso Assoluto Eau de Parfum 75ml"
+ },
+ "3616302038916": {
+  "media": [
+   "75643960328532",
+   "75643960361300"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Woodiris Eau de Parfum 100ml"
+ },
+ "6281085034430": {
+  "media": [
+   "75643960394068",
+   "75643960426836"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Surrati Oud For Greatness Extrait de Parfum 100ml"
+ },
+ "3386460136754": {
+  "media": [
+   "75643960787284",
+   "75643960820052"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Rochas Man Intense Eau de Parfum 100ml"
+ },
+ "8436581946246": {
+  "media": [
+   "75643960852820",
+   "75643960885588"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Reebok Cool Your Body Eau de Toilette 100ml Gift Set with 150ml Body Spray"
+ },
+ "7640496672485": {
+  "media": [
+   "75643960951124",
+   "75643960983892"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Tommy Hilfiger Tommy Forever Eau de Toilette 100ml Gift Set with 100ml Body Wash"
+ },
+ "0679602591010": {
+  "media": [
+   "75643961016660",
+   "75643961049428"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Police Silver Allure Eau de Toilette 100ml"
+ },
+ "8411061916964": {
+  "media": [
+   "75643961082196",
+   "75643961114964"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Shakira Dream Eau de Toilette 50ml"
+ },
+ "5060426157066": {
+  "media": [
+   "75643961377108",
+   "75643961409876"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Sarah Jessica Parker Lovely You Eau de Parfum 100ml"
+ },
+ "0022548420126": {
+  "media": [
+   "75643961540948",
+   "75643961573716"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Tommy Hilfiger Impact Eau de Toilette 100ml"
+ },
+ "8034097950025": {
+  "media": [
+   "75643961639252",
+   "75643961672020"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Salvatore Ferragamo F by Ferragamo Free Time Eau de Toilette 100ml"
+ },
+ "0022548427514": {
+  "media": [
+   "75643961737556",
+   "75643961770324"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Tommy Hilfiger Impact Intense Eau de Parfum 100ml"
+ },
+ "3360377032767": {
+  "media": [
+   "75643961868628",
+   "75643961901396"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Ralph Lauren Polo Black Eau de Toilette 125ml"
+ },
+ "0679602001458": {
+  "media": [
+   "75643962196308",
+   "75643962229076"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Police Wild Night Eau de Toilette 100ml"
+ },
+ "8052464892174": {
+  "media": [
+   "75643962261844",
+   "75643962294612"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Salvatore Ferragamo Amo Ferragamo Oriental Wood Eau de Parfum 100ml"
+ },
+ "0679602201018": {
+  "media": [
+   "75643962360148",
+   "75643962392916"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Police Contemporary Extreme Eau de Toilette 100ml"
+ },
+ "3616304668722": {
+  "media": [
+   "75643962425684",
+   "75643962458452"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Royal Soul Parfum 100ml"
+ },
+ "5060523019182": {
+  "media": [
+   "75643962556756",
+   "75643962589524"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Ted Baker Original Skinwear Eau de Toilette 200ml"
+ },
+ "0679602221108": {
+  "media": [
+   "75643962622292",
+   "75643962655060"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Police Contemporary Deep Blue Eau de Toilette 100ml"
+ },
+ "8052464899104": {
+  "media": [
+   "75643962818900",
+   "75643962851668"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Just Cavalli Eau de Toilette 90ml"
+ },
+ "3616302038909": {
+  "media": [
+   "75643962884436"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main.jpg in folder",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Bloodiris Eau de Parfum 100ml"
+ },
+ "3614228890137": {
+  "media": [
+   "75643962917204"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main.jpg in folder",
+  "date": "29/11/2026",
+  "title": "Roberto Cavalli Sublime Tonka Eau de Parfum 100ml"
+ },
+ "3386460137386": {
+  "media": [
+   "75643962949972"
+  ],
+  "verdict": "one",
+  "issue": "Product too small or cropped",
+  "reason": "Box uploaded; main photo rejected – refill cropped at the bottom",
+  "date": "29/11/2026",
+  "title": "Rochas Girl Life Eau de Parfum 150ml Refill"
+ },
+ "8436581946253": {
+  "media": [
+   "75643962982740"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "29/11/2026",
+  "title": "Reebok Inspire Your Mind Eau de Toilette 100ml Gift Set with 150ml Body Spray"
+ },
+ "3607342221208": {
+  "media": [
+   "75643963736404",
+   "75643963769172"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Marc Jacobs Daisy Eau So Fresh Eau de Toilette 125ml"
+ },
+ "3614227086227": {
+  "media": [
+   "75643963834708",
+   "75643963867476"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Marc Jacobs Perfect Eau de Parfum 100ml"
+ },
+ "3616305181473": {
+  "media": [
+   "75643964064084"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main (set) uploaded; no box.jpg in folder",
+  "date": "29/11/2026",
+  "title": "Marc Jacobs Perfect Eau de Parfum 100ml Gift Set with 75ml Body Lotion"
+ },
+ "3616303461881": {
+  "media": [
+   "75643964096852",
+   "75643964129620"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "29/11/2026",
+  "title": "Marc Jacobs Perfect Eau de Toilette 100ml"
  }
 }
