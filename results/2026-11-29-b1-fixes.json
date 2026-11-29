@@ -1,0 +1,373 @@
+{
+  "job_id": "2026-11-29-b1-fixes",
+  "items": [
+    {
+      "barcode": "5050456522781",
+      "slug": "cerruti-1881-eau-de-toilette-200ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 5.47,
+          "product_share_of_source": 0.15,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129.jpg",
+          "path": "images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.04,
+          "product_share_of_source": 0.58,
+          "source_file": "BOX.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129-with-box.jpg",
+          "path": "images/5050456522781/cerruti-1881-eau-de-toilette-200ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810912033672",
+      "slug": "sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129.jpg",
+          "path": "images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.29,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129-with-box.jpg",
+          "path": "images/0810912033672/sol-de-janeiro-brazilian-joia-strengthening-smoothing-shampoo-90ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298042001374",
+      "slug": "street-origins-berlin-bash-eau-de-parfum-75ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.6,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001374/street-origins-berlin-bash-eau-de-parfum-75ml-fix20261129.jpg",
+          "path": "images/6298042001374/street-origins-berlin-bash-eau-de-parfum-75ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001374/street-origins-berlin-bash-eau-de-parfum-75ml-fix20261129-with-box.jpg",
+          "path": "images/6298042001374/street-origins-berlin-bash-eau-de-parfum-75ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6281085031453",
+      "slug": "surrati-ambre-noir-extrait-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.07,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6281085031453/surrati-ambre-noir-extrait-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6281085031453/surrati-ambre-noir-extrait-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.58,
+          "product_share_of_source": 0.23,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6281085031453/surrati-ambre-noir-extrait-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6281085031453/surrati-ambre-noir-extrait-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295124031298",
+      "slug": "swiss-arabian-wajd-eau-de-parfum-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.04,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124031298/swiss-arabian-wajd-eau-de-parfum-50ml-fix20261129.jpg",
+          "path": "images/6295124031298/swiss-arabian-wajd-eau-de-parfum-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124031298/swiss-arabian-wajd-eau-de-parfum-50ml-fix20261129-with-box.jpg",
+          "path": "images/6295124031298/swiss-arabian-wajd-eau-de-parfum-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171074168",
+      "slug": "zimaya-khafaya-pink-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.46,
+          "product_share_of_source": 0.33,
+          "source_file": "MAIN.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074168/zimaya-khafaya-pink-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6290171074168/zimaya-khafaya-pink-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.1,
+          "product_share_of_source": 0.46,
+          "source_file": "BOX.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074168/zimaya-khafaya-pink-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6290171074168/zimaya-khafaya-pink-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295156400215",
+      "slug": "arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/6295156400215/arabiyat-prestige-marasi-for-him-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516642117312",
+      "slug": "franck-olivier-white-touch-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.05,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/3516642117312/franck-olivier-white-touch-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3607349764289",
+      "slug": "marc-jacobs-daisy-dream-eau-de-toilette-50ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607349764289/marc-jacobs-daisy-dream-eau-de-toilette-50ml-fix20261129.jpg",
+          "path": "images/3607349764289/marc-jacobs-daisy-dream-eau-de-toilette-50ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607349764289/marc-jacobs-daisy-dream-eau-de-toilette-50ml-fix20261129-with-box.jpg",
+          "path": "images/3607349764289/marc-jacobs-daisy-dream-eau-de-toilette-50ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3607342221208",
+      "slug": "marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342221208/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-fix20261129.jpg",
+          "path": "images/3607342221208/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342221208/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-fix20261129-with-box.jpg",
+          "path": "images/3607342221208/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614227086227",
+      "slug": "marc-jacobs-perfect-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227086227/marc-jacobs-perfect-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/3614227086227/marc-jacobs-perfect-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227086227/marc-jacobs-perfect-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/3614227086227/marc-jacobs-perfect-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616305181473",
+      "slug": "marc-jacobs-perfect-eau-de-parfum-100ml-gift-set-with-75ml-body-lotion-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.47,
+          "product_share_of_source": 0.65,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305181473/marc-jacobs-perfect-eau-de-parfum-100ml-gift-set-with-75ml-body-lotion-fix20261129.jpg",
+          "path": "images/3616305181473/marc-jacobs-perfect-eau-de-parfum-100ml-gift-set-with-75ml-body-lotion-fix20261129.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616305181473"
+      ]
+    },
+    {
+      "barcode": "3616303461881",
+      "slug": "marc-jacobs-perfect-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303461881/marc-jacobs-perfect-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/3616303461881/marc-jacobs-perfect-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.95,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303461881/marc-jacobs-perfect-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/3616303461881/marc-jacobs-perfect-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060426150005",
+      "slug": "sarah-jessica-parker-lovely-eau-de-parfum-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "520x520",
+          "method": "white-background cut-out",
+          "upscale": 4.8,
+          "product_share_of_source": 0.28,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml-fix20261129.jpg",
+          "path": "images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml-fix20261129-with-box.jpg",
+          "path": "images/5060426150005/sarah-jessica-parker-lovely-eau-de-parfum-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670139",
+      "slug": "tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-fix20261129",
+      "images": {
+        "main": {
+          "source_px": "521x521",
+          "method": "white-background cut-out",
+          "upscale": 3.31,
+          "product_share_of_source": 0.42,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-fix20261129.jpg",
+          "path": "images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-fix20261129.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-fix20261129-with-box.jpg",
+          "path": "images/7640496670139/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-fix20261129-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

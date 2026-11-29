@@ -1,0 +1,661 @@
+{
+  "job_id": "2026-11-29-b1-photos",
+  "items": [
+    {
+      "barcode": "8052464896868",
+      "slug": "roberto-cavalli-paradiso-assoluto-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "352x800",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.36,
+          "product_share_of_source": 0.91,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464896868/roberto-cavalli-paradiso-assoluto-eau-de-parfum-75ml.jpg",
+          "path": "images/8052464896868/roberto-cavalli-paradiso-assoluto-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.68,
+          "product_share_of_source": 0.47,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464896868/roberto-cavalli-paradiso-assoluto-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/8052464896868/roberto-cavalli-paradiso-assoluto-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616302038916",
+      "slug": "roberto-cavalli-woodiris-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "822x1232",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038916/roberto-cavalli-woodiris-eau-de-parfum-100ml.jpg",
+          "path": "images/3616302038916/roberto-cavalli-woodiris-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.58,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038916/roberto-cavalli-woodiris-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3616302038916/roberto-cavalli-woodiris-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6281085034430",
+      "slug": "surrati-oud-for-greatness-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "766x766",
+          "method": "white-background cut-out",
+          "upscale": 4.44,
+          "product_share_of_source": 0.14,
+          "source_file": "main.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6281085034430/surrati-oud-for-greatness-extrait-de-parfum-100ml.jpg",
+          "path": "images/6281085034430/surrati-oud-for-greatness-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.89,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6281085034430/surrati-oud-for-greatness-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/6281085034430/surrati-oud-for-greatness-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8056860210853",
+      "slug": "salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 8056860210853",
+        "no box photo in folder 8056860210853"
+      ]
+    },
+    {
+      "barcode": "3386460136754",
+      "slug": "rochas-man-intense-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1200x900",
+          "method": "white-background cut-out",
+          "upscale": 2.56,
+          "product_share_of_source": 0.16,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460136754/rochas-man-intense-eau-de-parfum-100ml.jpg",
+          "path": "images/3386460136754/rochas-man-intense-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x900",
+          "method": "white-background cut-out",
+          "upscale": 2.77,
+          "product_share_of_source": 0.29,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460136754/rochas-man-intense-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3386460136754/rochas-man-intense-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8436581946246",
+      "slug": "reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.72,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946246/reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray.jpg",
+          "path": "images/8436581946246/reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray.jpg"
+        },
+        "box": {
+          "source_px": "556x748",
+          "method": "white-background cut-out",
+          "upscale": 3.73,
+          "product_share_of_source": 0.26,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946246/reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-with-box.jpg",
+          "path": "images/8436581946246/reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496672485",
+      "slug": "tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-gift-set-with-100ml-body-wash",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 4.04,
+          "product_share_of_source": 0.25,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672485/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-gift-set-with-100ml-body-wash.jpg",
+          "path": "images/7640496672485/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-gift-set-with-100ml-body-wash.jpg"
+        },
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.95,
+          "product_share_of_source": 0.35,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672485/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-gift-set-with-100ml-body-wash-with-box.jpg",
+          "path": "images/7640496672485/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-gift-set-with-100ml-body-wash-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602591010",
+      "slug": "police-silver-allure-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.59,
+          "product_share_of_source": 0.32,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602591010/police-silver-allure-eau-de-toilette-100ml.jpg",
+          "path": "images/0679602591010/police-silver-allure-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.93,
+          "product_share_of_source": 0.64,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602591010/police-silver-allure-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0679602591010/police-silver-allure-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061916964",
+      "slug": "shakira-dream-eau-de-toilette-50ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 5.83,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061916964/shakira-dream-eau-de-toilette-50ml.jpg",
+          "path": "images/8411061916964/shakira-dream-eau-de-toilette-50ml.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.89,
+          "product_share_of_source": 0.37,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061916964/shakira-dream-eau-de-toilette-50ml-with-box.jpg",
+          "path": "images/8411061916964/shakira-dream-eau-de-toilette-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060426157066",
+      "slug": "sarah-jessica-parker-lovely-you-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "549x824",
+          "method": "white-background cut-out",
+          "upscale": 3.36,
+          "product_share_of_source": 0.3,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426157066/sarah-jessica-parker-lovely-you-eau-de-parfum-100ml.jpg",
+          "path": "images/5060426157066/sarah-jessica-parker-lovely-you-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "549x824",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.43,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426157066/sarah-jessica-parker-lovely-you-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/5060426157066/sarah-jessica-parker-lovely-you-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616302038909",
+      "slug": "roberto-cavalli-bloodiris-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.59,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302038909/roberto-cavalli-bloodiris-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3616302038909/roberto-cavalli-bloodiris-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3616302038909"
+      ]
+    },
+    {
+      "barcode": "0022548420126",
+      "slug": "tommy-hilfiger-impact-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 4.85,
+          "product_share_of_source": 0.17,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548420126/tommy-hilfiger-impact-eau-de-toilette-100ml.jpg",
+          "path": "images/0022548420126/tommy-hilfiger-impact-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.46,
+          "product_share_of_source": 0.41,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548420126/tommy-hilfiger-impact-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0022548420126/tommy-hilfiger-impact-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8436581946253",
+      "slug": "reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.3,
+          "product_share_of_source": 0.4,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray.jpg",
+          "path": "images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8436581946253"
+      ]
+    },
+    {
+      "barcode": "8034097950025",
+      "slug": "salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1532x1856",
+          "method": "white-background cut-out",
+          "upscale": 0.98,
+          "product_share_of_source": 0.92,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8034097950025/salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml.jpg",
+          "path": "images/8034097950025/salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.98,
+          "product_share_of_source": 0.46,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8034097950025/salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8034097950025/salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548427514",
+      "slug": "tommy-hilfiger-impact-intense-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 4.85,
+          "product_share_of_source": 0.17,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548427514/tommy-hilfiger-impact-intense-eau-de-parfum-100ml.jpg",
+          "path": "images/0022548427514/tommy-hilfiger-impact-intense-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.57,
+          "product_share_of_source": 0.39,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548427514/tommy-hilfiger-impact-intense-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0022548427514/tommy-hilfiger-impact-intense-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602161107",
+      "slug": "police-dark-women-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 0679602161107",
+        "no box photo in folder 0679602161107"
+      ]
+    },
+    {
+      "barcode": "3386460137386",
+      "slug": "rochas-girl-life-eau-de-parfum-150ml-refill",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 5.97,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460137386/rochas-girl-life-eau-de-parfum-150ml-refill.jpg",
+          "path": "images/3386460137386/rochas-girl-life-eau-de-parfum-150ml-refill.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.55,
+          "product_share_of_source": 0.19,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460137386/rochas-girl-life-eau-de-parfum-150ml-refill-with-box.jpg",
+          "path": "images/3386460137386/rochas-girl-life-eau-de-parfum-150ml-refill-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3360377032767",
+      "slug": "ralph-lauren-polo-black-eau-de-toilette-125ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.51,
+          "product_share_of_source": 0.57,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360377032767/ralph-lauren-polo-black-eau-de-toilette-125ml.jpg",
+          "path": "images/3360377032767/ralph-lauren-polo-black-eau-de-toilette-125ml.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.16,
+          "product_share_of_source": 0.94,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360377032767/ralph-lauren-polo-black-eau-de-toilette-125ml-with-box.jpg",
+          "path": "images/3360377032767/ralph-lauren-polo-black-eau-de-toilette-125ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602001458",
+      "slug": "police-wild-night-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.12,
+          "product_share_of_source": 0.32,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602001458/police-wild-night-eau-de-toilette-100ml.jpg",
+          "path": "images/0679602001458/police-wild-night-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.64,
+          "product_share_of_source": 0.6,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602001458/police-wild-night-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0679602001458/police-wild-night-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8052464892174",
+      "slug": "salvatore-ferragamo-amo-ferragamo-oriental-wood-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 2.23,
+          "product_share_of_source": 0.33,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464892174/salvatore-ferragamo-amo-ferragamo-oriental-wood-eau-de-parfum-100ml.jpg",
+          "path": "images/8052464892174/salvatore-ferragamo-amo-ferragamo-oriental-wood-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.74,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464892174/salvatore-ferragamo-amo-ferragamo-oriental-wood-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8052464892174/salvatore-ferragamo-amo-ferragamo-oriental-wood-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602201018",
+      "slug": "police-contemporary-extreme-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.44,
+          "product_share_of_source": 0.35,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602201018/police-contemporary-extreme-eau-de-toilette-100ml.jpg",
+          "path": "images/0679602201018/police-contemporary-extreme-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.9,
+          "product_share_of_source": 0.75,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602201018/police-contemporary-extreme-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0679602201018/police-contemporary-extreme-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496671976",
+      "slug": "tommy-hilfiger-tommy-forever-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.3,
+          "product_share_of_source": 0.37,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496671976/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml.jpg",
+          "path": "images/7640496671976/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.7,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496671976/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/7640496671976/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616304668722",
+      "slug": "roberto-cavalli-royal-soul-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "375x500",
+          "method": "transparent source",
+          "upscale": 3.68,
+          "product_share_of_source": 0.37,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304668722/roberto-cavalli-royal-soul-parfum-100ml.jpg",
+          "path": "images/3616304668722/roberto-cavalli-royal-soul-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.57,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304668722/roberto-cavalli-royal-soul-parfum-100ml-with-box.jpg",
+          "path": "images/3616304668722/roberto-cavalli-royal-soul-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614228890137",
+      "slug": "roberto-cavalli-sublime-tonka-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1066x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.85,
+          "product_share_of_source": 0.4,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614228890137/roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3614228890137/roberto-cavalli-sublime-tonka-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3614228890137"
+      ]
+    },
+    {
+      "barcode": "8034097956027",
+      "slug": "salvatore-ferragamo-incanto-bloom-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.78,
+          "product_share_of_source": 0.3,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8034097956027/salvatore-ferragamo-incanto-bloom-eau-de-toilette-100ml.jpg",
+          "path": "images/8034097956027/salvatore-ferragamo-incanto-bloom-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.05,
+          "product_share_of_source": 0.44,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8034097956027/salvatore-ferragamo-incanto-bloom-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8034097956027/salvatore-ferragamo-incanto-bloom-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523019182",
+      "slug": "ted-baker-original-skinwear-eau-de-toilette-200ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.2,
+          "product_share_of_source": 0.33,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523019182/ted-baker-original-skinwear-eau-de-toilette-200ml.jpg",
+          "path": "images/5060523019182/ted-baker-original-skinwear-eau-de-toilette-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1343x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.98,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523019182/ted-baker-original-skinwear-eau-de-toilette-200ml-with-box.jpg",
+          "path": "images/5060523019182/ted-baker-original-skinwear-eau-de-toilette-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602221108",
+      "slug": "police-contemporary-deep-blue-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.82,
+          "product_share_of_source": 0.39,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602221108/police-contemporary-deep-blue-eau-de-toilette-100ml.jpg",
+          "path": "images/0679602221108/police-contemporary-deep-blue-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 3.99,
+          "product_share_of_source": 0.82,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602221108/police-contemporary-deep-blue-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0679602221108/police-contemporary-deep-blue-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8052464899104",
+      "slug": "roberto-cavalli-just-cavalli-eau-de-toilette-90ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.18,
+          "product_share_of_source": 0.29,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464899104/roberto-cavalli-just-cavalli-eau-de-toilette-90ml.jpg",
+          "path": "images/8052464899104/roberto-cavalli-just-cavalli-eau-de-toilette-90ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.9,
+          "product_share_of_source": 0.58,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464899104/roberto-cavalli-just-cavalli-eau-de-toilette-90ml-with-box.jpg",
+          "path": "images/8052464899104/roberto-cavalli-just-cavalli-eau-de-toilette-90ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602001472",
+      "slug": "police-contemporary-love-cherry-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 0679602001472",
+        "no box photo in folder 0679602001472"
+      ]
+    }
+  ]
+}
