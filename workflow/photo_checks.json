@@ -1808,5 +1808,70 @@
   "reason": "Photos checked: correct product, clean cut-out",
   "date": "29/11/2026",
   "title": "Marc Jacobs Perfect Eau de Toilette 100ml"
+ },
+ "0088300104406": {
+  "media": [
+   "75658039066964",
+   "75658039099732"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "29/11/2026",
+  "title": "Calvin Klein CK Be Eau de Toilette 100ml"
+ },
+ "3607342401341": {
+  "media": [
+   "75658039132500",
+   "75658039165268"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "29/11/2026",
+  "title": "Calvin Klein CK One Shock for Him Eau de Toilette 100ml"
+ },
+ "3616301838227": {
+  "media": [
+   "75658039394644",
+   "75658039427412"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "29/11/2026",
+  "title": "Burberry Mr. Burberry Eau de Parfum 50ml"
+ },
+ "8411061071601": {
+  "media": [
+   "75658039460180",
+   "75658039492948"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera Chic Eau de Parfum 80ml"
+ },
+ "8411061043844": {
+  "media": [
+   "75658039525716",
+   "75658039558484"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "29/11/2026",
+  "title": "Carolina Herrera 212 VIP Black Eau de Parfum 100ml"
+ },
+ "8057971180547": {
+  "media": [
+   "75658039591252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: it shows the 2026 'enhanced fragrance' version, listing is the earlier EAN; add a box.jpg of the version in stock",
+  "date": "29/11/2026",
+  "title": "Dolce & Gabbana The One for Men Eau de Parfum 100ml"
  }
 }
