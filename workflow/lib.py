@@ -57,7 +57,7 @@ BRAND_COL = {
     "Kenzo": "711403929940", "Lalique": "712025145684",
     "Mugler": "715128209748", "Lamborghini": "712126529876", "Lancôme": "714165715284", "Ralph Lauren": "636871410004",
     "Paris Hilton": "711505740116", "Sarah Jessica Parker": "714019012948", "Shakira": "738904834388", "Roberto Cavalli": "713726984532", "Porsche Design": "713727869268", "Rayhaan": "669611524436",
-    "Escada": "709904105812", "Fragrance World": "672819216724",
+    "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212",
 }
 
 # ---- taxonomy + Google product category ----
