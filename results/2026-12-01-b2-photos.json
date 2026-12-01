@@ -1,0 +1,259 @@
+{
+  "job_id": "2026-12-01-b2-photos",
+  "items": [
+    {
+      "barcode": "6299800200312",
+      "slug": "louis-cardin-compassion-eau-de-parfum-90ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 2.07,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200312/louis-cardin-compassion-eau-de-parfum-90ml.jpg",
+          "path": "images/6299800200312/louis-cardin-compassion-eau-de-parfum-90ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.29,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200312/louis-cardin-compassion-eau-de-parfum-90ml-with-box.jpg",
+          "path": "images/6299800200312/louis-cardin-compassion-eau-de-parfum-90ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "9911100199949",
+      "slug": "louis-cardin-credible-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 9911100199949"
+      ]
+    },
+    {
+      "barcode": "6299800204334",
+      "slug": "louis-cardin-credible-musk-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.73,
+          "product_share_of_source": 0.4,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204334/louis-cardin-credible-musk-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204334/louis-cardin-credible-musk-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.13,
+          "product_share_of_source": 0.74,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204334/louis-cardin-credible-musk-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204334/louis-cardin-credible-musk-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200237",
+      "slug": "louis-cardin-credible-noir-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800200237"
+      ]
+    },
+    {
+      "barcode": "6299800201494",
+      "slug": "louis-cardin-crystal-scent-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1088x1088",
+          "method": "white-background cut-out",
+          "upscale": 2.02,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201494/louis-cardin-crystal-scent-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800201494/louis-cardin-crystal-scent-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.24,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201494/louis-cardin-crystal-scent-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800201494/louis-cardin-crystal-scent-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204761",
+      "slug": "louis-cardin-dnoire-eau-de-parfum-85ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.03,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204761/louis-cardin-dnoire-eau-de-parfum-85ml.jpg",
+          "path": "images/6299800204761/louis-cardin-dnoire-eau-de-parfum-85ml.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.59,
+          "product_share_of_source": 0.47,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204761/louis-cardin-dnoire-eau-de-parfum-85ml-with-box.jpg",
+          "path": "images/6299800204761/louis-cardin-dnoire-eau-de-parfum-85ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204754",
+      "slug": "louis-cardin-dnuit-eau-de-parfum-85ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.21,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204754/louis-cardin-dnuit-eau-de-parfum-85ml.jpg",
+          "path": "images/6299800204754/louis-cardin-dnuit-eau-de-parfum-85ml.jpg"
+        },
+        "box": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.88,
+          "product_share_of_source": 0.61,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204754/louis-cardin-dnuit-eau-de-parfum-85ml-with-box.jpg",
+          "path": "images/6299800204754/louis-cardin-dnuit-eau-de-parfum-85ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204723",
+      "slug": "louis-cardin-diana-pink-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800204723"
+      ]
+    },
+    {
+      "barcode": "6299800203825",
+      "slug": "louis-cardin-dream-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800203825"
+      ]
+    },
+    {
+      "barcode": "6299800205263",
+      "slug": "louis-cardin-elixir-brown-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800205263"
+      ]
+    },
+    {
+      "barcode": "6299800204402",
+      "slug": "louis-cardin-al-fouh-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800204402"
+      ]
+    },
+    {
+      "barcode": "6299800203894",
+      "slug": "louis-cardin-aqua-line-homme-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800203894"
+      ]
+    },
+    {
+      "barcode": "6299800200404",
+      "slug": "louis-cardin-aspiration-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800200404"
+      ]
+    },
+    {
+      "barcode": "6299800204969",
+      "slug": "louis-cardin-blossom-breeze-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800204969"
+      ]
+    },
+    {
+      "barcode": "6299800203788",
+      "slug": "louis-cardin-charm-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800203788"
+      ]
+    },
+    {
+      "barcode": "6299800203214",
+      "slug": "louis-cardin-beautiful-me-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 6299800203214",
+        "no box photo in folder 6299800203214"
+      ]
+    },
+    {
+      "barcode": "6299800205270",
+      "slug": "louis-cardin-elixir-pink-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800205270"
+      ]
+    },
+    {
+      "barcode": "6299800202651",
+      "slug": "louis-cardin-empower-noir-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800202651"
+      ]
+    },
+    {
+      "barcode": "6299800204310",
+      "slug": "louis-cardin-exotic-gold-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800204310"
+      ]
+    },
+    {
+      "barcode": "6299800200725",
+      "slug": "louis-cardin-farrier-sports-eau-de-parfum-95ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800200725"
+      ]
+    },
+    {
+      "barcode": "6299800200800",
+      "slug": "louis-cardin-fickle-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 6299800200800"
+      ]
+    }
+  ]
+}
