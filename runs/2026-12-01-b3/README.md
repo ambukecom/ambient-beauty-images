@@ -1,0 +1,9 @@
+# 2026-12-01 batch 3 (12:10)
+Plan existed (Daily Plan rows 506–515). Batch 2 (06:10, rows 496–505) never ran – its 10 rows are still `planned` (no Shopify products for them); not pulled into this batch.
+Step 2: all 10 still in Fragrance Clean Variant with stock; no Shopify duplicates (barcode + individual title searches; Ahmed Al Maghribi Endless is a different brand).
+Research: 2 subagents. Drafts (worksheet rows 610–619): Louis Cardin Elixir Pink, Elixir White, Empower Noir (needs-review: notes conflict), Endless 50ml, Exotic Gold, Exotic Musk (needs-review: no agreed pyramid), Farrier Sports 95ml, Fashion (needs-review: no 2nd pyramid source; EAN retailer says women), Femtastica, Fickle (needs-review: supplier calls it 'Fickle Noir', EAN matches 'Fickle'). All userErrors empty; DRAFT; collections + 8 channels.
+Records: Products A/C:Y 610–619, Website Stock 2309–2318, Drafts Stock and Price Changes rows 430–439 (append landed in a 12-row blank gap before row 442; nothing overwritten – all Q values 4–609 still present), Daily Plan J:L 506–515.
+Photos: 6a – American Crew (ticked): new main is the same shot, no box – nothing changed, unticked. 6 – job 2026-12-01-b3-photos (10 ready folders: 5 from b1, 5 from b3): main+box attached for Dumont Nitro Red Intensely, Al Shaza, Amber Musc Oud, Bleu Marine, Exotic Musk, Fashion; box only Endless (main washed out), Femtastica (main cropped); Elixir White rejected (main cap only, box no bottle); Beautiful Me folder renamed but contains no main/box files.
+6c – 16 products with changed/unchecked media reviewed (mostly b1 fixes): 8 ok, 6 one, 2 fail. photo_checks.json updated.
+6b – Picture Fixes 58 rows (Only one 25, Wrong product 13, Photo missing 10, Too small/cropped 6, Cut-out 2, Not a product photo 1, File named wrongly 1); 4 → Picture Fixes Verified rows 146–149; notes updated.
+Left in Fragrance Clean Variant: see report.
