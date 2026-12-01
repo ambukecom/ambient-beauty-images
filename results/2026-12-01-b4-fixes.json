@@ -1,0 +1,373 @@
+{
+  "job_id": "2026-12-01-b4-fixes",
+  "items": [
+    {
+      "barcode": "6299800204402",
+      "slug": "louis-cardin-al-fouh-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204402/louis-cardin-al-fouh-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800204402/louis-cardin-al-fouh-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.45,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204402/louis-cardin-al-fouh-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800204402/louis-cardin-al-fouh-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203894",
+      "slug": "louis-cardin-aqua-line-homme-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203894/louis-cardin-aqua-line-homme-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800203894/louis-cardin-aqua-line-homme-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.44,
+          "product_share_of_source": 0.7,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203894/louis-cardin-aqua-line-homme-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800203894/louis-cardin-aqua-line-homme-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200404",
+      "slug": "louis-cardin-aspiration-eau-de-toilette-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200404/louis-cardin-aspiration-eau-de-toilette-100ml-fix20261201c.jpg",
+          "path": "images/6299800200404/louis-cardin-aspiration-eau-de-toilette-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.47,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200404/louis-cardin-aspiration-eau-de-toilette-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800200404/louis-cardin-aspiration-eau-de-toilette-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204969",
+      "slug": "louis-cardin-blossom-breeze-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204969/louis-cardin-blossom-breeze-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800204969/louis-cardin-blossom-breeze-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.45,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204969/louis-cardin-blossom-breeze-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800204969/louis-cardin-blossom-breeze-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203788",
+      "slug": "louis-cardin-charm-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203788/louis-cardin-charm-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800203788/louis-cardin-charm-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203788/louis-cardin-charm-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800203788/louis-cardin-charm-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "9911100199949",
+      "slug": "louis-cardin-credible-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100199949/louis-cardin-credible-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/9911100199949/louis-cardin-credible-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.45,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100199949/louis-cardin-credible-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/9911100199949/louis-cardin-credible-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200237",
+      "slug": "louis-cardin-credible-noir-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200237/louis-cardin-credible-noir-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800200237/louis-cardin-credible-noir-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.45,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200237/louis-cardin-credible-noir-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800200237/louis-cardin-credible-noir-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204723",
+      "slug": "louis-cardin-diana-pink-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204723/louis-cardin-diana-pink-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800204723/louis-cardin-diana-pink-eau-de-parfum-100ml-fix20261201c.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800204723"
+      ]
+    },
+    {
+      "barcode": "6299800203825",
+      "slug": "louis-cardin-dream-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203825/louis-cardin-dream-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800203825/louis-cardin-dream-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203825/louis-cardin-dream-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800203825/louis-cardin-dream-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205263",
+      "slug": "louis-cardin-elixir-brown-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205263/louis-cardin-elixir-brown-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800205263/louis-cardin-elixir-brown-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.44,
+          "product_share_of_source": 0.7,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205263/louis-cardin-elixir-brown-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800205263/louis-cardin-elixir-brown-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205270",
+      "slug": "louis-cardin-elixir-pink-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205270/louis-cardin-elixir-pink-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800205270/louis-cardin-elixir-pink-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.46,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205270/louis-cardin-elixir-pink-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800205270/louis-cardin-elixir-pink-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202651",
+      "slug": "louis-cardin-empower-noir-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202651/louis-cardin-empower-noir-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800202651/louis-cardin-empower-noir-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.47,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202651/louis-cardin-empower-noir-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800202651/louis-cardin-empower-noir-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204310",
+      "slug": "louis-cardin-exotic-gold-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.53,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204310/louis-cardin-exotic-gold-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800204310/louis-cardin-exotic-gold-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.47,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204310/louis-cardin-exotic-gold-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800204310/louis-cardin-exotic-gold-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200725",
+      "slug": "louis-cardin-farrier-sports-eau-de-parfum-95ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200725/louis-cardin-farrier-sports-eau-de-parfum-95ml-fix20261201c.jpg",
+          "path": "images/6299800200725/louis-cardin-farrier-sports-eau-de-parfum-95ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.46,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200725/louis-cardin-farrier-sports-eau-de-parfum-95ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800200725/louis-cardin-farrier-sports-eau-de-parfum-95ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200800",
+      "slug": "louis-cardin-fickle-eau-de-parfum-100ml-fix20261201c",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.49,
+          "product_share_of_source": 0.63,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200800/louis-cardin-fickle-eau-de-parfum-100ml-fix20261201c.jpg",
+          "path": "images/6299800200800/louis-cardin-fickle-eau-de-parfum-100ml-fix20261201c.jpg"
+        },
+        "box": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.48,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200800/louis-cardin-fickle-eau-de-parfum-100ml-fix20261201c-with-box.jpg",
+          "path": "images/6299800200800/louis-cardin-fickle-eau-de-parfum-100ml-fix20261201c-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

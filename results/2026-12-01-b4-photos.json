@@ -1,0 +1,232 @@
+{
+  "job_id": "2026-12-01-b4-photos",
+  "items": [
+    {
+      "barcode": "9911100200041",
+      "slug": "louis-cardin-gold-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1400x1400",
+          "method": "white-background cut-out",
+          "upscale": 6.48,
+          "product_share_of_source": 0.02,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100200041/louis-cardin-gold-eau-de-parfum-100ml.jpg",
+          "path": "images/9911100200041/louis-cardin-gold-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.24,
+          "product_share_of_source": 0.11,
+          "source_file": "BOX.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100200041/louis-cardin-gold-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/9911100200041/louis-cardin-gold-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "6299800202613",
+      "slug": "louis-cardin-heart-of-diamond-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202613/louis-cardin-heart-of-diamond-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202613/louis-cardin-heart-of-diamond-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.25,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202613/louis-cardin-heart-of-diamond-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202613/louis-cardin-heart-of-diamond-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202071",
+      "slug": "louis-cardin-high-street-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 2.16,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202071/louis-cardin-high-street-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202071/louis-cardin-high-street-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.32,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202071/louis-cardin-high-street-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202071/louis-cardin-high-street-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202293",
+      "slug": "louis-cardin-holiday-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.43,
+          "product_share_of_source": 0.38,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202293/louis-cardin-holiday-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202293/louis-cardin-holiday-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "720x720",
+          "method": "white-background cut-out",
+          "upscale": 2.43,
+          "product_share_of_source": 0.62,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202293/louis-cardin-holiday-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202293/louis-cardin-holiday-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203795",
+      "slug": "louis-cardin-honour-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.45,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203795/louis-cardin-honour-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800203795/louis-cardin-honour-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.37,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203795/louis-cardin-honour-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800203795/louis-cardin-honour-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205348",
+      "slug": "louis-cardin-huda-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "375x500",
+          "method": "transparent source",
+          "upscale": 3.67,
+          "product_share_of_source": 0.46,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205348/louis-cardin-huda-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800205348/louis-cardin-huda-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1001",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.75,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205348/louis-cardin-huda-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800205348/louis-cardin-huda-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202040",
+      "slug": "louis-cardin-illusion-gold-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.31,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202040/louis-cardin-illusion-gold-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202040/louis-cardin-illusion-gold-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.26,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202040/louis-cardin-illusion-gold-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202040/louis-cardin-illusion-gold-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204167",
+      "slug": "louis-cardin-illusion-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "375x500",
+          "method": "transparent source",
+          "upscale": 4.11,
+          "product_share_of_source": 0.77,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204167/louis-cardin-illusion-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204167/louis-cardin-illusion-oud-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.85,
+          "product_share_of_source": 0.38,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204167/louis-cardin-illusion-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204167/louis-cardin-illusion-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203214",
+      "slug": "louis-cardin-beautiful-me-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.07,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203214/louis-cardin-beautiful-me-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800203214/louis-cardin-beautiful-me-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203214/louis-cardin-beautiful-me-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800203214/louis-cardin-beautiful-me-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
