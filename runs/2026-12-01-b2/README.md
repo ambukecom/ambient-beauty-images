@@ -1,0 +1,6 @@
+# 2026-12-01 batch 2 (06:10 run missed – run manually at the owner's request after b3)
+Daily Plan rows 496–505 (all still `planned`, no products in Shopify). Step 2: all 10 still in Fragrance Clean Variant with stock; no duplicates (barcodes + individual titles).
+Research: 2 subagents. Drafts (worksheet rows 620–629): Louis Cardin Compassion 90ml, Credible (market name 'Credible Homme'), Credible Musk, Credible Noir, Crystal Scent, D'Noire 85ml, D'Nuit 85ml (needs-review: conflicting pyramids + 85 vs 100ml in retailer titles), Diana Pink (needs-review: only one pyramid source), Dream, Elixir Brown. All userErrors empty; DRAFT; collections + 8 channels.
+Records: Products A/C:Y 620–629, Website Stock 2319–2328, Drafts Stock and Price Changes 620–629 (written explicitly at the end – no append, because of the blank gap at 440–441), Daily Plan J:L/M 496–505.
+Photos: job 2026-12-01-b2-photos (b2 drafts + 11 earlier drafts still without photos). Main+box attached: Compassion, Credible Musk, Crystal Scent, D'Noire. Rejected: D'Nuit (both photos are D'Noire). Other folders not renamed yet; Beautiful Me folder still empty.
+6b: Picture Fixes 64 rows (Only one 25, Photo missing 15, Wrong product 14, Too small 6, Cut-out 2, Not a product photo 1, File named wrongly 1). Built from b3's freshly-read sheets plus this run's changes (no ticks since b3).
