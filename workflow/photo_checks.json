@@ -38,8 +38,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "29/11/2026",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is a hand holding the bottle, no box",
+  "date": "01/12/2026",
   "title": "American Crew Classic Daily Shampoo 450ml"
  },
  "6290360618135": {
@@ -164,11 +164,12 @@
  },
  "6298042001374": {
   "media": [
-   "75709106127188"
+   "75729139433812",
+   "75729139466580"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box photo rejected: box photo still has a perfume-click.co.uk watermark",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Street Origins Berlin Bash Eau de Parfum 75ml"
  },
@@ -196,12 +197,12 @@
  },
  "3474636976058": {
   "media": [
-   "75709106028884",
-   "75601862066516"
+   "75601862066516",
+   "75709106028884"
   ],
   "verdict": "fail",
   "issue": "Not a product photo",
-  "reason": "New main uploaded; box photo is still the old promo graphic – the new box photo is a range promo (shampoo, mask and spray with 'Cleanse/Care' text), not the mask with its box",
+  "reason": "Box photo rejected again: new box photo is the same jar shot as the main, no box; old promo graphic still attached",
   "date": "01/12/2026",
   "title": "L'Oréal Professionnel Serie Expert Vitamino Color Mask 250ml"
  },
@@ -427,12 +428,13 @@
  },
  "5050456522781": {
   "media": [
-   "75666903105876"
+   "75729136779604",
+   "75729136812372"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo is a close-up of the cap only",
-  "date": "29/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Cerruti 1881 Eau de Toilette 200ml"
  },
  "7640233342565": {
@@ -965,24 +967,24 @@
  },
  "3614274797213": {
   "media": [
-   "75601862689108",
-   "75601862721876"
+   "75729162699092",
+   "75729162731860"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo is a close-up of the cap only; box photo washed out",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Mugler Starlicious Berry Licorice Eau de Toilette 75ml"
  },
  "3614274797244": {
   "media": [
-   "75601862820180",
-   "75601862852948"
+   "75729162830164",
+   "75729162862932"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo is a close-up of the cap only; box photo broken cut-out",
-  "date": "27/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Mugler Starlicious Pineapple Musk Eau de Toilette 75ml"
  },
  "3614274797220": {
@@ -1458,8 +1460,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "29/11/2026",
+  "reason": "Only the main photo is attached – box photo rejected: it is the same bottle shot again, no box",
+  "date": "01/12/2026",
   "title": "Molton Brown Heavenly Gingerlily Bath & Shower Gel 300ml"
  },
  "3386460028394": {
@@ -1511,8 +1513,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "29/11/2026",
+  "reason": "Only the main photo is attached – box photo rejected: it is the same tube shot again, no box",
+  "date": "01/12/2026",
   "title": "Lacoste L.12.12 Pour Elle Sparkling Shower Gel 150ml"
  },
  "8052464896868": {
@@ -2209,12 +2211,13 @@
  },
  "0085715167217": {
   "media": [
-   "75666853003604"
+   "75729136517460",
+   "75729136550228"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo is a close-up of the cap only",
-  "date": "29/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Abercrombie & Fitch First Instinct Blue for Her Eau de Parfum 50ml"
  },
  "0085715167828": {
@@ -2327,12 +2330,13 @@
  },
  "3666057157417": {
   "media": [
-   "75666903171412"
+   "75729136877908",
+   "75729136910676"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box photo rejected: box photo cut-out washed out – left side of the box faded",
-  "date": "29/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Clarins Wonder Perfect Mascara 4D Waterproof 8ml - 01 Perfect Black"
  },
  "3423478501058": {
@@ -2369,12 +2373,13 @@
  },
  "6294015115192": {
   "media": [
-   "75700674920788"
+   "75729137140052",
+   "75729137172820"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main photo in folder",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Black Cedar Eau de Parfum 80ml"
  },
  "6294015193572": {
@@ -2390,22 +2395,24 @@
  },
  "6294015182644": {
   "media": [
-   "75700675182932"
+   "75729137271124",
+   "75729137303892"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cropped – bottom of the bottle cut off",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Coeur Eau de Parfum 80ml"
  },
  "6294015115970": {
   "media": [
-   "75700675215700"
+   "75729137402196",
+   "75729137434964"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cropped – bottom of the bottle cut off",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Cologne Eau de Parfum 80ml"
  },
  "6294015193596": {
@@ -2432,12 +2439,13 @@
  },
  "6294015182651": {
   "media": [
-   "75700675477844"
+   "75729137467732",
+   "75729137500500"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cropped – bottom of the bottle cut off",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Etoile Eau de Parfum 80ml"
  },
  "6294015181517": {
@@ -2508,22 +2516,24 @@
  },
  "6294015181548": {
   "media": [
-   "75700676165972"
+   "75729137992020",
+   "75729138024788"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box photo rejected: box photo shows the box only, no bottle",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Meraki Eau de Parfum 100ml"
  },
  "6294015110296": {
   "media": [
-   "75700676297044"
+   "75729138352468",
+   "75729138385236"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo is the cap only",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Peony Eau de Parfum 80ml"
  },
  "6294015182668": {
@@ -2550,12 +2560,13 @@
  },
  "6294015183023": {
   "media": [
-   "75700676591956"
+   "75729138516308",
+   "75729138549076"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cropped – bottom of the bottle cut off",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Scenti Closet Eau de Parfum 100ml"
  },
  "6294015182682": {
@@ -2604,12 +2615,13 @@
  },
  "6294015183054": {
   "media": [
-   "75700676886868"
+   "75729138614612",
+   "75729138647380"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cropped – bottom of the bottle cut off",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Jenny Glow Yours Truly Eau de Parfum 80ml"
  },
  "3414200640015": {
@@ -2625,12 +2637,13 @@
  },
  "3274872497719": {
   "media": [
-   "75700677116244"
+   "75729138745684",
+   "75729138778452"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cut-out broken – bottle washed out, only the poppy left",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Kenzo Flower by Kenzo Eau de Parfum 30ml Gift Set with 75ml Body Lotion"
  },
  "3274872421547": {
@@ -2657,12 +2670,13 @@
  },
  "3454960014664": {
   "media": [
-   "75700677280084"
+   "75729138811220",
+   "75729138843988"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo is the cap only",
-  "date": "30/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
   "title": "Lalique de Lalique Eau de Parfum 100ml"
  },
  "6299800203771": {
@@ -2766,11 +2780,12 @@
  },
  "6295199803332": {
   "media": [
-   "75316359889236"
+   "75729136681300",
+   "75729136714068"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main photo",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Armaf Le Parfait Pour Femme Mon Amour Eau de Parfum 100ml"
  },
@@ -2780,47 +2795,50 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the set/box photo is attached – no main photo",
+  "reason": "Only the set/box photo is attached – new main and box photos are the same set shot as the one already attached",
   "date": "01/12/2026",
   "title": "Estée Lauder Beautiful Eau de Parfum 75ml Gift Set with 10ml Eau de Parfum and 75ml Body Lotion"
  },
  "3423222092894": {
   "media": [
-   "75377195942228"
+   "75729163092308"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo cut-out washed out – the L'Eau d'Issey bottle is almost lost against the background",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the set photo (gift set with its box) is attached – no box.jpg in folder",
   "date": "01/12/2026",
   "title": "Issey Miyake L'Eau d'Issey Eau de Toilette 50ml Gift Set with Body Lotion and Shower Cream"
  },
  "5060523017973": {
   "media": [
-   "75440285516116"
+   "75729139499348",
+   "75729139532116"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the set photo is attached – no separate main photo",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Ted Baker Original Woman Eau de Toilette 100ml Gift Set with 15ml Eau de Toilette and 150ml Body Wash"
  },
  "6290360375038": {
   "media": [
-   "75709105602900"
+   "75729137041748",
+   "75729137074516"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo shows a white-cap bottle with no product name visible, can't confirm it's Brown Sugar",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Fragrance World Brown Sugar Artisan Perfumery Eau de Parfum 100ml"
  },
  "6299800204389": {
   "media": [
-   "75709105504596"
+   "75729138975060",
+   "75729139007828"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box photo rejected: box photo shows the box only, no bottle",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Louis Cardin Al Abak Eau de Parfum 100ml"
  },
@@ -2870,11 +2888,12 @@
  },
  "6299800203184": {
   "media": [
-   "75724748259668"
+   "75729139073364",
+   "75729139106132"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cut-out washed out – lower half of the glass bottle faded",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Louis Cardin Endless Eau de Parfum 50ml"
  },
@@ -2902,11 +2921,12 @@
  },
  "6299800202101": {
   "media": [
-   "75724748783956"
+   "75729139204436",
+   "75729139237204"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: main photo cropped – bottom of the bottle cut off",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Louis Cardin Femtastica Eau de Parfum 100ml"
  },
@@ -2953,5 +2973,219 @@
   "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
   "title": "Louis Cardin D'Noire Eau de Parfum 85ml"
+ },
+ "0887167525559": {
+  "media": [
+   "75729139564884",
+   "75729139597652"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Estée Lauder Beautiful Magnolia Eau de Parfum 50ml"
+ },
+ "6290360372730": {
+  "media": [
+   "75729161027924",
+   "75729161060692"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "French Avenue Spectre Eau de Parfum 80ml"
+ },
+ "6290362163350": {
+  "media": [
+   "75729161158996",
+   "75729161191764"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Gulf Orchid Marshmallow Eau de Parfum 100ml"
+ },
+ "3274872404304": {
+  "media": [
+   "75729161322836",
+   "75729161355604"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Kenzo Flower by Kenzo Eau de Toilette 100ml"
+ },
+ "3386460165969": {
+  "media": [
+   "75729161388372",
+   "75729161421140"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Lacoste Original Parfum 100ml"
+ },
+ "7640171199481": {
+  "media": [
+   "75729161650516",
+   "75729161683284"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Lalique Amethyst Exquise Eau de Parfum 100ml"
+ },
+ "6299800204754": {
+  "media": [
+   "75729161847124",
+   "75729161879892"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Louis Cardin D'Nuit Eau de Parfum 85ml"
+ },
+ "3595471091079": {
+  "media": [
+   "75729161912660",
+   "75729161945428"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Mercedes-Benz The Move Eau de Toilette 20ml"
+ },
+ "3386460032780": {
+  "media": [
+   "75729162010964",
+   "75729162043732"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Mont Blanc Legend Aftershave Lotion 100ml"
+ },
+ "3423222107727": {
+  "media": [
+   "75729162076500",
+   "75729162109268"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Narciso Rodriguez For Him Vetiver Musc Eau de Toilette 50ml"
+ },
+ "8052086376496": {
+  "media": [
+   "75729162174804",
+   "75729162207572"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Salvatore Ferragamo Amo Ferragamo Flowerful Eau de Toilette 100ml"
+ },
+ "8034097956027": {
+  "media": [
+   "75729162338644",
+   "75729162371412"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Salvatore Ferragamo Incanto Bloom Eau de Toilette 100ml"
+ },
+ "3614227748606": {
+  "media": [
+   "75729162436948",
+   "75729162469716"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Burberry Touch for Women Eau de Parfum 50ml"
+ },
+ "8435415082921": {
+  "media": [
+   "75729162502484",
+   "75729162535252"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Jean Paul Gaultier Divine Shower Gel 200ml"
+ },
+ "3386460130011": {
+  "media": [
+   "75729162568020",
+   "75729162600788"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Karl Lagerfeld Karl Rome Divino Amore Eau de Parfum 100ml"
+ },
+ "3423222080952": {
+  "media": [
+   "75729162928468",
+   "75729162961236"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Narciso Rodriguez All Of Me Eau de Parfum 50ml"
+ },
+ "6299800205294": {
+  "media": [
+   "75729163125076",
+   "75729163157844"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Louis Cardin Elixir White Eau de Parfum 100ml"
+ },
+ "6299800203214": {
+  "media": [
+   "75729163223380",
+   "75729163256148"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "01/12/2026",
+  "title": "Louis Cardin Beautiful Me Eau de Parfum 100ml"
+ },
+ "3274872483835": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Wrong product in photo",
+  "reason": "Main and box photos still show the original Flower bottle and a 'Happy Kenzo' set box – 'La Récolte Parisienne' not visible, can't confirm edition",
+  "date": "01/12/2026",
+  "title": "Kenzo Flower by Kenzo La Récolte Parisienne Eau de Parfum 75ml Gift Set with 10ml Eau de Parfum and 75ml Body Lotion"
+ },
+ "3423222133849": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Wrong product in photo",
+  "reason": "Main and box photos still show no 'Intense' on bottle or box (can't confirm edition)",
+  "date": "01/12/2026",
+  "title": "Narciso Rodriguez All Of Me Eau de Parfum Intense 50ml Gift Set with Body Lotion and Shower Gel"
  }
 }
