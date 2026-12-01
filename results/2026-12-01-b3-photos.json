@@ -1,0 +1,239 @@
+{
+  "job_id": "2026-12-01-b3-photos",
+  "items": [
+    {
+      "barcode": "3760060769565",
+      "slug": "dumont-nitro-red-intensely-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.98,
+          "product_share_of_source": 0.45,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760060769565/dumont-nitro-red-intensely-extrait-de-parfum-100ml.jpg",
+          "path": "images/3760060769565/dumont-nitro-red-intensely-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.48,
+          "product_share_of_source": 0.75,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760060769565/dumont-nitro-red-intensely-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/3760060769565/dumont-nitro-red-intensely-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204365",
+      "slug": "louis-cardin-al-shaza-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.37,
+          "product_share_of_source": 0.43,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204365/louis-cardin-al-shaza-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204365/louis-cardin-al-shaza-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.35,
+          "product_share_of_source": 0.35,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204365/louis-cardin-al-shaza-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204365/louis-cardin-al-shaza-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203092",
+      "slug": "louis-cardin-amber-musc-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "375x500",
+          "method": "transparent source",
+          "upscale": 3.68,
+          "product_share_of_source": 0.44,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203092/louis-cardin-amber-musc-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800203092/louis-cardin-amber-musc-oud-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.88,
+          "product_share_of_source": 0.8,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203092/louis-cardin-amber-musc-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800203092/louis-cardin-amber-musc-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203214",
+      "slug": "louis-cardin-beautiful-me-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 6299800203214",
+        "no box photo in folder 6299800203214"
+      ]
+    },
+    {
+      "barcode": "6299800202057",
+      "slug": "louis-cardin-bleu-marine-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.68,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202057/louis-cardin-bleu-marine-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202057/louis-cardin-bleu-marine-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.51,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202057/louis-cardin-bleu-marine-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202057/louis-cardin-bleu-marine-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205294",
+      "slug": "louis-cardin-elixir-white-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.87,
+          "product_share_of_source": 0.08,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205294/louis-cardin-elixir-white-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800205294/louis-cardin-elixir-white-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.95,
+          "product_share_of_source": 0.53,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205294/louis-cardin-elixir-white-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800205294/louis-cardin-elixir-white-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203184",
+      "slug": "louis-cardin-endless-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.58,
+          "product_share_of_source": 0.45,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203184/louis-cardin-endless-eau-de-parfum-50ml.jpg",
+          "path": "images/6299800203184/louis-cardin-endless-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.26,
+          "product_share_of_source": 0.61,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203184/louis-cardin-endless-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/6299800203184/louis-cardin-endless-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204778",
+      "slug": "louis-cardin-exotic-musk-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.33,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204778/louis-cardin-exotic-musk-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204778/louis-cardin-exotic-musk-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.75,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204778/louis-cardin-exotic-musk-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204778/louis-cardin-exotic-musk-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203818",
+      "slug": "louis-cardin-fashion-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.32,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203818/louis-cardin-fashion-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800203818/louis-cardin-fashion-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.4,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203818/louis-cardin-fashion-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800203818/louis-cardin-fashion-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202101",
+      "slug": "louis-cardin-femtastica-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.92,
+          "product_share_of_source": 0.52,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202101/louis-cardin-femtastica-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202101/louis-cardin-femtastica-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.34,
+          "product_share_of_source": 0.5,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202101/louis-cardin-femtastica-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202101/louis-cardin-femtastica-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

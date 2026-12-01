@@ -1,0 +1,23 @@
+{
+  "job_id": "2026-12-01-b3-fixes",
+  "items": [
+    {
+      "barcode": "0738678000991",
+      "slug": "american-crew-classic-daily-shampoo-450ml-fix20261201",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.38,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261201.jpg",
+          "path": "images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261201.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678000991"
+      ]
+    }
+  ]
+}
