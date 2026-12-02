@@ -1,0 +1,10 @@
+# 2026-12-02 batch 3 (12:10)
+Plan existed (Daily Plan rows 546–555). Step 2: all 10 still in Fragrance Clean Variant with stock; no Shopify duplicates (barcodes, individual titles, Louis Cardin vendor list). Nothing skipped.
+Research: 2 subagents. Drafts (worksheet rows 660–669): Louis Cardin Safa, Safar Silver (needs-review: EAN only matched on eBay, brand site SKU differs), Scenty Blue, Scenty Diamond, Scenty Gold, Scenty Green (needs-review: brand-site pyramid differs from retailers'), Scenty Pearl, Scenty Pink, Shuhoor 85ml (needs-review: retailers sell it unisex, Women kept; possible 'Femme' variant), Signature (supplier 'Eau de Pafum' corrected). All userErrors empty; DRAFT; no compare-at; metafields; collections + 8 channels.
+Supplier stock/price/name from runs/2026-12-02-b1/sup.json.
+Records: Products A/C:Y 660–669, Website Stock 2365–2374, Drafts Stock and Price Changes 660–669, Daily Plan J:L 546–555.
+Photos: 6a – owner ticked all 18 Picture Fixes rows → job 2026-12-02-b3-fixes (-fix20261202b3). Uploaded: Passion Scent (new main+box, old box detached), Insight, Issey L'Eau d'Issey set (old box detached), Issey Pour Homme (both old detached), Lumination, Majestic, Musk Al Aseel, Musk Al Tahara, Rose Musk. Still wrong: American Crew, EA White Tea, Estée Lauder set, Lacoste (no box), Molton Brown (no box), Saba (main red vs pink), Kenzo La Récolte, Narciso Intense, L'Oréal Vitamino. Unticked, K written.
+6 – job 2026-12-02-b3-photos (today's 10). Main+box: Safa, Scenty Blue, Gold, Green, Pearl, Signature. Main only: Safar Silver, Scenty Pink (box cut-outs washed out). Box only: Scenty Diamond (no main). None: Shuhoor (folder empty).
+6c – state.json (87 products) = b2 state + 19 re-queried; unchecked 0.
+6b – Picture Fixes 18 → 13 rows (Only one 9, Wrong product 2, Not a product photo 1, Photo missing 1); 9 → Picture Fixes Verified rows 213–221; notes updated. prod.json = b1 snapshot with rows 640–669 overlaid from records.
+Left in Fragrance Clean Variant: 33 after these drafts drop out (10 planned for b4, 2 without barcode, December Ambar unconfirmed).

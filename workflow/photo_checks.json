@@ -2341,12 +2341,13 @@
  },
  "3423478501058": {
   "media": [
-   "75377195909460"
+   "75760000532820",
+   "75760000565588"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo cut-out lost the bottle – only the cap floats beside the body cream, stray fragments at the bottom",
-  "date": "29/11/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
   "title": "Issey Miyake L'Eau d'Issey Eau de Toilette 100ml Gift Set with 75ml Body Lotion"
  },
  "8435415011402": {
@@ -3476,12 +3477,12 @@
  },
  "3423470311358": {
   "media": [
-   "75533756727636",
-   "75533756760404"
+   "75760000598356",
+   "75760000631124"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Cut-out ragged: silver cap edge torn on the right in both photos; white box edges and top washed out into the background",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
   "date": "02/12/2026",
   "title": "Issey Miyake L'Eau d'Issey Pour Homme Eau de Toilette 75ml"
  },
@@ -3542,11 +3543,12 @@
  },
  "6299800201487": {
   "media": [
-   "75753074131284"
+   "75760000205140",
+   "75760000237908"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: cut-out washed out, top of the clear glass cap lost",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
   "date": "02/12/2026",
   "title": "Louis Cardin Passion Scent Eau de Parfum 100ml"
  },
@@ -3636,5 +3638,167 @@
   "reason": "Only the box photo is attached – main photo rejected: bottle is red but the bottle in the box photo is pink – can't confirm which is this product",
   "date": "02/12/2026",
   "title": "Louis Cardin Saba Eau de Parfum 100ml"
+ },
+ "6299800200107": {
+  "media": [
+   "75760000467284",
+   "75760000500052"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Insight Eau de Parfum 100ml"
+ },
+ "6299800201470": {
+  "media": [
+   "75760000696660",
+   "75760000729428"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Lumination Eau de Parfum 100ml"
+ },
+ "6299800203801": {
+  "media": [
+   "75760000794964",
+   "75760000827732"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Majestic Eau de Parfum 100ml"
+ },
+ "6299800203900": {
+  "media": [
+   "75760000893268",
+   "75760000926036"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Musk Al Aseel Eau de Parfum 100ml"
+ },
+ "6299800204181": {
+  "media": [
+   "75760000958804",
+   "75760000991572"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Musk Al Tahara Eau de Parfum 100ml"
+ },
+ "6299800204785": {
+  "media": [
+   "75760001024340",
+   "75760001057108"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Rose Musk Eau de Parfum 100ml"
+ },
+ "6299800205355": {
+  "media": [
+   "75760001089876",
+   "75760001122644"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Safa Eau de Parfum 100ml"
+ },
+ "6299800204273": {
+  "media": [
+   "75760001220948",
+   "75760001253716"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Scenty Blue Eau de Parfum 100ml"
+ },
+ "6299800204303": {
+  "media": [
+   "75760001319252",
+   "75760001352020"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Scenty Gold Eau de Parfum 100ml"
+ },
+ "6299800204280": {
+  "media": [
+   "75760001679700",
+   "75760001712468"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Scenty Green Eau de Parfum 100ml"
+ },
+ "6299800204266": {
+  "media": [
+   "75760001745236",
+   "75760001778004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Scenty Pearl Eau de Parfum 100ml"
+ },
+ "6299800202262": {
+  "media": [
+   "75760001843540",
+   "75760001876308"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Signature Eau de Parfum 100ml"
+ },
+ "6299800203757": {
+  "media": [
+   "75760001155412"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: white box top washed out into the background, box outline lost",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Safar Silver Eau de Parfum 100ml"
+ },
+ "6299800204297": {
+  "media": [
+   "75760001286484"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo in the folder",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Scenty Diamond Eau de Parfum 100ml"
+ },
+ "6299800204259": {
+  "media": [
+   "75760001810772"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: white box washed out, edges lost and stray dots floating",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Scenty Pink Eau de Parfum 100ml"
  }
 }
