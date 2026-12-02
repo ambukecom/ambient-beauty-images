@@ -3800,5 +3800,112 @@
   "reason": "Only the main photo is attached – box photo rejected: white box washed out, edges lost and stray dots floating",
   "date": "02/12/2026",
   "title": "Louis Cardin Scenty Pink Eau de Parfum 100ml"
+ },
+ "6299800204884": {
+  "media": [
+   "75768446091604",
+   "75768446124372"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Silk Oud Eau de Parfum 100ml"
+ },
+ "6299800200220": {
+  "media": [
+   "75768446157140",
+   "75768446189908"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Subsense Eau de Parfum 65ml"
+ },
+ "9911100200003": {
+  "media": [
+   "75768446222676",
+   "75768446255444"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Transparent Eau de Parfum 100ml"
+ },
+ "6299800203931": {
+  "media": [
+   "75768446288212"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo rejected: base of the bottle cut off in the cut-out",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Unique Men Eau de Parfum 100ml"
+ },
+ "6299800202033": {
+  "media": [
+   "75768446353748",
+   "75768446386516"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Vibrant Noir Eau de Parfum 95ml"
+ },
+ "6299800202590": {
+  "media": [
+   "75768446615892"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: white box washed out into the background, ragged fragments around it",
+  "date": "02/12/2026",
+  "title": "Louis Cardin White Gold Eau de Parfum 100ml"
+ },
+ "6309800205245": {
+  "media": [
+   "75768446648660",
+   "75768446681428"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin White Topaz Eau de Parfum 100ml"
+ },
+ "6298543265596": {
+  "media": [
+   "75768446714196",
+   "75768446746964"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Paris Corner Jardin des Papillons Eau de Parfum 100ml"
+ },
+ "6246717622188": {
+  "media": [
+   "75768446779732"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: bottle cap partly cut away in the cut-out",
+  "date": "02/12/2026",
+  "title": "Paris Corner Killer Oud Overdose Eau de Parfum 100ml"
+ },
+ "6281085036915": {
+  "media": [
+   "75396060971348",
+   "75396061004116"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "02/12/2026",
+  "title": "Surrati Honey Oud Eau de Parfum 140ml"
  }
 }
