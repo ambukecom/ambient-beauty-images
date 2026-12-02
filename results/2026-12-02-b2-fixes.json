@@ -1,0 +1,30 @@
+{
+  "job_id": "2026-12-02-b2-fixes",
+  "items": [
+    {
+      "barcode": "9911100199970",
+      "slug": "louis-cardin-impressions-eau-de-parfum-100ml-fix20261202",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100199970/louis-cardin-impressions-eau-de-parfum-100ml-fix20261202.jpg",
+          "path": "images/9911100199970/louis-cardin-impressions-eau-de-parfum-100ml-fix20261202.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.55,
+          "product_share_of_source": 0.6,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100199970/louis-cardin-impressions-eau-de-parfum-100ml-fix20261202-with-box.jpg",
+          "path": "images/9911100199970/louis-cardin-impressions-eau-de-parfum-100ml-fix20261202-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

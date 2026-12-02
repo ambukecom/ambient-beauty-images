@@ -1,0 +1,355 @@
+{
+  "job_id": "2026-12-02-b2-photos",
+  "items": [
+    {
+      "barcode": "6299800200107",
+      "slug": "louis-cardin-insight-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.61,
+          "product_share_of_source": 0.12,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.71,
+          "product_share_of_source": 0.14,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200985",
+      "slug": "louis-cardin-la-viola-homme-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.17,
+          "product_share_of_source": 0.56,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200985/louis-cardin-la-viola-homme-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800200985/louis-cardin-la-viola-homme-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.99,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200985/louis-cardin-la-viola-homme-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800200985/louis-cardin-la-viola-homme-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "2200003561975",
+      "slug": "louis-cardin-lightning-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.4,
+          "product_share_of_source": 0.72,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/2200003561975/louis-cardin-lightning-eau-de-parfum-100ml.jpg",
+          "path": "images/2200003561975/louis-cardin-lightning-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.25,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/2200003561975/louis-cardin-lightning-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/2200003561975/louis-cardin-lightning-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200862",
+      "slug": "louis-cardin-orchidea-eau-de-parfum-85ml",
+      "images": {
+        "main": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 4.0,
+          "product_share_of_source": 0.4,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200862/louis-cardin-orchidea-eau-de-parfum-85ml.jpg",
+          "path": "images/6299800200862/louis-cardin-orchidea-eau-de-parfum-85ml.jpg"
+        },
+        "box": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.69,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200862/louis-cardin-orchidea-eau-de-parfum-85ml-with-box.jpg",
+          "path": "images/6299800200862/louis-cardin-orchidea-eau-de-parfum-85ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202309",
+      "slug": "louis-cardin-oud-cambodi-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.5,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202309/louis-cardin-oud-cambodi-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202309/louis-cardin-oud-cambodi-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.74,
+          "product_share_of_source": 0.65,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202309/louis-cardin-oud-cambodi-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202309/louis-cardin-oud-cambodi-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800201487",
+      "slug": "louis-cardin-passion-scent-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.78,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.74,
+          "product_share_of_source": 0.64,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202286",
+      "slug": "louis-cardin-pearl-precious-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "549x549",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.39,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202286/louis-cardin-pearl-precious-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202286/louis-cardin-pearl-precious-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.81,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202286/louis-cardin-pearl-precious-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202286/louis-cardin-pearl-precious-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204174",
+      "slug": "louis-cardin-phantom-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.14,
+          "product_share_of_source": 0.56,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204174/louis-cardin-phantom-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204174/louis-cardin-phantom-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.6,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204174/louis-cardin-phantom-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204174/louis-cardin-phantom-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6309800205238",
+      "slug": "louis-cardin-pink-sapphire-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.44,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6309800205238/louis-cardin-pink-sapphire-eau-de-parfum-100ml.jpg",
+          "path": "images/6309800205238/louis-cardin-pink-sapphire-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.71,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6309800205238/louis-cardin-pink-sapphire-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6309800205238/louis-cardin-pink-sapphire-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205393",
+      "slug": "louis-cardin-queen-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.91,
+          "product_share_of_source": 0.7,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205393/louis-cardin-queen-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800205393/louis-cardin-queen-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.01,
+          "product_share_of_source": 0.7,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205393/louis-cardin-queen-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800205393/louis-cardin-queen-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200350",
+      "slug": "louis-cardin-ray-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200350/louis-cardin-ray-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800200350/louis-cardin-ray-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200350/louis-cardin-ray-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800200350/louis-cardin-ray-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6309800205221",
+      "slug": "louis-cardin-red-ruby-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.44,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6309800205221/louis-cardin-red-ruby-eau-de-parfum-100ml.jpg",
+          "path": "images/6309800205221/louis-cardin-red-ruby-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.7,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6309800205221/louis-cardin-red-ruby-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6309800205221/louis-cardin-red-ruby-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202675",
+      "slug": "louis-cardin-reem-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.24,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205362",
+      "slug": "louis-cardin-saba-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.09,
+          "product_share_of_source": 0.42,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1001",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.74,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
