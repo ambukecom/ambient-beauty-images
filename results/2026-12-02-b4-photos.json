@@ -1,0 +1,230 @@
+{
+  "job_id": "2026-12-02-b4-photos",
+  "items": [
+    {
+      "barcode": "6299800204884",
+      "slug": "louis-cardin-silk-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.45,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204884/louis-cardin-silk-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204884/louis-cardin-silk-oud-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.39,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204884/louis-cardin-silk-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204884/louis-cardin-silk-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200220",
+      "slug": "louis-cardin-subsense-eau-de-parfum-65ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200220/louis-cardin-subsense-eau-de-parfum-65ml.jpg",
+          "path": "images/6299800200220/louis-cardin-subsense-eau-de-parfum-65ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.26,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200220/louis-cardin-subsense-eau-de-parfum-65ml-with-box.jpg",
+          "path": "images/6299800200220/louis-cardin-subsense-eau-de-parfum-65ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "9911100200003",
+      "slug": "louis-cardin-transparent-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.56,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100200003/louis-cardin-transparent-eau-de-parfum-100ml.jpg",
+          "path": "images/9911100200003/louis-cardin-transparent-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.27,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9911100200003/louis-cardin-transparent-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/9911100200003/louis-cardin-transparent-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203931",
+      "slug": "louis-cardin-unique-men-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 4.73,
+          "product_share_of_source": 0.46,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203931/louis-cardin-unique-men-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800203931/louis-cardin-unique-men-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.59,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203931/louis-cardin-unique-men-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800203931/louis-cardin-unique-men-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202033",
+      "slug": "louis-cardin-vibrant-noir-eau-de-parfum-95ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.51,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202033/louis-cardin-vibrant-noir-eau-de-parfum-95ml.jpg",
+          "path": "images/6299800202033/louis-cardin-vibrant-noir-eau-de-parfum-95ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.33,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202033/louis-cardin-vibrant-noir-eau-de-parfum-95ml-with-box.jpg",
+          "path": "images/6299800202033/louis-cardin-vibrant-noir-eau-de-parfum-95ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202590",
+      "slug": "louis-cardin-white-gold-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202590/louis-cardin-white-gold-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202590/louis-cardin-white-gold-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.94,
+          "product_share_of_source": 0.7,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202590/louis-cardin-white-gold-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202590/louis-cardin-white-gold-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6309800205245",
+      "slug": "louis-cardin-white-topaz-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.87,
+          "product_share_of_source": 0.45,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6309800205245/louis-cardin-white-topaz-eau-de-parfum-100ml.jpg",
+          "path": "images/6309800205245/louis-cardin-white-topaz-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.57,
+          "product_share_of_source": 0.7,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6309800205245/louis-cardin-white-topaz-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6309800205245/louis-cardin-white-topaz-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298543265596",
+      "slug": "paris-corner-jardin-des-papillons-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "832x832",
+          "method": "white-background cut-out",
+          "upscale": 2.52,
+          "product_share_of_source": 0.26,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298543265596/paris-corner-jardin-des-papillons-eau-de-parfum-100ml.jpg",
+          "path": "images/6298543265596/paris-corner-jardin-des-papillons-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "832x832",
+          "method": "white-background cut-out",
+          "upscale": 2.21,
+          "product_share_of_source": 0.72,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298543265596/paris-corner-jardin-des-papillons-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6298543265596/paris-corner-jardin-des-papillons-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6246717622188",
+      "slug": "paris-corner-killer-oud-overdose-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.48,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6246717622188/paris-corner-killer-oud-overdose-eau-de-parfum-100ml.jpg",
+          "path": "images/6246717622188/paris-corner-killer-oud-overdose-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.43,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6246717622188/paris-corner-killer-oud-overdose-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6246717622188/paris-corner-killer-oud-overdose-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
