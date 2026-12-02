@@ -144,6 +144,7 @@ def F(bc, vendor, title, gender, size, price, cmp, qty, pyr, profile, hook, intr
 
 # ---------------------------------------------------------------- outputs
 def write_outputs(path="."):
+    # Owner decision 02/12/2026: no compare-at price on any listing (compareAtPrice is always None).
     inputs = {}
     for i, p in enumerate(P, 1):
         assert len(p["seo"][0]) <= 60 and len(p["seo"][1]) <= 160, (p["title"], len(p["seo"][0]), len(p["seo"][1]))
@@ -158,7 +159,7 @@ def write_outputs(path="."):
             "seo": {"title": p["seo"][0], "description": p["seo"][1]},
             "productOptions": [{"name": "Title", "values": [{"name": "Default Title"}]}],
             "variants": [{"optionValues": [{"optionName": "Title", "name": "Default Title"}],
-                          "price": p["price"], "compareAtPrice": p["cmp"], "barcodes": [{"value": p["bc"]}],
+                          "price": p["price"], "compareAtPrice": None, "barcodes": [{"value": p["bc"]}],
                           "inventoryItem": {"tracked": True},
                           "inventoryQuantities": [{"locationId": LOC, "name": "available", "quantity": p["qty"]}]}]}
     json.dump(inputs, open(f"{path}/vars.json", "w"), ensure_ascii=False)

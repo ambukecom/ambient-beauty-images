@@ -89,7 +89,8 @@ Why you'll love it, FAQ; `mf` with the relevant category metafields (age-group, 
 hair type, conditioner effect, fragrance…) and `gpc` from `GPC`.
 
 All products: SEO title ≤ 60 chars, SEO description ≤ 160 chars ending with " Free UK delivery over £40.";
-price, compare-at and quantity **exactly as the Clean Variant tab**; barcode as text with leading zeros;
+price and quantity **exactly as the Clean Variant tab**; **no compare-at price** (owner decision 02/12/2026:
+leave compare-at empty on every listing – ignore the Clean Variant Compare-at column); barcode as text with leading zeros;
 status **DRAFT** (never ACTIVE). If a metaobject label you need is not in `MO`, look it up
 (`metaobjects(type:"shopify--<key>")`) and add it to `MO` in lib.py (commit it).
 
@@ -106,7 +107,7 @@ collectionsToJoin` not `collectionAddProducts`, `collectionCreate(collection:)` 
 
 ## Step 5 – record everything
 - **Products tab** (worksheet): append one row per draft: A `done` or `needs-review`, B leave empty,
-  C category, D brand, E title, G form, H size, I unit, J gender, K barcode, N `£price`, O `£compare-at`,
+  C category, D brand, E title, G form, H size, I unit, J gender, K barcode, N `£price`, O blank (no compare-at),
   Q qty, T folder link, W date written as MM/dd/yyyy (the sheet shows it as dd/MM/yyyy), X `https://admin.shopify.com/store/f1d55c-f7/products/<id>`,
   Y note (sources used, any doubts, "Awaiting photos." unless photos were attached).
   needs-review is flagged **only** here, never as a Shopify tag.
@@ -114,7 +115,7 @@ collectionsToJoin` not `collectionAddProducts`, `collectionCreate(collection:)` 
   with its quantity.
 - **Drafts Stock and Price Changes**: append A barcode (text), B supplier stockfile Name, C Shopify title,
   D category, E product ID (number only), F variant ID, G inventory item ID, H supplier stock level,
-  I qty, J supplier price, K price, L compare-at, M `DRAFT`, N photos Yes/No, O blank,
+  I qty, J supplier price, K price, L blank (no compare-at), M `DRAFT`, N photos Yes/No, O blank,
   P `Created <dd/MM/yyyy> run <n>`, Q worksheet row.
 - **Daily Plan**: J `drafted`, K product ID, L worksheet row.
 
