@@ -39,7 +39,7 @@
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the main photo is attached – box photo rejected: box photo is a hand holding the bottle, no box",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "American Crew Classic Daily Shampoo 450ml"
  },
  "6290360618135": {
@@ -203,7 +203,7 @@
   "verdict": "fail",
   "issue": "Not a product photo",
   "reason": "Box photo rejected again: new box photo is the same jar shot as the main, no box; old promo graphic still attached",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "L'Oréal Professionnel Serie Expert Vitamino Color Mask 250ml"
  },
  "5060412678872": {
@@ -1330,7 +1330,7 @@
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the main photo is attached – box photo rejected: box photo is the back label again, not a with-box photo",
-  "date": "29/11/2026",
+  "date": "02/12/2026",
   "title": "Elizabeth Arden White Tea Shower Gel 390ml"
  },
  "0719346158046": {
@@ -1461,7 +1461,7 @@
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the main photo is attached – box photo rejected: it is the same bottle shot again, no box",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "Molton Brown Heavenly Gingerlily Bath & Shower Gel 300ml"
  },
  "3386460028394": {
@@ -1514,7 +1514,7 @@
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the main photo is attached – box photo rejected: it is the same tube shot again, no box",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "Lacoste L.12.12 Pour Elle Sparkling Shower Gel 150ml"
  },
  "8052464896868": {
@@ -2796,7 +2796,7 @@
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the set/box photo is attached – new main and box photos are the same set shot as the one already attached",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "Estée Lauder Beautiful Eau de Parfum 75ml Gift Set with 10ml Eau de Parfum and 75ml Body Lotion"
  },
  "3423222092894": {
@@ -3177,7 +3177,7 @@
   "verdict": "fail",
   "issue": "Wrong product in photo",
   "reason": "Main and box photos still show the original Flower bottle and a 'Happy Kenzo' set box – 'La Récolte Parisienne' not visible, can't confirm edition",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "Kenzo Flower by Kenzo La Récolte Parisienne Eau de Parfum 75ml Gift Set with 10ml Eau de Parfum and 75ml Body Lotion"
  },
  "3423222133849": {
@@ -3185,7 +3185,7 @@
   "verdict": "fail",
   "issue": "Wrong product in photo",
   "reason": "Main and box photos still show no 'Intense' on bottle or box (can't confirm edition)",
-  "date": "01/12/2026",
+  "date": "02/12/2026",
   "title": "Narciso Rodriguez All Of Me Eau de Parfum Intense 50ml Gift Set with Body Lotion and Shower Gel"
  },
  "6281085040011": {
@@ -3333,12 +3333,13 @@
  },
  "6299800204723": {
   "media": [
-   "75736158077268"
+   "75736158077268",
+   "75747133620564"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in the folder",
-  "date": "01/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
   "title": "Louis Cardin Diana Pink Eau de Parfum 100ml"
  },
  "6299800203825": {
@@ -3439,5 +3440,49 @@
   "reason": "",
   "date": "01/12/2026",
   "title": "Louis Cardin Illusion Oud Eau de Parfum 100ml"
+ },
+ "6299800200367": {
+  "media": [
+   "75747133751636",
+   "75747133784404"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Gemz Eau de Parfum 75ml"
+ },
+ "6299800202606": {
+  "media": [
+   "75747133817172",
+   "75747133849940"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Heart Of Rose Eau de Parfum 100ml"
+ },
+ "9911100200041": {
+  "media": [
+   "75747134079316",
+   "75747134112084"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "02/12/2026",
+  "title": "Louis Cardin Gold Eau de Parfum 100ml"
+ },
+ "3423470311358": {
+  "media": [
+   "75533756727636",
+   "75533756760404"
+  ],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Cut-out ragged: silver cap edge torn on the right in both photos; white box edges and top washed out into the background",
+  "date": "02/12/2026",
+  "title": "Issey Miyake L'Eau d'Issey Pour Homme Eau de Toilette 75ml"
  }
 }
