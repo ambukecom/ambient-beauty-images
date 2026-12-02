@@ -1,0 +1,232 @@
+{
+  "job_id": "2026-12-02-b3-photos",
+  "items": [
+    {
+      "barcode": "6299800205355",
+      "slug": "louis-cardin-safa-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.45,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205355/louis-cardin-safa-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800205355/louis-cardin-safa-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.37,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205355/louis-cardin-safa-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800205355/louis-cardin-safa-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203757",
+      "slug": "louis-cardin-safar-silver-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "375x500",
+          "method": "transparent source",
+          "upscale": 3.67,
+          "product_share_of_source": 0.63,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203757/louis-cardin-safar-silver-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800203757/louis-cardin-safar-silver-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 0.98,
+          "product_share_of_source": 0.68,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203757/louis-cardin-safar-silver-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800203757/louis-cardin-safar-silver-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204273",
+      "slug": "louis-cardin-scenty-blue-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.01,
+          "product_share_of_source": 0.21,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204273/louis-cardin-scenty-blue-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204273/louis-cardin-scenty-blue-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.34,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204273/louis-cardin-scenty-blue-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204273/louis-cardin-scenty-blue-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204297",
+      "slug": "louis-cardin-scenty-diamond-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.6,
+          "source_file": "box (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204297/louis-cardin-scenty-diamond-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204297/louis-cardin-scenty-diamond-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 6299800204297"
+      ]
+    },
+    {
+      "barcode": "6299800204303",
+      "slug": "louis-cardin-scenty-gold-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.47,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204303/louis-cardin-scenty-gold-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204303/louis-cardin-scenty-gold-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "white-background cut-out",
+          "upscale": 1.49,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204303/louis-cardin-scenty-gold-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204303/louis-cardin-scenty-gold-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204280",
+      "slug": "louis-cardin-scenty-green-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.37,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204280/louis-cardin-scenty-green-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204280/louis-cardin-scenty-green-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.43,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204280/louis-cardin-scenty-green-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204280/louis-cardin-scenty-green-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204266",
+      "slug": "louis-cardin-scenty-pearl-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.17,
+          "product_share_of_source": 0.32,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204266/louis-cardin-scenty-pearl-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204266/louis-cardin-scenty-pearl-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.12,
+          "product_share_of_source": 0.65,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204266/louis-cardin-scenty-pearl-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204266/louis-cardin-scenty-pearl-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204259",
+      "slug": "louis-cardin-scenty-pink-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.01,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204259/louis-cardin-scenty-pink-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800204259/louis-cardin-scenty-pink-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1440x1440",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204259/louis-cardin-scenty-pink-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800204259/louis-cardin-scenty-pink-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200855",
+      "slug": "louis-cardin-shuhoor-eau-de-parfum-85ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 6299800200855",
+        "no box photo in folder 6299800200855"
+      ]
+    },
+    {
+      "barcode": "6299800202262",
+      "slug": "louis-cardin-signature-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.58,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml.jpg",
+          "path": "images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.29,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

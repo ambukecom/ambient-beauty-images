@@ -1,0 +1,441 @@
+{
+  "job_id": "2026-12-02-b3-fixes",
+  "items": [
+    {
+      "barcode": "0738678000991",
+      "slug": "american-crew-classic-daily-shampoo-450ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.38,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261202b3.jpg",
+          "path": "images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261202b3-with-box.jpg",
+          "path": "images/0738678000991/american-crew-classic-daily-shampoo-450ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805557379",
+      "slug": "elizabeth-arden-white-tea-shower-gel-390ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261202b3.jpg",
+          "path": "images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.25,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261202b3-with-box.jpg",
+          "path": "images/0085805557379/elizabeth-arden-white-tea-shower-gel-390ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0887167697232",
+      "slug": "estee-lauder-beautiful-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.82,
+          "product_share_of_source": 0.5,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0887167697232/estee-lauder-beautiful-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3.jpg",
+          "path": "images/0887167697232/estee-lauder-beautiful-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.82,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0887167697232/estee-lauder-beautiful-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3-with-box.jpg",
+          "path": "images/0887167697232/estee-lauder-beautiful-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8005610477053",
+      "slug": "lacoste-l1212-pour-elle-sparkling-shower-gel-150ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.43,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8005610477053/lacoste-l1212-pour-elle-sparkling-shower-gel-150ml-fix20261202b3.jpg",
+          "path": "images/8005610477053/lacoste-l1212-pour-elle-sparkling-shower-gel-150ml-fix20261202b3.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8005610477053"
+      ]
+    },
+    {
+      "barcode": "6299800201487",
+      "slug": "louis-cardin-passion-scent-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.61,
+          "product_share_of_source": 0.31,
+          "source_file": "main (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.25,
+          "product_share_of_source": 0.55,
+          "source_file": "box (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800201487/louis-cardin-passion-scent-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205362",
+      "slug": "louis-cardin-saba-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.28,
+          "source_file": "main (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.31,
+          "product_share_of_source": 0.64,
+          "source_file": "box (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800205362/louis-cardin-saba-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0008080151445",
+      "slug": "molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "4096x4096",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.5,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0008080151445/molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261202b3.jpg",
+          "path": "images/0008080151445/molton-brown-heavenly-gingerlily-bath-shower-gel-300ml-fix20261202b3.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0008080151445"
+      ]
+    },
+    {
+      "barcode": "6299800201470",
+      "slug": "louis-cardin-lumination-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201470/louis-cardin-lumination-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800201470/louis-cardin-lumination-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.66,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201470/louis-cardin-lumination-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800201470/louis-cardin-lumination-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203801",
+      "slug": "louis-cardin-majestic-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.19,
+          "product_share_of_source": 0.19,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203801/louis-cardin-majestic-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800203801/louis-cardin-majestic-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.37,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203801/louis-cardin-majestic-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800203801/louis-cardin-majestic-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203900",
+      "slug": "louis-cardin-musk-al-aseel-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203900/louis-cardin-musk-al-aseel-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800203900/louis-cardin-musk-al-aseel-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203900/louis-cardin-musk-al-aseel-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800203900/louis-cardin-musk-al-aseel-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204181",
+      "slug": "louis-cardin-musk-al-tahara-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.39,
+          "product_share_of_source": 0.46,
+          "source_file": "main (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204181/louis-cardin-musk-al-tahara-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800204181/louis-cardin-musk-al-tahara-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.28,
+          "product_share_of_source": 0.58,
+          "source_file": "box (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204181/louis-cardin-musk-al-tahara-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800204181/louis-cardin-musk-al-tahara-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204785",
+      "slug": "louis-cardin-rose-musk-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.49,
+          "product_share_of_source": 0.33,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204785/louis-cardin-rose-musk-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800204785/louis-cardin-rose-musk-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.38,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204785/louis-cardin-rose-musk-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800204785/louis-cardin-rose-musk-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423478501058",
+      "slug": "issey-miyake-leau-dissey-eau-de-toilette-100ml-gift-set-with-75ml-body-lotion-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.36,
+          "source_file": "main (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423478501058/issey-miyake-leau-dissey-eau-de-toilette-100ml-gift-set-with-75ml-body-lotion-fix20261202b3.jpg",
+          "path": "images/3423478501058/issey-miyake-leau-dissey-eau-de-toilette-100ml-gift-set-with-75ml-body-lotion-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.25,
+          "product_share_of_source": 0.62,
+          "source_file": "box (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423478501058/issey-miyake-leau-dissey-eau-de-toilette-100ml-gift-set-with-75ml-body-lotion-fix20261202b3-with-box.jpg",
+          "path": "images/3423478501058/issey-miyake-leau-dissey-eau-de-toilette-100ml-gift-set-with-75ml-body-lotion-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423470311358",
+      "slug": "issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423470311358/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-fix20261202b3.jpg",
+          "path": "images/3423470311358/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423470311358/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-fix20261202b3-with-box.jpg",
+          "path": "images/3423470311358/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200107",
+      "slug": "louis-cardin-insight-eau-de-parfum-100ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.61,
+          "product_share_of_source": 0.32,
+          "source_file": "main (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml-fix20261202b3.jpg",
+          "path": "images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.28,
+          "product_share_of_source": 0.53,
+          "source_file": "box (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml-fix20261202b3-with-box.jpg",
+          "path": "images/6299800200107/louis-cardin-insight-eau-de-parfum-100ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872483835",
+      "slug": "kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3.jpg",
+          "path": "images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.33,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3-with-box.jpg",
+          "path": "images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222133849",
+      "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.28,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261202b3.jpg",
+          "path": "images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.31,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261202b3-with-box.jpg",
+          "path": "images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3474636976058",
+      "slug": "loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261202b3",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.26,
+          "product_share_of_source": 0.59,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261202b3.jpg",
+          "path": "images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261202b3.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.26,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261202b3-with-box.jpg",
+          "path": "images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261202b3-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
