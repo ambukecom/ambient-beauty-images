@@ -203,7 +203,7 @@ function plan_(it, sup, live) {
   p.target = {
     qty: qty,
     price: sup && sup.price !== null ? websitePrice_(sup.price) : lv.price,
-    cmp: sup && sup.price !== null ? compareAt_(websitePrice_(sup.price), it.bc) : lv.cmp,
+    cmp: null,   // owner 02/12/2026: no compare-at price on any listing
     status: lv.status
   };
   p.reason = !sup ? 'Not in stock file' : 'Supplier stock ' + supStock + ', price £' + sup.price;
