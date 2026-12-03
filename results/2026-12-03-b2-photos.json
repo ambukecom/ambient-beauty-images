@@ -1,0 +1,30 @@
+{
+  "job_id": "2026-12-03-b2-photos",
+  "items": [
+    {
+      "barcode": "6290360370774",
+      "slug": "french-avenue-francique-6355-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.5,
+          "product_share_of_source": 0.22,
+          "source_file": "main.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360370774/french-avenue-francique-6355-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360370774/french-avenue-francique-6355-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 2.06,
+          "product_share_of_source": 0.37,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360370774/french-avenue-francique-6355-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360370774/french-avenue-francique-6355-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}

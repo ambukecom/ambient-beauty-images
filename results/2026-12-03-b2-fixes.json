@@ -1,0 +1,30 @@
+{
+  "job_id": "2026-12-03-b2-fixes",
+  "items": [
+    {
+      "barcode": "6299800202026",
+      "slug": "louis-cardin-vibrant-blanc-eau-de-parfum-95ml-fix20261203",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.49,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202026/louis-cardin-vibrant-blanc-eau-de-parfum-95ml-fix20261203.jpg",
+          "path": "images/6299800202026/louis-cardin-vibrant-blanc-eau-de-parfum-95ml-fix20261203.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.28,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202026/louis-cardin-vibrant-blanc-eau-de-parfum-95ml-fix20261203-with-box.jpg",
+          "path": "images/6299800202026/louis-cardin-vibrant-blanc-eau-de-parfum-95ml-fix20261203-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
