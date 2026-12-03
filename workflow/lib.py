@@ -58,13 +58,15 @@ BRAND_COL = {
     "Mugler": "715128209748", "Lamborghini": "712126529876", "Lancôme": "714165715284", "Ralph Lauren": "636871410004",
     "Paris Hilton": "711505740116", "Sarah Jessica Parker": "714019012948", "Shakira": "738904834388", "Roberto Cavalli": "713726984532", "Porsche Design": "713727869268", "Rayhaan": "669611524436",
     "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212", "Joop!": "711281770836", "Louis Cardin": "739099050324",
+    "Medicube": "716427460948", "Atralia": "715894227284",
 }
 
 # ---- taxonomy + Google product category ----
 TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3-2-1-5",
          "shampoo": "hb-3-10-13-3", "conditioner": "hb-3-10-13-1", "hair-treatment": "hb-3-10-14",
-         "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1"}
-GPC = {"fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834}
+         "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1",
+         "body-scrub": "hb-3-2-1-12"}
+GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834}
 
 # ---- metaobject IDs (category metafields) ----
 MO = {
@@ -147,7 +149,7 @@ def write_outputs(path="."):
     # Owner decision 02/12/2026: no compare-at price on any listing (compareAtPrice is always None).
     inputs = {}
     for i, p in enumerate(P, 1):
-        assert len(p["seo"][0]) <= 60 and len(p["seo"][1]) <= 160, (p["title"], len(p["seo"][0]), len(p["seo"][1]))
+        check_seo(p)  # listing standard 02/12/2026: SEO title <= 70, meta 140-155
         if p["cat_name"] == "Fragrances":
             assert len(p["tags"]) == 3, p["title"]
         else:
@@ -184,7 +186,7 @@ def metafields(p_json, ids, path="."):
             if ref:
                 L.append({"ownerId": pid, "namespace": "shopify", "key": key,
                           "type": "list.metaobject_reference", "value": json.dumps(ref)})
-        if p["cat"] != TAXON["mascara"]:  # mascara category has no target-gender attribute
+        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"]):  # these categories have no target-gender attribute
             s("target-gender", [p["gender"]])
         for key, labels in p.get("mf", {}).items():
             s(key, labels)
@@ -215,3 +217,42 @@ def collections_and_publish(p_json, pids):
         pubs = ",".join(f'{{publicationId:"gid://shopify/Publication/{x}"}}' for x in PUBLICATIONS)
         parts.append(f'p{i}: publishablePublish(id:"{pid}", input:[{pubs}]){{ userErrors{{ message }} }}')
     print("mutation {\n" + "\n".join(parts) + "\n}")
+
+# ---------------------------------------------------------------- listing standard (owner, 02/12/2026)
+# Model: Louis Cardin Illusion Oud. Title "<Brand> <Name> <Concentration> <size>ml" (no "Spray", brand not ALL CAPS).
+# Description: hook <p>, opening <p>, Fragrance Notes (only place notes are listed) / Key Ingredients,
+# Product Specifications, Why You'll Love It (3-4 bold lead-ins), Frequently Asked Questions (3, product-specific).
+# SEO title: Brand + Name + Concentration + Size – Gender + family (aim <= 70). Meta description 140-155 chars.
+FLOZ = {"30": "1 fl oz", "50": "1.7 fl oz", "60": "2 fl oz", "75": "2.5 fl oz", "80": "2.7 fl oz", "85": "2.9 fl oz",
+        "90": "3 fl oz", "95": "3.2 fl oz", "100": "3.4 fl oz", "105": "3.5 fl oz"}
+
+def std_body(hook, opening, blocks, specs, love, faqs):
+    """blocks = [(h2 title, html)], specs = [(label, value)], love = [(lead-in, text)], faqs = [(q, a)] x3."""
+    assert len(faqs) == 3 and 3 <= len(love) <= 4
+    h = f"<p>{hook}</p><p>{opening}</p>"
+    for t, c in blocks:
+        h += f"<h2>{t}</h2>{c}"
+    h += "<h2>Product Specifications</h2>" + kd(specs)
+    h += "<h2>Why You'll Love It</h2>" + ul([f"<strong>{a}:</strong> {b}" for a, b in love])
+    h += "<h2>Frequently Asked Questions</h2>" + "".join(f"<h3>{q}</h3><p>{a}</p>" for q, a in faqs)
+    return h
+
+def check_seo(p):
+    t, d = p["seo"]
+    assert len(t) <= 70, (p["title"], "seo title", len(t))
+    assert 140 <= len(d) <= 155, (p["title"], "meta", len(d), d)
+
+def FS(bc, vendor, title, gender, size, price, qty, pyr, family, best_for, hook, opening, love, faqs, note,
+       seo_t, seo_d, of, fr, pname, conc="Eau De Parfum", concl="Eau de Parfum", abbr="EDP", status="done",
+       volume=None, extra_blocks=(), extra_specs=()):
+    """Fragrance to the 02/12/2026 standard. pyr = [("Top", "a, b"), ...] (may be [] if unconfirmed)."""
+    blocks = ([("Fragrance Notes", kd(pyr))] if pyr else []) + list(extra_blocks)
+    specs = [("Brand", vendor), ("Product Name", pname), ("Concentration", f"{concl} ({abbr})"),
+             ("Volume", volume or f"{size}ml / {FLOZ.get(size, '')}".rstrip(" /")), ("Gender", gender)] + list(extra_specs) + \
+            [("Fragrance Family", family), ("Best For", best_for)]
+    add(cat_name="Fragrances", bc=bc, title=title, vendor=vendor, type=TYPE[gender], gender=gender,
+        cat=TAXON["perfume"], price=price, cmp=None, qty=qty, tags=[vendor, gender, conc], seo=(seo_t, seo_d),
+        status=status, form=concl, size=size, unit="ml", note=note, gpc=GPC["fragrance"],
+        mf={"age-group": ["Adults"], "product-form": ["Spray"], "dispenser-type": ["Spray"],
+            "olfactory-family": list(of), "fragrance": list(fr)},
+        desc=std_body(hook, opening, blocks, specs, love, faqs))
