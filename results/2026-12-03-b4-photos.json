@@ -1,0 +1,30 @@
+{
+  "job_id": "2026-12-03-b4-photos",
+  "items": [
+    {
+      "barcode": "0022548430514",
+      "slug": "tommy-hilfiger-tommy-girl-eau-de-toilette-50ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.61,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548430514/tommy-hilfiger-tommy-girl-eau-de-toilette-50ml-gift-set.jpg",
+          "path": "images/0022548430514/tommy-hilfiger-tommy-girl-eau-de-toilette-50ml-gift-set.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.51,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548430514/tommy-hilfiger-tommy-girl-eau-de-toilette-50ml-gift-set-with-box.jpg",
+          "path": "images/0022548430514/tommy-hilfiger-tommy-girl-eau-de-toilette-50ml-gift-set-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
