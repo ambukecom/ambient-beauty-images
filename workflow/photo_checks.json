@@ -3993,5 +3993,15 @@
   "reason": "Only the main photo is attached – no box photo on the product",
   "date": "04/12/2026",
   "title": "Zimaya Khafaya Blue Eau de Parfum 100ml"
+ },
+ "0085715169303": {
+  "media": [
+   "75330781938004"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo on the product",
+  "date": "04/12/2026",
+  "title": "Abercrombie & Fitch Away Tonight Man Eau de Toilette 100ml"
  }
 }

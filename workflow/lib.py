@@ -59,7 +59,7 @@ BRAND_COL = {
     "Paris Hilton": "711505740116", "Sarah Jessica Parker": "714019012948", "Shakira": "738904834388", "Roberto Cavalli": "713726984532", "Porsche Design": "713727869268", "Rayhaan": "669611524436",
     "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212", "Joop!": "711281770836", "Louis Cardin": "739099050324",
     "Medicube": "716427460948", "Atralia": "715894227284",
-    "Valentino": "668574122324", "Viktor & Rolf": "713807593812",
+    "Valentino": "668574122324", "Viktor & Rolf": "713807593812", "Cavalier": "739684090196",
 }
 
 # ---- taxonomy + Google product category ----
