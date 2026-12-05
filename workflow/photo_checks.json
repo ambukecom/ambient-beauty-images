@@ -4003,5 +4003,479 @@
   "reason": "Only the box photo is attached – no main photo on the product",
   "date": "04/12/2026",
   "title": "Abercrombie & Fitch Away Tonight Man Eau de Toilette 100ml"
+ },
+ "3534886898026": {
+  "media": [
+   "75864395743572"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo in folder",
+  "date": "05/12/2026",
+  "title": "Cavalier Black Opal Eau de Parfum 100ml"
+ },
+ "7640496670269": {
+  "media": [
+   "75864396071252",
+   "75864396104020"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Tommy Hilfiger Tommy Now Eau de Toilette 30ml"
+ },
+ "6291108326442": {
+  "media": [
+   "75864396136788",
+   "75864396169556"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Fragrance World Star Men Nebula Eau de Parfum 100ml"
+ },
+ "6290360591124": {
+  "media": [
+   "75864396202324"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo cropped – top and bottom of the bottle cut off",
+  "date": "05/12/2026",
+  "title": "Maison Alhambra Narissa Rose Musc For Her Eau de Parfum 100ml"
+ },
+ "6295124036828": {
+  "media": [
+   "75864396235092",
+   "75864396267860"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Swiss Arabian Oud 07 Eau de Parfum 50ml"
+ },
+ "3614274506150": {
+  "media": [
+   "75864396497236",
+   "75864396530004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Viktor & Rolf Flowerbomb Pretty Peony Eau de Parfum 50ml"
+ },
+ "6298543264483": {
+  "media": [
+   "75864396562772",
+   "75864396595540"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Paris Corner Papillon des Vents Eau de Parfum 100ml"
+ },
+ "3534886898019": {
+  "media": [
+   "75864396890452"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo is a different product (Chanel Allure Homme Sport bottle), not Cavalier Alor",
+  "date": "05/12/2026",
+  "title": "Cavalier Alor Homme Sport Eau de Parfum 100ml"
+ },
+ "5060523017881": {
+  "media": [
+   "75864396923220",
+   "75864396955988"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Ted Baker Tailored Amber Eau de Parfum 100ml"
+ },
+ "5060523017638": {
+  "media": [
+   "75864396988756"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo cut-out broken – bottle glass washed out/lost",
+  "date": "05/12/2026",
+  "title": "Ted Baker Polly Eau de Toilette 100ml"
+ },
+ "6430021526694": {
+  "media": [
+   "75864397021524",
+   "75864397054292"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Paris Corner Ministry of Oud Gladiator's Oath Eau de Parfum 100ml"
+ },
+ "6290360599366": {
+  "media": [
+   "75864397087060"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo washed out – white box partly lost, ragged edge",
+  "date": "05/12/2026",
+  "title": "Maison Alhambra Tonic Malt Eau de Parfum 100ml"
+ },
+ "0088300162543": {
+  "media": [
+   "75864397119828"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo is the side of the white box, not the bottle",
+  "date": "05/12/2026",
+  "title": "Calvin Klein Euphoria Eau de Parfum 50ml"
+ },
+ "3614274217124": {
+  "media": [
+   "75864397152596"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo is the cap only, bottle lost in cut-out",
+  "date": "05/12/2026",
+  "title": "Valentino Valentina 2025 Eau de Parfum 50ml"
+ },
+ "6291108735480": {
+  "media": [
+   "75864397185364"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo is the wooden cap only, bottle lost in cut-out",
+  "date": "05/12/2026",
+  "title": "Maison Alhambra Megara Eau de Parfum 50ml"
+ },
+ "6290362349167": {
+  "media": [
+   "75864397218132"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo has ragged white strips down the left edge of the box",
+  "date": "05/12/2026",
+  "title": "Maison Alhambra Sugar Me Crème Brûlée Eau de Parfum 100ml"
+ },
+ "6295199818459": {
+  "media": [
+   "75864397250900",
+   "75864397283668"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Armaf Odyssey Pink Pop Eau de Parfum 100ml"
+ },
+ "8011003993802": {
+  "media": [
+   "75864397316436",
+   "75864397349204"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Versace Bright Crystal Eau de Toilette 30ml"
+ },
+ "8800240576233": {
+  "media": [
+   "75864397840724"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo is the same bottle again, no box",
+  "date": "05/12/2026",
+  "title": "Medicube Red Acne Body Peeling Shot 110g"
+ },
+ "6294015151596": {
+  "media": [
+   "75864397873492",
+   "75864397906260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Armaf Club de Nuit Man Eau de Toilette 105ml"
+ },
+ "6290360375670": {
+  "media": [
+   "75864397939028",
+   "75864397971796"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "French Avenue Lumière Garçon Eau de Parfum 100ml"
+ },
+ "7640496670573": {
+  "media": [
+   "75864398004564",
+   "75864398037332"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Tommy Hilfiger Tommy Girl Eau de Toilette 100ml Gift Set"
+ },
+ "6290360597294": {
+  "media": [
+   "75864414126420",
+   "75864414159188"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Lattafa Velvet Musk Eau de Parfum 100ml"
+ },
+ "0719346191814": {
+  "media": [
+   "75864414191956"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo in folder",
+  "date": "05/12/2026",
+  "title": "Britney Spears Fantasy Intimate Edition Eau de Parfum 100ml"
+ },
+ "6290360378817": {
+  "media": [
+   "75864414257492"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo in folder",
+  "date": "05/12/2026",
+  "title": "Fragrance World Imperium Intense Eau de Parfum 100ml"
+ },
+ "3534886896589": {
+  "media": [
+   "75864414323028"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder (main shows bottle with box)",
+  "date": "05/12/2026",
+  "title": "Cavalier Blue De Chance Eau de Parfum 90ml"
+ },
+ "3614272761445": {
+  "media": [
+   "75864414355796"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder (main shows bottle with box)",
+  "date": "05/12/2026",
+  "title": "Valentino Donna Born in Roma Eau de Parfum 100ml"
+ },
+ "6290360598864": {
+  "media": [
+   "75864414388564",
+   "75864414421332"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Lattafa Habik for Men Eau de Parfum 100ml"
+ },
+ "6291106063981": {
+  "media": [
+   "75864414454100",
+   "75864414486868"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Lattafa Sheikh Al Shuyukh Luxe Edition Eau de Parfum 100ml"
+ },
+ "3614273919982": {
+  "media": [
+   "75864414519636",
+   "75864414552404"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Viktor & Rolf Good Fortune Elixir Intense Eau de Parfum 90ml"
+ },
+ "6295124037931": {
+  "media": [
+   "75864414585172",
+   "75864414617940"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Swiss Arabian Rose 01 Eau de Parfum 50ml"
+ },
+ "0850051296118": {
+  "media": [
+   "75864414650708",
+   "75864414683476"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Atralia Equest Canter Eau de Parfum 100ml"
+ },
+ "3386460168571": {
+  "media": [
+   "75864414749012",
+   "75864414781780"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Karl Lagerfeld Ikonik Absolu Pour Femme Eau de Parfum 60ml Gift Set"
+ },
+ "3386460168588": {
+  "media": [
+   "75864414814548",
+   "75864414847316"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Karl Lagerfeld Ikonik Absolu Pour Homme Eau de Parfum 60ml Gift Set"
+ },
+ "7640496672140": {
+  "media": [
+   "75864414880084"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo washed out – white box edges lost",
+  "date": "05/12/2026",
+  "title": "Tommy Hilfiger Tommy New York Eau de Toilette 100ml"
+ },
+ "6290102035626": {
+  "media": [
+   "75864414912852",
+   "75864414945620"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Arabiyat Prestige Nashwa Eau de Parfum 100ml"
+ },
+ "3534886897333": {
+  "media": [
+   "75864414978388"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo in folder",
+  "date": "05/12/2026",
+  "title": "Cavalier Baraccat Red 540 Eau de Parfum 100ml"
+ },
+ "6291108326190": {
+  "media": [
+   "75864415011156"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo cropped – close-up with the left side and base cut off",
+  "date": "05/12/2026",
+  "title": "French Avenue Divin Asylum Eau de Parfum 100ml"
+ },
+ "6290360376486": {
+  "media": [
+   "75864415043924",
+   "75864415076692"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "French Avenue Diwani Rabat Eau de Parfum 100ml"
+ },
+ "6291108730089": {
+  "media": [
+   "75864415142228"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo washed out – white box ragged and partly lost",
+  "date": "05/12/2026",
+  "title": "Maison Alhambra Como Moiselle Eau de Parfum 100ml"
+ },
+ "3534886898064": {
+  "media": [
+   "75864415174996"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder (main shows bottle with box)",
+  "date": "05/12/2026",
+  "title": "Cavalier Billionaire Eau de Parfum 100ml"
+ },
+ "3534886897319": {
+  "media": [
+   "75864415207764"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo in folder",
+  "date": "05/12/2026",
+  "title": "Cavalier Alton Eau de Parfum 100ml"
+ },
+ "3534886897326": {
+  "media": [
+   "75864415240532",
+   "75864415273300"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Cavalier Avenue Eau de Parfum 100ml"
+ },
+ "0085715169914": {
+  "media": [
+   "74836934361428"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – no main photo on the product",
+  "date": "05/12/2026",
+  "title": "Abercrombie & Fitch Away Tonight Woman Eau de Parfum 50ml"
+ },
+ "6281085039657": {
+  "media": [
+   "75450104054100",
+   "75450104086868"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "05/12/2026",
+  "title": "Surrati Omniyat Eau de Parfum 140ml"
  }
 }
