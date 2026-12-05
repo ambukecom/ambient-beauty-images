@@ -1,0 +1,1234 @@
+{
+  "job_id": "2026-12-05-b1-photos",
+  "items": [
+    {
+      "barcode": "3534886898026",
+      "slug": "cavalier-black-opal-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "457x420",
+          "method": "white-background cut-out",
+          "upscale": 3.98,
+          "product_share_of_source": 0.7,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898026/cavalier-black-opal-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898026/cavalier-black-opal-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898026"
+      ]
+    },
+    {
+      "barcode": "6290360599359",
+      "slug": "maison-alhambra-tonic-ice-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 5.25,
+          "product_share_of_source": 0.06,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.43,
+          "product_share_of_source": 0.59,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670269",
+      "slug": "tommy-hilfiger-tommy-now-eau-de-toilette-30ml",
+      "images": {
+        "main": {
+          "source_px": "750x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.16,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670269/tommy-hilfiger-tommy-now-eau-de-toilette-30ml.jpg",
+          "path": "images/7640496670269/tommy-hilfiger-tommy-now-eau-de-toilette-30ml.jpg"
+        },
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.74,
+          "product_share_of_source": 0.43,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670269/tommy-hilfiger-tommy-now-eau-de-toilette-30ml-with-box.jpg",
+          "path": "images/7640496670269/tommy-hilfiger-tommy-now-eau-de-toilette-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108326442",
+      "slug": "fragrance-world-star-men-nebula-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 3.45,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108326442/fragrance-world-star-men-nebula-eau-de-parfum-100ml.jpg",
+          "path": "images/6291108326442/fragrance-world-star-men-nebula-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.01,
+          "product_share_of_source": 0.39,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108326442/fragrance-world-star-men-nebula-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291108326442/fragrance-world-star-men-nebula-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360591124",
+      "slug": "maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.57,
+          "product_share_of_source": 0.17,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360591124/maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360591124/maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.81,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360591124/maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360591124/maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295124036828",
+      "slug": "swiss-arabian-oud-07-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "480x480",
+          "method": "white-background cut-out",
+          "upscale": 4.16,
+          "product_share_of_source": 0.38,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124036828/swiss-arabian-oud-07-eau-de-parfum-50ml.jpg",
+          "path": "images/6295124036828/swiss-arabian-oud-07-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "560x560",
+          "method": "white-background cut-out",
+          "upscale": 3.81,
+          "product_share_of_source": 0.5,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124036828/swiss-arabian-oud-07-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/6295124036828/swiss-arabian-oud-07-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496672508",
+      "slug": "tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "750x594",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 4.2,
+          "product_share_of_source": 0.31,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672508/tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set.jpg",
+          "path": "images/7640496672508/tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 7640496672508"
+      ]
+    },
+    {
+      "barcode": "8011003822195",
+      "slug": "versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.49,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set.jpg",
+          "path": "images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-with-box.jpg",
+          "path": "images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548407912",
+      "slug": "tommy-hilfiger-tommy-now-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 0022548407912",
+        "no box photo in folder 0022548407912"
+      ]
+    },
+    {
+      "barcode": "3614274506150",
+      "slug": "viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.49,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274506150/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml.jpg",
+          "path": "images/3614274506150/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274506150/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/3614274506150/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298543264483",
+      "slug": "paris-corner-papillon-des-vents-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.1,
+          "product_share_of_source": 0.33,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298543264483/paris-corner-papillon-des-vents-eau-de-parfum-100ml.jpg",
+          "path": "images/6298543264483/paris-corner-papillon-des-vents-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.66,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298543264483/paris-corner-papillon-des-vents-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6298543264483/paris-corner-papillon-des-vents-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360375021",
+      "slug": "fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 6290360375021",
+        "no box photo in folder 6290360375021"
+      ]
+    },
+    {
+      "barcode": "6291108737101",
+      "slug": "lattafa-velvet-rose-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 7.23,
+          "product_share_of_source": 0.11,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml.jpg",
+          "path": "images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.98,
+          "product_share_of_source": 0.29,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886898019",
+      "slug": "cavalier-alor-homme-sport-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 9.77,
+          "product_share_of_source": 0.12,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.18,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017881",
+      "slug": "ted-baker-tailored-amber-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.7,
+          "product_share_of_source": 0.33,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017881/ted-baker-tailored-amber-eau-de-parfum-100ml.jpg",
+          "path": "images/5060523017881/ted-baker-tailored-amber-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.43,
+          "product_share_of_source": 0.67,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017881/ted-baker-tailored-amber-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/5060523017881/ted-baker-tailored-amber-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017638",
+      "slug": "ted-baker-polly-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.83,
+          "product_share_of_source": 0.18,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017638/ted-baker-polly-eau-de-toilette-100ml.jpg",
+          "path": "images/5060523017638/ted-baker-polly-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "649x649",
+          "method": "white-background cut-out",
+          "upscale": 3.41,
+          "product_share_of_source": 0.52,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6430021526694",
+      "slug": "paris-corner-ministry-of-oud-gladiators-oath-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1052x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.86,
+          "product_share_of_source": 1.0,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6430021526694/paris-corner-ministry-of-oud-gladiators-oath-eau-de-parfum-100ml.jpg",
+          "path": "images/6430021526694/paris-corner-ministry-of-oud-gladiators-oath-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.13,
+          "product_share_of_source": 0.76,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6430021526694/paris-corner-ministry-of-oud-gladiators-oath-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6430021526694/paris-corner-ministry-of-oud-gladiators-oath-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360599366",
+      "slug": "maison-alhambra-tonic-malt-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "574x494",
+          "method": "white-background cut-out",
+          "upscale": 3.86,
+          "product_share_of_source": 0.53,
+          "source_file": "main.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360599366/maison-alhambra-tonic-malt-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360599366/maison-alhambra-tonic-malt-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "567x411",
+          "method": "white-background cut-out",
+          "upscale": 3.93,
+          "product_share_of_source": 0.39,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360599366/maison-alhambra-tonic-malt-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360599366/maison-alhambra-tonic-malt-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670320",
+      "slug": "tommy-hilfiger-tommy-summer-2025-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 7640496670320",
+        "no box photo in folder 7640496670320"
+      ]
+    },
+    {
+      "barcode": "0088300162543",
+      "slug": "calvin-klein-euphoria-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1200x900",
+          "method": "white-background cut-out",
+          "upscale": 6.54,
+          "product_share_of_source": 0.03,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300162543/calvin-klein-euphoria-eau-de-parfum-50ml.jpg",
+          "path": "images/0088300162543/calvin-klein-euphoria-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.61,
+          "product_share_of_source": 0.36,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300162543/calvin-klein-euphoria-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/0088300162543/calvin-klein-euphoria-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "3614274217124",
+      "slug": "valentino-valentina-2025-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.2,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml.jpg",
+          "path": "images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.65,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108735480",
+      "slug": "maison-alhambra-megara-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 5.87,
+          "product_share_of_source": 0.15,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml.jpg",
+          "path": "images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.99,
+          "product_share_of_source": 0.76,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362349167",
+      "slug": "maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "581x531",
+          "method": "white-background cut-out",
+          "upscale": 4.62,
+          "product_share_of_source": 0.29,
+          "source_file": "main.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362349167/maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml.jpg",
+          "path": "images/6290362349167/maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "562x510",
+          "method": "white-background cut-out",
+          "upscale": 3.51,
+          "product_share_of_source": 0.59,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362349167/maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290362349167/maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295199818459",
+      "slug": "armaf-odyssey-pink-pop-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "534x800",
+          "method": "white-background cut-out",
+          "upscale": 2.33,
+          "product_share_of_source": 0.92,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199818459/armaf-odyssey-pink-pop-eau-de-parfum-100ml.jpg",
+          "path": "images/6295199818459/armaf-odyssey-pink-pop-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "832x832",
+          "method": "white-background cut-out",
+          "upscale": 2.34,
+          "product_share_of_source": 0.47,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199818459/armaf-odyssey-pink-pop-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6295199818459/armaf-odyssey-pink-pop-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003993802",
+      "slug": "versace-bright-crystal-eau-de-toilette-30ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 7.51,
+          "product_share_of_source": 0.25,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003993802/versace-bright-crystal-eau-de-toilette-30ml.jpg",
+          "path": "images/8011003993802/versace-bright-crystal-eau-de-toilette-30ml.jpg"
+        },
+        "box": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.47,
+          "product_share_of_source": 0.56,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003993802/versace-bright-crystal-eau-de-toilette-30ml-with-box.jpg",
+          "path": "images/8011003993802/versace-bright-crystal-eau-de-toilette-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8800240576233",
+      "slug": "medicube-red-acne-body-peeling-shot-110g",
+      "images": {
+        "main": {
+          "source_px": "620x620",
+          "method": "white-background cut-out",
+          "upscale": 3.57,
+          "product_share_of_source": 0.46,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800240576233/medicube-red-acne-body-peeling-shot-110g.jpg",
+          "path": "images/8800240576233/medicube-red-acne-body-peeling-shot-110g.jpg"
+        },
+        "box": {
+          "source_px": "620x620",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.43,
+          "product_share_of_source": 0.24,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800240576233/medicube-red-acne-body-peeling-shot-110g-with-box.jpg",
+          "path": "images/8800240576233/medicube-red-acne-body-peeling-shot-110g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015151596",
+      "slug": "armaf-club-de-nuit-man-eau-de-toilette-105ml",
+      "images": {
+        "main": {
+          "source_px": "251x445",
+          "method": "white-background cut-out",
+          "upscale": 4.04,
+          "product_share_of_source": 0.96,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015151596/armaf-club-de-nuit-man-eau-de-toilette-105ml.jpg",
+          "path": "images/6294015151596/armaf-club-de-nuit-man-eau-de-toilette-105ml.jpg"
+        },
+        "box": {
+          "source_px": "522x461",
+          "method": "white-background cut-out",
+          "upscale": 3.06,
+          "product_share_of_source": 0.89,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015151596/armaf-club-de-nuit-man-eau-de-toilette-105ml-with-box.jpg",
+          "path": "images/6294015151596/armaf-club-de-nuit-man-eau-de-toilette-105ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360375670",
+      "slug": "french-avenue-lumiere-garcon-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.82,
+          "product_share_of_source": 0.66,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375670/french-avenue-lumiere-garcon-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360375670/french-avenue-lumiere-garcon-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "569x426",
+          "method": "white-background cut-out",
+          "upscale": 2.92,
+          "product_share_of_source": 0.89,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375670/french-avenue-lumiere-garcon-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360375670/french-avenue-lumiere-garcon-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670573",
+      "slug": "tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.8,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670573/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-gift-set.jpg",
+          "path": "images/7640496670573/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-gift-set.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.4,
+          "product_share_of_source": 0.47,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670573/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-gift-set-with-box.jpg",
+          "path": "images/7640496670573/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml-gift-set-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360597294",
+      "slug": "lattafa-velvet-musk-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.21,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360597294/lattafa-velvet-musk-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360597294/lattafa-velvet-musk-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.3,
+          "product_share_of_source": 0.52,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360597294/lattafa-velvet-musk-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360597294/lattafa-velvet-musk-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346191814",
+      "slug": "britney-spears-fantasy-intimate-edition-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.61,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346191814/britney-spears-fantasy-intimate-edition-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0719346191814/britney-spears-fantasy-intimate-edition-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 0719346191814"
+      ]
+    },
+    {
+      "barcode": "6290360378817",
+      "slug": "fragrance-world-imperium-intense-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.56,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360378817/fragrance-world-imperium-intense-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360378817/fragrance-world-imperium-intense-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 6290360378817"
+      ]
+    },
+    {
+      "barcode": "3534886896589",
+      "slug": "cavalier-blue-de-chance-eau-de-parfum-90ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.59,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896589/cavalier-blue-de-chance-eau-de-parfum-90ml.jpg",
+          "path": "images/3534886896589/cavalier-blue-de-chance-eau-de-parfum-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886896589"
+      ]
+    },
+    {
+      "barcode": "3614272761445",
+      "slug": "valentino-donna-born-in-roma-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.46,
+          "product_share_of_source": 0.65,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614272761445/valentino-donna-born-in-roma-eau-de-parfum-100ml.jpg",
+          "path": "images/3614272761445/valentino-donna-born-in-roma-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614272761445"
+      ]
+    },
+    {
+      "barcode": "6290360598864",
+      "slug": "lattafa-habik-for-men-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "832x832",
+          "method": "white-background cut-out",
+          "upscale": 2.68,
+          "product_share_of_source": 0.33,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360598864/lattafa-habik-for-men-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360598864/lattafa-habik-for-men-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "832x832",
+          "method": "white-background cut-out",
+          "upscale": 2.35,
+          "product_share_of_source": 0.6,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360598864/lattafa-habik-for-men-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360598864/lattafa-habik-for-men-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291106063981",
+      "slug": "lattafa-sheikh-al-shuyukh-luxe-edition-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106063981/lattafa-sheikh-al-shuyukh-luxe-edition-eau-de-parfum-100ml.jpg",
+          "path": "images/6291106063981/lattafa-sheikh-al-shuyukh-luxe-edition-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.67,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106063981/lattafa-sheikh-al-shuyukh-luxe-edition-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291106063981/lattafa-sheikh-al-shuyukh-luxe-edition-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548151631",
+      "slug": "tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.03,
+          "product_share_of_source": 0.55,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548151631/tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set.jpg",
+          "path": "images/0022548151631/tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0022548151631"
+      ]
+    },
+    {
+      "barcode": "6290362343134",
+      "slug": "maison-alhambra-avant-ruby-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 6290362343134",
+        "no box photo in folder 6290362343134"
+      ]
+    },
+    {
+      "barcode": "3614273919982",
+      "slug": "viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.08,
+          "product_share_of_source": 0.38,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml.jpg",
+          "path": "images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.77,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml-with-box.jpg",
+          "path": "images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295124037931",
+      "slug": "swiss-arabian-rose-01-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.16,
+          "product_share_of_source": 0.4,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124037931/swiss-arabian-rose-01-eau-de-parfum-50ml.jpg",
+          "path": "images/6295124037931/swiss-arabian-rose-01-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "transparent source",
+          "upscale": 3.11,
+          "product_share_of_source": 0.66,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124037931/swiss-arabian-rose-01-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/6295124037931/swiss-arabian-rose-01-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0850051296118",
+      "slug": "atralia-equest-canter-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.44,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296118/atralia-equest-canter-eau-de-parfum-100ml.jpg",
+          "path": "images/0850051296118/atralia-equest-canter-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.71,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296118/atralia-equest-canter-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850051296118/atralia-equest-canter-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298043160049",
+      "slug": "lattafa-badee-al-oud-black-exposed-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 6298043160049",
+        "no box photo in folder 6298043160049"
+      ]
+    },
+    {
+      "barcode": "3386460168571",
+      "slug": "karl-lagerfeld-ikonik-absolu-pour-femme-eau-de-parfum-60ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 2.86,
+          "product_share_of_source": 0.19,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460168571/karl-lagerfeld-ikonik-absolu-pour-femme-eau-de-parfum-60ml-gift-set.jpg",
+          "path": "images/3386460168571/karl-lagerfeld-ikonik-absolu-pour-femme-eau-de-parfum-60ml-gift-set.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.51,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460168571/karl-lagerfeld-ikonik-absolu-pour-femme-eau-de-parfum-60ml-gift-set-with-box.jpg",
+          "path": "images/3386460168571/karl-lagerfeld-ikonik-absolu-pour-femme-eau-de-parfum-60ml-gift-set-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460168588",
+      "slug": "karl-lagerfeld-ikonik-absolu-pour-homme-eau-de-parfum-60ml-gift-set",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.41,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460168588/karl-lagerfeld-ikonik-absolu-pour-homme-eau-de-parfum-60ml-gift-set.jpg",
+          "path": "images/3386460168588/karl-lagerfeld-ikonik-absolu-pour-homme-eau-de-parfum-60ml-gift-set.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.51,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460168588/karl-lagerfeld-ikonik-absolu-pour-homme-eau-de-parfum-60ml-gift-set-with-box.jpg",
+          "path": "images/3386460168588/karl-lagerfeld-ikonik-absolu-pour-homme-eau-de-parfum-60ml-gift-set-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496672140",
+      "slug": "tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "335x842",
+          "method": "white-background cut-out",
+          "upscale": 2.05,
+          "product_share_of_source": 0.99,
+          "source_file": "main - Copy.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml.jpg",
+          "path": "images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "569x699",
+          "method": "white-background cut-out",
+          "upscale": 2.48,
+          "product_share_of_source": 0.98,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290102035626",
+      "slug": "arabiyat-prestige-nashwa-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "342x730",
+          "method": "white-background cut-out",
+          "upscale": 2.37,
+          "product_share_of_source": 0.99,
+          "source_file": "main - Copy.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290102035626/arabiyat-prestige-nashwa-eau-de-parfum-100ml.jpg",
+          "path": "images/6290102035626/arabiyat-prestige-nashwa-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "569x492",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.8,
+          "product_share_of_source": 0.99,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290102035626/arabiyat-prestige-nashwa-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290102035626/arabiyat-prestige-nashwa-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496672171",
+      "slug": "tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml",
+      "images": {
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.23,
+          "product_share_of_source": 0.56,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672171/tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/7640496672171/tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 7640496672171"
+      ]
+    },
+    {
+      "barcode": "3534886897333",
+      "slug": "cavalier-baraccat-red-540-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "720x560",
+          "method": "white-background cut-out",
+          "upscale": 2.25,
+          "product_share_of_source": 1.0,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897333/cavalier-baraccat-red-540-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897333/cavalier-baraccat-red-540-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897333"
+      ]
+    },
+    {
+      "barcode": "6291108326190",
+      "slug": "french-avenue-divin-asylum-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 4.48,
+          "product_share_of_source": 0.2,
+          "source_file": "main - Copy.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108326190/french-avenue-divin-asylum-eau-de-parfum-100ml.jpg",
+          "path": "images/6291108326190/french-avenue-divin-asylum-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1178x1178",
+          "method": "white-background cut-out",
+          "upscale": 1.45,
+          "product_share_of_source": 0.68,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108326190/french-avenue-divin-asylum-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291108326190/french-avenue-divin-asylum-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360376486",
+      "slug": "french-avenue-diwani-rabat-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "640x960",
+          "method": "white-background cut-out",
+          "upscale": 3.35,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360376486/french-avenue-diwani-rabat-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360376486/french-avenue-diwani-rabat-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1001",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.75,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360376486/french-avenue-diwani-rabat-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360376486/french-avenue-diwani-rabat-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108730089",
+      "slug": "maison-alhambra-como-moiselle-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "transparent source",
+          "upscale": 2.3,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108730089/maison-alhambra-como-moiselle-eau-de-parfum-100ml.jpg",
+          "path": "images/6291108730089/maison-alhambra-como-moiselle-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.59,
+          "product_share_of_source": 0.97,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108730089/maison-alhambra-como-moiselle-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291108730089/maison-alhambra-como-moiselle-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886898064",
+      "slug": "cavalier-billionaire-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.75,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898064/cavalier-billionaire-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886898064/cavalier-billionaire-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886898064"
+      ]
+    },
+    {
+      "barcode": "7640372090518",
+      "slug": "britney-spears-fantasy-eau-de-parfum-50ml-gift-set-with-236ml-body-mist",
+      "images": {},
+      "problems": [
+        "no main photo in folder 7640372090518",
+        "no box photo in folder 7640372090518"
+      ]
+    },
+    {
+      "barcode": "3534886897319",
+      "slug": "cavalier-alton-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.71,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897319/cavalier-alton-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897319/cavalier-alton-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897319"
+      ]
+    },
+    {
+      "barcode": "7640496670399",
+      "slug": "tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "576x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.4,
+          "product_share_of_source": 0.51,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml.jpg",
+          "path": "images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1127x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.41,
+          "product_share_of_source": 0.63,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886897326",
+      "slug": "cavalier-avenue-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "576x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.4,
+          "product_share_of_source": 0.51,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897326/cavalier-avenue-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886897326/cavalier-avenue-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1127x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.41,
+          "product_share_of_source": 0.63,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897326/cavalier-avenue-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897326/cavalier-avenue-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
