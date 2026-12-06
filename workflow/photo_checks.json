@@ -4788,5 +4788,37 @@
   "reason": "Only the with-box photo is attached – no main photo in folder",
   "date": "06/12/2026",
   "title": "Cavalier Liberty Eau de Parfum 100ml"
+ },
+ "6281085019758": {
+  "media": [
+   "75229686989140",
+   "75229687021908"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "06/12/2026",
+  "title": "Surrati Ameer Al Oud Eau de Parfum 100ml"
+ },
+ "0085715807748": {
+  "media": [
+   "75516806529364",
+   "75516806562132"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "06/12/2026",
+  "title": "Dunhill Driven Eau de Toilette 60ml"
+ },
+ "3386460149211": {
+  "media": [
+   "75544347803988"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo on the product",
+  "date": "06/12/2026",
+  "title": "Lacoste L.12.12 Rose Eau de Parfum 100ml"
  }
 }

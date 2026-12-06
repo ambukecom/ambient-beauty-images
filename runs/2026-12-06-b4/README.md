@@ -1,0 +1,10 @@
+# 2026-12-06 batch 4 (18:10)
+Plan existed (b1); used Daily Plan rows 694–703 (all Bath and Body). All 10 still listed with stock > 0; no Shopify duplicates (barcode + title searches – only the matching EDPs / Ariana Cloud mist exist).
+Research via 2 subagents (2+ sources each). Drafts: Products 808–817, Drafts Stock A808:Q817, Website Stock 2532–2541, Daily Plan J:L 694–703. Supplier stock/price from b1 sup.json (Stockfile Import, 00:10).
+New: TAXON "body-mist" = hb-3-2-8-1 (Body Mists; attributes incl. target gender, product form, dispenser, fragrance, olfactory family – no age group) in lib.py. Mists/body sprays use it with GPC 479; the Banderas deo uses deodorant hb-3-5-2 + GPC 2915.
+- done: Banderas Power of Seduction deo, Ariana Grande Ari / God Is A Woman (family descriptive – flagged) / Mod Blush / Moonlight / Sweet Like Candy / Thank U, Next 2.0 / Thank U, Next mists, Armaf CDN Milestone body spray (supplier Unisex kept; 2 retailers say men's – flagged).
+- needs-review: Armaf CDN Blue Iconic body spray (EAN not matched; notes from 250ml spray + EDP pages).
+Unverified bottle/design claims (pom-pom, lilac, 60s look, "can") removed before creation; PoS description updated once after creation ("150ml can" -> "150ml spray").
+Photos: 6a no ticks; 6 no Drive folder modified since 00:22 (none renamed); 6c: owner moved Surrati Ameer Al Oud, Dunhill Driven 60ml, Lacoste L.12.12 Rose (+ Kenzo Ikebana, already ok) to UNLISTED ~17:10 – checked: Surrati ok, Dunhill Driven ok, Lacoste Rose 'one' (main only). 6b Picture Fixes 119 -> 130 rows (Only one 63, Photo missing 51, Cut-out 8, Wrong product 7, Not a product photo 1); rows A50:K132 rewritten + format; 0 verified; note added to Products Y404.
+6b inputs: b3 prod/plan/state/existing(pf sheet_rows; re-read tab matches, no ticks)/verified + this run's rows and the 4 unlisted products.
+Clean Variant after run: Bath and Body ~251 (2 without barcode), Fragrance 4 (Carolina Herrera + Paris Corner December Ambar unclear identity; 2 Louis Cardin no barcode), Skincare/Makeup/Haircare 0.

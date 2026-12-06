@@ -66,7 +66,7 @@ BRAND_COL = {
 TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3-2-1-5",
          "shampoo": "hb-3-10-13-3", "conditioner": "hb-3-10-13-1", "hair-treatment": "hb-3-10-14",
          "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1",
-         "body-scrub": "hb-3-2-1-12",
+         "body-scrub": "hb-3-2-1-12", "body-mist": "hb-3-2-8-1",
          "deodorant": "hb-3-5-2", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23"}
 GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915}
 
