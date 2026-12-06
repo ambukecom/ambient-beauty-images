@@ -1,0 +1,735 @@
+{
+  "job_id": "2026-12-06-b1-photos",
+  "items": [
+    {
+      "barcode": "3534886896640",
+      "slug": "cavalier-la-vie-bella-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.9,
+          "product_share_of_source": 0.0,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896640/cavalier-la-vie-bella-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886896640/cavalier-la-vie-bella-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896640",
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "3534886897296",
+      "slug": "cavalier-versai-pour-homme-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.61,
+          "product_share_of_source": 0.79,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897296/cavalier-versai-pour-homme-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897296/cavalier-versai-pour-homme-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897296"
+      ]
+    },
+    {
+      "barcode": "3534886897289",
+      "slug": "cavalier-tobacco-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "431x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.15,
+          "product_share_of_source": 0.63,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897289/cavalier-tobacco-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886897289/cavalier-tobacco-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "919x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.55,
+          "product_share_of_source": 0.46,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897289/cavalier-tobacco-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897289/cavalier-tobacco-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886897371",
+      "slug": "cavalier-parfums-de-mary-hilton-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "933x933",
+          "method": "white-background cut-out",
+          "upscale": 2.23,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897371/cavalier-parfums-de-mary-hilton-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897371/cavalier-parfums-de-mary-hilton-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897371"
+      ]
+    },
+    {
+      "barcode": "3534886897401",
+      "slug": "cavalier-liliq-black-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "471x432",
+          "method": "white-background cut-out",
+          "upscale": 3.44,
+          "product_share_of_source": 0.85,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897401/cavalier-liliq-black-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897401/cavalier-liliq-black-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897401"
+      ]
+    },
+    {
+      "barcode": "3534886897364",
+      "slug": "cavalier-game-pour-homme-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "443x436",
+          "method": "white-background cut-out",
+          "upscale": 3.9,
+          "product_share_of_source": 0.8,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897364/cavalier-game-pour-homme-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897364/cavalier-game-pour-homme-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897364"
+      ]
+    },
+    {
+      "barcode": "3534886896558",
+      "slug": "cavalier-eclat-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 3534886896558",
+        "no box photo in folder 3534886896558"
+      ]
+    },
+    {
+      "barcode": "3534886898088",
+      "slug": "cavalier-scorpion-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.96,
+          "product_share_of_source": 0.66,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898088/cavalier-scorpion-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898088/cavalier-scorpion-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898088"
+      ]
+    },
+    {
+      "barcode": "3534886897241",
+      "slug": "cavalier-grees-silver-moon-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "540x450",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.94,
+          "product_share_of_source": 1.0,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897241/cavalier-grees-silver-moon-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897241/cavalier-grees-silver-moon-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897241"
+      ]
+    },
+    {
+      "barcode": "3534886897388",
+      "slug": "cavalier-just-club-intense-man-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "481x441",
+          "method": "white-background cut-out",
+          "upscale": 3.35,
+          "product_share_of_source": 0.89,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897388/cavalier-just-club-intense-man-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897388/cavalier-just-club-intense-man-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897388"
+      ]
+    },
+    {
+      "barcode": "3534886898217",
+      "slug": "cavalier-bulgaria-tiger-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.8,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898217/cavalier-bulgaria-tiger-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898217/cavalier-bulgaria-tiger-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898217"
+      ]
+    },
+    {
+      "barcode": "3534886898248",
+      "slug": "cavalier-marco-barbara-ganimade-eau-de-parfum-80ml",
+      "images": {
+        "box": {
+          "source_px": "540x444",
+          "method": "white-background cut-out",
+          "upscale": 2.95,
+          "product_share_of_source": 0.99,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898248/cavalier-marco-barbara-ganimade-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/3534886898248/cavalier-marco-barbara-ganimade-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898248"
+      ]
+    },
+    {
+      "barcode": "3534886897265",
+      "slug": "cavalier-time-leather-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "471x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.35,
+          "product_share_of_source": 0.61,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897265/cavalier-time-leather-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886897265/cavalier-time-leather-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1002x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.37,
+          "product_share_of_source": 0.59,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897265/cavalier-time-leather-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897265/cavalier-time-leather-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886898040",
+      "slug": "cavalier-eskoda-cherry-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "527x540",
+          "method": "white-background cut-out",
+          "upscale": 2.91,
+          "product_share_of_source": 0.99,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898040/cavalier-eskoda-cherry-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886898040/cavalier-eskoda-cherry-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886898040"
+      ]
+    },
+    {
+      "barcode": "3534886897210",
+      "slug": "cavalier-marimare-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.53,
+          "product_share_of_source": 0.26,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897210/cavalier-marimare-eau-de-parfum-80ml.jpg",
+          "path": "images/3534886897210/cavalier-marimare-eau-de-parfum-80ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886897210"
+      ]
+    },
+    {
+      "barcode": "3534886897357",
+      "slug": "cavalier-farengate-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "494x540",
+          "method": "white-background cut-out",
+          "upscale": 3.06,
+          "product_share_of_source": 0.99,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897357/cavalier-farengate-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897357/cavalier-farengate-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897357"
+      ]
+    },
+    {
+      "barcode": "3534886896602",
+      "slug": "cavalier-my-love-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "435x416",
+          "method": "white-background cut-out",
+          "upscale": 4.49,
+          "product_share_of_source": 0.21,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896602/cavalier-my-love-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886896602/cavalier-my-love-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896602"
+      ]
+    },
+    {
+      "barcode": "3534886898071",
+      "slug": "cavalier-riviera-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.61,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898071/cavalier-riviera-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898071/cavalier-riviera-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898071"
+      ]
+    },
+    {
+      "barcode": "3534886896633",
+      "slug": "cavalier-legendary-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1072x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.31,
+          "product_share_of_source": 0.64,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896633/cavalier-legendary-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886896633/cavalier-legendary-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "743x960",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.32,
+          "product_share_of_source": 0.63,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896633/cavalier-legendary-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886896633/cavalier-legendary-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886897227",
+      "slug": "cavalier-parfums-de-mary-picasso-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.63,
+          "product_share_of_source": 0.71,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897227/cavalier-parfums-de-mary-picasso-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897227/cavalier-parfums-de-mary-picasso-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897227"
+      ]
+    },
+    {
+      "barcode": "3534886898118",
+      "slug": "cavalier-girl-moon-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.13,
+          "product_share_of_source": 0.38,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898118/cavalier-girl-moon-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886898118/cavalier-girl-moon-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.45,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898118/cavalier-girl-moon-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898118/cavalier-girl-moon-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886897272",
+      "slug": "cavalier-time-oud-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.76,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897272/cavalier-time-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897272/cavalier-time-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897272"
+      ]
+    },
+    {
+      "barcode": "3534886898057",
+      "slug": "cavalier-just-madmaselle-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.85,
+          "product_share_of_source": 0.01,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898057/cavalier-just-madmaselle-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898057/cavalier-just-madmaselle-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898057",
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "5050456523757",
+      "slug": "cerruti-image-eau-de-toilette-75ml",
+      "images": {
+        "main": {
+          "source_px": "247x679",
+          "method": "white-background cut-out",
+          "upscale": 6.75,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456523757/cerruti-image-eau-de-toilette-75ml.jpg",
+          "path": "images/5050456523757/cerruti-image-eau-de-toilette-75ml.jpg"
+        },
+        "box": {
+          "source_px": "342x445",
+          "method": "white-background cut-out",
+          "upscale": 3.98,
+          "product_share_of_source": 0.97,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456523757/cerruti-image-eau-de-toilette-75ml-with-box.jpg",
+          "path": "images/5050456523757/cerruti-image-eau-de-toilette-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886897302",
+      "slug": "cavalier-you-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "381x492",
+          "method": "white-background cut-out",
+          "upscale": 4.76,
+          "product_share_of_source": 0.48,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897302/cavalier-you-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897302/cavalier-you-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897302"
+      ]
+    },
+    {
+      "barcode": "3534886896596",
+      "slug": "cavalier-invicto-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "449x430",
+          "method": "white-background cut-out",
+          "upscale": 3.98,
+          "product_share_of_source": 0.66,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896596/cavalier-invicto-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886896596/cavalier-invicto-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896596"
+      ]
+    },
+    {
+      "barcode": "0085715961051",
+      "slug": "dkny-be-delicious-eau-de-parfum-100ml-gift-set",
+      "images": {
+        "box": {
+          "source_px": "445x265",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.71,
+          "product_share_of_source": 1.0,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715961051/dkny-be-delicious-eau-de-parfum-100ml-gift-set-with-box.jpg",
+          "path": "images/0085715961051/dkny-be-delicious-eau-de-parfum-100ml-gift-set-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 0085715961051"
+      ]
+    },
+    {
+      "barcode": "3534886898095",
+      "slug": "cavalier-versus-black-crystal-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.7,
+          "product_share_of_source": 0.7,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898095/cavalier-versus-black-crystal-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898095/cavalier-versus-black-crystal-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898095"
+      ]
+    },
+    {
+      "barcode": "3534886898002",
+      "slug": "cavalier-fk-fabuleux-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "370x383",
+          "method": "white-background cut-out",
+          "upscale": 4.28,
+          "product_share_of_source": 0.95,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898002/cavalier-fk-fabuleux-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898002/cavalier-fk-fabuleux-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898002"
+      ]
+    },
+    {
+      "barcode": "3534886897418",
+      "slug": "cavalier-limar-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "441x423",
+          "method": "white-background cut-out",
+          "upscale": 4.06,
+          "product_share_of_source": 0.66,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897418/cavalier-limar-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897418/cavalier-limar-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897418"
+      ]
+    },
+    {
+      "barcode": "3534886897203",
+      "slug": "cavalier-linter-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "452x438",
+          "method": "white-background cut-out",
+          "upscale": 3.88,
+          "product_share_of_source": 0.77,
+          "source_file": "box.png",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897203/cavalier-linter-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897203/cavalier-linter-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897203"
+      ]
+    },
+    {
+      "barcode": "3534886897432",
+      "slug": "cavalier-dor-homme-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "792x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.38,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897432/cavalier-dor-homme-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886897432/cavalier-dor-homme-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886897432"
+      ]
+    },
+    {
+      "barcode": "3534886898125",
+      "slug": "cavalier-noor-rodrigo-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.47,
+          "product_share_of_source": 0.71,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898125/cavalier-noor-rodrigo-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898125/cavalier-noor-rodrigo-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898125"
+      ]
+    },
+    {
+      "barcode": "3534886898033",
+      "slug": "cavalier-donedeal-disert-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.59,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898033/cavalier-donedeal-disert-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898033/cavalier-donedeal-disert-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898033"
+      ]
+    },
+    {
+      "barcode": "3534886896565",
+      "slug": "cavalier-cool-girl-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.6,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896565/cavalier-cool-girl-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886896565/cavalier-cool-girl-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896565"
+      ]
+    },
+    {
+      "barcode": "3534886897234",
+      "slug": "cavalier-savage-exit-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 2.3,
+          "product_share_of_source": 0.29,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897234/cavalier-savage-exit-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886897234/cavalier-savage-exit-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897234"
+      ]
+    },
+    {
+      "barcode": "3534886897395",
+      "slug": "cavalier-king-man-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "792x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.31,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897395/cavalier-king-man-eau-de-parfum-100ml.jpg",
+          "path": "images/3534886897395/cavalier-king-man-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886897395"
+      ]
+    },
+    {
+      "barcode": "3534886896572",
+      "slug": "cavalier-bomb-shell-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 3534886896572",
+        "no box photo in folder 3534886896572"
+      ]
+    },
+    {
+      "barcode": "3534886897258",
+      "slug": "cavalier-time-black-eau-de-parfum-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 3534886897258",
+        "no box photo in folder 3534886897258"
+      ]
+    },
+    {
+      "barcode": "3534886898101",
+      "slug": "cavalier-liberty-eau-de-parfum-100ml",
+      "images": {
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.71,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898101/cavalier-liberty-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3534886898101/cavalier-liberty-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898101"
+      ]
+    }
+  ]
+}
