@@ -21,7 +21,7 @@ PUBLICATIONS = ["211750551892", "211750322516", "211750519124", "214562865492",
 COL = {
     "all1": "636660580692", "all2": "667912405332", "new": "636867641684",
     "Fragrances": "636468625748", "Haircare": "636468756820", "Bath & Body": "667722383700",
-    "Makeup": "636468789588",
+    "Makeup": "636468789588", "Skincare": "636468724052",
     "Men": "636542714196", "Women": "636636594516", "Unisex": "636637053268",
 }
 # Skincare / Makeup category collections: look up by title the first time and add here.
@@ -66,8 +66,9 @@ BRAND_COL = {
 TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3-2-1-5",
          "shampoo": "hb-3-10-13-3", "conditioner": "hb-3-10-13-1", "hair-treatment": "hb-3-10-14",
          "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1",
-         "body-scrub": "hb-3-2-1-12"}
-GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834}
+         "body-scrub": "hb-3-2-1-12",
+         "deodorant": "hb-3-5-2", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23"}
+GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915}
 
 # ---- metaobject IDs (category metafields) ----
 MO = {
@@ -187,7 +188,7 @@ def metafields(p_json, ids, path="."):
             if ref:
                 L.append({"ownerId": pid, "namespace": "shopify", "key": key,
                           "type": "list.metaobject_reference", "value": json.dumps(ref)})
-        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"]):  # these categories have no target-gender attribute
+        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"]):  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
             s("target-gender", [p["gender"]])
         for key, labels in p.get("mf", {}).items():
             s(key, labels)
