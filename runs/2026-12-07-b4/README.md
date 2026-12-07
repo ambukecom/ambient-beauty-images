@@ -1,0 +1,14 @@
+# 2026-12-07 batch 4 (18:10)
+Plan existed (Daily Plan rows 734–743, all Bath and Body). All 10 still in Clean Variant with stock; no Shopify duplicates (barcode + title searches incl. Deodorant / Roll-On / Body Lotion / Moisture Milk / Shea Butter / Skin Supplies).
+Research via 2 subagents (2+ sources each). Supplier stock/price from 07/12 b1 sup.json. Listing standard 02/12 (std_body, SEO ≤70 / meta 140–155).
+Drafts: Products 847–856, Drafts Stock A847:Q856, Website Stock 2577–2586, Daily Plan J:L 734–743.
+New: BRAND_COL CeraVe (existing collection 668574253396). Taxonomies: deodorant hb-3-5-2, antiperspirant hb-3-5-1, body-lotion hb-3-2-9-10.
+- done: CK Obsession for Men stick 75g, CH 212 Men stick 75g, CH 212 VIP (women) deo spray 150ml, CeraVe Moisturising Lotion 236ml, Cerruti 1881 Pour Homme stick 75ml, Clarins Body-Smoothing Moisture Milk 400ml, Clinique AP Roll-On 75ml (supplier Women kept), Clinique For Men AP Roll-On 75ml (ex Skin Supplies).
+- needs-review: Clarins Moisture-Rich Body Lotion 400ml (older 33808 EAN, likely pre-relaunch formula – only shea butter claimed; photo shows old 'Baume Corps Super Hydratant' pack), Davidoff Cool Water stick 70g (EAN only on weak sources; alcohol-free unconfirmed; photo confirms 70g).
+Photos: 6a no ticks. 6: 32 folders renamed 12:40–13:55 UTC (after b3) + 4 b4 folders renamed earlier = 36 sent (job 2026-12-07-b4-photos). 29 products attached (5 main+box: DKNY 24/7 minis, Orchard St, Dunhill Desire Red, Ferragamo Urban Feel set, Ted Baker set; 21 main only; 3 box only).
+  Ted Baker 5060523017867: attached, then found photos show the WOMAN set while listing is men's Original Skinwear → photo_checks fail, Picture Fixes "Wrong product".
+  Rejected (nothing attached): DKNY Energizing (folder empty), AG God Is A Woman (pump bottle – lotion?), Biotherm Lait Corporel (washed out), AB Blue Seduction Women (looks like men's can), Armaf Tyrant (Special Edition camo), B&H Jasmine hand wash (pump top only), CeraVe (main cropped, box = advert).
+  Part-rejected: Nectar Love main (cropped), Pure Game box (blank box), Limoni box (same shot), Deo Pure box (range shot), Ice Dive box (back of can), Clarins hand cream main (washed out), Cerruti box (back of stick).
+6c: state.json = b3 state + products updated since 12:20 UTC (4 newly UNLISTED, 10 new drafts, 2 set ACTIVE removed) = 234 = productsCount. Diesel D Red (newly UNLISTED) checked ok. unchecked [].
+6b: Picture Fixes 157 → 166 rows (Only one 103, Photo missing 36, Wrong product 10, Cut-out 9, Not a product photo 3, Cropped 2, Can't confirm 1); 4 verified (rows 249–252); 29 notes updated.
+Clean Variant after run: Bath and Body ~210 (incl. skipped Brut AP), Fragrance 5 (Louis Cardin x2 no barcode, CH 'Carolina', Paris Corner December Ambar, CK Eternity Cologne 200ml), others 0.

@@ -60,7 +60,7 @@ BRAND_COL = {
     "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212", "Joop!": "711281770836", "Louis Cardin": "739099050324",
     "Medicube": "716427460948", "Atralia": "715894227284",
     "Valentino": "668574122324", "Viktor & Rolf": "713807593812", "Cavalier": "739684090196", "DKNY": "709541101908", "Kate Spade": "739820962132",
-    "Biotherm": "715683987796", "Baylis & Harding": "739925983572", "Brut": "739961176404",
+    "Biotherm": "715683987796", "Baylis & Harding": "739925983572", "Brut": "739961176404", "CeraVe": "668574253396",
 }
 
 # ---- taxonomy + Google product category ----
