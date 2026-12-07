@@ -1,0 +1,735 @@
+{
+  "job_id": "2026-12-07-b4-photos",
+  "items": [
+    {
+      "barcode": "0085715962195",
+      "slug": "dkny-be-delicious-24-7-eau-de-parfum-mini-gift-set-4-x-7ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.99,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962195/dkny-be-delicious-24-7-eau-de-parfum-mini-gift-set-4-x-7ml.jpg",
+          "path": "images/0085715962195/dkny-be-delicious-24-7-eau-de-parfum-mini-gift-set-4-x-7ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 4.13,
+          "product_share_of_source": 0.48,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962195/dkny-be-delicious-24-7-eau-de-parfum-mini-gift-set-4-x-7ml-with-box.jpg",
+          "path": "images/0085715962195/dkny-be-delicious-24-7-eau-de-parfum-mini-gift-set-4-x-7ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346630856",
+      "slug": "britney-spears-island-fantasy-body-mist-235ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.34,
+          "product_share_of_source": 0.21,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346630856/britney-spears-island-fantasy-body-mist-235ml.jpg",
+          "path": "images/0719346630856/britney-spears-island-fantasy-body-mist-235ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346630856"
+      ]
+    },
+    {
+      "barcode": "0022548386910",
+      "slug": "dkny-nectar-love-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 4.13,
+          "product_share_of_source": 0.28,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml.jpg",
+          "path": "images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.32,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715950420",
+      "slug": "dkny-be-delicious-orchard-st-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.84,
+          "product_share_of_source": 0.38,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950420/dkny-be-delicious-orchard-st-eau-de-parfum-50ml.jpg",
+          "path": "images/0085715950420/dkny-be-delicious-orchard-st-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.13,
+          "product_share_of_source": 0.45,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950420/dkny-be-delicious-orchard-st-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/0085715950420/dkny-be-delicious-orchard-st-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460148566",
+      "slug": "jimmy-choo-eau-de-parfum-60ml-gift-set-with-100ml-body-lotion",
+      "images": {
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.1,
+          "product_share_of_source": 0.69,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460148566/jimmy-choo-eau-de-parfum-60ml-gift-set-with-100ml-body-lotion-with-box.jpg",
+          "path": "images/3386460148566/jimmy-choo-eau-de-parfum-60ml-gift-set-with-100ml-body-lotion-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3386460148566"
+      ]
+    },
+    {
+      "barcode": "3616303322045",
+      "slug": "adidas-pure-game-deodorant-natural-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.29,
+          "product_share_of_source": 0.35,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303322045/adidas-pure-game-deodorant-natural-spray-75ml.jpg",
+          "path": "images/3616303322045/adidas-pure-game-deodorant-natural-spray-75ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 7.93,
+          "product_share_of_source": 0.1,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303322045/adidas-pure-game-deodorant-natural-spray-75ml-with-box.jpg",
+          "path": "images/3616303322045/adidas-pure-game-deodorant-natural-spray-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0812256025269",
+      "slug": "ariana-grande-thank-u-next-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.61,
+          "product_share_of_source": 0.21,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256025269/ariana-grande-thank-u-next-body-mist-236ml.jpg",
+          "path": "images/0812256025269/ariana-grande-thank-u-next-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0812256025269"
+      ]
+    },
+    {
+      "barcode": "8711700634342",
+      "slug": "brut-sport-style-deodorant-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.0,
+          "product_share_of_source": 0.27,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8711700634342/brut-sport-style-deodorant-spray-200ml.jpg",
+          "path": "images/8711700634342/brut-sport-style-deodorant-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8711700634342"
+      ]
+    },
+    {
+      "barcode": "0088300178445",
+      "slug": "calvin-klein-euphoria-men-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.46,
+          "product_share_of_source": 0.46,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300178445/calvin-klein-euphoria-men-deodorant-stick-75g.jpg",
+          "path": "images/0088300178445/calvin-klein-euphoria-men-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0088300178445"
+      ]
+    },
+    {
+      "barcode": "0085715801067",
+      "slug": "dunhill-desire-red-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.18,
+          "product_share_of_source": 0.47,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715801067/dunhill-desire-red-eau-de-toilette-100ml.jpg",
+          "path": "images/0085715801067/dunhill-desire-red-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 2.9,
+          "product_share_of_source": 0.88,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715801067/dunhill-desire-red-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0085715801067/dunhill-desire-red-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0020714007058",
+      "slug": "clinique-antiperspirant-deodorant-roll-on-75ml",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 4.2,
+          "product_share_of_source": 0.18,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714007058/clinique-antiperspirant-deodorant-roll-on-75ml.jpg",
+          "path": "images/0020714007058/clinique-antiperspirant-deodorant-roll-on-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0020714007058"
+      ]
+    },
+    {
+      "barcode": "0022548230930",
+      "slug": "dkny-energizing-eau-de-toilette-100ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 0022548230930",
+        "no box photo in folder 0022548230930"
+      ]
+    },
+    {
+      "barcode": "0085805132026",
+      "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml",
+      "images": {
+        "main": {
+          "source_px": "871x871",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.26,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805132026/elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml.jpg",
+          "path": "images/0085805132026/elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805132026"
+      ]
+    },
+    {
+      "barcode": "8052086377516",
+      "slug": "salvatore-ferragamo-uomo-urban-feel-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.62,
+          "product_share_of_source": 0.65,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052086377516/salvatore-ferragamo-uomo-urban-feel-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel.jpg",
+          "path": "images/8052086377516/salvatore-ferragamo-uomo-urban-feel-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.32,
+          "product_share_of_source": 0.51,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052086377516/salvatore-ferragamo-uomo-urban-feel-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel-with-box.jpg",
+          "path": "images/8052086377516/salvatore-ferragamo-uomo-urban-feel-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810101501715",
+      "slug": "ariana-grande-god-is-a-woman-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 4.48,
+          "product_share_of_source": 0.16,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101501715/ariana-grande-god-is-a-woman-body-mist-236ml.jpg",
+          "path": "images/0810101501715/ariana-grande-god-is-a-woman-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810101501715"
+      ]
+    },
+    {
+      "barcode": "3367729117264",
+      "slug": "biotherm-lait-corporel-anti-drying-body-milk-400ml",
+      "images": {
+        "main": {
+          "source_px": "521x521",
+          "method": "white-background cut-out",
+          "upscale": 3.31,
+          "product_share_of_source": 0.41,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3367729117264/biotherm-lait-corporel-anti-drying-body-milk-400ml.jpg",
+          "path": "images/3367729117264/biotherm-lait-corporel-anti-drying-body-milk-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3367729117264"
+      ]
+    },
+    {
+      "barcode": "6295199800317",
+      "slug": "armaf-odyssey-limoni-fresh-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.53,
+          "product_share_of_source": 0.12,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199800317/armaf-odyssey-limoni-fresh-body-spray-200ml.jpg",
+          "path": "images/6295199800317/armaf-odyssey-limoni-fresh-body-spray-200ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.26,
+          "product_share_of_source": 0.33,
+          "source_file": "box (3).webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199800317/armaf-odyssey-limoni-fresh-body-spray-200ml-with-box.jpg",
+          "path": "images/6295199800317/armaf-odyssey-limoni-fresh-body-spray-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616305824912",
+      "slug": "adidas-uefa-champions-league-goal-deo-body-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "188x800",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.36,
+          "product_share_of_source": 0.91,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305824912/adidas-uefa-champions-league-goal-deo-body-spray-150ml.jpg",
+          "path": "images/3616305824912/adidas-uefa-champions-league-goal-deo-body-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616305824912"
+      ]
+    },
+    {
+      "barcode": "3367729018981",
+      "slug": "biotherm-deo-pure-roll-on-antiperspirant-75ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.7,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3367729018981/biotherm-deo-pure-roll-on-antiperspirant-75ml.jpg",
+          "path": "images/3367729018981/biotherm-deo-pure-roll-on-antiperspirant-75ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.41,
+          "product_share_of_source": 0.39,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3367729018981/biotherm-deo-pure-roll-on-antiperspirant-75ml-with-box.jpg",
+          "path": "images/3367729018981/biotherm-deo-pure-roll-on-antiperspirant-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017867",
+      "slug": "ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks",
+      "images": {
+        "main": {
+          "source_px": "1425x1425",
+          "method": "white-background cut-out",
+          "upscale": 1.34,
+          "product_share_of_source": 0.38,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks.jpg"
+        },
+        "box": {
+          "source_px": "1425x1425",
+          "method": "white-background cut-out",
+          "upscale": 1.39,
+          "product_share_of_source": 0.56,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-with-box.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346233439",
+      "slug": "britney-spears-prerogative-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 3.12,
+          "product_share_of_source": 0.21,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346233439/britney-spears-prerogative-fragrance-mist-236ml.jpg",
+          "path": "images/0719346233439/britney-spears-prerogative-fragrance-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346233439"
+      ]
+    },
+    {
+      "barcode": "8411061804995",
+      "slug": "antonio-banderas-blue-seduction-for-women-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.17,
+          "product_share_of_source": 0.29,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061804995/antonio-banderas-blue-seduction-for-women-deodorant-spray-150ml.jpg",
+          "path": "images/8411061804995/antonio-banderas-blue-seduction-for-women-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061804995"
+      ]
+    },
+    {
+      "barcode": "3380810458169",
+      "slug": "clarins-moisture-rich-body-lotion-400ml",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 3.06,
+          "product_share_of_source": 0.24,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810458169/clarins-moisture-rich-body-lotion-400ml.jpg",
+          "path": "images/3380810458169/clarins-moisture-rich-body-lotion-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3380810458169"
+      ]
+    },
+    {
+      "barcode": "3616303440787",
+      "slug": "adidas-ice-dive-deodorant-body-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.46,
+          "product_share_of_source": 0.26,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303440787/adidas-ice-dive-deodorant-body-spray-150ml.jpg",
+          "path": "images/3616303440787/adidas-ice-dive-deodorant-body-spray-150ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.26,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303440787/adidas-ice-dive-deodorant-body-spray-150ml-with-box.jpg",
+          "path": "images/3616303440787/adidas-ice-dive-deodorant-body-spray-150ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015190687",
+      "slug": "armaf-odyssey-tyrant-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.29,
+          "product_share_of_source": 0.33,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190687/armaf-odyssey-tyrant-body-spray-200ml.jpg",
+          "path": "images/6294015190687/armaf-odyssey-tyrant-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6294015190687"
+      ]
+    },
+    {
+      "barcode": "6295199802366",
+      "slug": "armaf-club-de-nuit-untold-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "495x619",
+          "method": "white-background cut-out",
+          "upscale": 3.81,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199802366/armaf-club-de-nuit-untold-body-spray-200ml.jpg",
+          "path": "images/6295199802366/armaf-club-de-nuit-untold-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199802366"
+      ]
+    },
+    {
+      "barcode": "0017854064836",
+      "slug": "baylis-harding-jasmine-apple-blossom-antibacterial-hand-wash-500ml",
+      "images": {
+        "main": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 4.87,
+          "product_share_of_source": 0.05,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854064836/baylis-harding-jasmine-apple-blossom-antibacterial-hand-wash-500ml.jpg",
+          "path": "images/0017854064836/baylis-harding-jasmine-apple-blossom-antibacterial-hand-wash-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854064836"
+      ]
+    },
+    {
+      "barcode": "6295199802373",
+      "slug": "armaf-club-de-nuit-blue-iconic-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.24,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199802373/armaf-club-de-nuit-blue-iconic-body-spray-200ml.jpg",
+          "path": "images/6295199802373/armaf-club-de-nuit-blue-iconic-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199802373"
+      ]
+    },
+    {
+      "barcode": "3380810469585",
+      "slug": "clarins-hand-nail-treatment-cream-100ml",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.34,
+          "product_share_of_source": 0.24,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810469585/clarins-hand-nail-treatment-cream-100ml.jpg",
+          "path": "images/3380810469585/clarins-hand-nail-treatment-cream-100ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.77,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810469585/clarins-hand-nail-treatment-cream-100ml-with-box.jpg",
+          "path": "images/3380810469585/clarins-hand-nail-treatment-cream-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3414202000329",
+      "slug": "davidoff-cool-water-deodorant-stick-70g",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.5,
+          "product_share_of_source": 0.42,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414202000329/davidoff-cool-water-deodorant-stick-70g.jpg",
+          "path": "images/3414202000329/davidoff-cool-water-deodorant-stick-70g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3414202000329"
+      ]
+    },
+    {
+      "barcode": "0812256021674",
+      "slug": "ariana-grande-ari-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "630x630",
+          "method": "white-background cut-out",
+          "upscale": 2.85,
+          "product_share_of_source": 0.23,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256021674/ariana-grande-ari-body-mist-236ml.jpg",
+          "path": "images/0812256021674/ariana-grande-ari-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0812256021674"
+      ]
+    },
+    {
+      "barcode": "6295199802380",
+      "slug": "armaf-club-de-nuit-white-imperiale-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "256x720",
+          "method": "white-background cut-out",
+          "upscale": 2.44,
+          "product_share_of_source": 0.79,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199802380/armaf-club-de-nuit-white-imperiale-body-spray-200ml.jpg",
+          "path": "images/6295199802380/armaf-club-de-nuit-white-imperiale-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199802380"
+      ]
+    },
+    {
+      "barcode": "0020714131173",
+      "slug": "clinique-for-men-antiperspirant-deodorant-roll-on-75ml",
+      "images": {
+        "main": {
+          "source_px": "630x630",
+          "method": "white-background cut-out",
+          "upscale": 2.73,
+          "product_share_of_source": 0.32,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714131173/clinique-for-men-antiperspirant-deodorant-roll-on-75ml.jpg",
+          "path": "images/0020714131173/clinique-for-men-antiperspirant-deodorant-roll-on-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0020714131173"
+      ]
+    },
+    {
+      "barcode": "5050456522828",
+      "slug": "cerruti-1881-pour-homme-deodorant-stick-75ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.95,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456522828/cerruti-1881-pour-homme-deodorant-stick-75ml.jpg",
+          "path": "images/5050456522828/cerruti-1881-pour-homme-deodorant-stick-75ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.87,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456522828/cerruti-1881-pour-homme-deodorant-stick-75ml-with-box.jpg",
+          "path": "images/5050456522828/cerruti-1881-pour-homme-deodorant-stick-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061347508",
+      "slug": "carolina-herrera-212-men-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061347508/carolina-herrera-212-men-deodorant-stick-75g.jpg",
+          "path": "images/8411061347508/carolina-herrera-212-men-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061347508"
+      ]
+    },
+    {
+      "barcode": "3337875597210",
+      "slug": "cerave-moisturising-lotion-236ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 4.17,
+          "product_share_of_source": 0.09,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3337875597210/cerave-moisturising-lotion-236ml.jpg",
+          "path": "images/3337875597210/cerave-moisturising-lotion-236ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.61,
+          "product_share_of_source": 0.24,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3337875597210/cerave-moisturising-lotion-236ml-with-box.jpg",
+          "path": "images/3337875597210/cerave-moisturising-lotion-236ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
