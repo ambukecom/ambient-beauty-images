@@ -4820,5 +4820,26 @@
   "reason": "Only the main photo is attached – no box photo on the product",
   "date": "06/12/2026",
   "title": "Lacoste L.12.12 Rose Eau de Parfum 100ml"
+ },
+ "3474637153502": {
+  "media": [
+   "75228240019796"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (main photo checked: correct product, clean cut-out); no with-box photo on the listing",
+  "date": "07/12/2026",
+  "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Rinse-Off Serum 250ml"
+ },
+ "3386460133777": {
+  "media": [
+   "75396059529556",
+   "75396059562324"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "07/12/2026",
+  "title": "Mont Blanc Legend Red Eau de Parfum 50ml Gift Set with 100ml Shower Gel"
  }
 }
