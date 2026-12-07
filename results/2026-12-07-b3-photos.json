@@ -1,0 +1,422 @@
+{
+  "job_id": "2026-12-07-b3-photos",
+  "items": [
+    {
+      "barcode": "0085715952424",
+      "slug": "dkny-be-delicious-ice-pop-citrus-splash-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.87,
+          "product_share_of_source": 0.49,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715952424/dkny-be-delicious-ice-pop-citrus-splash-eau-de-parfum-50ml.jpg",
+          "path": "images/0085715952424/dkny-be-delicious-ice-pop-citrus-splash-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.42,
+          "product_share_of_source": 0.57,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715952424/dkny-be-delicious-ice-pop-citrus-splash-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/0085715952424/dkny-be-delicious-ice-pop-citrus-splash-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015144291",
+      "slug": "armaf-club-de-nuit-milestone-soap-130g",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.45,
+          "product_share_of_source": 0.33,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015144291/armaf-club-de-nuit-milestone-soap-130g.jpg",
+          "path": "images/6294015144291/armaf-club-de-nuit-milestone-soap-130g.jpg"
+        },
+        "box": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 7.29,
+          "product_share_of_source": 0.02,
+          "source_file": "box (2).webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015144291/armaf-club-de-nuit-milestone-soap-130g-with-box.jpg",
+          "path": "images/6294015144291/armaf-club-de-nuit-milestone-soap-130g-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "6295199800294",
+      "slug": "armaf-odyssey-candee-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 5.34,
+          "product_share_of_source": 0.14,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199800294/armaf-odyssey-candee-body-spray-200ml.jpg",
+          "path": "images/6295199800294/armaf-odyssey-candee-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199800294"
+      ]
+    },
+    {
+      "barcode": "6295199800300",
+      "slug": "armaf-odyssey-spectra-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.26,
+          "product_share_of_source": 0.33,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199800300/armaf-odyssey-spectra-body-spray-200ml.jpg",
+          "path": "images/6295199800300/armaf-odyssey-spectra-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199800300"
+      ]
+    },
+    {
+      "barcode": "0017854109698",
+      "slug": "baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.08,
+          "product_share_of_source": 0.31,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854109698/baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g.jpg",
+          "path": "images/0017854109698/baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854109698"
+      ]
+    },
+    {
+      "barcode": "0719346635035",
+      "slug": "britney-spears-midnight-fantasy-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "184x800",
+          "method": "white-background cut-out",
+          "upscale": 2.31,
+          "product_share_of_source": 0.93,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346635035/britney-spears-midnight-fantasy-fragrance-mist-236ml.jpg",
+          "path": "images/0719346635035/britney-spears-midnight-fantasy-fragrance-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346635035"
+      ]
+    },
+    {
+      "barcode": "0719346621236",
+      "slug": "britney-spears-curious-fine-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.08,
+          "product_share_of_source": 0.18,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346621236/britney-spears-curious-fine-fragrance-mist-236ml.jpg",
+          "path": "images/0719346621236/britney-spears-curious-fine-fragrance-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346621236"
+      ]
+    },
+    {
+      "barcode": "0812256027591",
+      "slug": "ariana-grande-thank-u-next-20-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.81,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256027591/ariana-grande-thank-u-next-20-body-mist-236ml.jpg",
+          "path": "images/0812256027591/ariana-grande-thank-u-next-20-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0812256027591"
+      ]
+    },
+    {
+      "barcode": "8411061938232",
+      "slug": "antonio-banderas-power-of-seduction-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 8.73,
+          "product_share_of_source": 0.07,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061938232/antonio-banderas-power-of-seduction-deodorant-spray-150ml.jpg",
+          "path": "images/8411061938232/antonio-banderas-power-of-seduction-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061938232"
+      ]
+    },
+    {
+      "barcode": "5060523017461",
+      "slug": "ted-baker-amelia-eau-de-toilette-50ml-gift-set-with-100ml-hand-cream",
+      "images": {
+        "main": {
+          "source_px": "445x270",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.71,
+          "product_share_of_source": 1.0,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017461/ted-baker-amelia-eau-de-toilette-50ml-gift-set-with-100ml-hand-cream.jpg",
+          "path": "images/5060523017461/ted-baker-amelia-eau-de-toilette-50ml-gift-set-with-100ml-hand-cream.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060523017461"
+      ]
+    },
+    {
+      "barcode": "0812256022381",
+      "slug": "ariana-grande-sweet-like-candy-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "549x824",
+          "method": "white-background cut-out",
+          "upscale": 3.12,
+          "product_share_of_source": 0.16,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256022381/ariana-grande-sweet-like-candy-body-mist-236ml.jpg",
+          "path": "images/0812256022381/ariana-grande-sweet-like-candy-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0812256022381"
+      ]
+    },
+    {
+      "barcode": "5060523019175",
+      "slug": "ted-baker-w-eau-de-toilette-30ml-gift-set-with-150ml-body-wash",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.31,
+          "product_share_of_source": 0.39,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523019175/ted-baker-w-eau-de-toilette-30ml-gift-set-with-150ml-body-wash.jpg",
+          "path": "images/5060523019175/ted-baker-w-eau-de-toilette-30ml-gift-set-with-150ml-body-wash.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060523019175"
+      ]
+    },
+    {
+      "barcode": "3614225971518",
+      "slug": "calvin-klein-ck-one-deodorant-spray-150ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 3614225971518",
+        "no box photo in folder 3614225971518"
+      ]
+    },
+    {
+      "barcode": "0812256023104",
+      "slug": "ariana-grande-moonlight-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256023104/ariana-grande-moonlight-body-mist-236ml.jpg",
+          "path": "images/0812256023104/ariana-grande-moonlight-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0812256023104"
+      ]
+    },
+    {
+      "barcode": "6294015190694",
+      "slug": "armaf-odyssey-wild-one-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.28,
+          "product_share_of_source": 0.22,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190694/armaf-odyssey-wild-one-body-spray-200ml.jpg",
+          "path": "images/6294015190694/armaf-odyssey-wild-one-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6294015190694"
+      ]
+    },
+    {
+      "barcode": "0022548155073",
+      "slug": "dkny-be-100-delicious-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.61,
+          "product_share_of_source": 0.59,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548155073/dkny-be-100-delicious-eau-de-parfum-100ml.jpg",
+          "path": "images/0022548155073/dkny-be-100-delicious-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.64,
+          "product_share_of_source": 0.38,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548155073/dkny-be-100-delicious-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0022548155073/dkny-be-100-delicious-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295199802403",
+      "slug": "armaf-club-de-nuit-sillage-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.25,
+          "product_share_of_source": 0.17,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199802403/armaf-club-de-nuit-sillage-body-spray-200ml.jpg",
+          "path": "images/6295199802403/armaf-club-de-nuit-sillage-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199802403"
+      ]
+    },
+    {
+      "barcode": "0085715809964",
+      "slug": "dunhill-driven-eau-de-toilette-100ml-gift-set-with-15ml-spray-and-90ml-shower-gel",
+      "images": {
+        "main": {
+          "source_px": "736x503",
+          "method": "white-background cut-out",
+          "upscale": 2.71,
+          "product_share_of_source": 0.58,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715809964/dunhill-driven-eau-de-toilette-100ml-gift-set-with-15ml-spray-and-90ml-shower-gel.jpg",
+          "path": "images/0085715809964/dunhill-driven-eau-de-toilette-100ml-gift-set-with-15ml-spray-and-90ml-shower-gel.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715809964"
+      ]
+    },
+    {
+      "barcode": "8411061081228",
+      "slug": "antonio-banderas-blue-seduction-for-men-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.94,
+          "product_share_of_source": 0.27,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061081228/antonio-banderas-blue-seduction-for-men-deodorant-spray-150ml.jpg",
+          "path": "images/8411061081228/antonio-banderas-blue-seduction-for-men-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061081228"
+      ]
+    },
+    {
+      "barcode": "3386460148269",
+      "slug": "kate-spade-cherie-eau-de-parfum-100ml-gift-set-with-75ml-spray-and-100ml-body-lotion",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.85,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460148269/kate-spade-cherie-eau-de-parfum-100ml-gift-set-with-75ml-spray-and-100ml-body-lotion.jpg",
+          "path": "images/3386460148269/kate-spade-cherie-eau-de-parfum-100ml-gift-set-with-75ml-spray-and-100ml-body-lotion.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460148269"
+      ]
+    },
+    {
+      "barcode": "8886467049477",
+      "slug": "brut-attraction-totale-all-in-one-hair-body-shower-gel-500ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.71,
+          "product_share_of_source": 0.1,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467049477/brut-attraction-totale-all-in-one-hair-body-shower-gel-500ml.jpg",
+          "path": "images/8886467049477/brut-attraction-totale-all-in-one-hair-body-shower-gel-500ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.43,
+          "product_share_of_source": 0.58,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467049477/brut-attraction-totale-all-in-one-hair-body-shower-gel-500ml-with-box.jpg",
+          "path": "images/8886467049477/brut-attraction-totale-all-in-one-hair-body-shower-gel-500ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0088300108978",
+      "slug": "calvin-klein-ck-one-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "630x630",
+          "method": "white-background cut-out",
+          "upscale": 8.82,
+          "product_share_of_source": 0.07,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300108978/calvin-klein-ck-one-deodorant-stick-75g.jpg",
+          "path": "images/0088300108978/calvin-klein-ck-one-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0088300108978"
+      ]
+    }
+  ]
+}
