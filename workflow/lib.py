@@ -60,6 +60,7 @@ BRAND_COL = {
     "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212", "Joop!": "711281770836", "Louis Cardin": "739099050324",
     "Medicube": "716427460948", "Atralia": "715894227284",
     "Valentino": "668574122324", "Viktor & Rolf": "713807593812", "Cavalier": "739684090196", "DKNY": "709541101908", "Kate Spade": "739820962132",
+    "Biotherm": "715683987796", "Baylis & Harding": "739925983572",
 }
 
 # ---- taxonomy + Google product category ----
@@ -67,7 +68,8 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "shampoo": "hb-3-10-13-3", "conditioner": "hb-3-10-13-1", "hair-treatment": "hb-3-10-14",
          "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1",
          "body-scrub": "hb-3-2-1-12", "body-mist": "hb-3-2-8-1",
-         "deodorant": "hb-3-5-2", "bar-soap": "hb-3-2-1-1", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23"}
+         "deodorant": "hb-3-5-2", "bar-soap": "hb-3-2-1-1", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23",
+         "bath-bomb": "hb-3-2-1-11", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1"}
 GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915}
 
 # ---- metaobject IDs (category metafields) ----
@@ -188,7 +190,7 @@ def metafields(p_json, ids, path="."):
             if ref:
                 L.append({"ownerId": pid, "namespace": "shopify", "key": key,
                           "type": "list.metaobject_reference", "value": json.dumps(ref)})
-        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
+        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
             s("target-gender", [p["gender"]])
         for key, labels in p.get("mf", {}).items():
             s(key, labels)
