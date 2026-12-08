@@ -1,0 +1,346 @@
+{
+  "job_id": "2026-12-08-b1-photos",
+  "items": [
+    {
+      "barcode": "6295199802397",
+      "slug": "armaf-club-de-nuit-milestone-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.57,
+          "product_share_of_source": 0.09,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199802397/armaf-club-de-nuit-milestone-body-spray-200ml.jpg",
+          "path": "images/6295199802397/armaf-club-de-nuit-milestone-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295199802397"
+      ]
+    },
+    {
+      "barcode": "6294015190700",
+      "slug": "armaf-odyssey-aqua-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.27,
+          "product_share_of_source": 0.32,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190700/armaf-odyssey-aqua-body-spray-200ml.jpg",
+          "path": "images/6294015190700/armaf-odyssey-aqua-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6294015190700"
+      ]
+    },
+    {
+      "barcode": "3607342020849",
+      "slug": "calvin-klein-ck-free-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "1200x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.29,
+          "product_share_of_source": 0.44,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342020849/calvin-klein-ck-free-deodorant-stick-75g.jpg",
+          "path": "images/3607342020849/calvin-klein-ck-free-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3607342020849"
+      ]
+    },
+    {
+      "barcode": "3614223736003",
+      "slug": "adidas-adipure-for-men-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.48,
+          "product_share_of_source": 0.26,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614223736003/adidas-adipure-for-men-deodorant-spray-150ml.jpg",
+          "path": "images/3614223736003/adidas-adipure-for-men-deodorant-spray-150ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.26,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614223736003/adidas-adipure-for-men-deodorant-spray-150ml-with-box.jpg",
+          "path": "images/3614223736003/adidas-adipure-for-men-deodorant-spray-150ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222089337",
+      "slug": "issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.0,
+          "product_share_of_source": 0.56,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222089337/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick.jpg",
+          "path": "images/3423222089337/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222089337"
+      ]
+    },
+    {
+      "barcode": "5060412679091",
+      "slug": "ted-baker-polly-eau-de-toilette-50ml-gift-set-with-cardholder",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.65,
+          "product_share_of_source": 0.49,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679091/ted-baker-polly-eau-de-toilette-50ml-gift-set-with-cardholder.jpg",
+          "path": "images/5060412679091/ted-baker-polly-eau-de-toilette-50ml-gift-set-with-cardholder.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.52,
+          "product_share_of_source": 0.31,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679091/ted-baker-polly-eau-de-toilette-50ml-gift-set-with-cardholder-with-box.jpg",
+          "path": "images/5060412679091/ted-baker-polly-eau-de-toilette-50ml-gift-set-with-cardholder-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0017854110175",
+      "slug": "baylis-harding-jojoba-vanilla-almond-oil-bath-fizzer-gift-set-3-x-120g",
+      "images": {
+        "main": {
+          "source_px": "569x418",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.48,
+          "product_share_of_source": 0.56,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854110175/baylis-harding-jojoba-vanilla-almond-oil-bath-fizzer-gift-set-3-x-120g.jpg",
+          "path": "images/0017854110175/baylis-harding-jojoba-vanilla-almond-oil-bath-fizzer-gift-set-3-x-120g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854110175"
+      ]
+    },
+    {
+      "barcode": "3616303441043",
+      "slug": "adidas-victory-league-deodorant-body-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.26,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303441043/adidas-victory-league-deodorant-body-spray-150ml.jpg",
+          "path": "images/3616303441043/adidas-victory-league-deodorant-body-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616303441043"
+      ]
+    },
+    {
+      "barcode": "0017854110281",
+      "slug": "baylis-harding-wild-fig-pomegranate-bath-fizzer-gift-set-3-x-100g",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 4.54,
+          "product_share_of_source": 0.14,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854110281/baylis-harding-wild-fig-pomegranate-bath-fizzer-gift-set-3-x-100g.jpg",
+          "path": "images/0017854110281/baylis-harding-wild-fig-pomegranate-bath-fizzer-gift-set-3-x-100g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854110281"
+      ]
+    },
+    {
+      "barcode": "6294015190670",
+      "slug": "armaf-odyssey-mega-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 5.5,
+          "product_share_of_source": 0.1,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190670/armaf-odyssey-mega-body-spray-200ml.jpg",
+          "path": "images/6294015190670/armaf-odyssey-mega-body-spray-200ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.45,
+          "product_share_of_source": 0.28,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190670/armaf-odyssey-mega-body-spray-200ml-with-box.jpg",
+          "path": "images/6294015190670/armaf-odyssey-mega-body-spray-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3367729021028",
+      "slug": "biotherm-homme-day-control-deodorant-roll-on-75ml",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.57,
+          "product_share_of_source": 0.44,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3367729021028/biotherm-homme-day-control-deodorant-roll-on-75ml.jpg",
+          "path": "images/3367729021028/biotherm-homme-day-control-deodorant-roll-on-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3367729021028"
+      ]
+    },
+    {
+      "barcode": "3666057220852",
+      "slug": "clarins-body-smoothing-moisture-milk-400ml",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.63,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057220852/clarins-body-smoothing-moisture-milk-400ml.jpg",
+          "path": "images/3666057220852/clarins-body-smoothing-moisture-milk-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3666057220852"
+      ]
+    },
+    {
+      "barcode": "0088300606702",
+      "slug": "calvin-klein-obsession-for-men-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.34,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300606702/calvin-klein-obsession-for-men-deodorant-stick-75g.jpg",
+          "path": "images/0088300606702/calvin-klein-obsession-for-men-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0088300606702"
+      ]
+    },
+    {
+      "barcode": "8411061805916",
+      "slug": "carolina-herrera-212-vip-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 2.67,
+          "product_share_of_source": 0.56,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061805916/carolina-herrera-212-vip-deodorant-spray-150ml.jpg",
+          "path": "images/8411061805916/carolina-herrera-212-vip-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061805916"
+      ]
+    },
+    {
+      "barcode": "0719346636933",
+      "slug": "britney-spears-fantasy-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346636933/britney-spears-fantasy-fragrance-mist-236ml.jpg",
+          "path": "images/0719346636933/britney-spears-fantasy-fragrance-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346636933"
+      ]
+    },
+    {
+      "barcode": "0810101503863",
+      "slug": "ariana-grande-mod-blush-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.29,
+          "product_share_of_source": 0.22,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101503863/ariana-grande-mod-blush-body-mist-236ml.jpg",
+          "path": "images/0810101503863/ariana-grande-mod-blush-body-mist-236ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.19,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101503863/ariana-grande-mod-blush-body-mist-236ml-with-box.jpg",
+          "path": "images/0810101503863/ariana-grande-mod-blush-body-mist-236ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222142261",
+      "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 4.17,
+          "product_share_of_source": 0.42,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel.jpg",
+          "path": "images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.54,
+          "product_share_of_source": 0.4,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-with-box.jpg",
+          "path": "images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
