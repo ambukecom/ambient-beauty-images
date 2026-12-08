@@ -61,6 +61,7 @@ BRAND_COL = {
     "Medicube": "716427460948", "Atralia": "715894227284",
     "Valentino": "668574122324", "Viktor & Rolf": "713807593812", "Cavalier": "739684090196", "DKNY": "709541101908", "Kate Spade": "739820962132",
     "Biotherm": "715683987796", "Baylis & Harding": "739925983572", "Brut": "739961176404", "CeraVe": "668574253396",
+    "Guess": "709543002452", "HRX": "740102504788",
 }
 
 # ---- taxonomy + Google product category ----

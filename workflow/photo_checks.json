@@ -5490,5 +5490,26 @@
   "reason": "Only the box photo is attached – no main photo on the product",
   "date": "08/12/2026",
   "title": "Bvlgari Rose Goldea Blossom Delight Eau de Parfum 50ml Gift Set with 75ml Body Milk"
+ },
+ "3274872451186": {
+  "media": [
+   "74974849007956"
+  ],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo (only photo attached): bottle cut-out washed out and ragged at the bottom right edge; no main photo",
+  "date": "08/12/2026",
+  "title": "Givenchy Irresistible Hair Mist 35ml"
+ },
+ "3616302498567": {
+  "media": [
+   "75181345145172",
+   "75181345177940"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "08/12/2026",
+  "title": "Hugo Boss Boss Bottled Shower Gel 150ml"
  }
 }
