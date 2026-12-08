@@ -1,0 +1,768 @@
+{
+  "job_id": "2026-12-08-b4-photos",
+  "items": [
+    {
+      "barcode": "0085805559502",
+      "slug": "elizabeth-arden-red-door-cream-deodorant-43g",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.72,
+          "product_share_of_source": 0.3,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805559502/elizabeth-arden-red-door-cream-deodorant-43g.jpg",
+          "path": "images/0085805559502/elizabeth-arden-red-door-cream-deodorant-43g.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.74,
+          "product_share_of_source": 0.63,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805559502/elizabeth-arden-red-door-cream-deodorant-43g-with-box.jpg",
+          "path": "images/0085805559502/elizabeth-arden-red-door-cream-deodorant-43g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0737052992785",
+      "slug": "hugo-boss-boss-the-scent-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "222x800",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 5.91,
+          "product_share_of_source": 0.14,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052992785/hugo-boss-boss-the-scent-deodorant-spray-150ml.jpg",
+          "path": "images/0737052992785/hugo-boss-boss-the-scent-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052992785"
+      ]
+    },
+    {
+      "barcode": "0085805055097",
+      "slug": "elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml",
+      "images": {
+        "main": {
+          "source_px": "720x720",
+          "method": "white-background cut-out",
+          "upscale": 2.99,
+          "product_share_of_source": 0.26,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805055097/elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml.jpg",
+          "path": "images/0085805055097/elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805055097"
+      ]
+    },
+    {
+      "barcode": "0085805548780",
+      "slug": "elizabeth-arden-sunflowers-fine-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "104x445",
+          "method": "white-background cut-out",
+          "upscale": 4.29,
+          "product_share_of_source": 0.89,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805548780/elizabeth-arden-sunflowers-fine-fragrance-mist-236ml.jpg",
+          "path": "images/0085805548780/elizabeth-arden-sunflowers-fine-fragrance-mist-236ml.jpg"
+        },
+        "box": {
+          "source_px": "522x587",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.18,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805548780/elizabeth-arden-sunflowers-fine-fragrance-mist-236ml-with-box.jpg",
+          "path": "images/0085805548780/elizabeth-arden-sunflowers-fine-fragrance-mist-236ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805254490",
+      "slug": "elizabeth-arden-green-tea-citron-freesia-honey-drops-body-cream-500ml",
+      "images": {
+        "main": {
+          "source_px": "342x403",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 4.27,
+          "product_share_of_source": 1.0,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805254490/elizabeth-arden-green-tea-citron-freesia-honey-drops-body-cream-500ml.jpg",
+          "path": "images/0085805254490/elizabeth-arden-green-tea-citron-freesia-honey-drops-body-cream-500ml.jpg"
+        },
+        "box": {
+          "source_px": "522x522",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 5.28,
+          "product_share_of_source": 0.32,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805254490/elizabeth-arden-green-tea-citron-freesia-honey-drops-body-cream-500ml-with-box.jpg",
+          "path": "images/0085805254490/elizabeth-arden-green-tea-citron-freesia-honey-drops-body-cream-500ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8435415052382",
+      "slug": "jean-paul-gaultier-scandal-pour-homme-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "1150x1150",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.41,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415052382/jean-paul-gaultier-scandal-pour-homme-deodorant-stick-75g.jpg",
+          "path": "images/8435415052382/jean-paul-gaultier-scandal-pour-homme-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8435415052382"
+      ]
+    },
+    {
+      "barcode": "8901027701067",
+      "slug": "hrx-charge-deodorant-body-spray-250ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.14,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701067/hrx-charge-deodorant-body-spray-250ml.jpg",
+          "path": "images/8901027701067/hrx-charge-deodorant-body-spray-250ml.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.45,
+          "product_share_of_source": 0.34,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701067/hrx-charge-deodorant-body-spray-250ml-with-box.jpg",
+          "path": "images/8901027701067/hrx-charge-deodorant-body-spray-250ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715962119",
+      "slug": "dkny-be-delicious-ice-pop-citrus-splash-fragrance-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.19,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962119/dkny-be-delicious-ice-pop-citrus-splash-fragrance-mist-250ml.jpg",
+          "path": "images/0085715962119/dkny-be-delicious-ice-pop-citrus-splash-fragrance-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715962119"
+      ]
+    },
+    {
+      "barcode": "0085805071387",
+      "slug": "elizabeth-arden-green-tea-honey-drops-body-cream-500ml",
+      "images": {
+        "main": {
+          "source_px": "549x824",
+          "method": "white-background cut-out",
+          "upscale": 4.22,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805071387/elizabeth-arden-green-tea-honey-drops-body-cream-500ml.jpg",
+          "path": "images/0085805071387/elizabeth-arden-green-tea-honey-drops-body-cream-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805071387"
+      ]
+    },
+    {
+      "barcode": "0085715950574",
+      "slug": "dkny-be-delicious-orchard-st-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 4.33,
+          "product_share_of_source": 0.17,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950574/dkny-be-delicious-orchard-st-body-mist-250ml.jpg",
+          "path": "images/0085715950574/dkny-be-delicious-orchard-st-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715950574"
+      ]
+    },
+    {
+      "barcode": "0085805259198",
+      "slug": "elizabeth-arden-eight-hour-daily-hydrating-body-lotion-380ml",
+      "images": {
+        "main": {
+          "source_px": "713x713",
+          "method": "white-background cut-out",
+          "upscale": 2.51,
+          "product_share_of_source": 0.3,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805259198/elizabeth-arden-eight-hour-daily-hydrating-body-lotion-380ml.jpg",
+          "path": "images/0085805259198/elizabeth-arden-eight-hour-daily-hydrating-body-lotion-380ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805259198"
+      ]
+    },
+    {
+      "barcode": "8901027701050",
+      "slug": "hrx-edge-deodorant-body-spray-250ml",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.73,
+          "product_share_of_source": 0.41,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701050/hrx-edge-deodorant-body-spray-250ml.jpg",
+          "path": "images/8901027701050/hrx-edge-deodorant-body-spray-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8901027701050"
+      ]
+    },
+    {
+      "barcode": "0085805260125",
+      "slug": "elizabeth-arden-green-tea-coconut-breeze-honey-drops-body-cream-500ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1500",
+          "method": "white-background cut-out",
+          "upscale": 2.64,
+          "product_share_of_source": 0.08,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805260125/elizabeth-arden-green-tea-coconut-breeze-honey-drops-body-cream-500ml.jpg",
+          "path": "images/0085805260125/elizabeth-arden-green-tea-coconut-breeze-honey-drops-body-cream-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805260125"
+      ]
+    },
+    {
+      "barcode": "0085715950581",
+      "slug": "dkny-women-energizing-fragrance-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.24,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950581/dkny-women-energizing-fragrance-mist-250ml.jpg",
+          "path": "images/0085715950581/dkny-women-energizing-fragrance-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715950581"
+      ]
+    },
+    {
+      "barcode": "0737052354996",
+      "slug": "hugo-boss-boss-bottled-deodorant-stick-75ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.54,
+          "product_share_of_source": 0.35,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052354996/hugo-boss-boss-bottled-deodorant-stick-75ml.jpg",
+          "path": "images/0737052354996/hugo-boss-boss-bottled-deodorant-stick-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052354996"
+      ]
+    },
+    {
+      "barcode": "0085715950703",
+      "slug": "dkny-be-delicious-bay-breeze-body-mist-250ml",
+      "images": {},
+      "problems": [
+        "no main photo in folder 0085715950703",
+        "no box photo in folder 0085715950703"
+      ]
+    },
+    {
+      "barcode": "8435415007542",
+      "slug": "jean-paul-gaultier-scandal-body-lotion-200ml",
+      "images": {
+        "main": {
+          "source_px": "528x528",
+          "method": "white-background cut-out",
+          "upscale": 6.39,
+          "product_share_of_source": 0.19,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415007542/jean-paul-gaultier-scandal-body-lotion-200ml.jpg",
+          "path": "images/8435415007542/jean-paul-gaultier-scandal-body-lotion-200ml.jpg"
+        },
+        "box": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.9,
+          "product_share_of_source": 0.67,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415007542/jean-paul-gaultier-scandal-body-lotion-200ml-with-box.jpg",
+          "path": "images/8435415007542/jean-paul-gaultier-scandal-body-lotion-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715962096",
+      "slug": "dkny-be-delicious-ice-pop-very-cherry-fragrance-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "229x800",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.31,
+          "product_share_of_source": 0.93,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962096/dkny-be-delicious-ice-pop-very-cherry-fragrance-mist-250ml.jpg",
+          "path": "images/0085715962096/dkny-be-delicious-ice-pop-very-cherry-fragrance-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715962096"
+      ]
+    },
+    {
+      "barcode": "0085805251642",
+      "slug": "elizabeth-arden-red-door-body-lotion-200ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.1,
+          "product_share_of_source": 0.35,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805251642/elizabeth-arden-red-door-body-lotion-200ml.jpg",
+          "path": "images/0085805251642/elizabeth-arden-red-door-body-lotion-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805251642"
+      ]
+    },
+    {
+      "barcode": "8901027701036",
+      "slug": "hrx-extreme-deodorant-body-spray-250ml",
+      "images": {
+        "main": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 4.18,
+          "product_share_of_source": 0.31,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701036/hrx-extreme-deodorant-body-spray-250ml.jpg",
+          "path": "images/8901027701036/hrx-extreme-deodorant-body-spray-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8901027701036"
+      ]
+    },
+    {
+      "barcode": "0085715950529",
+      "slug": "dkny-be-delicious-golden-delicious-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "549x824",
+          "method": "white-background cut-out",
+          "upscale": 3.37,
+          "product_share_of_source": 0.18,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950529/dkny-be-delicious-golden-delicious-body-mist-250ml.jpg",
+          "path": "images/0085715950529/dkny-be-delicious-golden-delicious-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715950529"
+      ]
+    },
+    {
+      "barcode": "0085715950697",
+      "slug": "dkny-be-delicious-lime-mojito-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.71,
+          "product_share_of_source": 0.16,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950697/dkny-be-delicious-lime-mojito-body-mist-250ml.jpg",
+          "path": "images/0085715950697/dkny-be-delicious-lime-mojito-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715950697"
+      ]
+    },
+    {
+      "barcode": "8435415052375",
+      "slug": "jean-paul-gaultier-scandal-pour-homme-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.15,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415052375/jean-paul-gaultier-scandal-pour-homme-deodorant-spray-150ml.jpg",
+          "path": "images/8435415052375/jean-paul-gaultier-scandal-pour-homme-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8435415052375"
+      ]
+    },
+    {
+      "barcode": "0085805228484",
+      "slug": "elizabeth-arden-white-tea-wild-rose-body-cream-384g",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 8.31,
+          "product_share_of_source": 0.11,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g.jpg",
+          "path": "images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.03,
+          "product_share_of_source": 0.83,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g-with-box.jpg",
+          "path": "images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0737052320397",
+      "slug": "hugo-boss-hugo-man-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.83,
+          "product_share_of_source": 0.15,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052320397/hugo-boss-hugo-man-deodorant-spray-150ml.jpg",
+          "path": "images/0737052320397/hugo-boss-hugo-man-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052320397"
+      ]
+    },
+    {
+      "barcode": "0719346635059",
+      "slug": "elizabeth-taylor-sparkling-white-diamonds-body-mist-235ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.55,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346635059/elizabeth-taylor-sparkling-white-diamonds-body-mist-235ml.jpg",
+          "path": "images/0719346635059/elizabeth-taylor-sparkling-white-diamonds-body-mist-235ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346635059"
+      ]
+    },
+    {
+      "barcode": "0085715672964",
+      "slug": "fcuk-her-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715672964/fcuk-her-body-mist-250ml.jpg",
+          "path": "images/0085715672964/fcuk-her-body-mist-250ml.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.12,
+          "product_share_of_source": 0.25,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715672964/fcuk-her-body-mist-250ml-with-box.jpg",
+          "path": "images/0085715672964/fcuk-her-body-mist-250ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805557355",
+      "slug": "elizabeth-arden-white-tea-pure-indulgence-body-cream-400ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.21,
+          "product_share_of_source": 0.52,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557355/elizabeth-arden-white-tea-pure-indulgence-body-cream-400ml.jpg",
+          "path": "images/0085805557355/elizabeth-arden-white-tea-pure-indulgence-body-cream-400ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 9.3,
+          "product_share_of_source": 0.02,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805557355/elizabeth-arden-white-tea-pure-indulgence-body-cream-400ml-with-box.jpg",
+          "path": "images/0085805557355/elizabeth-arden-white-tea-pure-indulgence-body-cream-400ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "3274872390096",
+      "slug": "kenzo-world-body-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872390096/kenzo-world-body-mist-100ml.jpg",
+          "path": "images/3274872390096/kenzo-world-body-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3274872390096"
+      ]
+    },
+    {
+      "barcode": "0085805282707",
+      "slug": "elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 4.78,
+          "product_share_of_source": 0.09,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805282707/elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml.jpg",
+          "path": "images/0085805282707/elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml.jpg"
+        },
+        "box": {
+          "source_px": "549x823",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.0,
+          "product_share_of_source": 0.57,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805282707/elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml-with-box.jpg",
+          "path": "images/0085805282707/elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8435415060400",
+      "slug": "jean-paul-gaultier-le-male-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 2.86,
+          "product_share_of_source": 0.39,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8435415060400/jean-paul-gaultier-le-male-deodorant-stick-75g.jpg",
+          "path": "images/8435415060400/jean-paul-gaultier-le-male-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8435415060400"
+      ]
+    },
+    {
+      "barcode": "0737052320441",
+      "slug": "hugo-boss-hugo-man-deodorant-stick-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.22,
+          "product_share_of_source": 0.31,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052320441/hugo-boss-hugo-man-deodorant-stick-75ml.jpg",
+          "path": "images/0737052320441/hugo-boss-hugo-man-deodorant-stick-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052320441/hugo-boss-hugo-man-deodorant-stick-75ml-with-box.jpg",
+          "path": "images/0737052320441/hugo-boss-hugo-man-deodorant-stick-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715674043",
+      "slug": "fcuk-connect-her-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 3.01,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715674043/fcuk-connect-her-body-mist-250ml.jpg",
+          "path": "images/0085715674043/fcuk-connect-her-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715674043"
+      ]
+    },
+    {
+      "barcode": "0085805248758",
+      "slug": "elizabeth-arden-green-tea-lychee-lime-honey-drops-body-cream-500ml",
+      "images": {
+        "main": {
+          "source_px": "528x528",
+          "method": "white-background cut-out",
+          "upscale": 3.97,
+          "product_share_of_source": 0.2,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805248758/elizabeth-arden-green-tea-lychee-lime-honey-drops-body-cream-500ml.jpg",
+          "path": "images/0085805248758/elizabeth-arden-green-tea-lychee-lime-honey-drops-body-cream-500ml.jpg"
+        },
+        "box": {
+          "source_px": "528x528",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 5.24,
+          "product_share_of_source": 0.32,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805248758/elizabeth-arden-green-tea-lychee-lime-honey-drops-body-cream-500ml-with-box.jpg",
+          "path": "images/0085805248758/elizabeth-arden-green-tea-lychee-lime-honey-drops-body-cream-500ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715323491",
+      "slug": "guess-seductive-noir-women-body-mist-125ml",
+      "images": {
+        "main": {
+          "source_px": "493x493",
+          "method": "white-background cut-out",
+          "upscale": 3.87,
+          "product_share_of_source": 0.25,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715323491/guess-seductive-noir-women-body-mist-125ml.jpg",
+          "path": "images/0085715323491/guess-seductive-noir-women-body-mist-125ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715323491"
+      ]
+    },
+    {
+      "barcode": "8901027701029",
+      "slug": "hrx-impact-deodorant-body-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.26,
+          "source_file": "main (1) (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701029/hrx-impact-deodorant-body-spray-150ml.jpg",
+          "path": "images/8901027701029/hrx-impact-deodorant-body-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8901027701029"
+      ]
+    },
+    {
+      "barcode": "0085715950680",
+      "slug": "dkny-be-delicious-mai-tai-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 5.66,
+          "product_share_of_source": 0.16,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950680/dkny-be-delicious-mai-tai-body-mist-250ml.jpg",
+          "path": "images/0085715950680/dkny-be-delicious-mai-tai-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715950680"
+      ]
+    },
+    {
+      "barcode": "3386460025546",
+      "slug": "jimmy-choo-perfumed-body-lotion-150ml",
+      "images": {
+        "main": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 4.85,
+          "product_share_of_source": 0.23,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460025546/jimmy-choo-perfumed-body-lotion-150ml.jpg",
+          "path": "images/3386460025546/jimmy-choo-perfumed-body-lotion-150ml.jpg"
+        },
+        "box": {
+          "source_px": "420x420",
+          "method": "white-background cut-out",
+          "upscale": 19.55,
+          "product_share_of_source": 0.0,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460025546/jimmy-choo-perfumed-body-lotion-150ml-with-box.jpg",
+          "path": "images/3386460025546/jimmy-choo-perfumed-body-lotion-150ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    }
+  ]
+}

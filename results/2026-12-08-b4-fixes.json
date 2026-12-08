@@ -1,0 +1,435 @@
+{
+  "job_id": "2026-12-08-b4-fixes",
+  "items": [
+    {
+      "barcode": "6291108737101",
+      "slug": "lattafa-velvet-rose-eau-de-parfum-100ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.22,
+          "source_file": "main (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml-fix20261208.jpg",
+          "path": "images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.05,
+          "product_share_of_source": 0.23,
+          "source_file": "box (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml-fix20261208-with-box.jpg",
+          "path": "images/6291108737101/lattafa-velvet-rose-eau-de-parfum-100ml-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360599359",
+      "slug": "maison-alhambra-tonic-ice-eau-de-parfum-100ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.52,
+          "product_share_of_source": 0.46,
+          "source_file": "main (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml-fix20261208.jpg",
+          "path": "images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.35,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml-fix20261208-with-box.jpg",
+          "path": "images/6290360599359/maison-alhambra-tonic-ice-eau-de-parfum-100ml-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548151631",
+      "slug": "tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.32,
+          "product_share_of_source": 0.45,
+          "source_file": "main (2) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548151631/tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set-fix20261208.jpg",
+          "path": "images/0022548151631/tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0022548151631"
+      ]
+    },
+    {
+      "barcode": "7640496672171",
+      "slug": "tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.47,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672171/tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-fix20261208.jpg",
+          "path": "images/7640496672171/tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.47,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672171/tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-fix20261208-with-box.jpg",
+          "path": "images/7640496672171/tommy-hilfiger-tommy-girl-new-york-eau-de-toilette-100ml-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810101501715",
+      "slug": "ariana-grande-god-is-a-woman-body-mist-236ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.38,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101501715/ariana-grande-god-is-a-woman-body-mist-236ml-fix20261208.jpg",
+          "path": "images/0810101501715/ariana-grande-god-is-a-woman-body-mist-236ml-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810101501715"
+      ]
+    },
+    {
+      "barcode": "6294015190694",
+      "slug": "armaf-odyssey-wild-one-body-spray-200ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.28,
+          "product_share_of_source": 0.22,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190694/armaf-odyssey-wild-one-body-spray-200ml-fix20261208.jpg",
+          "path": "images/6294015190694/armaf-odyssey-wild-one-body-spray-200ml-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6294015190694"
+      ]
+    },
+    {
+      "barcode": "3534886897210",
+      "slug": "cavalier-marimare-eau-de-parfum-80ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.37,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897210/cavalier-marimare-eau-de-parfum-80ml-fix20261208.jpg",
+          "path": "images/3534886897210/cavalier-marimare-eau-de-parfum-80ml-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886897210"
+      ]
+    },
+    {
+      "barcode": "3534886897265",
+      "slug": "cavalier-time-leather-eau-de-parfum-100ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.28,
+          "product_share_of_source": 0.6,
+          "source_file": "main (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897265/cavalier-time-leather-eau-de-parfum-100ml-fix20261208.jpg",
+          "path": "images/3534886897265/cavalier-time-leather-eau-de-parfum-100ml-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886897265"
+      ]
+    },
+    {
+      "barcode": "3274872483835",
+      "slug": "kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261208.jpg",
+          "path": "images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.33,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261208-with-box.jpg",
+          "path": "images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222133849",
+      "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.28,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261208.jpg",
+          "path": "images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.36,
+          "product_share_of_source": 0.31,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261208-with-box.jpg",
+          "path": "images/3423222133849/narciso-rodriguez-all-of-me-eau-de-parfum-intense-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017867",
+      "slug": "ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.54,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261208.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.29,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261208-with-box.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496672508",
+      "slug": "tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.58,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672508/tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set-fix20261208.jpg",
+          "path": "images/7640496672508/tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.31,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672508/tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set-fix20261208-with-box.jpg",
+          "path": "images/7640496672508/tommy-hilfiger-tommy-girl-forever-eau-de-toilette-100ml-gift-set-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670399",
+      "slug": "tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.4,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-fix20261208.jpg",
+          "path": "images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.41,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-fix20261208-with-box.jpg",
+          "path": "images/7640496670399/tommy-hilfiger-tommy-girl-summer-2025-eau-de-toilette-100ml-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003822195",
+      "slug": "versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.42,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261208.jpg",
+          "path": "images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8011003822195"
+      ]
+    },
+    {
+      "barcode": "0088300108978",
+      "slug": "calvin-klein-ck-one-deodorant-stick-75g-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.33,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300108978/calvin-klein-ck-one-deodorant-stick-75g-fix20261208.jpg",
+          "path": "images/0088300108978/calvin-klein-ck-one-deodorant-stick-75g-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0088300108978"
+      ]
+    },
+    {
+      "barcode": "3337875597210",
+      "slug": "cerave-moisturising-lotion-236ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.51,
+          "product_share_of_source": 0.23,
+          "source_file": "main (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3337875597210/cerave-moisturising-lotion-236ml-fix20261208.jpg",
+          "path": "images/3337875597210/cerave-moisturising-lotion-236ml-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.25,
+          "product_share_of_source": 0.13,
+          "source_file": "box (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3337875597210/cerave-moisturising-lotion-236ml-fix20261208-with-box.jpg",
+          "path": "images/3337875597210/cerave-moisturising-lotion-236ml-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3474636976058",
+      "slug": "loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.26,
+          "product_share_of_source": 0.59,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261208.jpg",
+          "path": "images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261208.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.26,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261208-with-box.jpg",
+          "path": "images/3474636976058/loreal-professionnel-serie-expert-vitamino-color-mask-250ml-fix20261208-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061938232",
+      "slug": "antonio-banderas-power-of-seduction-deodorant-spray-150ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.4,
+          "product_share_of_source": 0.23,
+          "source_file": "main (4) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061938232/antonio-banderas-power-of-seduction-deodorant-spray-150ml-fix20261208.jpg",
+          "path": "images/8411061938232/antonio-banderas-power-of-seduction-deodorant-spray-150ml-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061938232"
+      ]
+    },
+    {
+      "barcode": "0017854064836",
+      "slug": "baylis-harding-jasmine-apple-blossom-antibacterial-hand-wash-500ml-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.46,
+          "product_share_of_source": 0.26,
+          "source_file": "main (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854064836/baylis-harding-jasmine-apple-blossom-antibacterial-hand-wash-500ml-fix20261208.jpg",
+          "path": "images/0017854064836/baylis-harding-jasmine-apple-blossom-antibacterial-hand-wash-500ml-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854064836"
+      ]
+    },
+    {
+      "barcode": "0017854109698",
+      "slug": "baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g-fix20261208",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.58,
+          "product_share_of_source": 0.42,
+          "source_file": "main (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854109698/baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g-fix20261208.jpg",
+          "path": "images/0017854109698/baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g-fix20261208.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854109698"
+      ]
+    }
+  ]
+}
