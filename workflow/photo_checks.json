@@ -197,13 +197,13 @@
  },
  "3474636976058": {
   "media": [
-   "75601862066516",
-   "75709106028884"
+   "75709106028884",
+   "75601862066516"
   ],
   "verdict": "fail",
   "issue": "Not a product photo",
-  "reason": "Box photo rejected again: new box photo is the same jar shot as the main, no box; old promo graphic still attached",
-  "date": "02/12/2026",
+  "reason": "Rechecked 08/12: box photo still the same jar shot as the main, no box – not uploaded; old promo graphic still attached",
+  "date": "08/12/2026",
   "title": "L'Oréal Professionnel Serie Expert Vitamino Color Mask 250ml"
  },
  "5060412678872": {
@@ -5181,12 +5181,12 @@
  "5060523017867": {
   "media": [
    "75955446841684",
-   "75955446874452"
+   "75977452486996"
   ],
   "verdict": "fail",
   "issue": "Wrong product in photo",
-  "reason": "Both photos show the Ted Baker WOMAN gift set with socks (bottle reads 'Original Woman'), not the men's Original Skinwear 200ml set in the listing – check the stock and the listing",
-  "date": "07/12/2026",
+  "reason": "Main photo is still the old Ted Baker WOMAN set shot – the new main was rejected (box cut-out torn/ragged on the right edge); new box photo uploaded 08/12",
+  "date": "08/12/2026",
   "title": "Ted Baker Original Skinwear Eau de Toilette 200ml Gift Set with Socks"
  },
  "0719346233439": {
@@ -5511,5 +5511,470 @@
   "reason": "",
   "date": "08/12/2026",
   "title": "Hugo Boss Boss Bottled Shower Gel 150ml"
+ },
+ "6291108737101": {
+  "media": [
+   "75977451372884"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; box photo shows only the tube box, no bottle – not attached",
+  "date": "08/12/2026",
+  "title": "Lattafa Velvet Rose Eau de Parfum 100ml"
+ },
+ "6290360599359": {
+  "media": [
+   "75977451405652",
+   "75977451438420"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "08/12/2026",
+  "title": "Maison Alhambra Tonic Ice Eau de Parfum 100ml"
+ },
+ "7640496672171": {
+  "media": [
+   "75977451536724",
+   "75977451569492"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "08/12/2026",
+  "title": "Tommy Hilfiger Tommy Girl New York Eau de Toilette 100ml"
+ },
+ "7640496672508": {
+  "media": [
+   "75977452552532",
+   "75977452585300"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "08/12/2026",
+  "title": "Tommy Hilfiger Tommy Girl Forever Eau de Toilette 100ml Gift Set"
+ },
+ "7640496670399": {
+  "media": [
+   "75977452618068",
+   "75977452650836"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "08/12/2026",
+  "title": "Tommy Hilfiger Tommy Girl Summer 2025 Eau de Toilette 100ml"
+ },
+ "0085805559502": {
+  "media": [
+   "75977452880212",
+   "75977452912980"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Red Door Cream Deodorant 43g"
+ },
+ "0022548151631": {
+  "media": [
+   "75977451471188"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Tommy Hilfiger Tommy Eau de Toilette 50ml Gift Set"
+ },
+ "0810101501715": {
+  "media": [
+   "75977451602260"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Ariana Grande God Is A Woman Body Mist 236ml"
+ },
+ "3534886897210": {
+  "media": [
+   "75977452355924"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Cavalier Marimare Eau de Parfum 80ml"
+ },
+ "3534886897265": {
+  "media": [
+   "75977452421460"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Cavalier Time Leather Eau de Parfum 100ml"
+ },
+ "0088300108978": {
+  "media": [
+   "75977452716372"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Calvin Klein CK One Deodorant Stick 75g"
+ },
+ "3337875597210": {
+  "media": [
+   "75977452749140"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; box photo is a second bottle shot (French label), no box – not attached",
+  "date": "08/12/2026",
+  "title": "CeraVe Moisturising Lotion 236ml"
+ },
+ "8411061938232": {
+  "media": [
+   "75977452781908"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Antonio Banderas Power of Seduction Deodorant Spray 150ml"
+ },
+ "0017854064836": {
+  "media": [
+   "75977452814676"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Main uploaded 08/12; no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Baylis & Harding Jasmine & Apple Blossom Antibacterial Hand Wash 500ml"
+ },
+ "0085805055097": {
+  "media": [
+   "75977452978516"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Eight Hour Cream Intensive Moisturising Body Treatment 200ml"
+ },
+ "0085805548780": {
+  "media": [
+   "75977453011284"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: advert graphic with text fragments",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Sunflowers Fine Fragrance Mist 236ml"
+ },
+ "0085805254490": {
+  "media": [
+   "75977453044052"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: a second jar shot, no box",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Green Tea Citron Freesia Honey Drops Body Cream 500ml"
+ },
+ "8435415052382": {
+  "media": [
+   "75977453109588"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Jean Paul Gaultier Scandal Pour Homme Deodorant Stick 75g"
+ },
+ "8901027701067": {
+  "media": [
+   "75977453175124"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: back of the can, no box",
+  "date": "08/12/2026",
+  "title": "HRX Charge Deodorant Body Spray 250ml"
+ },
+ "0085715962119": {
+  "media": [
+   "75977453207892"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Be Delicious Ice Pop Citrus Splash Fragrance Mist 250ml"
+ },
+ "0085715950574": {
+  "media": [
+   "75977453240660"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Be Delicious Orchard St Body Mist 250ml"
+ },
+ "0085805259198": {
+  "media": [
+   "75977453273428"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Eight Hour Daily Hydrating Body Lotion 380ml"
+ },
+ "8901027701050": {
+  "media": [
+   "75977453338964"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "HRX Edge Deodorant Body Spray 250ml"
+ },
+ "0085715950581": {
+  "media": [
+   "75977458549076"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Women Energizing Fragrance Mist 250ml"
+ },
+ "0737052354996": {
+  "media": [
+   "75977458581844"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Hugo Boss Boss Bottled Deodorant Stick 75ml"
+ },
+ "8435415007542": {
+  "media": [
+   "75977458647380"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo rejected: cropped close-up, bottom of the bottle cut off",
+  "date": "08/12/2026",
+  "title": "Jean Paul Gaultier Scandal Body Lotion 200ml"
+ },
+ "0085715962096": {
+  "media": [
+   "75977458680148"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Be Delicious Ice Pop Very Cherry Fragrance Mist 250ml"
+ },
+ "0085805251642": {
+  "media": [
+   "75977458778452"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Red Door Body Lotion 200ml"
+ },
+ "8901027701036": {
+  "media": [
+   "75977458811220"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "HRX Extreme Deodorant Body Spray 250ml"
+ },
+ "0085715950529": {
+  "media": [
+   "75977459171668"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Be Delicious Golden Delicious Body Mist 250ml"
+ },
+ "0085715950697": {
+  "media": [
+   "75977459204436"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Be Delicious Lime Mojito Body Mist 250ml"
+ },
+ "8435415052375": {
+  "media": [
+   "75977459237204"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Jean Paul Gaultier Scandal Pour Homme Deodorant Spray 150ml"
+ },
+ "0085805228484": {
+  "media": [
+   "75977459269972"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: back of the jar, lid washed out",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden White Tea Wild Rose Body Cream 384g"
+ },
+ "0737052320397": {
+  "media": [
+   "75977459302740"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Hugo Boss Hugo Man Deodorant Spray 150ml"
+ },
+ "0719346635059": {
+  "media": [
+   "75977459368276"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Elizabeth Taylor Sparkling White Diamonds Body Mist 235ml"
+ },
+ "0085715672964": {
+  "media": [
+   "75977459401044"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: a different bottle (gold liquid), may be another FCUK mist",
+  "date": "08/12/2026",
+  "title": "FCUK Her Body Mist 250ml"
+ },
+ "0085805557355": {
+  "media": [
+   "75977459433812"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: lid only, washed out",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden White Tea Pure Indulgence Body Cream 400ml"
+ },
+ "3274872390096": {
+  "media": [
+   "75977459466580"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Kenzo World Body Mist 100ml"
+ },
+ "8435415060400": {
+  "media": [
+   "75977459499348"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Jean Paul Gaultier Le Male Deodorant Stick 75g"
+ },
+ "0737052320441": {
+  "media": [
+   "75977459532116"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: a second stick shot, no box",
+  "date": "08/12/2026",
+  "title": "Hugo Boss Hugo Man Deodorant Stick 75ml"
+ },
+ "0085715674043": {
+  "media": [
+   "75977459597652"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "FCUK Connect Her Body Mist 250ml"
+ },
+ "0085805248758": {
+  "media": [
+   "75977459630420"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached (jar shot from box.*) – main photo rejected: lid only (cap only)",
+  "date": "08/12/2026",
+  "title": "Elizabeth Arden Green Tea Lychee Lime Honey Drops Body Cream 500ml"
+ },
+ "0085715323491": {
+  "media": [
+   "75977459663188"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "Guess Seductive Noir Women Body Mist 125ml"
+ },
+ "8901027701029": {
+  "media": [
+   "75977459695956"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "HRX Impact Deodorant Body Spray 150ml"
+ },
+ "0085715950680": {
+  "media": [
+   "75977459728724"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "08/12/2026",
+  "title": "DKNY Be Delicious Mai Tai Body Mist 250ml"
+ },
+ "3386460025546": {
+  "media": [
+   "75977459761492"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: cut-out broken, only a smudge left",
+  "date": "08/12/2026",
+  "title": "Jimmy Choo Perfumed Body Lotion 150ml"
  }
 }
