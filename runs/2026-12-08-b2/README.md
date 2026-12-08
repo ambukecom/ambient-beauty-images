@@ -1,0 +1,8 @@
+# 2026-12-08 batch 2 (06:10)
+Plan existed (Daily Plan rows 754–763, all Elizabeth Arden, Bath and Body). All 10 still in Clean Variant with stock > 0; no Shopify duplicates (barcode + title checks).
+Research via 2 subagents (2+ sources each). Listing standard 02/12 (std_body, SEO ≤70 / meta 140–155).
+Drafts: Products 867–876, Drafts Stock A867:Q876, Website Stock 2600–2609, Daily Plan J:L 754–763. All userErrors empty (productSet, metafieldsSet, collections+publish).
+- done: Eight Hour Intensive Body Treatment 200ml, GT Citron Freesia Honey Drops (supplier name lacked 'Honey Drops'; supplier Unisex kept), GT Coconut Breeze, GT Lychee Lime, GT Strawberry Basil (supplier form 'Face Cream' wrong → body cream), Red Door Body Lotion 200ml, Sunflowers Fine Fragrance Mist 236ml (supplier 'Body Mist 235ml'; EAN matched brand PIM 236ml), White Tea Pure Indulgence 400ml.
+- needs-review: GT Honey Drops (scent notes conflict between sources – kept general), Red Door Cream Deodorant 43g (brand gives 1.5 oz, only one full description source; contains aluminium chlorohydrate).
+Photos: 6a no ticks; 6 nothing in Product Images modified since 00:14 UTC (no folders renamed); 6c no media changes (state = b1 state + 10 new drafts, 256 draft/unlisted). 6b Picture Fixes 173 → 183 rows (Only one 118, Photo missing 38, Cut-out 11, Wrong product 10, Not a product photo 3, Cropped 2, Can't confirm 1); rows A141:K185 rewritten + format; 0 verified; no notes changed. Existing ticks/K taken from the live tab (b1 pf.json had a stale Issey tick).
+Clean Variant after run: Bath and Body ~186 (20 planned for b3–b4), Fragrance 4 (not plannable), others 0.
