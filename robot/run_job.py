@@ -33,7 +33,7 @@ def drive():
 def q(svc, query):
     out, token = [], None
     while True:
-        r = svc.files().list(q=query, fields="nextPageToken, files(id,name,mimeType,size)",
+        r = svc.files().list(q=query, fields="nextPageToken, files(id,name,mimeType,size,modifiedTime,createdTime)",
                              pageSize=200, pageToken=token,
                              supportsAllDrives=True, includeItemsFromAllDrives=True).execute()
         out += r.get("files", [])
@@ -90,6 +90,8 @@ def run(job_path):
             for kind, suffix in (("main", ""), ("box", "-with-box")):
                 cands = [f for f in files if f["name"].lower().startswith(kind)
                          and f["mimeType"].startswith(IMG_TYPES)]
+                # newest first: when the owner adds a replacement (e.g. "main (2).jpg") next to an old main.*
+                cands.sort(key=lambda f: max(f.get("modifiedTime", ""), f.get("createdTime", "")), reverse=True)
                 if not cands:
                     r["problems"].append(f"no {kind} photo in folder {bc}")
                     continue
