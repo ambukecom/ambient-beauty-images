@@ -1,0 +1,617 @@
+{
+  "job_id": "2026-12-09-b1-fixes",
+  "items": [
+    {
+      "barcode": "6299800200855",
+      "slug": "louis-cardin-shuhoor-eau-de-parfum-85ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.03,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200855/louis-cardin-shuhoor-eau-de-parfum-85ml-fix20261209.jpg",
+          "path": "images/6299800200855/louis-cardin-shuhoor-eau-de-parfum-85ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.87,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200855/louis-cardin-shuhoor-eau-de-parfum-85ml-fix20261209-with-box.jpg",
+          "path": "images/6299800200855/louis-cardin-shuhoor-eau-de-parfum-85ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640372090518",
+      "slug": "britney-spears-fantasy-eau-de-parfum-50ml-gift-set-with-236ml-body-mist-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.53,
+          "source_file": "box (5).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640372090518/britney-spears-fantasy-eau-de-parfum-50ml-gift-set-with-236ml-body-mist-fix20261209-with-box.jpg",
+          "path": "images/7640372090518/britney-spears-fantasy-eau-de-parfum-50ml-gift-set-with-236ml-body-mist-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 7640372090518"
+      ]
+    },
+    {
+      "barcode": "6290360375021",
+      "slug": "fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.32,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261209.jpg",
+          "path": "images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290360375021"
+      ]
+    },
+    {
+      "barcode": "6298043160049",
+      "slug": "lattafa-badee-al-oud-black-exposed-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.67,
+          "product_share_of_source": 0.33,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043160049/lattafa-badee-al-oud-black-exposed-eau-de-parfum-100ml-fix20261209.jpg",
+          "path": "images/6298043160049/lattafa-badee-al-oud-black-exposed-eau-de-parfum-100ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.15,
+          "product_share_of_source": 0.76,
+          "source_file": "box.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043160049/lattafa-badee-al-oud-black-exposed-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/6298043160049/lattafa-badee-al-oud-black-exposed-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362343134",
+      "slug": "maison-alhambra-avant-ruby-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.08,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362343134/maison-alhambra-avant-ruby-eau-de-parfum-100ml-fix20261209.jpg",
+          "path": "images/6290362343134/maison-alhambra-avant-ruby-eau-de-parfum-100ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 4.11,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362343134/maison-alhambra-avant-ruby-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/6290362343134/maison-alhambra-avant-ruby-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496672140",
+      "slug": "tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "335x842",
+          "method": "white-background cut-out",
+          "upscale": 2.05,
+          "product_share_of_source": 0.99,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-fix20261209.jpg",
+          "path": "images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.55,
+          "source_file": "box (4) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-fix20261209-with-box.jpg",
+          "path": "images/7640496672140/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548407912",
+      "slug": "tommy-hilfiger-tommy-now-eau-de-toilette-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.86,
+          "product_share_of_source": 0.2,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548407912/tommy-hilfiger-tommy-now-eau-de-toilette-100ml-fix20261209.jpg",
+          "path": "images/0022548407912/tommy-hilfiger-tommy-now-eau-de-toilette-100ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "553x769",
+          "method": "white-background cut-out",
+          "upscale": 3.57,
+          "product_share_of_source": 0.46,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548407912/tommy-hilfiger-tommy-now-eau-de-toilette-100ml-fix20261209-with-box.jpg",
+          "path": "images/0022548407912/tommy-hilfiger-tommy-now-eau-de-toilette-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496670320",
+      "slug": "tommy-hilfiger-tommy-summer-2025-eau-de-toilette-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670320/tommy-hilfiger-tommy-summer-2025-eau-de-toilette-100ml-fix20261209.jpg",
+          "path": "images/7640496670320/tommy-hilfiger-tommy-summer-2025-eau-de-toilette-100ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.03,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496670320/tommy-hilfiger-tommy-summer-2025-eau-de-toilette-100ml-fix20261209-with-box.jpg",
+          "path": "images/7640496670320/tommy-hilfiger-tommy-summer-2025-eau-de-toilette-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886896572",
+      "slug": "cavalier-bomb-shell-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.53,
+          "source_file": "box (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896572/cavalier-bomb-shell-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/3534886896572/cavalier-bomb-shell-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896572"
+      ]
+    },
+    {
+      "barcode": "3534886896558",
+      "slug": "cavalier-eclat-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.54,
+          "source_file": "box (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896558/cavalier-eclat-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/3534886896558/cavalier-eclat-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896558"
+      ]
+    },
+    {
+      "barcode": "3534886897241",
+      "slug": "cavalier-grees-silver-moon-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897241/cavalier-grees-silver-moon-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/3534886897241/cavalier-grees-silver-moon-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886897241"
+      ]
+    },
+    {
+      "barcode": "3534886898057",
+      "slug": "cavalier-just-madmaselle-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.44,
+          "source_file": "box (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898057/cavalier-just-madmaselle-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/3534886898057/cavalier-just-madmaselle-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886898057"
+      ]
+    },
+    {
+      "barcode": "3534886896640",
+      "slug": "cavalier-la-vie-bella-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.95,
+          "product_share_of_source": 0.48,
+          "source_file": "box (1) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896640/cavalier-la-vie-bella-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/3534886896640/cavalier-la-vie-bella-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896640"
+      ]
+    },
+    {
+      "barcode": "3534886896602",
+      "slug": "cavalier-my-love-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886896602/cavalier-my-love-eau-de-parfum-100ml-fix20261209-with-box.jpg",
+          "path": "images/3534886896602/cavalier-my-love-eau-de-parfum-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": [
+        "no main photo in folder 3534886896602"
+      ]
+    },
+    {
+      "barcode": "3534886897258",
+      "slug": "cavalier-time-black-eau-de-parfum-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.57,
+          "source_file": "main (7).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886897258/cavalier-time-black-eau-de-parfum-100ml-fix20261209.jpg",
+          "path": "images/3534886897258/cavalier-time-black-eau-de-parfum-100ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886897258"
+      ]
+    },
+    {
+      "barcode": "0022548230930",
+      "slug": "dkny-energizing-eau-de-toilette-100ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548230930/dkny-energizing-eau-de-toilette-100ml-fix20261209.jpg",
+          "path": "images/0022548230930/dkny-energizing-eau-de-toilette-100ml-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.07,
+          "product_share_of_source": 0.26,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548230930/dkny-energizing-eau-de-toilette-100ml-fix20261209-with-box.jpg",
+          "path": "images/0022548230930/dkny-energizing-eau-de-toilette-100ml-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222089337",
+      "slug": "issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.88,
+          "product_share_of_source": 0.57,
+          "source_file": "main (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222089337/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick-fix20261209.jpg",
+          "path": "images/3423222089337/issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222089337"
+      ]
+    },
+    {
+      "barcode": "3423222142261",
+      "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.97,
+          "product_share_of_source": 0.46,
+          "source_file": "main (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261209.jpg",
+          "path": "images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.3,
+          "source_file": "box (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261209-with-box.jpg",
+          "path": "images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616303443474",
+      "slug": "adidas-fresh-endurance-72h-anti-perspirant-spray-150ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.04,
+          "product_share_of_source": 0.16,
+          "source_file": "main (1) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303443474/adidas-fresh-endurance-72h-anti-perspirant-spray-150ml-fix20261209.jpg",
+          "path": "images/3616303443474/adidas-fresh-endurance-72h-anti-perspirant-spray-150ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616303443474"
+      ]
+    },
+    {
+      "barcode": "6294015190687",
+      "slug": "armaf-odyssey-tyrant-body-spray-200ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.07,
+          "product_share_of_source": 0.22,
+          "source_file": "main (6) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190687/armaf-odyssey-tyrant-body-spray-200ml-fix20261209.jpg",
+          "path": "images/6294015190687/armaf-odyssey-tyrant-body-spray-200ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6294015190687"
+      ]
+    },
+    {
+      "barcode": "3367729117264",
+      "slug": "biotherm-lait-corporel-anti-drying-body-milk-400ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3367729117264/biotherm-lait-corporel-anti-drying-body-milk-400ml-fix20261209.jpg",
+          "path": "images/3367729117264/biotherm-lait-corporel-anti-drying-body-milk-400ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3367729117264"
+      ]
+    },
+    {
+      "barcode": "0085715950703",
+      "slug": "dkny-be-delicious-bay-breeze-body-mist-250ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "500x500",
+          "method": "white-background cut-out",
+          "upscale": 3.86,
+          "product_share_of_source": 0.25,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950703/dkny-be-delicious-bay-breeze-body-mist-250ml-fix20261209.jpg",
+          "path": "images/0085715950703/dkny-be-delicious-bay-breeze-body-mist-250ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715950703"
+      ]
+    },
+    {
+      "barcode": "0085715962102",
+      "slug": "dkny-be-delicious-ice-pop-berry-bliss-fragrance-mist-250ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.04,
+          "product_share_of_source": 0.21,
+          "source_file": "main (6).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962102/dkny-be-delicious-ice-pop-berry-bliss-fragrance-mist-250ml-fix20261209.jpg",
+          "path": "images/0085715962102/dkny-be-delicious-ice-pop-berry-bliss-fragrance-mist-250ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715962102"
+      ]
+    },
+    {
+      "barcode": "0085805260125",
+      "slug": "elizabeth-arden-green-tea-coconut-breeze-honey-drops-body-cream-500ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.15,
+          "product_share_of_source": 0.43,
+          "source_file": "main (5).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805260125/elizabeth-arden-green-tea-coconut-breeze-honey-drops-body-cream-500ml-fix20261209.jpg",
+          "path": "images/0085805260125/elizabeth-arden-green-tea-coconut-breeze-honey-drops-body-cream-500ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805260125"
+      ]
+    },
+    {
+      "barcode": "0085805071387",
+      "slug": "elizabeth-arden-green-tea-honey-drops-body-cream-500ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.12,
+          "product_share_of_source": 0.42,
+          "source_file": "main (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805071387/elizabeth-arden-green-tea-honey-drops-body-cream-500ml-fix20261209.jpg",
+          "path": "images/0085805071387/elizabeth-arden-green-tea-honey-drops-body-cream-500ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805071387"
+      ]
+    },
+    {
+      "barcode": "0085805228484",
+      "slug": "elizabeth-arden-white-tea-wild-rose-body-cream-384g-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.07,
+          "product_share_of_source": 0.49,
+          "source_file": "main (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g-fix20261209.jpg",
+          "path": "images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g-fix20261209.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.95,
+          "product_share_of_source": 0.63,
+          "source_file": "box (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g-fix20261209-with-box.jpg",
+          "path": "images/0085805228484/elizabeth-arden-white-tea-wild-rose-body-cream-384g-fix20261209-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715674043",
+      "slug": "fcuk-connect-her-body-mist-250ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.02,
+          "product_share_of_source": 0.21,
+          "source_file": "main (1).jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715674043/fcuk-connect-her-body-mist-250ml-fix20261209.jpg",
+          "path": "images/0085715674043/fcuk-connect-her-body-mist-250ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715674043"
+      ]
+    },
+    {
+      "barcode": "8901027701050",
+      "slug": "hrx-edge-deodorant-body-spray-250ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.3,
+          "source_file": "main (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701050/hrx-edge-deodorant-body-spray-250ml-fix20261209.jpg",
+          "path": "images/8901027701050/hrx-edge-deodorant-body-spray-250ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8901027701050"
+      ]
+    },
+    {
+      "barcode": "8901027701043",
+      "slug": "hrx-escape-deodorant-body-spray-250ml-fix20261209",
+      "images": {},
+      "problems": [
+        "no main photo in folder 8901027701043",
+        "no box photo in folder 8901027701043"
+      ]
+    },
+    {
+      "barcode": "8901027701029",
+      "slug": "hrx-impact-deodorant-body-spray-150ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.26,
+          "source_file": "main (1) (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701029/hrx-impact-deodorant-body-spray-150ml-fix20261209.jpg",
+          "path": "images/8901027701029/hrx-impact-deodorant-body-spray-150ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8901027701029"
+      ]
+    },
+    {
+      "barcode": "0737052992785",
+      "slug": "hugo-boss-boss-the-scent-deodorant-spray-150ml-fix20261209",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.2,
+          "source_file": "main (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052992785/hugo-boss-boss-the-scent-deodorant-spray-150ml-fix20261209.jpg",
+          "path": "images/0737052992785/hugo-boss-boss-the-scent-deodorant-spray-150ml-fix20261209.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052992785"
+      ]
+    }
+  ]
+}
