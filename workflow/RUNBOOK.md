@@ -117,6 +117,8 @@ collectionsToJoin` not `collectionAddProducts`, `collectionCreate(collection:)` 
   D category, E product ID (number only), F variant ID, G inventory item ID, H supplier stock level,
   I qty, J supplier price, K price, L blank (no compare-at), M `DRAFT`, N photos Yes/No, O blank,
   P `Created <dd/MM/yyyy> run <n>`, Q worksheet row.
+  Write this tab with an explicit range (A<row>:Q<row>, row = worksheet row), never `append_values`: the tab has gaps, and append
+  inserts rows after the first block (row ~450), shifting every later row (happened 09/12 b1, repaired).
 - **Daily Plan**: J `drafted`, K product ID, L worksheet row.
 
 ## Step 6a – picture fixes the owner ticked (every run, BEFORE step 6)
