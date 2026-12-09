@@ -1,0 +1,11 @@
+# 2026-12-09 batch 3 (12:10)
+Plan existed (Daily Plan rows 804–813, Bath and Body). All 10 still in Clean Variant with stock > 0; no Shopify duplicates (barcode + individual title searches; only MB Coastal Cypress EDT and other Medicube/Missoni products exist).
+Research via 3 subagents (2+ sources each). Listing standard 02/12 (std_body, SEO ≤70 / meta 140–155).
+lib.py: added TAXON "acne-treatment" (hb-3-2-9-1, no target-gender/age-group attribute) for Medicube Red Clear Cica Body Mist (a body-acne treatment spray, not a fragrance mist). Hand cream hb-3-2-9-22 rejects age-group – mf left empty (c5 re-sent without it).
+Drafts: Products 917–926, Drafts Stock A917:Q926 (explicit range), Website Stock 2653–2662, Daily Plan J:L 804–813. productSet x3 (3+3+4), metafieldsSet, collections+publish: all userErrors empty after the c5 retry.
+- done: Missoni Parfum Pour Homme Deodorant Stick, MB Bluebell & Wild Strawberry Bath & Shower Gel.
+- needs-review: Medicube Red Acne Body Wash 2.0 (EAN also listed as '3.0' by one wholesaler; two 2.0 formulas), Medicube Red Clear Cica Body Mist (EAN single source), MB Black Peppercorn Body Lotion (EAN unmatched; now sold as Re-charge Black Pepper), MB Blissful Templetree Body Lotion (EAN unmatched; MB outlet; only 3 notes), MB Blue Maquis Hand Lotion (EAN unmatched; notes conflict – no notes list), MB Blue Maquis Hand Wash (EAN unmatched), MB Coastal Cypress gel + lotion (supplier gender Women kept; retailers sell it as men's).
+Photos: Picture Fixes had no ticks; no new Drive files since 08/12 19:30 → no jobs.
+6c: state = b2 state with status refresh (Ted Baker Polly → UNLISTED; French Avenue Francique 63.55 and 16038689014100 left the draft/unlisted set; Surrati Miss World Charisma + Marc Jacobs Daisy Dream newly UNLISTED, both already in photo_checks) + 10 new drafts (0 media); 305 products; unchecked [].
+6b: built from b2 snapshots + this batch (no ticks, no notes changed). Picture Fixes 210 → 219 rows: Francique row removed (row 136), Ted Baker Polly I171 → Unlisted, 10 'Photo missing' rows inserted at 201–210, format re-applied. 0 verified; 0 notes changed.
+Clean Variant after run: Bath and Body ~125 (10 planned for b4 + Brut), Fragrance 4 (not plannable), others 0.
