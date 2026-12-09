@@ -6213,5 +6213,219 @@
   "reason": "Only the main photo is attached – no box photo in folder",
   "date": "09/12/2026",
   "title": "Hugo Boss Boss The Scent Deodorant Spray 150ml"
+ },
+ "9362014000775": {
+  "media": [
+   "75181344784724",
+   "75181344817492"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "09/12/2026",
+  "title": "Bujairami Executor Extrait de Parfum 100ml"
+ },
+ "3616304198007": {
+  "media": [
+   "75377195811156",
+   "75377195843924"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "09/12/2026",
+  "title": "Hugo Boss The Scent For Her Eau de Parfum 50ml Gift Set with 75ml Body Lotion"
+ },
+ "8411061080641": {
+  "media": [
+   "75486737629524",
+   "75486737662292"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "09/12/2026",
+  "title": "Antonio Banderas The Secret Eau de Toilette 100ml"
+ },
+ "6299800204686": {
+  "media": [
+   "75999825232212"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Louis Cardin Bleu Marine Homme Perfumed Deodorant Body Spray 200ml"
+ },
+ "5030805002621": {
+  "media": [
+   "75999825264980"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Molton Brown Heavenly Gingerlily Body Lotion 300ml"
+ },
+ "8800289461408": {
+  "media": [
+   "75999825297748"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is an advert graphic (before/after skin photos), not a box",
+  "date": "09/12/2026",
+  "title": "Medicube Kojic Acid Turmeric Body Peel Shot 280ml"
+ },
+ "0008080151780": {
+  "media": [
+   "75999825330516"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Molton Brown Fiery Pink Pepper Fine Liquid Hand Wash 300ml"
+ },
+ "3605530931663": {
+  "media": [
+   "75999825363284"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Lancôme Bocage Deodorant Roll-On 50ml"
+ },
+ "6283567789203": {
+  "media": [
+   "75999825396052"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the can, not a box",
+  "date": "09/12/2026",
+  "title": "Louis Cardin Silver Deodorant Spray 200ml"
+ },
+ "6299800200848": {
+  "media": [
+   "75999825461588"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the can, not a box",
+  "date": "09/12/2026",
+  "title": "Louis Cardin Farrier Deodorant Spray 200ml"
+ },
+ "8005610521572": {
+  "media": [
+   "75999825494356"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Lacoste L'Homme Deodorant Spray 150ml"
+ },
+ "5030805002669": {
+  "media": [
+   "75999825920340"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Molton Brown Fiery Pink Pepper Bath & Shower Gel 300ml"
+ },
+ "5030805003086": {
+  "media": [
+   "75999825953108"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the bottle, not a box",
+  "date": "09/12/2026",
+  "title": "Molton Brown Coastal Cypress & Sea Fennel Body Lotion 300ml"
+ },
+ "5030805018486": {
+  "media": [
+   "75999825985876"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the bottle, not a box",
+  "date": "09/12/2026",
+  "title": "Molton Brown Bluebell & Wild Strawberry Bath & Shower Gel 300ml"
+ },
+ "5030805003024": {
+  "media": [
+   "75999826018644"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Molton Brown Black Peppercorn Body Lotion 300ml"
+ },
+ "6299800204655": {
+  "media": [
+   "75999826051412"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the can, not a box",
+  "date": "09/12/2026",
+  "title": "Louis Cardin Musk Al Sabaya Perfumed Deodorant Body Spray 200ml"
+ },
+ "8005610472515": {
+  "media": [
+   "75999826084180"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box photo is the back of the tube, not a box",
+  "date": "09/12/2026",
+  "title": "Lacoste Eau de Lacoste L.12.12 Pour Elle Sparkling Body Lotion 150ml"
+ },
+ "6299800200190": {
+  "media": [
+   "75999826116948"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Louis Cardin Pink Cloud Perfumed Deodorant Body Spray 200ml"
+ },
+ "5030805003680": {
+  "media": [
+   "75999826149716"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Molton Brown Delicious Rhubarb & Rose Fine Liquid Hand Wash 300ml"
+ },
+ "8011003838523": {
+  "media": [
+   "75999826182484",
+   "75999826215252"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "09/12/2026",
+  "title": "Missoni Parfum Pour Homme Deodorant Stick 75ml"
+ },
+ "6283567789104": {
+  "media": [
+   "75999826313556"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "09/12/2026",
+  "title": "Louis Cardin Aly Perfumed Deodorant Body Spray 200ml"
  }
 }

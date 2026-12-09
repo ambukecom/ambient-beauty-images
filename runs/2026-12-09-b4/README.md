@@ -1,0 +1,10 @@
+# 2026-12-09 batch 4 (18:10)
+Plan existed (Daily Plan rows 814–823, all Molton Brown Bath and Body). All 10 still in Clean Variant with stock > 0; no Shopify duplicates (barcode + individual title searches; only MB EDTs and other MB lines exist).
+Research via 3 subagents (2+ sources each; moltonbrown.co.uk not readable). Listing standard 02/12 (std_body, SEO ≤70 / meta 140–155). Supplier gender (Women) kept on all 10.
+Drafts: Products 927–936, Drafts Stock A927:Q936 (explicit range), Website Stock 2663–2672, Daily Plan J:L 814–823. productSet x3 (3+3+4), metafieldsSet, collections+publish (shared $cols/$pubs variables): all userErrors empty.
+- done (6): Rhubarb & Rose Body Lotion, R&R Hand Lotion, Fiery Pink Pepper gel, FPP Hand Lotion, FPP Fine Liquid Hand Wash (supplier stockfile lists both 0008080151780 and 5030805003628; Superdrug = 5030805003628), Heavenly Gingerlily Body Lotion (supplier name 'Gingerlily Body Lotion'), Heavenly Gingerlily Fine Liquid Hand Wash.
+- needs-review (3): R&R Fine Liquid Hand Wash (EAN unmatched), Festive Frankincense & Allspice Hand Wash (EAN 0008080100047 unmatched/non-MB; stockfile also lists 5030805026894; possible 'Refined Liquid Hand Soap' reformulation), Heavenly Gingerlily Hand Lotion (EAN unmatched; reformulated; JL says discontinued).
+Photos: no ticks in Picture Fixes. Owner renamed 22 folders today → job 2026-12-09-b4-photos. 18 products got photos (Missoni stick main+box; 17 main only – box photos missing or rejected as back-of-pack / advert). Rejected: MB Blue Maquis Hand Lotion, R&R Hand Lotion, FPP Hand Lotion (pump cap only), Blissful Templetree ('shopping.jpg' not named main).
+6c: 315 products; 3 older drafts newly in the set (Bujairami Executor, Hugo Boss The Scent For Her set, Antonio Banderas The Secret) checked ok. state.json updated after attaching.
+6b: Picture Fixes 219 → 225 rows (rows 38–227 rewritten), format re-applied; Missoni → Verified (row 266); 18 notes updated.
+Clean Variant after run: Bath and Body ~115, Fragrance 4 (2 without barcode), others 0.
