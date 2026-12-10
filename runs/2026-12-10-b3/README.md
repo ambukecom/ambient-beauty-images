@@ -1,0 +1,10 @@
+# 2026-12-10 batch 3 (12:10)
+Plan from b1 (Daily Plan rows 844–853): 5 Zimaya fragrances + Mont Blanc Legend deo stick, 2 Narciso Rodriguez body lotions, 2 Nicki Minaj body mists. All still in Clean Variant with stock; no Shopify duplicates (barcode + title checks).
+Research: 2 research agents (Zimaya; bath & body), sources listed in each worksheet note.
+Drafts: Products 957–966, Drafts Stock A957:Q966 (explicit range), Website Stock 2705–2714, Daily Plan J:L 844–853. productSet 3+3+2+2, metafieldsSet 5+5, collections+publish: all userErrors empty. Nicki Minaj brand collection 711505314132 added to BRAND_COL.
+- done (6): Zimaya Rajwah, Tiramisu S'mores (supplier Women kept; some retailers unisex), Zukhruf Peach Please, Mont Blanc Legend Deodorant Stick 75g, NR All of Me Body Lotion, Nicki Minaj Minajesty Fine Fragrance Mist.
+- needs-review (4): Zimaya Ramsh Diva (pyramid conflict: FragranceX/Parfumo differ), Zimaya Sharaf Divine (titled Extrait per Notino/Perfume.com; supplier says EDP – check box), NR for Her Body Lotion (notes conflict – musk, rose, peach, amber only, no tiers), Nicki Minaj Onika Body Mist (EAN 0810101503030 not found online; stockfile row lists 0810101503030, 0812256026556).
+Photos: no ticked Picture Fixes; nothing under Product Images modified since b1 → no robot job.
+6c: full id scan (345 draft/unlisted). Since b2: Bvlgari Rose Goldea set, Issey L'Eau d'Issey PH 75ml, Lacoste L.12.12 Rose went ACTIVE (owner, 09:05); Abercrombie Away Tonight Woman 50ml became UNLISTED (media unchanged, already checked 'one' 05/12). state = b2 state −3 +1 +10 new drafts; unchecked [].
+6b: Picture Fixes updated in place – rows 47 (Bvlgari → A&F Away Tonight Woman, Only one photo) and 156 (Lacoste Rose → Mont Blanc Legend stick) replaced; 9 'Photo missing' rows added at 243–251 (rows now 3–251). No verified rows. Notes unchanged.
+Clean Variant left: Fragrance 5 (CH Carolina EDT, 2 Louis Cardin without barcode, PC December Ambar, PC Prodigy Noir), Bath and Body 111, Skincare/Haircare/Makeup 0.
