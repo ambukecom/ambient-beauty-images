@@ -4038,12 +4038,13 @@
  },
  "6290360591124": {
   "media": [
+   "76006605979988",
    "75864396202324"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo cropped – top and bottom of the bottle cut off",
-  "date": "05/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "10/12/2026",
   "title": "Maison Alhambra Narissa Rose Musc For Her Eau de Parfum 100ml"
  },
  "6295124036828": {
@@ -4106,8 +4107,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo cut-out broken – bottle glass washed out/lost",
-  "date": "05/12/2026",
+  "reason": "Only the box photo is attached – new main.jpg (10/12) shows the bottle with its box again, not the bottle on its own",
+  "date": "10/12/2026",
   "title": "Ted Baker Polly Eau de Toilette 100ml"
  },
  "6430021526694": {
@@ -4143,22 +4144,24 @@
  },
  "3614274217124": {
   "media": [
-   "75864397152596"
+   "76006606012756",
+   "76006606045524"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo is the cap only, bottle lost in cut-out",
-  "date": "05/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "10/12/2026",
   "title": "Valentino Valentina 2025 Eau de Parfum 50ml"
  },
  "6291108735480": {
   "media": [
-   "75864397185364"
+   "76006606078292",
+   "76006606111060"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo is the wooden cap only, bottle lost in cut-out",
-  "date": "05/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "10/12/2026",
   "title": "Maison Alhambra Megara Eau de Parfum 50ml"
  },
  "6290362349167": {
@@ -4485,8 +4488,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (tube is right product, clean cut-out) – no box/second photo",
-  "date": "05/12/2026",
+  "reason": "Only the main photo is attached (tube is right product, clean cut-out) – new main.jpg (10/12) is another tube shot; a shower gel has no box, add a second angle if wanted",
+  "date": "10/12/2026",
   "title": "Lacoste Eau de Lacoste L.12.12 Blanc Shower Gel 150ml"
  },
  "3534886897296": {
@@ -4696,8 +4699,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the with-box photo is attached – no main photo in folder",
-  "date": "06/12/2026",
+  "reason": "Only the with-box photo is attached – new main.jpg (10/12) also shows the bottle with its box; need the bottle on its own",
+  "date": "10/12/2026",
   "title": "Cavalier F..K Fabuleux Eau de Parfum 100ml"
  },
  "3534886897418": {
@@ -4916,12 +4919,13 @@
  },
  "5060523017461": {
   "media": [
-   "75944258994516"
+   "75944258994516",
+   "76006606209364"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
-  "date": "07/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "10/12/2026",
   "title": "Ted Baker Amelia Eau de Toilette 50ml Gift Set with 100ml Hand Cream"
  },
  "0812256022381": {
@@ -4936,12 +4940,13 @@
  },
  "5060523019175": {
   "media": [
-   "75944259158356"
+   "75944259158356",
+   "76006606176596"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
-  "date": "07/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "10/12/2026",
   "title": "Ted Baker W Eau de Toilette 30ml Gift Set with 150ml Body Wash"
  },
  "0812256023104": {
@@ -4997,12 +5002,13 @@
  },
  "3386460148269": {
   "media": [
-   "75944259453268"
+   "75944259453268",
+   "76006606274900"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
-  "date": "07/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "10/12/2026",
   "title": "Kate Spade Chérie Eau de Parfum 100ml Gift Set with 7.5ml Spray and 100ml Body Lotion"
  },
  "8886467049477": {
@@ -5186,8 +5192,8 @@
   ],
   "verdict": "fail",
   "issue": "Wrong product in photo",
-  "reason": "Main photo is still the old Ted Baker WOMAN set shot – the new main was rejected (box cut-out torn/ragged on the right edge); new box photo uploaded 08/12",
-  "date": "08/12/2026",
+  "reason": "Main photo is still the old Ted Baker WOMAN set shot – the new main (10/12) has a torn/ragged cut-out along the box edges; box photo is fine",
+  "date": "10/12/2026",
   "title": "Ted Baker Original Skinwear Eau de Toilette 200ml Gift Set with Socks"
  },
  "0719346233439": {
@@ -6427,5 +6433,235 @@
   "reason": "Only the main photo is attached – no box photo in folder",
   "date": "09/12/2026",
   "title": "Louis Cardin Aly Perfumed Deodorant Body Spray 200ml"
+ },
+ "3423222028589": {
+  "media": [
+   "75377196400980"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the with-box photo is attached (correct set, clean cut-out) – no main photo",
+  "date": "10/12/2026",
+  "title": "Issey Miyake L'Eau d'Issey Pour Homme Eau de Toilette 75ml Gift Set with 50ml Shower Gel"
+ },
+ "6283567789302": {
+  "media": [
+   "76006606307668"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Gold Perfumed Deodorant Spray 200ml"
+ },
+ "8800289469077": {
+  "media": [
+   "76006606340436"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Medicube Red Acne Body Wash 2.0 400ml"
+ },
+ "5030805003062": {
+  "media": [
+   "76006606373204"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Coastal Cypress & Sea Fennel Bath & Shower Gel 300ml"
+ },
+ "6299800204631": {
+  "media": [
+   "76006606405972"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin La Viola Paradise Perfumed Deodorant Body Spray 200ml"
+ },
+ "5030805002904": {
+  "media": [
+   "76006606438740"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Delicious Rhubarb & Rose Body Lotion 300ml"
+ },
+ "8809517413936": {
+  "media": [
+   "76006606504276"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Medicube Red Clear Cica Body Mist 200ml"
+ },
+ "5030805003826": {
+  "media": [
+   "76006606537044"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Blue Maquis Hand Wash 300ml"
+ },
+ "0008080100047": {
+  "media": [
+   "76006606569812"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Festive Frankincense & Allspice Fine Liquid Hand Wash 300ml"
+ },
+ "5030805003581": {
+  "media": [
+   "76006606635348"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Heavenly Gingerlily Fine Liquid Hand Wash 300ml"
+ },
+ "5030805003604": {
+  "media": [
+   "76006606668116"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Heavenly Gingerlily Hand Lotion 300ml"
+ },
+ "3423222142261": {
+  "media": [
+   "76006606700884"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Narciso Rodriguez Narciso Radiante Eau de Parfum 50ml Gift Set with Body Lotion and Shower Gel"
+ },
+ "5030805003840": {
+  "media": [
+   "76006606733652"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Blue Maquis Hand Lotion 300ml"
+ },
+ "5030805003666": {
+  "media": [
+   "76006606766420"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Delicious Rhubarb & Rose Hand Lotion 300ml"
+ },
+ "0085805282707": {
+  "media": [
+   "76006606799188"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Elizabeth Arden Green Tea Strawberry Basil Honey Drops Body Cream 500ml"
+ },
+ "5030805003642": {
+  "media": [
+   "76006606864724"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Molton Brown Fiery Pink Pepper Hand Lotion 300ml"
+ },
+ "6283567789500": {
+  "media": [
+   "76006606897492"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached; box photo is the back of the can, not a box",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Credible Noir Perfumed Deodorant Body Spray 200ml"
+ },
+ "6299800203337": {
+  "media": [
+   "76006606930260"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Holiday Perfumed Deodorant Body Spray 200ml"
+ },
+ "6283567789401": {
+  "media": [
+   "76006606963028"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Sacred Deodorant Spray 200ml"
+ },
+ "6299800200978": {
+  "media": [
+   "76006607028564"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Ferocious Deodorant Spray 200ml"
+ },
+ "9922200199937": {
+  "media": [
+   "76006607061332"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Empower Deodorant Spray 200ml"
+ },
+ "6299800200787": {
+  "media": [
+   "76006607094100"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Compassion Deodorant Spray 200ml"
+ },
+ "6299800202880": {
+  "media": [
+   "76006607126868"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "10/12/2026",
+  "title": "Louis Cardin Fickle Deodorant Spray 200ml"
  }
 }
