@@ -1,0 +1,663 @@
+{
+  "job_id": "2026-12-10-b1-fixes",
+  "items": [
+    {
+      "barcode": "6290360591124",
+      "slug": "maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.28,
+          "source_file": "main (11) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360591124/maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml-fix20261210.jpg",
+          "path": "images/6290360591124/maison-alhambra-narissa-rose-musc-for-her-eau-de-parfum-100ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290360591124"
+      ]
+    },
+    {
+      "barcode": "3614274217124",
+      "slug": "valentino-valentina-2025-eau-de-parfum-50ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.47,
+          "source_file": "main (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml-fix20261210.jpg",
+          "path": "images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml-fix20261210.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.56,
+          "source_file": "box (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml-fix20261210-with-box.jpg",
+          "path": "images/3614274217124/valentino-valentina-2025-eau-de-parfum-50ml-fix20261210-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523019175",
+      "slug": "ted-baker-w-eau-de-toilette-30ml-gift-set-with-150ml-body-wash-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523019175/ted-baker-w-eau-de-toilette-30ml-gift-set-with-150ml-body-wash-fix20261210.jpg",
+          "path": "images/5060523019175/ted-baker-w-eau-de-toilette-30ml-gift-set-with-150ml-body-wash-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060523019175"
+      ]
+    },
+    {
+      "barcode": "5060523017638",
+      "slug": "ted-baker-polly-eau-de-toilette-100ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-fix20261210.jpg",
+          "path": "images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060523017638"
+      ]
+    },
+    {
+      "barcode": "5060523017461",
+      "slug": "ted-baker-amelia-eau-de-toilette-50ml-gift-set-with-100ml-hand-cream-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.38,
+          "source_file": "main (13) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017461/ted-baker-amelia-eau-de-toilette-50ml-gift-set-with-100ml-hand-cream-fix20261210.jpg",
+          "path": "images/5060523017461/ted-baker-amelia-eau-de-toilette-50ml-gift-set-with-100ml-hand-cream-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060523017461"
+      ]
+    },
+    {
+      "barcode": "6291108735480",
+      "slug": "maison-alhambra-megara-eau-de-parfum-50ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.3,
+          "source_file": "main (3).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml-fix20261210.jpg",
+          "path": "images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml-fix20261210.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.05,
+          "product_share_of_source": 0.54,
+          "source_file": "box (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml-fix20261210-with-box.jpg",
+          "path": "images/6291108735480/maison-alhambra-megara-eau-de-parfum-50ml-fix20261210-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8005610477084",
+      "slug": "lacoste-eau-de-lacoste-l-12-12-blanc-shower-gel-150ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.29,
+          "source_file": "main (12) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8005610477084/lacoste-eau-de-lacoste-l-12-12-blanc-shower-gel-150ml-fix20261210.jpg",
+          "path": "images/8005610477084/lacoste-eau-de-lacoste-l-12-12-blanc-shower-gel-150ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8005610477084"
+      ]
+    },
+    {
+      "barcode": "3386460148269",
+      "slug": "kate-spade-cherie-eau-de-parfum-100ml-gift-set-with-75ml-spray-and-100ml-body-lotion-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.08,
+          "product_share_of_source": 0.44,
+          "source_file": "main (2) (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460148269/kate-spade-cherie-eau-de-parfum-100ml-gift-set-with-75ml-spray-and-100ml-body-lotion-fix20261210.jpg",
+          "path": "images/3386460148269/kate-spade-cherie-eau-de-parfum-100ml-gift-set-with-75ml-spray-and-100ml-body-lotion-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460148269"
+      ]
+    },
+    {
+      "barcode": "3534886898002",
+      "slug": "cavalier-fk-fabuleux-eau-de-parfum-100ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.6,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898002/cavalier-fk-fabuleux-eau-de-parfum-100ml-fix20261210.jpg",
+          "path": "images/3534886898002/cavalier-fk-fabuleux-eau-de-parfum-100ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3534886898002"
+      ]
+    },
+    {
+      "barcode": "6283567789302",
+      "slug": "louis-cardin-gold-perfumed-deodorant-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "800x801",
+          "method": "white-background cut-out",
+          "upscale": 2.38,
+          "product_share_of_source": 0.22,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6283567789302/louis-cardin-gold-perfumed-deodorant-spray-200ml-fix20261210.jpg",
+          "path": "images/6283567789302/louis-cardin-gold-perfumed-deodorant-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6283567789302"
+      ]
+    },
+    {
+      "barcode": "8800289469077",
+      "slug": "medicube-red-acne-body-wash-20-400ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.06,
+          "product_share_of_source": 0.44,
+          "source_file": "main (8) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800289469077/medicube-red-acne-body-wash-20-400ml-fix20261210.jpg",
+          "path": "images/8800289469077/medicube-red-acne-body-wash-20-400ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8800289469077"
+      ]
+    },
+    {
+      "barcode": "5030805003062",
+      "slug": "molton-brown-coastal-cypress-sea-fennel-bath-shower-gel-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.25,
+          "source_file": "main (1) (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003062/molton-brown-coastal-cypress-sea-fennel-bath-shower-gel-300ml-fix20261210.jpg",
+          "path": "images/5030805003062/molton-brown-coastal-cypress-sea-fennel-bath-shower-gel-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003062"
+      ]
+    },
+    {
+      "barcode": "6299800204631",
+      "slug": "louis-cardin-la-viola-paradise-perfumed-deodorant-body-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "800x533",
+          "method": "white-background cut-out",
+          "upscale": 4.08,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204631/louis-cardin-la-viola-paradise-perfumed-deodorant-body-spray-200ml-fix20261210.jpg",
+          "path": "images/6299800204631/louis-cardin-la-viola-paradise-perfumed-deodorant-body-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800204631"
+      ]
+    },
+    {
+      "barcode": "5030805002904",
+      "slug": "molton-brown-delicious-rhubarb-rose-body-lotion-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.23,
+          "source_file": "main (7) (2).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805002904/molton-brown-delicious-rhubarb-rose-body-lotion-300ml-fix20261210.jpg",
+          "path": "images/5030805002904/molton-brown-delicious-rhubarb-rose-body-lotion-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805002904"
+      ]
+    },
+    {
+      "barcode": "8809517413936",
+      "slug": "medicube-red-clear-cica-body-mist-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.03,
+          "product_share_of_source": 0.17,
+          "source_file": "main (6).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809517413936/medicube-red-clear-cica-body-mist-200ml-fix20261210.jpg",
+          "path": "images/8809517413936/medicube-red-clear-cica-body-mist-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809517413936"
+      ]
+    },
+    {
+      "barcode": "5030805003826",
+      "slug": "molton-brown-blue-maquis-hand-wash-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.08,
+          "product_share_of_source": 0.24,
+          "source_file": "main (5).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003826/molton-brown-blue-maquis-hand-wash-300ml-fix20261210.jpg",
+          "path": "images/5030805003826/molton-brown-blue-maquis-hand-wash-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003826"
+      ]
+    },
+    {
+      "barcode": "0008080100047",
+      "slug": "molton-brown-festive-frankincense-allspice-fine-liquid-hand-wash-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.03,
+          "product_share_of_source": 0.3,
+          "source_file": "main (6) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0008080100047/molton-brown-festive-frankincense-allspice-fine-liquid-hand-wash-300ml-fix20261210.jpg",
+          "path": "images/0008080100047/molton-brown-festive-frankincense-allspice-fine-liquid-hand-wash-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0008080100047"
+      ]
+    },
+    {
+      "barcode": "5030805003581",
+      "slug": "molton-brown-heavenly-gingerlily-fine-liquid-hand-wash-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.05,
+          "product_share_of_source": 0.25,
+          "source_file": "main (1).jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003581/molton-brown-heavenly-gingerlily-fine-liquid-hand-wash-300ml-fix20261210.jpg",
+          "path": "images/5030805003581/molton-brown-heavenly-gingerlily-fine-liquid-hand-wash-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003581"
+      ]
+    },
+    {
+      "barcode": "5030805003604",
+      "slug": "molton-brown-heavenly-gingerlily-hand-lotion-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.08,
+          "product_share_of_source": 0.24,
+          "source_file": "main (5) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003604/molton-brown-heavenly-gingerlily-hand-lotion-300ml-fix20261210.jpg",
+          "path": "images/5030805003604/molton-brown-heavenly-gingerlily-hand-lotion-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003604"
+      ]
+    },
+    {
+      "barcode": "3274872483835",
+      "slug": "kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.01,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jfif.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261210.jpg",
+          "path": "images/3274872483835/kenzo-flower-by-kenzo-la-recolte-parisienne-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3274872483835"
+      ]
+    },
+    {
+      "barcode": "3423222142261",
+      "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.95,
+          "product_share_of_source": 0.28,
+          "source_file": "main (10).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261210.jpg",
+          "path": "images/3423222142261/narciso-rodriguez-narciso-radiante-eau-de-parfum-50ml-gift-set-with-body-lotion-and-shower-gel-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222142261"
+      ]
+    },
+    {
+      "barcode": "5060523017867",
+      "slug": "ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.54,
+          "product_share_of_source": 0.41,
+          "source_file": "main (9).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261210.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261210.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.29,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261210-with-box.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261210-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360375021",
+      "slug": "fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.55,
+          "source_file": "main (7) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261210.jpg",
+          "path": "images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290360375021"
+      ]
+    },
+    {
+      "barcode": "5030805003840",
+      "slug": "molton-brown-blue-maquis-hand-lotion-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.05,
+          "product_share_of_source": 0.25,
+          "source_file": "main (4) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003840/molton-brown-blue-maquis-hand-lotion-300ml-fix20261210.jpg",
+          "path": "images/5030805003840/molton-brown-blue-maquis-hand-lotion-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003840"
+      ]
+    },
+    {
+      "barcode": "5030805003666",
+      "slug": "molton-brown-delicious-rhubarb-rose-hand-lotion-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.06,
+          "product_share_of_source": 0.25,
+          "source_file": "main (3) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003666/molton-brown-delicious-rhubarb-rose-hand-lotion-300ml-fix20261210.jpg",
+          "path": "images/5030805003666/molton-brown-delicious-rhubarb-rose-hand-lotion-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003666"
+      ]
+    },
+    {
+      "barcode": "0085805282707",
+      "slug": "elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.22,
+          "product_share_of_source": 0.39,
+          "source_file": "main (2) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805282707/elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml-fix20261210.jpg",
+          "path": "images/0085805282707/elizabeth-arden-green-tea-strawberry-basil-honey-drops-body-cream-500ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805282707"
+      ]
+    },
+    {
+      "barcode": "5030805003642",
+      "slug": "molton-brown-fiery-pink-pepper-hand-lotion-300ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.03,
+          "product_share_of_source": 0.27,
+          "source_file": "main (1) (1).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003642/molton-brown-fiery-pink-pepper-hand-lotion-300ml-fix20261210.jpg",
+          "path": "images/5030805003642/molton-brown-fiery-pink-pepper-hand-lotion-300ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003642"
+      ]
+    },
+    {
+      "barcode": "6283567789500",
+      "slug": "louis-cardin-credible-noir-perfumed-deodorant-body-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6283567789500/louis-cardin-credible-noir-perfumed-deodorant-body-spray-200ml-fix20261210.jpg",
+          "path": "images/6283567789500/louis-cardin-credible-noir-perfumed-deodorant-body-spray-200ml-fix20261210.jpg"
+        },
+        "box": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.63,
+          "product_share_of_source": 0.2,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6283567789500/louis-cardin-credible-noir-perfumed-deodorant-body-spray-200ml-fix20261210-with-box.jpg",
+          "path": "images/6283567789500/louis-cardin-credible-noir-perfumed-deodorant-body-spray-200ml-fix20261210-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800204693",
+      "slug": "louis-cardin-compassion-2-perfumed-deodorant-body-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.97,
+          "product_share_of_source": 0.2,
+          "source_file": "main (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204693/louis-cardin-compassion-2-perfumed-deodorant-body-spray-200ml-fix20261210.jpg",
+          "path": "images/6299800204693/louis-cardin-compassion-2-perfumed-deodorant-body-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800204693"
+      ]
+    },
+    {
+      "barcode": "6299800203337",
+      "slug": "louis-cardin-holiday-perfumed-deodorant-body-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "800x801",
+          "method": "white-background cut-out",
+          "upscale": 2.38,
+          "product_share_of_source": 0.21,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203337/louis-cardin-holiday-perfumed-deodorant-body-spray-200ml-fix20261210.jpg",
+          "path": "images/6299800203337/louis-cardin-holiday-perfumed-deodorant-body-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800203337"
+      ]
+    },
+    {
+      "barcode": "6283567789401",
+      "slug": "louis-cardin-sacred-deodorant-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "700x700",
+          "method": "white-background cut-out",
+          "upscale": 2.72,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6283567789401/louis-cardin-sacred-deodorant-spray-200ml-fix20261210.jpg",
+          "path": "images/6283567789401/louis-cardin-sacred-deodorant-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6283567789401"
+      ]
+    },
+    {
+      "barcode": "6299800200978",
+      "slug": "louis-cardin-ferocious-deodorant-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.21,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200978/louis-cardin-ferocious-deodorant-spray-200ml-fix20261210.jpg",
+          "path": "images/6299800200978/louis-cardin-ferocious-deodorant-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800200978"
+      ]
+    },
+    {
+      "barcode": "9922200199937",
+      "slug": "louis-cardin-empower-deodorant-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.21,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9922200199937/louis-cardin-empower-deodorant-spray-200ml-fix20261210.jpg",
+          "path": "images/9922200199937/louis-cardin-empower-deodorant-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 9922200199937"
+      ]
+    },
+    {
+      "barcode": "6299800200787",
+      "slug": "louis-cardin-compassion-deodorant-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.21,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200787/louis-cardin-compassion-deodorant-spray-200ml-fix20261210.jpg",
+          "path": "images/6299800200787/louis-cardin-compassion-deodorant-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800200787"
+      ]
+    },
+    {
+      "barcode": "6299800202880",
+      "slug": "louis-cardin-fickle-deodorant-spray-200ml-fix20261210",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 3.47,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jfif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202880/louis-cardin-fickle-deodorant-spray-200ml-fix20261210.jpg",
+          "path": "images/6299800202880/louis-cardin-fickle-deodorant-spray-200ml-fix20261210.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800202880"
+      ]
+    }
+  ]
+}
