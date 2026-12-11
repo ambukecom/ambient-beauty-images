@@ -1,0 +1,11 @@
+Sol de Janeiro Bom Dia Jet Set Gift Set – Clarifying Body Wash 90ml, Bright Cream 50ml & Cheirosa '40 Perfume Mist 30ml | 63 146
+Sol de Janeiro Brazilian Bum Bum Cream 75ml | 64 143
+Sol de Janeiro Brazilian Crush Cheirosa '40 Hair & Body Fragrance Mist 90ml | 66 146
+Sol de Janeiro Cheirosa '76 Perfume Mist 90ml | 67 150
+Sol de Janeiro Cheirosa '87 Rio Radiance Perfume Mist 90ml | 67 149
+Sol de Janeiro Cheirosa '68 Beija Flor Perfume Mist 90ml | 65 149
+Sol de Janeiro Delícia Drench Jet Set Gift Set – Shower Oil 90ml, Body Butter 50ml & Cheirosa '59 Perfume Mist 30ml | 69 150
+Sol de Janeiro Delícia Drench Shower Oil 385ml | 69 144
+Taylor of London Chique Body Spray 75ml | 63 145
+Taylor of London Tweed Body Spray 75ml | 66 145
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}
