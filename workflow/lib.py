@@ -17,6 +17,10 @@ STORE_ADMIN = "https://admin.shopify.com/store/f1d55c-f7/products/"
 PUBLICATIONS = ["211750551892", "211750322516", "211750519124", "214562865492",
                 "284028698964", "285202121044", "285141631316", "307533545812"]
 
+# Collections are published to these 8 (211750453588 instead of 211750551892, which is not a collection catalog):
+COL_PUBLICATIONS = ["211750322516", "211750453588", "211750519124", "214562865492",
+                    "284028698964", "285141631316", "285202121044", "307533545812"]
+
 # ---- collections ----
 COL = {
     "all1": "636660580692", "all2": "667912405332", "new": "636867641684",
@@ -62,6 +66,7 @@ BRAND_COL = {
     "Valentino": "668574122324", "Viktor & Rolf": "713807593812", "Cavalier": "739684090196", "DKNY": "709541101908", "Kate Spade": "739820962132",
     "Biotherm": "715683987796", "Baylis & Harding": "739925983572", "Brut": "739961176404", "CeraVe": "668574253396",
     "Guess": "709543002452", "HRX": "740102504788", "Afnan": "668571697492", "Nicki Minaj": "711505314132",
+    "Roger & Gallet": "713861595476", "Puma": "740501586260",
 }
 
 # ---- taxonomy + Google product category ----

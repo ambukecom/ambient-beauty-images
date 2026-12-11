@@ -6663,5 +6663,26 @@
   "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
   "date": "10/12/2026",
   "title": "Louis Cardin Fickle Deodorant Spray 200ml"
+ },
+ "6295199791189": {
+  "media": [
+   "75253472198996"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo rejected: low resolution and blurry, with a faded base",
+  "date": "11/12/2026",
+  "title": "Ard Al Zaafaran I Am The Queen Ana Al Malikah Eau de Parfum 100ml"
+ },
+ "6281085041391": {
+  "media": [
+   "75396060807508",
+   "75396060840276"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "11/12/2026",
+  "title": "Surrati Arabian Jackpot Eau de Parfum 100ml"
  }
 }
