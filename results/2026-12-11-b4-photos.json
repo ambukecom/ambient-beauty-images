@@ -1,0 +1,185 @@
+{
+  "job_id": "2026-12-11-b4-photos",
+  "items": [
+    {
+      "barcode": "0810912034730",
+      "slug": "sol-de-janeiro-bom-dia-jet-set-gift-set-clarifying-body-wash-90ml-bright-cream-50ml-cheirosa-40-perfume-mist-30ml",
+      "images": {
+        "main": {
+          "source_px": "2729x2729",
+          "method": "white-background cut-out",
+          "upscale": 0.77,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912034730/sol-de-janeiro-bom-dia-jet-set-gift-set-clarifying-body-wash-90ml-bright-cream-50ml-cheirosa-40-perfume-mist-30ml.jpg",
+          "path": "images/0810912034730/sol-de-janeiro-bom-dia-jet-set-gift-set-clarifying-body-wash-90ml-bright-cream-50ml-cheirosa-40-perfume-mist-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912034730"
+      ]
+    },
+    {
+      "barcode": "0810912032040",
+      "slug": "sol-de-janeiro-brazilian-bum-bum-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.46,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912032040/sol-de-janeiro-brazilian-bum-bum-cream-75ml.jpg",
+          "path": "images/0810912032040/sol-de-janeiro-brazilian-bum-bum-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912032040"
+      ]
+    },
+    {
+      "barcode": "0810912031555",
+      "slug": "sol-de-janeiro-brazilian-crush-cheirosa-40-hair-body-fragrance-mist-90ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.08,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912031555/sol-de-janeiro-brazilian-crush-cheirosa-40-hair-body-fragrance-mist-90ml.jpg",
+          "path": "images/0810912031555/sol-de-janeiro-brazilian-crush-cheirosa-40-hair-body-fragrance-mist-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912031555"
+      ]
+    },
+    {
+      "barcode": "0810912036314",
+      "slug": "sol-de-janeiro-cheirosa-76-perfume-mist-90ml",
+      "images": {
+        "main": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912036314/sol-de-janeiro-cheirosa-76-perfume-mist-90ml.jpg",
+          "path": "images/0810912036314/sol-de-janeiro-cheirosa-76-perfume-mist-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912036314"
+      ]
+    },
+    {
+      "barcode": "0810912033610",
+      "slug": "sol-de-janeiro-cheirosa-87-rio-radiance-perfume-mist-90ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.35,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033610/sol-de-janeiro-cheirosa-87-rio-radiance-perfume-mist-90ml.jpg",
+          "path": "images/0810912033610/sol-de-janeiro-cheirosa-87-rio-radiance-perfume-mist-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912033610"
+      ]
+    },
+    {
+      "barcode": "0810912032255",
+      "slug": "sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-90ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912032255/sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-90ml.jpg",
+          "path": "images/0810912032255/sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912032255"
+      ]
+    },
+    {
+      "barcode": "0810912035980",
+      "slug": "sol-de-janeiro-delicia-drench-jet-set-gift-set-shower-oil-90ml-body-butter-50ml-cheirosa-59-perfume-mist-30ml",
+      "images": {
+        "main": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.64,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912035980/sol-de-janeiro-delicia-drench-jet-set-gift-set-shower-oil-90ml-body-butter-50ml-cheirosa-59-perfume-mist-30ml.jpg",
+          "path": "images/0810912035980/sol-de-janeiro-delicia-drench-jet-set-gift-set-shower-oil-90ml-body-butter-50ml-cheirosa-59-perfume-mist-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912035980"
+      ]
+    },
+    {
+      "barcode": "0810912035577",
+      "slug": "sol-de-janeiro-delicia-drench-shower-oil-385ml",
+      "images": {
+        "main": {
+          "source_px": "2560x2560",
+          "method": "white-background cut-out",
+          "upscale": 0.73,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912035577/sol-de-janeiro-delicia-drench-shower-oil-385ml.jpg",
+          "path": "images/0810912035577/sol-de-janeiro-delicia-drench-shower-oil-385ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912035577"
+      ]
+    },
+    {
+      "barcode": "0025929180053",
+      "slug": "taylor-of-london-chique-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.08,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0025929180053/taylor-of-london-chique-body-spray-75ml.jpg",
+          "path": "images/0025929180053/taylor-of-london-chique-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0025929180053"
+      ]
+    },
+    {
+      "barcode": "0025929180381",
+      "slug": "taylor-of-london-tweed-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0025929180381/taylor-of-london-tweed-body-spray-75ml.jpg",
+          "path": "images/0025929180381/taylor-of-london-tweed-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0025929180381"
+      ]
+    }
+  ]
+}
