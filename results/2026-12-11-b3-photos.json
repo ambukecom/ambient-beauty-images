@@ -1,0 +1,450 @@
+{
+  "job_id": "2026-12-11-b3-photos",
+  "items": [
+    {
+      "barcode": "0810023678878",
+      "slug": "sabrina-carpenter-sweet-tooth-me-espresso-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810023678878/sabrina-carpenter-sweet-tooth-me-espresso-body-mist-236ml.jpg",
+          "path": "images/0810023678878/sabrina-carpenter-sweet-tooth-me-espresso-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810023678878"
+      ]
+    },
+    {
+      "barcode": "5060426151958",
+      "slug": "sarah-jessica-parker-lovely-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 4.6,
+          "product_share_of_source": 0.08,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426151958/sarah-jessica-parker-lovely-body-mist-250ml.jpg",
+          "path": "images/5060426151958/sarah-jessica-parker-lovely-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060426151958"
+      ]
+    },
+    {
+      "barcode": "5060426151972",
+      "slug": "sarah-jessica-parker-nyc-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426151972/sarah-jessica-parker-nyc-body-mist-250ml.jpg",
+          "path": "images/5060426151972/sarah-jessica-parker-nyc-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060426151972"
+      ]
+    },
+    {
+      "barcode": "8411061964651",
+      "slug": "shakira-dream-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 7.84,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061964651/shakira-dream-deodorant-spray-150ml.jpg",
+          "path": "images/8411061964651/shakira-dream-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061964651"
+      ]
+    },
+    {
+      "barcode": "8411061964668",
+      "slug": "shakira-rock-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061964668/shakira-rock-deodorant-spray-150ml.jpg",
+          "path": "images/8411061964668/shakira-rock-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061964668"
+      ]
+    },
+    {
+      "barcode": "0810912033757",
+      "slug": "sol-de-janeiro-beija-flor-body-wash-385ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 2.47,
+          "product_share_of_source": 0.09,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912033757/sol-de-janeiro-beija-flor-body-wash-385ml.jpg",
+          "path": "images/0810912033757/sol-de-janeiro-beija-flor-body-wash-385ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912033757"
+      ]
+    },
+    {
+      "barcode": "0810912032224",
+      "slug": "sol-de-janeiro-beija-flor-elasti-cream-body-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.19,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912032224/sol-de-janeiro-beija-flor-elasti-cream-body-cream-75ml.jpg",
+          "path": "images/0810912032224/sol-de-janeiro-beija-flor-elasti-cream-body-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912032224"
+      ]
+    },
+    {
+      "barcode": "0810912034150",
+      "slug": "sol-de-janeiro-beija-flor-jet-set-gift-set-body-wash-90ml-elasti-cream-50ml-perfume-mist-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.62,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912034150/sol-de-janeiro-beija-flor-jet-set-gift-set-body-wash-90ml-elasti-cream-50ml-perfume-mist-30ml.jpg",
+          "path": "images/0810912034150/sol-de-janeiro-beija-flor-jet-set-gift-set-body-wash-90ml-elasti-cream-50ml-perfume-mist-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912034150"
+      ]
+    },
+    {
+      "barcode": "0851604006710",
+      "slug": "sol-de-janeiro-bom-dia-bright-body-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.96,
+          "product_share_of_source": 0.56,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0851604006710/sol-de-janeiro-bom-dia-bright-body-cream-75ml.jpg",
+          "path": "images/0851604006710/sol-de-janeiro-bom-dia-bright-body-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0851604006710"
+      ]
+    },
+    {
+      "barcode": "0679602203166",
+      "slug": "police-extreme-deodorant-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602203166/police-extreme-deodorant-spray-200ml.jpg",
+          "path": "images/0679602203166/police-extreme-deodorant-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0679602203166"
+      ]
+    },
+    {
+      "barcode": "6295124036798",
+      "slug": "swiss-arabian-musk-01-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 5.43,
+          "product_share_of_source": 0.07,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124036798/swiss-arabian-musk-01-eau-de-parfum-50ml.jpg",
+          "path": "images/6295124036798/swiss-arabian-musk-01-eau-de-parfum-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295124036798"
+      ]
+    },
+    {
+      "barcode": "6290171071037",
+      "slug": "zimaya-brave-heart-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.98,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171071037/zimaya-brave-heart-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171071037/zimaya-brave-heart-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1920x1920",
+          "method": "white-background cut-out",
+          "upscale": 1.1,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171071037/zimaya-brave-heart-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171071037/zimaya-brave-heart-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0008080042439",
+      "slug": "molton-brown-orange-bergamot-fine-liquid-hand-wash-300ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0008080042439/molton-brown-orange-bergamot-fine-liquid-hand-wash-300ml.jpg",
+          "path": "images/0008080042439/molton-brown-orange-bergamot-fine-liquid-hand-wash-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0008080042439"
+      ]
+    },
+    {
+      "barcode": "6290171075059",
+      "slug": "rue-broca-league-premiere-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.05,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171075059/rue-broca-league-premiere-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171075059/rue-broca-league-premiere-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290171075059"
+      ]
+    },
+    {
+      "barcode": "6290171073925",
+      "slug": "afnan-portrait-abstract-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171073925/afnan-portrait-abstract-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171073925/afnan-portrait-abstract-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290171073925"
+      ]
+    },
+    {
+      "barcode": "6290171070375",
+      "slug": "afnan-ornament-purple-allure-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171070375/afnan-ornament-purple-allure-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171070375/afnan-ornament-purple-allure-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171070375/afnan-ornament-purple-allure-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171070375/afnan-ornament-purple-allure-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295124047763",
+      "slug": "swiss-arabian-incense-01-extrait-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124047763/swiss-arabian-incense-01-extrait-de-parfum-50ml.jpg",
+          "path": "images/6295124047763/swiss-arabian-incense-01-extrait-de-parfum-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295124047763"
+      ]
+    },
+    {
+      "barcode": "6295124027710",
+      "slug": "swiss-arabian-valencia-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.12,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124027710/swiss-arabian-valencia-eau-de-parfum-100ml.jpg",
+          "path": "images/6295124027710/swiss-arabian-valencia-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124027710/swiss-arabian-valencia-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6295124027710/swiss-arabian-valencia-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295124027727",
+      "slug": "swiss-arabian-shumoukh-al-ghutra-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.51,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124027727/swiss-arabian-shumoukh-al-ghutra-eau-de-parfum-100ml.jpg",
+          "path": "images/6295124027727/swiss-arabian-shumoukh-al-ghutra-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.95,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124027727/swiss-arabian-shumoukh-al-ghutra-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6295124027727/swiss-arabian-shumoukh-al-ghutra-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171073482",
+      "slug": "zimaya-bouquet-red-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171073482/zimaya-bouquet-red-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171073482/zimaya-bouquet-red-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.18,
+          "product_share_of_source": 0.31,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171073482/zimaya-bouquet-red-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171073482/zimaya-bouquet-red-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171074908",
+      "slug": "zimaya-charisma-pour-homme-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074908/zimaya-charisma-pour-homme-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171074908/zimaya-charisma-pour-homme-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074908/zimaya-charisma-pour-homme-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171074908/zimaya-charisma-pour-homme-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171074465",
+      "slug": "zimaya-cult-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074465/zimaya-cult-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171074465/zimaya-cult-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.02,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074465/zimaya-cult-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171074465/zimaya-cult-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
