@@ -1,0 +1,348 @@
+{
+  "job_id": "2026-12-12-b2-photos",
+  "items": [
+    {
+      "barcode": "0025929180480",
+      "slug": "taylor-of-london-white-satin-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.07,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0025929180480/taylor-of-london-white-satin-body-spray-75ml.jpg",
+          "path": "images/0025929180480/taylor-of-london-white-satin-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0025929180480"
+      ]
+    },
+    {
+      "barcode": "5060412679763",
+      "slug": "ted-baker-enigmatic-gift-set-body-spray-deodorant-200ml-cardholder",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.8,
+          "product_share_of_source": 0.82,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679763/ted-baker-enigmatic-gift-set-body-spray-deodorant-200ml-cardholder.jpg",
+          "path": "images/5060412679763/ted-baker-enigmatic-gift-set-body-spray-deodorant-200ml-cardholder.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060412679763"
+      ]
+    },
+    {
+      "barcode": "5060412679008",
+      "slug": "ted-baker-fusion-graphite-body-spray-deodorant-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679008/ted-baker-fusion-graphite-body-spray-deodorant-200ml.jpg",
+          "path": "images/5060412679008/ted-baker-fusion-graphite-body-spray-deodorant-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060412679008"
+      ]
+    },
+    {
+      "barcode": "0761828223889",
+      "slug": "umbro-action-shower-gel-400ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0761828223889/umbro-action-shower-gel-400ml.jpg",
+          "path": "images/0761828223889/umbro-action-shower-gel-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0761828223889"
+      ]
+    },
+    {
+      "barcode": "5013692281287",
+      "slug": "umbro-active-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692281287/umbro-active-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692281287/umbro-active-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692281287"
+      ]
+    },
+    {
+      "barcode": "5013692281300",
+      "slug": "umbro-balance-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692281300/umbro-balance-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692281300/umbro-balance-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692281300"
+      ]
+    },
+    {
+      "barcode": "5013692272353",
+      "slug": "umbro-defiant-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692272353/umbro-defiant-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692272353/umbro-defiant-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692272353"
+      ]
+    },
+    {
+      "barcode": "5013692272438",
+      "slug": "umbro-ice-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.94,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692272438/umbro-ice-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692272438/umbro-ice-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692272438"
+      ]
+    },
+    {
+      "barcode": "5013692281294",
+      "slug": "umbro-ignite-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692281294/umbro-ignite-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692281294/umbro-ignite-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692281294"
+      ]
+    },
+    {
+      "barcode": "5030805003482",
+      "slug": "molton-brown-orange-bergamot-hand-lotion-300ml",
+      "images": {
+        "main": {
+          "source_px": "683x683",
+          "method": "white-background cut-out",
+          "upscale": 8.78,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003482/molton-brown-orange-bergamot-hand-lotion-300ml.jpg",
+          "path": "images/5030805003482/molton-brown-orange-bergamot-hand-lotion-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805003482"
+      ]
+    },
+    {
+      "barcode": "5013692281515",
+      "slug": "umbro-inspire-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.98,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692281515/umbro-inspire-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692281515/umbro-inspire-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692281515"
+      ]
+    },
+    {
+      "barcode": "5013692272360",
+      "slug": "umbro-motion-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692272360/umbro-motion-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692272360/umbro-motion-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692272360"
+      ]
+    },
+    {
+      "barcode": "5013692272445",
+      "slug": "umbro-power-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.06,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692272445/umbro-power-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692272445/umbro-power-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692272445"
+      ]
+    },
+    {
+      "barcode": "5013692272377",
+      "slug": "umbro-tempo-alcohol-free-anti-perspirant-roll-on-50ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692272377/umbro-tempo-alcohol-free-anti-perspirant-roll-on-50ml.jpg",
+          "path": "images/5013692272377/umbro-tempo-alcohol-free-anti-perspirant-roll-on-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692272377"
+      ]
+    },
+    {
+      "barcode": "0761828009933",
+      "slug": "umbro-energy-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0761828009933/umbro-energy-deodorant-spray-150ml.jpg",
+          "path": "images/0761828009933/umbro-energy-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0761828009933"
+      ]
+    },
+    {
+      "barcode": "0761828009957",
+      "slug": "umbro-ice-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0761828009957/umbro-ice-deodorant-spray-150ml.jpg",
+          "path": "images/0761828009957/umbro-ice-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0761828009957"
+      ]
+    },
+    {
+      "barcode": "5013692281355",
+      "slug": "umbro-ignite-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.06,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692281355/umbro-ignite-deodorant-spray-150ml.jpg",
+          "path": "images/5013692281355/umbro-ignite-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692281355"
+      ]
+    },
+    {
+      "barcode": "5013692281539",
+      "slug": "umbro-inspire-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "550x550",
+          "method": "white-background cut-out",
+          "upscale": 25.49,
+          "product_share_of_source": 0.01,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692281539/umbro-inspire-deodorant-spray-150ml.jpg",
+          "path": "images/5013692281539/umbro-inspire-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result",
+        "no box photo in folder 5013692281539"
+      ]
+    },
+    {
+      "barcode": "0761828223902",
+      "slug": "umbro-ice-shower-gel-400ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0761828223902/umbro-ice-shower-gel-400ml.jpg",
+          "path": "images/0761828223902/umbro-ice-shower-gel-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0761828223902"
+      ]
+    }
+  ]
+}

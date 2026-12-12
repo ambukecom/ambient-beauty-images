@@ -1,0 +1,123 @@
+{
+  "job_id": "2026-12-12-b2-fixes",
+  "items": [
+    {
+      "barcode": "3423222081409",
+      "slug": "narciso-rodriguez-all-of-me-body-lotion-200ml-fix20261212",
+      "images": {
+        "main": {
+          "source_px": "554x554",
+          "method": "white-background cut-out",
+          "upscale": 8.47,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222081409/narciso-rodriguez-all-of-me-body-lotion-200ml-fix20261212.jpg",
+          "path": "images/3423222081409/narciso-rodriguez-all-of-me-body-lotion-200ml-fix20261212.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222081409/narciso-rodriguez-all-of-me-body-lotion-200ml-fix20261212-with-box.jpg",
+          "path": "images/3423222081409/narciso-rodriguez-all-of-me-body-lotion-200ml-fix20261212-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360375021",
+      "slug": "fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261212",
+      "images": {
+        "main": {
+          "source_px": "554x554",
+          "method": "white-background cut-out",
+          "upscale": 3.52,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261212.jpg",
+          "path": "images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261212.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261212-with-box.jpg",
+          "path": "images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-fix20261212-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003822195",
+      "slug": "versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261212",
+      "images": {
+        "main": {
+          "source_px": "600x600",
+          "method": "white-background cut-out",
+          "upscale": 2.95,
+          "product_share_of_source": 0.23,
+          "source_file": "main.avif",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261212.jpg",
+          "path": "images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261212.jpg"
+        },
+        "box": {
+          "source_px": "800x365",
+          "method": "white-background cut-out",
+          "upscale": 2.27,
+          "product_share_of_source": 0.74,
+          "source_file": "box.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261212-with-box.jpg",
+          "path": "images/8011003822195/versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261212-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017867",
+      "slug": "ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261212",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.54,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261212.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261212.jpg"
+        },
+        "box": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.29,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261212-with-box.jpg",
+          "path": "images/5060523017867/ted-baker-original-skinwear-eau-de-toilette-200ml-gift-set-with-socks-fix20261212-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0017854109698",
+      "slug": "baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g-fix20261212",
+      "images": {
+        "main": {
+          "source_px": "1512x1512",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.58,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0017854109698/baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g-fix20261212.jpg",
+          "path": "images/0017854109698/baylis-harding-sweet-mandarin-grapefruit-bath-bomb-gift-set-4-x-125g-fix20261212.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0017854109698"
+      ]
+    }
+  ]
+}
