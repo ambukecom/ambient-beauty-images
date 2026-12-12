@@ -5188,12 +5188,12 @@
  "5060523017867": {
   "media": [
    "75955446841684",
-   "75977452486996"
+   "76072809791828"
   ],
   "verdict": "fail",
   "issue": "Wrong product in photo",
-  "reason": "Main photo is still the old Ted Baker WOMAN set shot – the new main (10/12) has a torn/ragged cut-out along the box edges; box photo is fine",
-  "date": "10/12/2026",
+  "reason": "Main photo is still the old Ted Baker WOMAN set shot – the new main (12/12) still has a torn/ragged cut-out along the box edge; new box photo uploaded 12/12",
+  "date": "12/12/2026",
   "title": "Ted Baker Original Skinwear Eau de Toilette 200ml Gift Set with Socks"
  },
  "0719346233439": {
@@ -6805,13 +6805,13 @@
   "title": "Mont Blanc Legend Deodorant Stick 75g"
  },
  "3423222081409": {
+  "media": [
+   "76072809726292"
+  ],
   "verdict": "one",
   "issue": "Product too small or cropped",
-  "reason": "Only the box photo is attached – main photo shows only the cap on top of the box – bottle body hidden/cropped",
-  "media": [
-   "76046156792148"
-  ],
-  "date": "11/12/2026",
+  "reason": "Rechecked 12/12: new box photo uploaded (replaces old box); new main still cropped – shows only the cap and top of the bottle, blurry close-up",
+  "date": "12/12/2026",
   "title": "Narciso Rodriguez All of Me Body Lotion 200ml"
  },
  "3423470890037": {
@@ -7348,5 +7348,175 @@
   "reason": "Only the main photo is attached – no box.jpg in folder",
   "date": "11/12/2026",
   "title": "Taylor of London Tweed Body Spray 75ml"
+ },
+ "0025929180480": {
+  "media": [
+   "76072808448340"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Taylor of London White Satin Body Spray 75ml"
+ },
+ "5060412679763": {
+  "media": [
+   "76072808481108"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Ted Baker Enigmatic Gift Set – Body Spray Deodorant 200ml & Cardholder"
+ },
+ "5060412679008": {
+  "media": [
+   "76072808513876"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Ted Baker Fusion Graphite Body Spray Deodorant 200ml"
+ },
+ "0761828223889": {
+  "media": [
+   "76072808546644"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Action Shower Gel 400ml"
+ },
+ "5013692281287": {
+  "media": [
+   "76072808612180"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Active Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692281300": {
+  "media": [
+   "76072808644948"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Balance Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692272353": {
+  "media": [
+   "76072808677716"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Defiant Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692272438": {
+  "media": [
+   "76072808710484"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Ice Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692281294": {
+  "media": [
+   "76072808743252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Ignite Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692272360": {
+  "media": [
+   "76072809038164"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Motion Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692272445": {
+  "media": [
+   "76072809365844"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Power Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "5013692272377": {
+  "media": [
+   "76072809529684"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Tempo Alcohol-Free Anti-Perspirant Roll-On 50ml"
+ },
+ "0761828009933": {
+  "media": [
+   "76072809562452"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Energy Deodorant Spray 150ml"
+ },
+ "0761828009957": {
+  "media": [
+   "76072809595220"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Ice Deodorant Spray 150ml"
+ },
+ "5013692281355": {
+  "media": [
+   "76072809660756"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Ignite Deodorant Spray 150ml"
+ },
+ "0761828223902": {
+  "media": [
+   "76072809693524"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "12/12/2026",
+  "title": "Umbro Ice Shower Gel 400ml"
+ },
+ "8011003822195": {
+  "media": [
+   "76072809759060"
+  ],
+  "verdict": "one",
+  "issue": "Product too small or cropped",
+  "reason": "Rechecked 12/12: box photo uploaded (2 x 30ml bottles with boxes); main rejected – two bottles lying flat, very small, product not clearly shown",
+  "date": "12/12/2026",
+  "title": "Versace Bright Crystal Absolu Eau de Parfum 2 x 30ml Gift Set"
  }
 }
