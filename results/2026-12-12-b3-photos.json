@@ -1,0 +1,185 @@
+{
+  "job_id": "2026-12-12-b3-photos",
+  "items": [
+    {
+      "barcode": "0761828009926",
+      "slug": "umbro-power-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0761828009926/umbro-power-deodorant-spray-150ml.jpg",
+          "path": "images/0761828009926/umbro-power-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0761828009926"
+      ]
+    },
+    {
+      "barcode": "5013692269698",
+      "slug": "umbro-power-shower-gel-300ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.52,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692269698/umbro-power-shower-gel-300ml.jpg",
+          "path": "images/5013692269698/umbro-power-shower-gel-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692269698"
+      ]
+    },
+    {
+      "barcode": "3614223460335",
+      "slug": "vera-wang-embrace-periwinkle-iris-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614223460335/vera-wang-embrace-periwinkle-iris-body-mist-240ml.jpg",
+          "path": "images/3614223460335/vera-wang-embrace-periwinkle-iris-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614223460335"
+      ]
+    },
+    {
+      "barcode": "3616304248764",
+      "slug": "vera-wang-rock-princess-hair-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304248764/vera-wang-rock-princess-hair-body-mist-250ml.jpg",
+          "path": "images/3616304248764/vera-wang-rock-princess-hair-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616304248764"
+      ]
+    },
+    {
+      "barcode": "0197575027478",
+      "slug": "victorias-secret-aqua-kiss-fragrance-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0197575027478/victorias-secret-aqua-kiss-fragrance-mist-250ml.jpg",
+          "path": "images/0197575027478/victorias-secret-aqua-kiss-fragrance-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0197575027478"
+      ]
+    },
+    {
+      "barcode": "0197575132165",
+      "slug": "victorias-secret-temptation-shimmer-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.25,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0197575132165/victorias-secret-temptation-shimmer-body-mist-250ml.jpg",
+          "path": "images/0197575132165/victorias-secret-temptation-shimmer-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0197575132165"
+      ]
+    },
+    {
+      "barcode": "0197575023210",
+      "slug": "victorias-secret-velvet-petals-shimmer-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 4.0,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0197575023210/victorias-secret-velvet-petals-shimmer-body-mist-250ml.jpg",
+          "path": "images/0197575023210/victorias-secret-velvet-petals-shimmer-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0197575023210"
+      ]
+    },
+    {
+      "barcode": "0197575027522",
+      "slug": "victorias-secret-love-spell-fragrance-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0197575027522/victorias-secret-love-spell-fragrance-mist-250ml.jpg",
+          "path": "images/0197575027522/victorias-secret-love-spell-fragrance-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0197575027522"
+      ]
+    },
+    {
+      "barcode": "0667557895451",
+      "slug": "victorias-secret-rush-body-lotion-236ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0667557895451/victorias-secret-rush-body-lotion-236ml.jpg",
+          "path": "images/0667557895451/victorias-secret-rush-body-lotion-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0667557895451"
+      ]
+    },
+    {
+      "barcode": "0197575133018",
+      "slug": "victorias-secret-romantic-body-lotion-236ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.41,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0197575133018/victorias-secret-romantic-body-lotion-236ml.jpg",
+          "path": "images/0197575133018/victorias-secret-romantic-body-lotion-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0197575133018"
+      ]
+    }
+  ]
+}
