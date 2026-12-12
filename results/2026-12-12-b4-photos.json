@@ -1,0 +1,192 @@
+{
+  "job_id": "2026-12-12-b4-photos",
+  "items": [
+    {
+      "barcode": "0197575027416",
+      "slug": "victorias-secret-pure-seduction-body-lotion-236ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.08,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0197575027416/victorias-secret-pure-seduction-body-lotion-236ml.jpg",
+          "path": "images/0197575027416/victorias-secret-pure-seduction-body-lotion-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0197575027416"
+      ]
+    },
+    {
+      "barcode": "5060322952505",
+      "slug": "yardley-april-violets-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952505/yardley-april-violets-body-spray-75ml.jpg",
+          "path": "images/5060322952505/yardley-april-violets-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952505"
+      ]
+    },
+    {
+      "barcode": "5060322952260",
+      "slug": "yardley-english-lavender-body-lotion-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.41,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952260/yardley-english-lavender-body-lotion-250ml.jpg",
+          "path": "images/5060322952260/yardley-english-lavender-body-lotion-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952260"
+      ]
+    },
+    {
+      "barcode": "5060322952291",
+      "slug": "yardley-english-lavender-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.11,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952291/yardley-english-lavender-body-spray-75ml.jpg",
+          "path": "images/5060322952291/yardley-english-lavender-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952291"
+      ]
+    },
+    {
+      "barcode": "5060322952307",
+      "slug": "yardley-english-lavender-cologne-stick-20ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.28,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952307/yardley-english-lavender-cologne-stick-20ml.jpg",
+          "path": "images/5060322952307/yardley-english-lavender-cologne-stick-20ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952307"
+      ]
+    },
+    {
+      "barcode": "5060322953915",
+      "slug": "yardley-english-lavender-fragrance-mist-200ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322953915/yardley-english-lavender-fragrance-mist-200ml.jpg",
+          "path": "images/5060322953915/yardley-english-lavender-fragrance-mist-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322953915"
+      ]
+    },
+    {
+      "barcode": "5017101031654",
+      "slug": "yardley-english-lavender-soap-3-x-100g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5017101031654/yardley-english-lavender-soap-3-x-100g.jpg",
+          "path": "images/5017101031654/yardley-english-lavender-soap-3-x-100g.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5017101031654/yardley-english-lavender-soap-3-x-100g-with-box.jpg",
+          "path": "images/5017101031654/yardley-english-lavender-soap-3-x-100g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322952192",
+      "slug": "yardley-english-rose-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.08,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952192/yardley-english-rose-body-spray-75ml.jpg",
+          "path": "images/5060322952192/yardley-english-rose-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952192"
+      ]
+    },
+    {
+      "barcode": "5060322954769",
+      "slug": "yardley-english-rose-body-wash-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322954769/yardley-english-rose-body-wash-250ml.jpg",
+          "path": "images/5060322954769/yardley-english-rose-body-wash-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322954769"
+      ]
+    },
+    {
+      "barcode": "5060322953908",
+      "slug": "yardley-english-rose-fragrance-mist-200ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.08,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322953908/yardley-english-rose-fragrance-mist-200ml.jpg",
+          "path": "images/5060322953908/yardley-english-rose-fragrance-mist-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322953908"
+      ]
+    }
+  ]
+}
