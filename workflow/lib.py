@@ -67,7 +67,7 @@ BRAND_COL = {
     "Biotherm": "715683987796", "Baylis & Harding": "739925983572", "Brut": "739961176404", "CeraVe": "668574253396",
     "Guess": "709543002452", "HRX": "740102504788", "Afnan": "668571697492", "Nicki Minaj": "711505314132",
     "Roger & Gallet": "713861595476", "Puma": "740501586260", "Sabrina Carpenter": "714017636692", "Taylor of London": "713980510548", "Umbro": "714551132500",
-    "Vera Wang": "740636066132", "Victoria's Secret": "740636098900", "Yardley": "740674765140",
+    "Vera Wang": "740636066132", "Acqua di Parma": "669661462868", "American Crew": "735309365588", "bareMinerals": "668885647700", "Victoria's Secret": "740636098900", "Yardley": "740674765140",
 }
 
 # ---- taxonomy + Google product category ----
@@ -76,7 +76,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1",
          "body-scrub": "hb-3-2-1-12", "body-mist": "hb-3-2-8-1",
          "deodorant": "hb-3-5-2", "bar-soap": "hb-3-2-1-1", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23",
-         "bath-bomb": "hb-3-2-1-11", "acne-treatment": "hb-3-2-9-1", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1", "bath-gift-set": "hb-3-2-2"}
+         "bath-bomb": "hb-3-2-1-11", "shaving-cream": "hb-3-14-11", "pre-shave-oil": "hb-3-14-20", "hair-spray": "hb-3-10-10-6", "foundation": "hb-3-2-6-4-4-4", "acne-treatment": "hb-3-2-9-1", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1", "bath-gift-set": "hb-3-2-2"}
 GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915}
 
 # ---- metaobject IDs (category metafields) ----
@@ -197,7 +197,7 @@ def metafields(p_json, ids, path="."):
             if ref:
                 L.append({"ownerId": pid, "namespace": "shopify", "key": key,
                           "type": "list.metaobject_reference", "value": json.dumps(ref)})
-        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"], TAXON["acne-treatment"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
+        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"], TAXON["acne-treatment"], TAXON["foundation"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
             s("target-gender", [p["gender"]])
         for key, labels in p.get("mf", {}).items():
             s(key, labels)

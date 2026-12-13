@@ -1,0 +1,13 @@
+# 2026-12-13 batch 1 (00:10)
+Supplier stockfile refreshed overnight: Clean Variant at start – Fragrance 86, Skincare 31+ , Haircare 16, Makeup 55, Bath and Body 48 (Skincare/Haircare/Makeup were 0 yesterday).
+No plan existed for 13/12 → planned 40 (Daily Plan rows 944–983; b1 944–953, b2 954–963, b3 964–973, b4 974–983), 2 per category per batch (Fragrance, Skincare, Haircare, Makeup, Bath and Body) from the top of each tab; 40 new Drive folders (plan40.json).
+Barcode checks (66 candidates) clean. Title checks: Ahmed Al Maghribi Hayana EDP 100ml already a DRAFT (no barcode) → skipped, added to Website Stock (qty 0) row 2816. Azure Royal EDP and Kaaf EDP planned (existing listings are the Extrait versions with different EANs – check in b2).
+Not planned (as before): Brut AP (already planned earlier), MB Heavenly Gingerlily (title dup), Puma Jam Woman + SdJ Bum Bum Cream (no barcode), CH Carolina EDT, PC December Ambar.
+Research: 3 agents (A&F x2 + AdP deodorants; AdP shaving cream + American Crew x3; bareMinerals x2). Written to the 02/12 listing standard (FS / std_body).
+New in lib.py: BRAND_COL Acqua di Parma 669661462868, American Crew 735309365588, bareMinerals 668885647700 (existing collections); TAXON shaving-cream hb-3-14-11, pre-shave-oil hb-3-14-20, hair-spray hb-3-10-10-6, foundation hb-3-2-6-4-4-4 (foundation has no target-gender attribute → excluded in metafields()).
+Drafts: Products 1057–1066, Drafts Stock A1057:Q1066, Website Stock A2806:B2816, Daily Plan J:L 944–953. productSet 5+5, metafieldsSet 10 (2 foundation retried without target-gender), collections+publish: all userErrors empty. All DRAFT.
+- done (6): A&F Away Tonight Woman EDP 100ml, A&F First Instinct Blue EDT 50ml, AC Ultra Gliding Shave Oil, bareMinerals BarePro 27 Espresso, AdP Colonia Essenza Deo Spray + Stick.
+- needs-review (4): AdP Barbiere Shaving Cream (size: supplier 125ml / retailers 125g / brand 100ml), AC 3-in-1 Chamomile + Pine (supplier Unisex kept; brand markets for men), AC Alternator (supplier EAN not matched online), bareMinerals Complexion Rescue Luminizer Champagne (EAN not found; retail shade 'Champagne Shimmer').
+Photos: no ticks in Picture Fixes; no Product Images folder or file changed since 12/12 18:00 → no robot job.
+6c: delta on 12/12 b4 state: +10 new drafts (no media). 6b: Picture Fixes rows appended A329:K338 (10 'Photo missing', format + checkbox copied from row 328); Products Y 1057–1066 got [Photo check 13/12 …]. No verified rows.
+Clean Variant left after this run: Fragrance 81, Skincare 31, Haircare 14, Makeup 53, Bath and Body 44 (223; 30 of them planned for b2–b4).
