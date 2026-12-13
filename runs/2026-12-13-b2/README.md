@@ -1,0 +1,11 @@
+# 2026-12-13 batch 2 (06:10)
+Used the b1 plan (Daily Plan rows 954–963). All 10 still in Clean Variant with stock; barcode + title checks in Shopify clean.
+Research: 3 agents (AAM Azure Royal/Kaaf + Aramis gel + AP mirror; Anua x2 + American Crew powders x2; bareMinerals luminizers x2). Written to the 02/12 listing standard (FS / std_body).
+- SKIPPED (1): Ahmed Al Maghribi Azure Royal EDP 100ml (6290360617459) – EAN not found online; retailers sell EDP/"Extrait" Azure Royal as the same scent, existing listing 'Azure Royal Extrait de Parfum 100ml' (UNLISTED, 6290360614663) is itself sold as EDP elsewhere → likely duplicate. Not added to Website Stock (not proven) – owner to check the box. Daily Plan J954 = skipped.
+- needs-review (2): AAM Kaaf EDP 100ml (EAN confirmed EDP by Superdrug + Qogita, but probably the same scent as the ACTIVE 'Kaaf Extrait de Parfum 100ml'); Agent Provocateur Compact Mirror in Pouch (almost nothing published: colour/material/size unknown).
+- done (7): Anua BHA 2% Toner 150ml, Anua Heartleaf 80% Ampoule 30ml, AC Boost Powder 20g, AC Classic Boost Powder 10g, bareMinerals Complexion Rescue Luminizer Pink Pearl + Rose Gold (supplier "Tinted Moisturiser" name corrected to Luminizer, as b1 Champagne), Aramis Intuition Shower Gel 200ml.
+New in lib.py: BRAND_COL Anua 715586371924, Agent Provocateur 709020549460 (existing), Aramis 740711268692 (created + published to 8 collection channels); TAXON face-toner, face-serum, hair-powder, compact-mirror, luminizer; face-toner/luminizer/compact-mirror have no target-gender attribute → excluded in metafields() (4 metafieldsSet retried without it).
+Drafts: Products 1067–1075, Drafts Stock A1067:Q1075, Website Stock A2817:B2825, Daily Plan J:L 954–963. productSet 5+4, metafieldsSet 9, collections+publish 9: all userErrors empty. All DRAFT.
+Photos: no ticks in Picture Fixes; no Product Images folder/file changed since b1 (00:20Z) → no robot job.
+6c: products updated since 00:30Z checked – no draft media changes; state = b1 state + 9 new (no media). 6b: picture_fixes.py build → unchecked [], verified 0; 9 new 'Photo missing' rows appended A339:K347 (format copied from row 338), Products Y 1067–1075 got [Photo check 13/12 …].
+Clean Variant left after this run: Fragrance 82, Skincare 29, Haircare 12, Makeup 51, Bath and Body 44 (218; 20 of them planned for b3–b4).
