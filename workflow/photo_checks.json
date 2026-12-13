@@ -7688,5 +7688,26 @@
   "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
   "date": "12/12/2026",
   "title": "Yardley English Rose Fragrance Mist 200ml"
+ },
+ "6295199790397": {
+  "media": [
+   "75253472330068",
+   "75253472362836"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "13/12/2026",
+  "title": "Ard Al Zaafaran Mousuf Azure Eau de Parfum 100ml"
+ },
+ "5060412679015": {
+  "media": [
+   "75316369490260"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean cut-out); the box photo is the back of the tube (ingredients), not a box",
+  "date": "13/12/2026",
+  "title": "Ted Baker Fusion Enigmatic Hair & Body Wash 250ml"
  }
 }
