@@ -1,0 +1,163 @@
+{
+  "job_id": "2026-12-14-b4-photos",
+  "items": [
+    {
+      "barcode": "6291107168203",
+      "slug": "beverly-hills-polo-club-sport-1-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.38,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107168203/beverly-hills-polo-club-sport-1-eau-de-toilette-100ml.jpg",
+          "path": "images/6291107168203/beverly-hills-polo-club-sport-1-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107168203/beverly-hills-polo-club-sport-1-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/6291107168203/beverly-hills-polo-club-sport-1-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107166537",
+      "slug": "beverly-hills-polo-club-sport-1-eau-de-toilette-100ml-gift-set-with-175ml-deodorant",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.07,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107166537/beverly-hills-polo-club-sport-1-eau-de-toilette-100ml-gift-set-with-175ml-deodorant.jpg",
+          "path": "images/6291107166537/beverly-hills-polo-club-sport-1-eau-de-toilette-100ml-gift-set-with-175ml-deodorant.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291107166537"
+      ]
+    },
+    {
+      "barcode": "6291107162713",
+      "slug": "beverly-hills-polo-club-sport-1-pour-femme-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.86,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107162713/beverly-hills-polo-club-sport-1-pour-femme-eau-de-parfum-100ml.jpg",
+          "path": "images/6291107162713/beverly-hills-polo-club-sport-1-pour-femme-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.92,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107162713/beverly-hills-polo-club-sport-1-pour-femme-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291107162713/beverly-hills-polo-club-sport-1-pour-femme-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809606851663",
+      "slug": "beauty-of-joseon-radiance-cleansing-balm-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.71,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809606851663/beauty-of-joseon-radiance-cleansing-balm-100ml.jpg",
+          "path": "images/8809606851663/beauty-of-joseon-radiance-cleansing-balm-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809606851663"
+      ]
+    },
+    {
+      "barcode": "8809738316146",
+      "slug": "beauty-of-joseon-revive-eye-serum-ginseng-retinal-30ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738316146/beauty-of-joseon-revive-eye-serum-ginseng-retinal-30ml.jpg",
+          "path": "images/8809738316146/beauty-of-joseon-revive-eye-serum-ginseng-retinal-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809738316146"
+      ]
+    },
+    {
+      "barcode": "0716170191072",
+      "slug": "bobbi-brown-crushed-lip-colour-34g-angel",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170191072/bobbi-brown-crushed-lip-colour-34g-angel.jpg",
+          "path": "images/0716170191072/bobbi-brown-crushed-lip-colour-34g-angel.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170191072"
+      ]
+    },
+    {
+      "barcode": "3614274156959",
+      "slug": "biotherm-biocorps-anti-roughness-peeling-scrub-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274156959/biotherm-biocorps-anti-roughness-peeling-scrub-200ml.jpg",
+          "path": "images/3614274156959/biotherm-biocorps-anti-roughness-peeling-scrub-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614274156959"
+      ]
+    },
+    {
+      "barcode": "3605540783023",
+      "slug": "biotherm-homme-day-control-72h-antiperspirant-roll-on-75ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.36,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3605540783023/biotherm-homme-day-control-72h-antiperspirant-roll-on-75ml.jpg",
+          "path": "images/3605540783023/biotherm-homme-day-control-72h-antiperspirant-roll-on-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3605540783023"
+      ]
+    }
+  ]
+}
