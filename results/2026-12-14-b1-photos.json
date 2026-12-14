@@ -1,0 +1,765 @@
+{
+  "job_id": "2026-12-14-b1-photos",
+  "items": [
+    {
+      "barcode": "0738678003329",
+      "slug": "american-crew-3-in-1-chamomile-pine-shampoo-conditioner-body-wash-450ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678003329/american-crew-3-in-1-chamomile-pine-shampoo-conditioner-body-wash-450ml.jpg",
+          "path": "images/0738678003329/american-crew-3-in-1-chamomile-pine-shampoo-conditioner-body-wash-450ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678003329"
+      ]
+    },
+    {
+      "barcode": "0669316406076",
+      "slug": "american-crew-ultra-gliding-shave-oil-50ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 3.12,
+          "product_share_of_source": 0.09,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0669316406076/american-crew-ultra-gliding-shave-oil-50ml.jpg",
+          "path": "images/0669316406076/american-crew-ultra-gliding-shave-oil-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.26,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0669316406076/american-crew-ultra-gliding-shave-oil-50ml-with-box.jpg",
+          "path": "images/0669316406076/american-crew-ultra-gliding-shave-oil-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8028713520051",
+      "slug": "acqua-di-parma-barbiere-soft-shaving-cream-for-brush-125ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.71,
+          "product_share_of_source": 0.67,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8028713520051/acqua-di-parma-barbiere-soft-shaving-cream-for-brush-125ml.jpg",
+          "path": "images/8028713520051/acqua-di-parma-barbiere-soft-shaving-cream-for-brush-125ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8028713520051"
+      ]
+    },
+    {
+      "barcode": "0085715167026",
+      "slug": "abercrombie-fitch-first-instinct-blue-eau-de-toilette-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.41,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167026/abercrombie-fitch-first-instinct-blue-eau-de-toilette-50ml.jpg",
+          "path": "images/0085715167026/abercrombie-fitch-first-instinct-blue-eau-de-toilette-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715167026"
+      ]
+    },
+    {
+      "barcode": "0085715169907",
+      "slug": "abercrombie-fitch-away-tonight-woman-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.61,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715169907/abercrombie-fitch-away-tonight-woman-eau-de-parfum-100ml.jpg",
+          "path": "images/0085715169907/abercrombie-fitch-away-tonight-woman-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.02,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715169907/abercrombie-fitch-away-tonight-woman-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085715169907/abercrombie-fitch-away-tonight-woman-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0669316388327",
+      "slug": "american-crew-alternator-styling-spray-100ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.63,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0669316388327/american-crew-alternator-styling-spray-100ml.jpg",
+          "path": "images/0669316388327/american-crew-alternator-styling-spray-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0669316388327"
+      ]
+    },
+    {
+      "barcode": "0098132563463",
+      "slug": "bareminerals-barepro-performance-wear-liquid-foundation-spf20-30ml-27-espresso",
+      "images": {
+        "main": {
+          "source_px": "1822x1822",
+          "method": "white-background cut-out",
+          "upscale": 1.05,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132563463/bareminerals-barepro-performance-wear-liquid-foundation-spf20-30ml-27-espresso.jpg",
+          "path": "images/0098132563463/bareminerals-barepro-performance-wear-liquid-foundation-spf20-30ml-27-espresso.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132563463/bareminerals-barepro-performance-wear-liquid-foundation-spf20-30ml-27-espresso-with-box.jpg",
+          "path": "images/0098132563463/bareminerals-barepro-performance-wear-liquid-foundation-spf20-30ml-27-espresso-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0194248097622",
+      "slug": "bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-champagne",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0194248097622/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-champagne.jpg",
+          "path": "images/0194248097622/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-champagne.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0194248097622/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-champagne-with-box.jpg",
+          "path": "images/0194248097622/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-champagne-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8028713220234",
+      "slug": "acqua-di-parma-colonia-essenza-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8028713220234/acqua-di-parma-colonia-essenza-deodorant-spray-150ml.jpg",
+          "path": "images/8028713220234/acqua-di-parma-colonia-essenza-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8028713220234"
+      ]
+    },
+    {
+      "barcode": "8028713220210",
+      "slug": "acqua-di-parma-colonia-essenza-deodorant-stick-75ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8028713220210/acqua-di-parma-colonia-essenza-deodorant-stick-75ml.jpg",
+          "path": "images/8028713220210/acqua-di-parma-colonia-essenza-deodorant-stick-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8028713220210"
+      ]
+    },
+    {
+      "barcode": "6290360616346",
+      "slug": "ahmed-al-maghribi-kaaf-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360616346/ahmed-al-maghribi-kaaf-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360616346/ahmed-al-maghribi-kaaf-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.14,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360616346/ahmed-al-maghribi-kaaf-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360616346/ahmed-al-maghribi-kaaf-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809640734519",
+      "slug": "anua-bha-2-gentle-exfoliating-toner-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809640734519/anua-bha-2-gentle-exfoliating-toner-150ml.jpg",
+          "path": "images/8809640734519/anua-bha-2-gentle-exfoliating-toner-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809640734519"
+      ]
+    },
+    {
+      "barcode": "8809640730283",
+      "slug": "anua-heartleaf-80-soothing-ampoule-30ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.75,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809640730283/anua-heartleaf-80-soothing-ampoule-30ml.jpg",
+          "path": "images/8809640730283/anua-heartleaf-80-soothing-ampoule-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809640730283"
+      ]
+    },
+    {
+      "barcode": "7501015946879",
+      "slug": "american-crew-boost-powder-20g",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7501015946879/american-crew-boost-powder-20g.jpg",
+          "path": "images/7501015946879/american-crew-boost-powder-20g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 7501015946879"
+      ]
+    },
+    {
+      "barcode": "0738678250013",
+      "slug": "american-crew-classic-boost-powder-10g",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678250013/american-crew-classic-boost-powder-10g.jpg",
+          "path": "images/0738678250013/american-crew-classic-boost-powder-10g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678250013"
+      ]
+    },
+    {
+      "barcode": "0194248097585",
+      "slug": "bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-pink-pearl",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.12,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0194248097585/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-pink-pearl.jpg",
+          "path": "images/0194248097585/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-pink-pearl.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0194248097585/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-pink-pearl-with-box.jpg",
+          "path": "images/0194248097585/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-pink-pearl-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0194248097608",
+      "slug": "bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-rose-gold",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0194248097608/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-rose-gold.jpg",
+          "path": "images/0194248097608/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-rose-gold.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0194248097608/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-rose-gold-with-box.jpg",
+          "path": "images/0194248097608/bareminerals-complexion-rescue-all-over-luminizer-spf20-35ml-rose-gold-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456010493",
+      "slug": "agent-provocateur-compact-mirror-in-pouch",
+      "images": {
+        "main": {
+          "source_px": "1254x1254",
+          "method": "white-background cut-out",
+          "upscale": 1.29,
+          "product_share_of_source": 0.72,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456010493/agent-provocateur-compact-mirror-in-pouch.jpg",
+          "path": "images/5050456010493/agent-provocateur-compact-mirror-in-pouch.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456010493/agent-provocateur-compact-mirror-in-pouch-with-box.jpg",
+          "path": "images/5050456010493/agent-provocateur-compact-mirror-in-pouch-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548445624",
+      "slug": "aramis-intuition-shower-gel-200ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548445624/aramis-intuition-shower-gel-200ml.jpg",
+          "path": "images/0022548445624/aramis-intuition-shower-gel-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0022548445624"
+      ]
+    },
+    {
+      "barcode": "6290360616230",
+      "slug": "ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 2.01,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360616230/ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml.jpg",
+          "path": "images/6290360616230/ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360616230/ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/6290360616230/ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809640734427",
+      "slug": "anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809640734427/anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml.jpg",
+          "path": "images/8809640734427/anua-heartleaf-quercetinol-pore-deep-cleansing-foam-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809640734427"
+      ]
+    },
+    {
+      "barcode": "8809875906477",
+      "slug": "beauty-of-joseon-light-on-serum-centella-vita-c-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809875906477/beauty-of-joseon-light-on-serum-centella-vita-c-30ml.jpg",
+          "path": "images/8809875906477/beauty-of-joseon-light-on-serum-centella-vita-c-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809875906477"
+      ]
+    },
+    {
+      "barcode": "0669316076033",
+      "slug": "american-crew-classic-firm-hold-styling-gel-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0669316076033/american-crew-classic-firm-hold-styling-gel-100ml.jpg",
+          "path": "images/0669316076033/american-crew-classic-firm-hold-styling-gel-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0669316076033"
+      ]
+    },
+    {
+      "barcode": "0738678242025",
+      "slug": "american-crew-classic-molding-clay-85g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.82,
+          "product_share_of_source": 0.57,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678242025/american-crew-classic-molding-clay-85g.jpg",
+          "path": "images/0738678242025/american-crew-classic-molding-clay-85g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678242025"
+      ]
+    },
+    {
+      "barcode": "0098132573561",
+      "slug": "bareminerals-mineralist-hydra-smoothing-lipstick-36g-charisma",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573561/bareminerals-mineralist-hydra-smoothing-lipstick-36g-charisma.jpg",
+          "path": "images/0098132573561/bareminerals-mineralist-hydra-smoothing-lipstick-36g-charisma.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.35,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573561/bareminerals-mineralist-hydra-smoothing-lipstick-36g-charisma-with-box.jpg",
+          "path": "images/0098132573561/bareminerals-mineralist-hydra-smoothing-lipstick-36g-charisma-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0098132573608",
+      "slug": "bareminerals-mineralist-hydra-smoothing-lipstick-36g-courage",
+      "images": {
+        "main": {
+          "source_px": "1590x1590",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573608/bareminerals-mineralist-hydra-smoothing-lipstick-36g-courage.jpg",
+          "path": "images/0098132573608/bareminerals-mineralist-hydra-smoothing-lipstick-36g-courage.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573608/bareminerals-mineralist-hydra-smoothing-lipstick-36g-courage-with-box.jpg",
+          "path": "images/0098132573608/bareminerals-mineralist-hydra-smoothing-lipstick-36g-courage-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810101508905",
+      "slug": "ariana-grande-cloud-pink-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.07,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101508905/ariana-grande-cloud-pink-body-mist-236ml.jpg",
+          "path": "images/0810101508905/ariana-grande-cloud-pink-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810101508905"
+      ]
+    },
+    {
+      "barcode": "0810101504990",
+      "slug": "ariana-grande-mod-vanilla-body-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810101504990/ariana-grande-mod-vanilla-body-mist-236ml.jpg",
+          "path": "images/0810101504990/ariana-grande-mod-vanilla-body-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810101504990"
+      ]
+    },
+    {
+      "barcode": "0840881132014",
+      "slug": "andrew-hilfiger-american-tobacco-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.17,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132014/andrew-hilfiger-american-tobacco-eau-de-toilette-100ml.jpg",
+          "path": "images/0840881132014/andrew-hilfiger-american-tobacco-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132014/andrew-hilfiger-american-tobacco-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0840881132014/andrew-hilfiger-american-tobacco-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0840881132021",
+      "slug": "andrew-hilfiger-irish-chestnut-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.25,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132021/andrew-hilfiger-irish-chestnut-eau-de-toilette-100ml.jpg",
+          "path": "images/0840881132021/andrew-hilfiger-irish-chestnut-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132021/andrew-hilfiger-irish-chestnut-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0840881132021/andrew-hilfiger-irish-chestnut-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809525249565",
+      "slug": "beauty-of-joseon-dynasty-cream-50ml",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.44,
+          "product_share_of_source": 0.56,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809525249565/beauty-of-joseon-dynasty-cream-50ml.jpg",
+          "path": "images/8809525249565/beauty-of-joseon-dynasty-cream-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809525249565"
+      ]
+    },
+    {
+      "barcode": "0738678001004",
+      "slug": "american-crew-daily-cleansing-shampoo-1000ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678001004/american-crew-daily-cleansing-shampoo-1000ml.jpg",
+          "path": "images/0738678001004/american-crew-daily-cleansing-shampoo-1000ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678001004"
+      ]
+    },
+    {
+      "barcode": "0738678002698",
+      "slug": "american-crew-fiber-styling-paste-85g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.96,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678002698/american-crew-fiber-styling-paste-85g.jpg",
+          "path": "images/0738678002698/american-crew-fiber-styling-paste-85g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678002698"
+      ]
+    },
+    {
+      "barcode": "0098132573431",
+      "slug": "bareminerals-mineralist-hydra-smoothing-lipstick-36g-integrity",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.53,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573431/bareminerals-mineralist-hydra-smoothing-lipstick-36g-integrity.jpg",
+          "path": "images/0098132573431/bareminerals-mineralist-hydra-smoothing-lipstick-36g-integrity.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573431/bareminerals-mineralist-hydra-smoothing-lipstick-36g-integrity-with-box.jpg",
+          "path": "images/0098132573431/bareminerals-mineralist-hydra-smoothing-lipstick-36g-integrity-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0098132585212",
+      "slug": "bareminerals-original-liquid-mineral-foundation-spf20-30ml-24-neutral-dark",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132585212/bareminerals-original-liquid-mineral-foundation-spf20-30ml-24-neutral-dark.jpg",
+          "path": "images/0098132585212/bareminerals-original-liquid-mineral-foundation-spf20-30ml-24-neutral-dark.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132585212/bareminerals-original-liquid-mineral-foundation-spf20-30ml-24-neutral-dark-with-box.jpg",
+          "path": "images/0098132585212/bareminerals-original-liquid-mineral-foundation-spf20-30ml-24-neutral-dark-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273475600",
+      "slug": "atelier-cologne-bois-montmartre-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.32,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475600/atelier-cologne-bois-montmartre-candle-180g.jpg",
+          "path": "images/3614273475600/atelier-cologne-bois-montmartre-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475600/atelier-cologne-bois-montmartre-candle-180g-with-box.jpg",
+          "path": "images/3614273475600/atelier-cologne-bois-montmartre-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
