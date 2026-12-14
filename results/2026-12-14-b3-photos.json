@@ -1,0 +1,152 @@
+{
+  "job_id": "2026-12-14-b3-photos",
+  "items": [
+    {
+      "barcode": "0850051296125",
+      "slug": "atralia-equest-trot-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.86,
+          "product_share_of_source": 0.56,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296125/atralia-equest-trot-eau-de-parfum-100ml.jpg",
+          "path": "images/0850051296125/atralia-equest-trot-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1140x1140",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.42,
+          "product_share_of_source": 0.7,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296125/atralia-equest-trot-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850051296125/atralia-equest-trot-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809968130246",
+      "slug": "beauty-of-joseon-ground-rice-and-honey-glow-mask-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.61,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809968130246/beauty-of-joseon-ground-rice-and-honey-glow-mask-150ml.jpg",
+          "path": "images/8809968130246/beauty-of-joseon-ground-rice-and-honey-glow-mask-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809968130246"
+      ]
+    },
+    {
+      "barcode": "8809657114960",
+      "slug": "beauty-of-joseon-glow-serum-propolis-niacinamide-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.88,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809657114960/beauty-of-joseon-glow-serum-propolis-niacinamide-30ml.jpg",
+          "path": "images/8809657114960/beauty-of-joseon-glow-serum-propolis-niacinamide-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809657114960"
+      ]
+    },
+    {
+      "barcode": "0738678003190",
+      "slug": "american-crew-whip-styling-cream-85g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.76,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678003190/american-crew-whip-styling-cream-85g.jpg",
+          "path": "images/0738678003190/american-crew-whip-styling-cream-85g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678003190"
+      ]
+    },
+    {
+      "barcode": "0669316406168",
+      "slug": "american-crew-precision-shave-gel-150ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.11,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0669316406168/american-crew-precision-shave-gel-150ml.jpg",
+          "path": "images/0669316406168/american-crew-precision-shave-gel-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0669316406168"
+      ]
+    },
+    {
+      "barcode": "3614273475723",
+      "slug": "atelier-cologne-rose-london-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "523x523",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475723/atelier-cologne-rose-london-candle-180g.jpg",
+          "path": "images/3614273475723/atelier-cologne-rose-london-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475723/atelier-cologne-rose-london-candle-180g-with-box.jpg",
+          "path": "images/3614273475723/atelier-cologne-rose-london-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273475761",
+      "slug": "atelier-cologne-vanille-tribeca-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "534x534",
+          "method": "white-background cut-out",
+          "upscale": 3.33,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475761/atelier-cologne-vanille-tribeca-candle-180g.jpg",
+          "path": "images/3614273475761/atelier-cologne-vanille-tribeca-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475761/atelier-cologne-vanille-tribeca-candle-180g-with-box.jpg",
+          "path": "images/3614273475761/atelier-cologne-vanille-tribeca-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
