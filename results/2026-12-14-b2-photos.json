@@ -1,0 +1,410 @@
+{
+  "job_id": "2026-12-14-b2-photos",
+  "items": [
+    {
+      "barcode": "0840881132038",
+      "slug": "andrew-hilfiger-scottish-antique-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.51,
+          "product_share_of_source": 0.5,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132038/andrew-hilfiger-scottish-antique-eau-de-toilette-100ml.jpg",
+          "path": "images/0840881132038/andrew-hilfiger-scottish-antique-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132038/andrew-hilfiger-scottish-antique-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0840881132038/andrew-hilfiger-scottish-antique-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548006719",
+      "slug": "aramis-eau-de-toilette-110ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.15,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548006719/aramis-eau-de-toilette-110ml.jpg",
+          "path": "images/0022548006719/aramis-eau-de-toilette-110ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.7,
+          "product_share_of_source": 0.76,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548006719/aramis-eau-de-toilette-110ml-with-box.jpg",
+          "path": "images/0022548006719/aramis-eau-de-toilette-110ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809738316139",
+      "slug": "beauty-of-joseon-revive-serum-ginseng-snail-mucin-30ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738316139/beauty-of-joseon-revive-serum-ginseng-snail-mucin-30ml.jpg",
+          "path": "images/8809738316139/beauty-of-joseon-revive-serum-ginseng-snail-mucin-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809738316139"
+      ]
+    },
+    {
+      "barcode": "8809968130130",
+      "slug": "beauty-of-joseon-ginseng-cleansing-oil-210ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.06,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809968130130/beauty-of-joseon-ginseng-cleansing-oil-210ml.jpg",
+          "path": "images/8809968130130/beauty-of-joseon-ginseng-cleansing-oil-210ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809968130130"
+      ]
+    },
+    {
+      "barcode": "0738678002773",
+      "slug": "american-crew-fiber-50g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.63,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678002773/american-crew-fiber-50g.jpg",
+          "path": "images/0738678002773/american-crew-fiber-50g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678002773"
+      ]
+    },
+    {
+      "barcode": "0669316076026",
+      "slug": "american-crew-firm-hold-styling-gel-390ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0669316076026/american-crew-firm-hold-styling-gel-390ml.jpg",
+          "path": "images/0669316076026/american-crew-firm-hold-styling-gel-390ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0669316076026"
+      ]
+    },
+    {
+      "barcode": "0098132573936",
+      "slug": "bareminerals-strength-length-serum-infused-brow-gel-5ml-honey",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573936/bareminerals-strength-length-serum-infused-brow-gel-5ml-honey.jpg",
+          "path": "images/0098132573936/bareminerals-strength-length-serum-infused-brow-gel-5ml-honey.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0098132573936/bareminerals-strength-length-serum-infused-brow-gel-5ml-honey-with-box.jpg",
+          "path": "images/0098132573936/bareminerals-strength-length-serum-infused-brow-gel-5ml-honey-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273656306",
+      "slug": "atelier-cologne-fleur-de-tanger-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "530x530",
+          "method": "white-background cut-out",
+          "upscale": 3.35,
+          "product_share_of_source": 0.72,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273656306/atelier-cologne-fleur-de-tanger-candle-180g.jpg",
+          "path": "images/3614273656306/atelier-cologne-fleur-de-tanger-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273656306/atelier-cologne-fleur-de-tanger-candle-180g-with-box.jpg",
+          "path": "images/3614273656306/atelier-cologne-fleur-de-tanger-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273475709",
+      "slug": "atelier-cologne-oolang-wuyi-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "531x531",
+          "method": "white-background cut-out",
+          "upscale": 3.34,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475709/atelier-cologne-oolang-wuyi-candle-180g.jpg",
+          "path": "images/3614273475709/atelier-cologne-oolang-wuyi-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475709/atelier-cologne-oolang-wuyi-candle-180g-with-box.jpg",
+          "path": "images/3614273475709/atelier-cologne-oolang-wuyi-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0812256024279",
+      "slug": "ariana-grande-thank-u-next-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.52,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0812256024279/ariana-grande-thank-u-next-eau-de-parfum-100ml.jpg",
+          "path": "images/0812256024279/ariana-grande-thank-u-next-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0812256024279"
+      ]
+    },
+    {
+      "barcode": "0850051296101",
+      "slug": "atralia-equest-gallop-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1069x1069",
+          "method": "white-background cut-out",
+          "upscale": 2.0,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296101/atralia-equest-gallop-eau-de-parfum-100ml.jpg",
+          "path": "images/0850051296101/atralia-equest-gallop-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.79,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296101/atralia-equest-gallop-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850051296101/atralia-equest-gallop-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809738314678",
+      "slug": "beauty-of-joseon-green-plum-refreshing-cleanser-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.27,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738314678/beauty-of-joseon-green-plum-refreshing-cleanser-100ml.jpg",
+          "path": "images/8809738314678/beauty-of-joseon-green-plum-refreshing-cleanser-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809738314678"
+      ]
+    },
+    {
+      "barcode": "8809968130123",
+      "slug": "beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml",
+      "images": {
+        "main": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809968130123/beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml.jpg",
+          "path": "images/8809968130123/beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809968130123"
+      ]
+    },
+    {
+      "barcode": "0738678004562",
+      "slug": "american-crew-forming-cream-gel-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678004562/american-crew-forming-cream-gel-150ml.jpg",
+          "path": "images/0738678004562/american-crew-forming-cream-gel-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678004562"
+      ]
+    },
+    {
+      "barcode": "0738678002735",
+      "slug": "american-crew-medium-hold-pomade-85g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.27,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678002735/american-crew-medium-hold-pomade-85g.jpg",
+          "path": "images/0738678002735/american-crew-medium-hold-pomade-85g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678002735"
+      ]
+    },
+    {
+      "barcode": "3614273475730",
+      "slug": "atelier-cologne-orange-toscana-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "524x524",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475730/atelier-cologne-orange-toscana-candle-180g.jpg",
+          "path": "images/3614273475730/atelier-cologne-orange-toscana-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475730/atelier-cologne-orange-toscana-candle-180g-with-box.jpg",
+          "path": "images/3614273475730/atelier-cologne-orange-toscana-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273669702",
+      "slug": "atelier-cologne-osmanthus-shanghai-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "528x528",
+          "method": "white-background cut-out",
+          "upscale": 3.37,
+          "product_share_of_source": 0.74,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273669702/atelier-cologne-osmanthus-shanghai-candle-180g.jpg",
+          "path": "images/3614273669702/atelier-cologne-osmanthus-shanghai-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273669702/atelier-cologne-osmanthus-shanghai-candle-180g-with-box.jpg",
+          "path": "images/3614273669702/atelier-cologne-osmanthus-shanghai-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273475808",
+      "slug": "atelier-cologne-figuier-andalou-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "530x530",
+          "method": "white-background cut-out",
+          "upscale": 3.35,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475808/atelier-cologne-figuier-andalou-candle-180g.jpg",
+          "path": "images/3614273475808/atelier-cologne-figuier-andalou-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273475808/atelier-cologne-figuier-andalou-candle-180g-with-box.jpg",
+          "path": "images/3614273475808/atelier-cologne-figuier-andalou-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809954941498",
+      "slug": "beauty-of-joseon-dynasty-cream-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.97,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809954941498/beauty-of-joseon-dynasty-cream-100ml.jpg",
+          "path": "images/8809954941498/beauty-of-joseon-dynasty-cream-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809954941498"
+      ]
+    }
+  ]
+}
