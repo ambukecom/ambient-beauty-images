@@ -8240,5 +8240,57 @@
   "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
   "date": "14/12/2026",
   "title": "Beauty of Joseon Dynasty Cream 100ml"
+ },
+ "0850051296125": {
+  "media": [
+   "76127783944532"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo attached (checked: correct product, clean cut-out); box photo rejected – box cut-out ragged, top of the box torn away",
+  "date": "14/12/2026",
+  "title": "Atralia Equest Trot Eau de Parfum 100ml"
+ },
+ "0738678003190": {
+  "media": [
+   "76127784272212"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "14/12/2026",
+  "title": "American Crew Whip Styling Cream 85g"
+ },
+ "0669316406168": {
+  "media": [
+   "76127784304980"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "14/12/2026",
+  "title": "American Crew Precision Shave Gel 150ml"
+ },
+ "3614273475723": {
+  "media": [
+   "76127784337748",
+   "76127784370516"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "14/12/2026",
+  "title": "Atelier Cologne Rose London Candle 180g"
+ },
+ "3614273475761": {
+  "media": [
+   "76127784403284",
+   "76127784436052"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "14/12/2026",
+  "title": "Atelier Cologne Vanille Tribeca Candle 180g"
  }
 }
