@@ -8416,5 +8416,15 @@
   "reason": "only one photo attached (no box photo); main photo correct, clean",
   "date": "15/12/2026",
   "title": "L'Oréal Professionnel Serie Expert Silver Conditioner 200ml"
+ },
+ "3614273843195": {
+  "media": [
+   "75450103693652"
+  ],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Set photo cut-out is messy: grey shadow blocks and background patches left around the bottle and both lotion tubes; only one photo attached",
+  "date": "15/12/2026",
+  "title": "Cacharel Anaïs Anaïs L'Original Eau de Toilette 100ml Gift Set with 2 x 50ml Body Lotion"
  }
 }

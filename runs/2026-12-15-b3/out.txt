@@ -1,0 +1,11 @@
+Bvlgari Man Wood Neroli Eau de Parfum 100ml | 64 147
+Carolina Herrera Eau de Toilette 100ml | 69 142
+Cerruti 1881 Pour Homme Deodorant Spray 150ml | 63 155
+Christina Aguilera By Night Eau de Parfum 15ml | 63 146
+Fresh Black Tea Instant Perfecting Mask 100ml | 66 148
+Fresh Black Tea Instant Perfecting Mask 30ml | 65 148
+Bobbi Brown Crushed Liquid Lip 5ml – Main Squeeze | 49 150
+Bobbi Brown Crushed Liquid Lip 5ml – Mango Mood | 47 148
+Christina Aguilera Xtina Fragrance Mist 236ml | 65 152
+Ellen Tracy Body Mist Gift Set 236ml Courageous + 236ml Radiant | 63 146
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}
