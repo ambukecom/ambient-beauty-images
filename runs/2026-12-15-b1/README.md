@@ -14,4 +14,4 @@ Photos: no ticks in Picture Fixes; no newly renamed folders (all barcode-only fo
 6c: delta since 14/12 b4: 2 tracked drafts went ACTIVE (removed from state); 1 newly UNLISTED checked: L'Oréal Serie Expert Silver Conditioner 200ml (one – main correct, no box).
 6b (in place): Picture Fixes A385:K395 (L'Oréal + today's 10 'Photo missing'; format from row 384); Products Y85 note. Nothing moved to Verified.
 18 older Picture Fixes rows now belong to ACTIVE products (the 16 from 14/12 b4 + 2) – a full rebuild (pf.json, 366 rows) would drop them; left for a run with room for the 210 KB write.
-Clean Variant left after this batch: Fragrance 60, Skincare 14, Haircare 0, Makeup 37, Bath and Body 28 (139) – b2–b4 of today will take 30 more.
+Clean Variant left after this batch: Fragrance 68, Skincare 14, Haircare 0, Makeup 37, Bath and Body 31 (150, incl. 30 already planned for b2–b4 today).
