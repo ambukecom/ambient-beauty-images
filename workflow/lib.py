@@ -70,7 +70,7 @@ BRAND_COL = {
     "Vera Wang": "740636066132", "Acqua di Parma": "669661462868", "American Crew": "735309365588", "bareMinerals": "668885647700", "Victoria's Secret": "740636098900", "Yardley": "740674765140",
     "Anua": "715586371924", "Beauty of Joseon": "740752949588", "Aramis": "740711268692", "Agent Provocateur": "709020549460",
     "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
-    "Beverly Hills Polo Club": "740962206036",
+    "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
 }
 
 # ---- taxonomy + Google product category ----
