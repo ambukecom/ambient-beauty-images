@@ -8938,5 +8938,100 @@
   "reason": "Photos checked: correct product, clean cut-out",
   "date": "16/12/2026",
   "title": "Bobbi Brown Intensive Skin Serum Concealer 6ml – Porcelain"
+ },
+ "8054754405057": {
+  "media": [
+   "76215840735572",
+   "76215840768340"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "16/12/2026",
+  "title": "Dolce & Gabbana Q Parfum 100ml"
+ },
+ "7640233341025": {
+  "media": [
+   "76215840801108"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (box photo rejected: bottle cap and left edge washed out / ragged)",
+  "date": "16/12/2026",
+  "title": "Elie Saab Le Parfum Eau de Parfum Intense 90ml"
+ },
+ "0085805260637": {
+  "media": [
+   "76215840833876",
+   "76215840866644"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "16/12/2026",
+  "title": "Elizabeth Arden 5th Avenue NYC Dream Eau de Parfum 75ml"
+ },
+ "0085805378622": {
+  "media": [
+   "76215840997716",
+   "76215841030484"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "16/12/2026",
+  "title": "Elizabeth Arden 5th Avenue NYC Vibe Eau de Parfum 125ml"
+ },
+ "8809598456983": {
+  "media": [
+   "76215841063252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (no box.jpg in the folder)",
+  "date": "16/12/2026",
+  "title": "COSRX The Peptide Collagen Hydrogel Eye Patch – 60 Patches"
+ },
+ "0716170145686": {
+  "media": [
+   "76215841096020",
+   "76215841128788"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Intensive Skin Serum Concealer 7ml – Sand"
+ },
+ "5056179303515": {
+  "media": [
+   "76215841161556"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (no box.jpg in the folder)",
+  "date": "16/12/2026",
+  "title": "Yardley Fig Leaf & Juniper Botanical Hand Wash 500ml"
+ },
+ "5056179305373": {
+  "media": [
+   "76215841194324"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (no box.jpg in the folder)",
+  "date": "16/12/2026",
+  "title": "Yardley Gardenia & Cassis Body Spray 75ml"
+ },
+ "6294015102253": {
+  "media": [
+   "75181343113556",
+   "75181343146324"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "16/12/2026",
+  "title": "Armaf La Rosa Eau de Parfum 100ml"
  }
 }
