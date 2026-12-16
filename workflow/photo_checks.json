@@ -8885,5 +8885,58 @@
   "reason": "Photos checked: correct product, clean cut-out",
   "date": "16/12/2026",
   "title": "COSRX Advanced Snail Hydrogel Eye Patch – 60 Patches"
+ },
+ "0085715952172": {
+  "media": [
+   "76207071101268"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (no box.jpg in the folder)",
+  "date": "16/12/2026",
+  "title": "DKNY Be Delicious & Fresh Blossom Eau de Parfum Gift Set 2 x 30ml"
+ },
+ "0849017016242": {
+  "media": [
+   "76207071166804",
+   "76207071199572"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Dodge Legacy Fever Eau de Toilette Gift Set 4 x 20ml"
+ },
+ "0849017016334": {
+  "media": [
+   "76207071428948",
+   "76207071461716"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Dodge Legacy Hellcat SRT Eau de Toilette 100ml Gift Set with Hair & Body Wash"
+ },
+ "8809598453630": {
+  "media": [
+   "76207071658324"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (no box.jpg in the folder)",
+  "date": "16/12/2026",
+  "title": "COSRX Full Fit Propolis Honey Overnight Mask 60ml"
+ },
+ "0716170276380": {
+  "media": [
+   "76207071756628",
+   "76207071789396"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Intensive Skin Serum Concealer 6ml – Porcelain"
  }
 }

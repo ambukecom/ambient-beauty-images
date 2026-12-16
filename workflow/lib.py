@@ -72,7 +72,7 @@ BRAND_COL = {
     "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
     "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
     "Fresh": "741065359700", "Ellen Tracy": "741065392468",
-    "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924",
+    "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460",
 }
 
 # ---- taxonomy + Google product category ----
@@ -88,7 +88,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "face-moisturizer": "hb-3-2-9-20", "candle": "hg-3-40-2", "eyebrow": "hb-3-2-6-3-3",
          "eyeshadow-palette": "hb-3-2-6-3-2-1", "liquid-lipstick": "hb-3-2-6-5-6-2",
          "face-mask": "hb-3-2-9-13", "hair-cream": "hb-3-10-10-1", "bronzer": "hb-3-2-6-4-1-2", "blush": "hb-3-2-6-4-1-1",
-         "concealer": "hb-3-2-6-4-4-3", "eye-cream": "hb-3-2-9-19", "lip-gloss": "hb-3-2-6-5-2", "makeup-kit": "hb-3-2-6-8"}
+         "concealer": "hb-3-2-6-4-4-3", "eye-cream": "hb-3-2-9-19", "lip-gloss": "hb-3-2-6-5-2", "makeup-kit": "hb-3-2-6-8", "lip-balm": "hb-3-2-9-9-1"}
 GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915, "lipstick": 2645, "candle": 588, "makeup": 477}
 
 # ---- metaobject IDs (category metafields) ----
@@ -246,7 +246,7 @@ def collections_and_publish(p_json, pids):
 # Description: hook <p>, opening <p>, Fragrance Notes (only place notes are listed) / Key Ingredients,
 # Product Specifications, Why You'll Love It (3-4 bold lead-ins), Frequently Asked Questions (3, product-specific).
 # SEO title: Brand + Name + Concentration + Size – Gender + family (aim <= 70). Meta description 140-155 chars.
-FLOZ = {"30": "1 fl oz", "50": "1.7 fl oz", "60": "2 fl oz", "75": "2.5 fl oz", "80": "2.7 fl oz", "85": "2.9 fl oz",
+FLOZ = {"20": "0.7 fl oz", "30": "1 fl oz", "50": "1.7 fl oz", "60": "2 fl oz", "75": "2.5 fl oz", "80": "2.7 fl oz", "85": "2.9 fl oz",
         "90": "3 fl oz", "95": "3.2 fl oz", "100": "3.4 fl oz", "105": "3.5 fl oz"}
 
 def std_body(hook, opening, blocks, specs, love, faqs):
