@@ -8458,5 +8458,432 @@
   "reason": "Only the with-box photo is attached (correct product, Intense 50ml); the robot main image is a close-up of the wooden cap only, so no main photo",
   "date": "16/12/2026",
   "title": "Issey Miyake L'Eau d'Issey Pour Homme Eau & Cèdre Eau de Toilette Intense 50ml"
+ },
+ "0020714215552": {
+  "media": [
+   "76193356054868"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Clinique Take The Day Off Cleansing Balm 125ml"
+ },
+ "0022548173701": {
+  "media": [
+   "76193356251476",
+   "76193356284244"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "DKNY Be Delicious Fresh Blossom Eau de Parfum 50ml"
+ },
+ "0085715950444": {
+  "media": [
+   "76193356448084",
+   "76193356480852"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "DKNY 24/7 Eau de Parfum 100ml"
+ },
+ "0085715962324": {
+  "media": [
+   "76193356546388",
+   "76193356579156"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "DKNY 24/7 Electric Eau de Parfum 100ml"
+ },
+ "0716170214818": {
+  "media": [
+   "76193357136212"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Crushed Liquid Lip 5ml – Smoothie Move"
+ },
+ "0716170214832": {
+  "media": [
+   "76193357234516"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Crushed Liquid Lip 5ml – Mango Mood"
+ },
+ "0716170214870": {
+  "media": [
+   "76193357431124"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Crushed Liquid Lip 5ml – Haute Cocoa"
+ },
+ "0716170214894": {
+  "media": [
+   "76193357496660"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Crushed Liquid Lip 5ml – In A Jam"
+ },
+ "0716170228952": {
+  "media": [
+   "76193357726036",
+   "76193357758804"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Crushed Oil-Infused Gloss 6ml – Love Letter"
+ },
+ "0716170235516": {
+  "media": [
+   "76193357955412",
+   "76193357988180"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Bobbi Brown Crushed Oil-Infused Gloss 6ml – After Party"
+ },
+ "0719346256537": {
+  "media": [
+   "76193358119252",
+   "76193358152020"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Unforgettable Eau de Parfum 75ml"
+ },
+ "0719346260404": {
+  "media": [
+   "76193358250324"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Moonlight Bloom Fragrance Mist 236ml"
+ },
+ "0719346265270": {
+  "media": [
+   "76193358348628"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Xtina Fragrance Mist 236ml"
+ },
+ "0719346265980": {
+  "media": [
+   "76193358512468"
+  ],
+  "verdict": "one",
+  "issue": "Product too small or cropped",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – main photo is a close-up of the bottle neck and bow only – whole bottle not visible (cropped)",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Definition Eau de Parfum 75ml"
+ },
+ "0719346265997": {
+  "media": [
+   "76193358643540",
+   "76193358676308"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Violet Noir Eau de Parfum 75ml"
+ },
+ "0737052456133": {
+  "media": [
+   "76193358840148"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Secret Potion Shower Gel 150ml"
+ },
+ "0737052456164": {
+  "media": [
+   "76193358971220"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Christina Aguilera Secret Potion Body Lotion 150ml"
+ },
+ "0783320403897": {
+  "media": [
+   "76193359069524",
+   "76193359102292"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Bvlgari Man Wood Neroli Eau de Parfum 100ml"
+ },
+ "0783320416101": {
+  "media": [
+   "76193359266132",
+   "76193359298900"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Bvlgari Man Terrae Essence Eau de Parfum 100ml"
+ },
+ "0783320461019": {
+  "media": [
+   "76193359429972",
+   "76193359462740"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Bvlgari Man Wood Essence Eau de Parfum 60ml"
+ },
+ "0809280138720": {
+  "media": [
+   "76193360445780"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – white jar edges ragged / washed out in the cut-out",
+  "date": "16/12/2026",
+  "title": "Fresh Black Tea Instant Perfecting Mask 30ml"
+ },
+ "0809280158483": {
+  "media": [
+   "76193360511316"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – white jar edges ragged / washed out in the cut-out",
+  "date": "16/12/2026",
+  "title": "Fresh Black Tea Instant Perfecting Mask 100ml"
+ },
+ "0849017007554": {
+  "media": [
+   "76193360642388"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Ellen Tracy Body Mist Gift Set 236ml Courageous + 236ml Radiant"
+ },
+ "0849017007950": {
+  "media": [
+   "76193360806228"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Ellen Tracy Body Mist Gift Set 236ml Inspiring + 236ml Confident"
+ },
+ "3274872450646": {
+  "media": [
+   "76193360970068"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Givenchy Gentleman Society Deodorant Stick 75ml"
+ },
+ "3274872481640": {
+  "media": [
+   "76193361035604",
+   "76193361068372"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Givenchy Gentleman Society Shower Gel 200ml"
+ },
+ "3274872499355": {
+  "media": [
+   "76193361199444",
+   "76193361232212"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Givenchy Gentleman Society Deodorant Spray 150ml"
+ },
+ "3380810378818": {
+  "media": [
+   "76193361363284"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Clarins Purifying Toning Lotion 200ml"
+ },
+ "3380810378863": {
+  "media": [
+   "76193361461588"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Clarins Soothing Toning Lotion 400ml"
+ },
+ "3386460086325": {
+  "media": [
+   "76193361559892",
+   "76193361592660"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Coach for Men Eau de Toilette 100ml"
+ },
+ "3386460113748": {
+  "media": [
+   "76193361723732"
+  ],
+  "verdict": "one",
+  "issue": "Product too small or cropped",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – bottle cropped – bottom of the bottle cut off",
+  "date": "16/12/2026",
+  "title": "Coach Blue Eau de Toilette 60ml"
+ },
+ "3386460146968": {
+  "media": [
+   "76193361822036"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – 7.5ml travel spray washed out and ragged in the cut-out",
+  "date": "16/12/2026",
+  "title": "Coach Love Eau de Parfum 50ml Gift Set with 7.5ml Travel Spray"
+ },
+ "3386460151979": {
+  "media": [
+   "76193361920340"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Coach Dreams Moonlight Eau de Parfum 60ml"
+ },
+ "3614273393546": {
+  "media": [
+   "76193362018644"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Biotherm Aquasource Cica Nutri Cream 50ml"
+ },
+ "3666057014178": {
+  "media": [
+   "76193362149716"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); box photo rejected – box washed out in the cut-out",
+  "date": "16/12/2026",
+  "title": "Clarins Hydra-Essentiel Silky Cream 50ml"
+ },
+ "5050456524372": {
+  "media": [
+   "76193362248020"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Cerruti 1881 Pour Homme Deodorant Spray 150ml"
+ },
+ "5060412679459": {
+  "media": [
+   "76193362346324"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (correct product, clean); no box photo in the folder",
+  "date": "16/12/2026",
+  "title": "Ted Baker Fusion Cosmic Crush Uplifting Body Wash 250ml"
+ },
+ "5425017735755": {
+  "media": [
+   "76193362477396",
+   "76193362510164"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Cuba Prestige Platinum Eau de Toilette 90ml"
+ },
+ "5425039222042": {
+  "media": [
+   "76193362641236",
+   "76193362674004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Cuba Authentic Flame Man Eau de Toilette 100ml"
+ },
+ "6291107162720": {
+  "media": [
+   "76193362805076",
+   "76193362837844"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "Beverly Hills Polo Club Sport 9 Pour Femme Eau de Parfum 100ml"
+ },
+ "8809598452305": {
+  "media": [
+   "76193363001684",
+   "76193363034452"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "16/12/2026",
+  "title": "COSRX Advanced Snail Hydrogel Eye Patch – 60 Patches"
  }
 }
