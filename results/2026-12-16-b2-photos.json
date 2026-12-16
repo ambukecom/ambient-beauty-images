@@ -1,0 +1,974 @@
+{
+  "job_id": "2026-12-16-b2-photos",
+  "items": [
+    {
+      "barcode": "0020714215552",
+      "slug": "clinique-take-the-day-off-cleansing-balm-125ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.81,
+          "product_share_of_source": 0.77,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714215552/clinique-take-the-day-off-cleansing-balm-125ml.jpg",
+          "path": "images/0020714215552/clinique-take-the-day-off-cleansing-balm-125ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0020714215552"
+      ]
+    },
+    {
+      "barcode": "0022548173701",
+      "slug": "dkny-be-delicious-fresh-blossom-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.3,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548173701/dkny-be-delicious-fresh-blossom-eau-de-parfum-50ml.jpg",
+          "path": "images/0022548173701/dkny-be-delicious-fresh-blossom-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548173701/dkny-be-delicious-fresh-blossom-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/0022548173701/dkny-be-delicious-fresh-blossom-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715950444",
+      "slug": "dkny-24-7-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.98,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950444/dkny-24-7-eau-de-parfum-100ml.jpg",
+          "path": "images/0085715950444/dkny-24-7-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950444/dkny-24-7-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085715950444/dkny-24-7-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715962324",
+      "slug": "dkny-24-7-electric-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.39,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962324/dkny-24-7-electric-eau-de-parfum-100ml.jpg",
+          "path": "images/0085715962324/dkny-24-7-electric-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962324/dkny-24-7-electric-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085715962324/dkny-24-7-electric-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0716170214818",
+      "slug": "bobbi-brown-crushed-liquid-lip-5ml-smoothie-move",
+      "images": {
+        "main": {
+          "source_px": "2010x2010",
+          "method": "white-background cut-out",
+          "upscale": 0.87,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170214818/bobbi-brown-crushed-liquid-lip-5ml-smoothie-move.jpg",
+          "path": "images/0716170214818/bobbi-brown-crushed-liquid-lip-5ml-smoothie-move.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170214818"
+      ]
+    },
+    {
+      "barcode": "0716170214832",
+      "slug": "bobbi-brown-crushed-liquid-lip-5ml-mango-mood",
+      "images": {
+        "main": {
+          "source_px": "2010x2010",
+          "method": "white-background cut-out",
+          "upscale": 0.86,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170214832/bobbi-brown-crushed-liquid-lip-5ml-mango-mood.jpg",
+          "path": "images/0716170214832/bobbi-brown-crushed-liquid-lip-5ml-mango-mood.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170214832"
+      ]
+    },
+    {
+      "barcode": "0716170214870",
+      "slug": "bobbi-brown-crushed-liquid-lip-5ml-haute-cocoa",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170214870/bobbi-brown-crushed-liquid-lip-5ml-haute-cocoa.jpg",
+          "path": "images/0716170214870/bobbi-brown-crushed-liquid-lip-5ml-haute-cocoa.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170214870"
+      ]
+    },
+    {
+      "barcode": "0716170214894",
+      "slug": "bobbi-brown-crushed-liquid-lip-5ml-in-a-jam",
+      "images": {
+        "main": {
+          "source_px": "2010x2010",
+          "method": "white-background cut-out",
+          "upscale": 0.86,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170214894/bobbi-brown-crushed-liquid-lip-5ml-in-a-jam.jpg",
+          "path": "images/0716170214894/bobbi-brown-crushed-liquid-lip-5ml-in-a-jam.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170214894"
+      ]
+    },
+    {
+      "barcode": "0716170228952",
+      "slug": "bobbi-brown-crushed-oil-infused-gloss-6ml-love-letter",
+      "images": {
+        "main": {
+          "source_px": "779x779",
+          "method": "white-background cut-out",
+          "upscale": 2.87,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170228952/bobbi-brown-crushed-oil-infused-gloss-6ml-love-letter.jpg",
+          "path": "images/0716170228952/bobbi-brown-crushed-oil-infused-gloss-6ml-love-letter.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.29,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170228952/bobbi-brown-crushed-oil-infused-gloss-6ml-love-letter-with-box.jpg",
+          "path": "images/0716170228952/bobbi-brown-crushed-oil-infused-gloss-6ml-love-letter-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0716170235516",
+      "slug": "bobbi-brown-crushed-oil-infused-gloss-6ml-after-party",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170235516/bobbi-brown-crushed-oil-infused-gloss-6ml-after-party.jpg",
+          "path": "images/0716170235516/bobbi-brown-crushed-oil-infused-gloss-6ml-after-party.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.34,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170235516/bobbi-brown-crushed-oil-infused-gloss-6ml-after-party-with-box.jpg",
+          "path": "images/0716170235516/bobbi-brown-crushed-oil-infused-gloss-6ml-after-party-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346256537",
+      "slug": "christina-aguilera-unforgettable-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346256537/christina-aguilera-unforgettable-eau-de-parfum-75ml.jpg",
+          "path": "images/0719346256537/christina-aguilera-unforgettable-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346256537/christina-aguilera-unforgettable-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/0719346256537/christina-aguilera-unforgettable-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346260404",
+      "slug": "christina-aguilera-moonlight-bloom-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.49,
+          "product_share_of_source": 0.09,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346260404/christina-aguilera-moonlight-bloom-fragrance-mist-236ml.jpg",
+          "path": "images/0719346260404/christina-aguilera-moonlight-bloom-fragrance-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346260404"
+      ]
+    },
+    {
+      "barcode": "0719346265270",
+      "slug": "christina-aguilera-xtina-fragrance-mist-236ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265270/christina-aguilera-xtina-fragrance-mist-236ml.jpg",
+          "path": "images/0719346265270/christina-aguilera-xtina-fragrance-mist-236ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0719346265270"
+      ]
+    },
+    {
+      "barcode": "0719346265980",
+      "slug": "christina-aguilera-definition-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 7.02,
+          "product_share_of_source": 0.05,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265980/christina-aguilera-definition-eau-de-parfum-75ml.jpg",
+          "path": "images/0719346265980/christina-aguilera-definition-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265980/christina-aguilera-definition-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/0719346265980/christina-aguilera-definition-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346265997",
+      "slug": "christina-aguilera-violet-noir-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265997/christina-aguilera-violet-noir-eau-de-parfum-75ml.jpg",
+          "path": "images/0719346265997/christina-aguilera-violet-noir-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265997/christina-aguilera-violet-noir-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/0719346265997/christina-aguilera-violet-noir-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0737052456133",
+      "slug": "christina-aguilera-secret-potion-shower-gel-150ml",
+      "images": {
+        "main": {
+          "source_px": "920x920",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052456133/christina-aguilera-secret-potion-shower-gel-150ml.jpg",
+          "path": "images/0737052456133/christina-aguilera-secret-potion-shower-gel-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052456133"
+      ]
+    },
+    {
+      "barcode": "0737052456164",
+      "slug": "christina-aguilera-secret-potion-body-lotion-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052456164/christina-aguilera-secret-potion-body-lotion-150ml.jpg",
+          "path": "images/0737052456164/christina-aguilera-secret-potion-body-lotion-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052456164"
+      ]
+    },
+    {
+      "barcode": "0783320403897",
+      "slug": "bvlgari-man-wood-neroli-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.0,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320403897/bvlgari-man-wood-neroli-eau-de-parfum-100ml.jpg",
+          "path": "images/0783320403897/bvlgari-man-wood-neroli-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1536x1536",
+          "method": "white-background cut-out",
+          "upscale": 1.19,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320403897/bvlgari-man-wood-neroli-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0783320403897/bvlgari-man-wood-neroli-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0783320416101",
+      "slug": "bvlgari-man-terrae-essence-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "750x750",
+          "method": "white-background cut-out",
+          "upscale": 2.49,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320416101/bvlgari-man-terrae-essence-eau-de-parfum-100ml.jpg",
+          "path": "images/0783320416101/bvlgari-man-terrae-essence-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320416101/bvlgari-man-terrae-essence-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0783320416101/bvlgari-man-terrae-essence-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0783320461019",
+      "slug": "bvlgari-man-wood-essence-eau-de-parfum-60ml",
+      "images": {
+        "main": {
+          "source_px": "1536x1536",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320461019/bvlgari-man-wood-essence-eau-de-parfum-60ml.jpg",
+          "path": "images/0783320461019/bvlgari-man-wood-essence-eau-de-parfum-60ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.01,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320461019/bvlgari-man-wood-essence-eau-de-parfum-60ml-with-box.jpg",
+          "path": "images/0783320461019/bvlgari-man-wood-essence-eau-de-parfum-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0809280138720",
+      "slug": "fresh-black-tea-instant-perfecting-mask-30ml",
+      "images": {
+        "main": {
+          "source_px": "480x480",
+          "method": "white-background cut-out",
+          "upscale": 4.12,
+          "product_share_of_source": 0.55,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0809280138720/fresh-black-tea-instant-perfecting-mask-30ml.jpg",
+          "path": "images/0809280138720/fresh-black-tea-instant-perfecting-mask-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.33,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0809280138720/fresh-black-tea-instant-perfecting-mask-30ml-with-box.jpg",
+          "path": "images/0809280138720/fresh-black-tea-instant-perfecting-mask-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0809280158483",
+      "slug": "fresh-black-tea-instant-perfecting-mask-100ml",
+      "images": {
+        "main": {
+          "source_px": "470x470",
+          "method": "white-background cut-out",
+          "upscale": 3.94,
+          "product_share_of_source": 0.63,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0809280158483/fresh-black-tea-instant-perfecting-mask-100ml.jpg",
+          "path": "images/0809280158483/fresh-black-tea-instant-perfecting-mask-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0809280158483/fresh-black-tea-instant-perfecting-mask-100ml-with-box.jpg",
+          "path": "images/0809280158483/fresh-black-tea-instant-perfecting-mask-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0849017007554",
+      "slug": "ellen-tracy-body-mist-gift-set-236ml-courageous-236ml-radiant",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017007554/ellen-tracy-body-mist-gift-set-236ml-courageous-236ml-radiant.jpg",
+          "path": "images/0849017007554/ellen-tracy-body-mist-gift-set-236ml-courageous-236ml-radiant.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0849017007554"
+      ]
+    },
+    {
+      "barcode": "0849017007950",
+      "slug": "ellen-tracy-body-mist-gift-set-236ml-inspiring-236ml-confident",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017007950/ellen-tracy-body-mist-gift-set-236ml-inspiring-236ml-confident.jpg",
+          "path": "images/0849017007950/ellen-tracy-body-mist-gift-set-236ml-inspiring-236ml-confident.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0849017007950"
+      ]
+    },
+    {
+      "barcode": "3274872450646",
+      "slug": "givenchy-gentleman-society-deodorant-stick-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.43,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872450646/givenchy-gentleman-society-deodorant-stick-75ml.jpg",
+          "path": "images/3274872450646/givenchy-gentleman-society-deodorant-stick-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3274872450646"
+      ]
+    },
+    {
+      "barcode": "3274872481640",
+      "slug": "givenchy-gentleman-society-shower-gel-200ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872481640/givenchy-gentleman-society-shower-gel-200ml.jpg",
+          "path": "images/3274872481640/givenchy-gentleman-society-shower-gel-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.78,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872481640/givenchy-gentleman-society-shower-gel-200ml-with-box.jpg",
+          "path": "images/3274872481640/givenchy-gentleman-society-shower-gel-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872499355",
+      "slug": "givenchy-gentleman-society-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872499355/givenchy-gentleman-society-deodorant-spray-150ml.jpg",
+          "path": "images/3274872499355/givenchy-gentleman-society-deodorant-spray-150ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872499355/givenchy-gentleman-society-deodorant-spray-150ml-with-box.jpg",
+          "path": "images/3274872499355/givenchy-gentleman-society-deodorant-spray-150ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810378818",
+      "slug": "clarins-purifying-toning-lotion-200ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810378818/clarins-purifying-toning-lotion-200ml.jpg",
+          "path": "images/3380810378818/clarins-purifying-toning-lotion-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3380810378818"
+      ]
+    },
+    {
+      "barcode": "3380810378863",
+      "slug": "clarins-soothing-toning-lotion-400ml",
+      "images": {
+        "main": {
+          "source_px": "1400x1400",
+          "method": "white-background cut-out",
+          "upscale": 1.41,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810378863/clarins-soothing-toning-lotion-400ml.jpg",
+          "path": "images/3380810378863/clarins-soothing-toning-lotion-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3380810378863"
+      ]
+    },
+    {
+      "barcode": "3386460086325",
+      "slug": "coach-for-men-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.55,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460086325/coach-for-men-eau-de-toilette-100ml.jpg",
+          "path": "images/3386460086325/coach-for-men-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.7,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460086325/coach-for-men-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/3386460086325/coach-for-men-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460113748",
+      "slug": "coach-blue-eau-de-toilette-60ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.32,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460113748/coach-blue-eau-de-toilette-60ml.jpg",
+          "path": "images/3386460113748/coach-blue-eau-de-toilette-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460113748/coach-blue-eau-de-toilette-60ml-with-box.jpg",
+          "path": "images/3386460113748/coach-blue-eau-de-toilette-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460146968",
+      "slug": "coach-love-eau-de-parfum-50ml-gift-set-with-75ml-travel-spray",
+      "images": {
+        "main": {
+          "source_px": "650x650",
+          "method": "white-background cut-out",
+          "upscale": 4.61,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460146968/coach-love-eau-de-parfum-50ml-gift-set-with-75ml-travel-spray.jpg",
+          "path": "images/3386460146968/coach-love-eau-de-parfum-50ml-gift-set-with-75ml-travel-spray.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460146968/coach-love-eau-de-parfum-50ml-gift-set-with-75ml-travel-spray-with-box.jpg",
+          "path": "images/3386460146968/coach-love-eau-de-parfum-50ml-gift-set-with-75ml-travel-spray-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460151979",
+      "slug": "coach-dreams-moonlight-eau-de-parfum-60ml",
+      "images": {
+        "main": {
+          "source_px": "1882x1882",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460151979/coach-dreams-moonlight-eau-de-parfum-60ml.jpg",
+          "path": "images/3386460151979/coach-dreams-moonlight-eau-de-parfum-60ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460151979"
+      ]
+    },
+    {
+      "barcode": "3423222081416",
+      "slug": "narciso-rodriguez-all-of-me-shower-gel-200ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 4.7,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222081416/narciso-rodriguez-all-of-me-shower-gel-200ml.jpg",
+          "path": "images/3423222081416/narciso-rodriguez-all-of-me-shower-gel-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.99,
+          "product_share_of_source": 0.17,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222081416/narciso-rodriguez-all-of-me-shower-gel-200ml-with-box.jpg",
+          "path": "images/3423222081416/narciso-rodriguez-all-of-me-shower-gel-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273393546",
+      "slug": "biotherm-aquasource-cica-nutri-cream-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.55,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273393546/biotherm-aquasource-cica-nutri-cream-50ml.jpg",
+          "path": "images/3614273393546/biotherm-aquasource-cica-nutri-cream-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614273393546"
+      ]
+    },
+    {
+      "barcode": "3666057014178",
+      "slug": "clarins-hydra-essentiel-silky-cream-50ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.2,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057014178/clarins-hydra-essentiel-silky-cream-50ml.jpg",
+          "path": "images/3666057014178/clarins-hydra-essentiel-silky-cream-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057014178/clarins-hydra-essentiel-silky-cream-50ml-with-box.jpg",
+          "path": "images/3666057014178/clarins-hydra-essentiel-silky-cream-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456524372",
+      "slug": "cerruti-1881-pour-homme-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456524372/cerruti-1881-pour-homme-deodorant-spray-150ml.jpg",
+          "path": "images/5050456524372/cerruti-1881-pour-homme-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5050456524372"
+      ]
+    },
+    {
+      "barcode": "5060412679459",
+      "slug": "ted-baker-fusion-cosmic-crush-uplifting-body-wash-250ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679459/ted-baker-fusion-cosmic-crush-uplifting-body-wash-250ml.jpg",
+          "path": "images/5060412679459/ted-baker-fusion-cosmic-crush-uplifting-body-wash-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060412679459"
+      ]
+    },
+    {
+      "barcode": "5425017735755",
+      "slug": "cuba-prestige-platinum-eau-de-toilette-90ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.23,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5425017735755/cuba-prestige-platinum-eau-de-toilette-90ml.jpg",
+          "path": "images/5425017735755/cuba-prestige-platinum-eau-de-toilette-90ml.jpg"
+        },
+        "box": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.88,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5425017735755/cuba-prestige-platinum-eau-de-toilette-90ml-with-box.jpg",
+          "path": "images/5425017735755/cuba-prestige-platinum-eau-de-toilette-90ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5425039222042",
+      "slug": "cuba-authentic-flame-man-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5425039222042/cuba-authentic-flame-man-eau-de-toilette-100ml.jpg",
+          "path": "images/5425039222042/cuba-authentic-flame-man-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.68,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5425039222042/cuba-authentic-flame-man-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/5425039222042/cuba-authentic-flame-man-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107162720",
+      "slug": "beverly-hills-polo-club-sport-9-pour-femme-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.27,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107162720/beverly-hills-polo-club-sport-9-pour-femme-eau-de-parfum-100ml.jpg",
+          "path": "images/6291107162720/beverly-hills-polo-club-sport-9-pour-femme-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1027x1027",
+          "method": "white-background cut-out",
+          "upscale": 1.85,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107162720/beverly-hills-polo-club-sport-9-pour-femme-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291107162720/beverly-hills-polo-club-sport-9-pour-femme-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107168210",
+      "slug": "beverly-hills-polo-club-sport-9-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 8.39,
+          "product_share_of_source": 0.03,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107168210/beverly-hills-polo-club-sport-9-eau-de-toilette-100ml.jpg",
+          "path": "images/6291107168210/beverly-hills-polo-club-sport-9-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.35,
+          "product_share_of_source": 0.17,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107168210/beverly-hills-polo-club-sport-9-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/6291107168210/beverly-hills-polo-club-sport-9-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "8411061934524",
+      "slug": "carolina-herrera-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 3.42,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061934524/carolina-herrera-eau-de-toilette-100ml.jpg",
+          "path": "images/8411061934524/carolina-herrera-eau-de-toilette-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061934524"
+      ]
+    },
+    {
+      "barcode": "8809598452305",
+      "slug": "cosrx-advanced-snail-hydrogel-eye-patch-60-patches",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.03,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598452305/cosrx-advanced-snail-hydrogel-eye-patch-60-patches.jpg",
+          "path": "images/8809598452305/cosrx-advanced-snail-hydrogel-eye-patch-60-patches.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.22,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598452305/cosrx-advanced-snail-hydrogel-eye-patch-60-patches-with-box.jpg",
+          "path": "images/8809598452305/cosrx-advanced-snail-hydrogel-eye-patch-60-patches-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
