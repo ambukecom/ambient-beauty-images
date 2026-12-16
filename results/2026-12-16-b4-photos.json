@@ -1,0 +1,184 @@
+{
+  "job_id": "2026-12-16-b4-photos",
+  "items": [
+    {
+      "barcode": "8054754405057",
+      "slug": "dolce-gabbana-q-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754405057/dolce-gabbana-q-parfum-100ml.jpg",
+          "path": "images/8054754405057/dolce-gabbana-q-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.79,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754405057/dolce-gabbana-q-parfum-100ml-with-box.jpg",
+          "path": "images/8054754405057/dolce-gabbana-q-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640233341025",
+      "slug": "elie-saab-le-parfum-eau-de-parfum-intense-90ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.39,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233341025/elie-saab-le-parfum-eau-de-parfum-intense-90ml.jpg",
+          "path": "images/7640233341025/elie-saab-le-parfum-eau-de-parfum-intense-90ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233341025/elie-saab-le-parfum-eau-de-parfum-intense-90ml-with-box.jpg",
+          "path": "images/7640233341025/elie-saab-le-parfum-eau-de-parfum-intense-90ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805260637",
+      "slug": "elizabeth-arden-5th-avenue-nyc-dream-eau-de-parfum-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.0,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805260637/elizabeth-arden-5th-avenue-nyc-dream-eau-de-parfum-75ml.jpg",
+          "path": "images/0085805260637/elizabeth-arden-5th-avenue-nyc-dream-eau-de-parfum-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805260637/elizabeth-arden-5th-avenue-nyc-dream-eau-de-parfum-75ml-with-box.jpg",
+          "path": "images/0085805260637/elizabeth-arden-5th-avenue-nyc-dream-eau-de-parfum-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805378622",
+      "slug": "elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805378622/elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml.jpg",
+          "path": "images/0085805378622/elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.75,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805378622/elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml-with-box.jpg",
+          "path": "images/0085805378622/elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809598456983",
+      "slug": "cosrx-the-peptide-collagen-hydrogel-eye-patch-60-patches",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598456983/cosrx-the-peptide-collagen-hydrogel-eye-patch-60-patches.jpg",
+          "path": "images/8809598456983/cosrx-the-peptide-collagen-hydrogel-eye-patch-60-patches.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809598456983"
+      ]
+    },
+    {
+      "barcode": "0716170145686",
+      "slug": "bobbi-brown-intensive-skin-serum-concealer-7ml-sand",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.94,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170145686/bobbi-brown-intensive-skin-serum-concealer-7ml-sand.jpg",
+          "path": "images/0716170145686/bobbi-brown-intensive-skin-serum-concealer-7ml-sand.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.68,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170145686/bobbi-brown-intensive-skin-serum-concealer-7ml-sand-with-box.jpg",
+          "path": "images/0716170145686/bobbi-brown-intensive-skin-serum-concealer-7ml-sand-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179303515",
+      "slug": "yardley-fig-leaf-juniper-botanical-hand-wash-500ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179303515/yardley-fig-leaf-juniper-botanical-hand-wash-500ml.jpg",
+          "path": "images/5056179303515/yardley-fig-leaf-juniper-botanical-hand-wash-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179303515"
+      ]
+    },
+    {
+      "barcode": "5056179305373",
+      "slug": "yardley-gardenia-cassis-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305373/yardley-gardenia-cassis-body-spray-75ml.jpg",
+          "path": "images/5056179305373/yardley-gardenia-cassis-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179305373"
+      ]
+    }
+  ]
+}
