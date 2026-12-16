@@ -1,0 +1,188 @@
+{
+  "job_id": "2026-12-16-b3-photos",
+  "items": [
+    {
+      "barcode": "0022548432655",
+      "slug": "dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-30ml-7ml",
+      "images": {
+        "main": {
+          "source_px": "470x470",
+          "method": "white-background cut-out",
+          "upscale": 4.05,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548432655/dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-30ml-7ml.jpg",
+          "path": "images/0022548432655/dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-30ml-7ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0022548432655"
+      ]
+    },
+    {
+      "barcode": "0085715952172",
+      "slug": "dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-2-x-30ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.01,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715952172/dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-2-x-30ml.jpg",
+          "path": "images/0085715952172/dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-2-x-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715952172"
+      ]
+    },
+    {
+      "barcode": "0849017016242",
+      "slug": "dodge-legacy-fever-eau-de-toilette-gift-set-4-x-20ml",
+      "images": {
+        "main": {
+          "source_px": "440x440",
+          "method": "white-background cut-out",
+          "upscale": 4.26,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017016242/dodge-legacy-fever-eau-de-toilette-gift-set-4-x-20ml.jpg",
+          "path": "images/0849017016242/dodge-legacy-fever-eau-de-toilette-gift-set-4-x-20ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.23,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017016242/dodge-legacy-fever-eau-de-toilette-gift-set-4-x-20ml-with-box.jpg",
+          "path": "images/0849017016242/dodge-legacy-fever-eau-de-toilette-gift-set-4-x-20ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0849017016334",
+      "slug": "dodge-legacy-hellcat-srt-eau-de-toilette-100ml-gift-set-with-hair-body-wash",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017016334/dodge-legacy-hellcat-srt-eau-de-toilette-100ml-gift-set-with-hair-body-wash.jpg",
+          "path": "images/0849017016334/dodge-legacy-hellcat-srt-eau-de-toilette-100ml-gift-set-with-hair-body-wash.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017016334/dodge-legacy-hellcat-srt-eau-de-toilette-100ml-gift-set-with-hair-body-wash-with-box.jpg",
+          "path": "images/0849017016334/dodge-legacy-hellcat-srt-eau-de-toilette-100ml-gift-set-with-hair-body-wash-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809598452442",
+      "slug": "cosrx-advanced-snail-mucin-power-sheet-mask-25ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598452442/cosrx-advanced-snail-mucin-power-sheet-mask-25ml.jpg",
+          "path": "images/8809598452442/cosrx-advanced-snail-mucin-power-sheet-mask-25ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809598452442"
+      ]
+    },
+    {
+      "barcode": "8809598453630",
+      "slug": "cosrx-full-fit-propolis-honey-overnight-mask-60ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.28,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598453630/cosrx-full-fit-propolis-honey-overnight-mask-60ml.jpg",
+          "path": "images/8809598453630/cosrx-full-fit-propolis-honey-overnight-mask-60ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809598453630"
+      ]
+    },
+    {
+      "barcode": "0716170192888",
+      "slug": "bobbi-brown-extra-lip-tint-23g-bare-raspberry",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.51,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170192888/bobbi-brown-extra-lip-tint-23g-bare-raspberry.jpg",
+          "path": "images/0716170192888/bobbi-brown-extra-lip-tint-23g-bare-raspberry.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170192888"
+      ]
+    },
+    {
+      "barcode": "0716170276380",
+      "slug": "bobbi-brown-intensive-skin-serum-concealer-6ml-porcelain",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170276380/bobbi-brown-intensive-skin-serum-concealer-6ml-porcelain.jpg",
+          "path": "images/0716170276380/bobbi-brown-intensive-skin-serum-concealer-6ml-porcelain.jpg"
+        },
+        "box": {
+          "source_px": "1400x1400",
+          "method": "white-background cut-out",
+          "upscale": 1.64,
+          "product_share_of_source": 0.28,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170276380/bobbi-brown-intensive-skin-serum-concealer-6ml-porcelain-with-box.jpg",
+          "path": "images/0716170276380/bobbi-brown-intensive-skin-serum-concealer-6ml-porcelain-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179307742",
+      "slug": "yardley-english-rose-hand-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.33,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179307742/yardley-english-rose-hand-cream-75ml.jpg",
+          "path": "images/5056179307742/yardley-english-rose-hand-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179307742"
+      ]
+    }
+  ]
+}
