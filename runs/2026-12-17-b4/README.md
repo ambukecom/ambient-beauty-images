@@ -1,0 +1,11 @@
+# 2026-12-17 batch 4 (18:10)
+Plan existed (Daily Plan rows 1134–1143, made by b1). All 10 still in their Clean Variant tab with stock > 0; Shopify barcode checks (10) + title checks (Courageous, Freesia, Quilted, Sparkling, Sugar Kiss, Bali Paradise, Proud To Be Pink, Sheer Loose Powder, Blossom, Royal Bouquet, vendor Ellen Tracy / Yardley / Escada): no duplicates.
+Research: 2 agents, 2+ sources each (sources in each Products Y note). Written to the 02/12 listing standard (build.py).
+- done (5): Ellen Tracy Quilted Vanilla EDP 100ml; Escada Bali Paradise EDT 100ml (limited edition); BB Proud To Be Pink Crushed Oil-Infused Gloss Duo 2 x 6ml (Bellini + Free Spirit); Yardley Blossom & Peach Body Spray 75ml; Yardley Royal Bouquet Body Lotion 400ml.
+- needs-review (5): ET Courageous Gift Set (EAN not found, pyramid unconfirmed); ET English Garden White Freesia EDP (pyramid conflict UK retailers vs EAN-matched US source); ET Sparkling Gift Set (EAN not found, pyramid single-source); ET Sugar Kiss EDP (pyramid/gourmand single-source); BB Sheer Finish Loose Powder 12g 03 Golden Orange (EAN/12g size not confirmed, shade undescribed, likely discontinued).
+lib.py: TAXON face-powder hb-3-2-6-4-2 (no target-gender).
+Drafts: Products 1244–1253 (inserted 50 rows: grid ended at 1243), Drafts Stock A1244:Q1253, Website Stock A2998:B3007, Daily Plan J:M 1134–1143. productSet 3+3+4, metafieldsSet 5+5, collections+publish 10: all userErrors empty. All DRAFT.
+6a: no ticks. 6: 6 ready folders (all b4) → job 2026-12-17-b4-photos; attached Bali Paradise (main+box), Quilted Vanilla (box only; main = crop with box sliver), Sugar Kiss (main, no box in folder), Gloss Duo (main); rejected Courageous main (bottle base cut-out broken) and White Freesia main (cap only) + box (ragged base, fragments). Sparkling, powder, Yardley x2 folders not renamed yet.
+6c: 452 draft/unlisted scanned; 5 unchecked (4 above + Narciso Rodriguez For Her gift set: single with-box photo, good → one).
+6b: Picture Fixes rebuilt A1:K80 (78 rows: one-photo 37, missing 21, cut-out 8, wrong product 7, can't confirm 2, file name 2, not product 1); 3 Products notes updated; nothing moved to Verified.
+Clean Variant tabs after this batch: Fragrance 18, Makeup 15, Bath and Body 9 = 42 (Skincare, Haircare empty).
