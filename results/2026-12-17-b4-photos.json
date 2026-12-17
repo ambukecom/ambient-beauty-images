@@ -1,0 +1,134 @@
+{
+  "job_id": "2026-12-17-b4-photos",
+  "items": [
+    {
+      "barcode": "0849017013890",
+      "slug": "ellen-tracy-courageous-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion",
+      "images": {
+        "main": {
+          "source_px": "510x510",
+          "method": "white-background cut-out",
+          "upscale": 3.45,
+          "product_share_of_source": 0.75,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017013890/ellen-tracy-courageous-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg",
+          "path": "images/0849017013890/ellen-tracy-courageous-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0849017013890"
+      ]
+    },
+    {
+      "barcode": "0849017015481",
+      "slug": "ellen-tracy-english-garden-white-freesia-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "908x908",
+          "method": "white-background cut-out",
+          "upscale": 5.51,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017015481/ellen-tracy-english-garden-white-freesia-eau-de-parfum-100ml.jpg",
+          "path": "images/0849017015481/ellen-tracy-english-garden-white-freesia-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.68,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017015481/ellen-tracy-english-garden-white-freesia-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0849017015481/ellen-tracy-english-garden-white-freesia-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0849017014606",
+      "slug": "ellen-tracy-quilted-vanilla-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1133x1133",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017014606/ellen-tracy-quilted-vanilla-eau-de-parfum-100ml.jpg",
+          "path": "images/0849017014606/ellen-tracy-quilted-vanilla-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.25,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017014606/ellen-tracy-quilted-vanilla-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0849017014606/ellen-tracy-quilted-vanilla-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0849017016716",
+      "slug": "ellen-tracy-sugar-kiss-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017016716/ellen-tracy-sugar-kiss-eau-de-parfum-100ml.jpg",
+          "path": "images/0849017016716/ellen-tracy-sugar-kiss-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0849017016716"
+      ]
+    },
+    {
+      "barcode": "3616305187932",
+      "slug": "escada-bali-paradise-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.39,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305187932/escada-bali-paradise-eau-de-toilette-100ml.jpg",
+          "path": "images/3616305187932/escada-bali-paradise-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305187932/escada-bali-paradise-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/3616305187932/escada-bali-paradise-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0716170292380",
+      "slug": "bobbi-brown-proud-to-be-pink-crushed-oil-infused-gloss-duo-2-x-6ml-bellini-free-spirit",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170292380/bobbi-brown-proud-to-be-pink-crushed-oil-infused-gloss-duo-2-x-6ml-bellini-free-spirit.jpg",
+          "path": "images/0716170292380/bobbi-brown-proud-to-be-pink-crushed-oil-infused-gloss-duo-2-x-6ml-bellini-free-spirit.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170292380"
+      ]
+    }
+  ]
+}
