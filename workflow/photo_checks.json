@@ -9793,5 +9793,78 @@
   "reason": "Rechecked 17/12: main uploaded – correct product, clean cut-out",
   "date": "17/12/2026",
   "title": "Yardley Lily of the Valley Body Lotion 250ml"
+ },
+ "0085805004675": {
+  "media": [
+   "76232402436436",
+   "76232402469204"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Checked 17/12 run 3: main + box uploaded – correct product, clean cut-outs",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Provocative Woman Eau de Parfum 100ml"
+ },
+ "0085805558420": {
+  "media": [
+   "76232402501972"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Checked 17/12 run 3: main uploaded – no box photo in folder",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Red Door Eau de Toilette 100ml"
+ },
+ "0085805784546": {
+  "media": [
+   "76232402534740"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Checked 17/12 run 3: main uploaded – correct product, clean cut-out",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Sunflowers Deodorant Spray 150ml"
+ },
+ "0719346450508": {
+  "media": [
+   "76232402567508",
+   "76232402600276"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Checked 17/12 run 3: main + box uploaded – correct product, clean cut-outs",
+  "date": "17/12/2026",
+  "title": "Elizabeth Taylor Diamonds & Emeralds Eau de Toilette 100ml"
+ },
+ "5060539182344": {
+  "media": [
+   "76232403190100",
+   "76232403222868"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Checked 17/12 run 3: main + box uploaded – correct set, clean cut-outs",
+  "date": "17/12/2026",
+  "title": "Elle Fleur Eau de Parfum 100ml Gift Set with 100ml Body Lotion"
+ },
+ "5060322953922": {
+  "media": [
+   "76232403255636"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Checked 17/12 run 3: main uploaded – correct product, clean cut-out",
+  "date": "17/12/2026",
+  "title": "Yardley Lily of the Valley Fragrance Mist 200ml"
+ },
+ "3349668637669": {
+  "media": [
+   "75229161947476"
+  ],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: box edges washed out and ragged, grey smudges around the box in the cut-out",
+  "date": "17/12/2026",
+  "title": "Paco Rabanne Fame Hair Mist 30ml"
  }
 }
