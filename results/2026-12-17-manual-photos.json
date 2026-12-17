@@ -1,0 +1,365 @@
+{
+  "job_id": "2026-12-17-manual-photos",
+  "items": [
+    {
+      "barcode": "0716170225531",
+      "slug": "bobbi-brown-luxe-shine-intense-lipstick-34g-red-stiletto",
+      "images": {
+        "main": {
+          "source_px": "661x661",
+          "method": "white-background cut-out",
+          "upscale": 3.0,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170225531/bobbi-brown-luxe-shine-intense-lipstick-34g-red-stiletto.jpg",
+          "path": "images/0716170225531/bobbi-brown-luxe-shine-intense-lipstick-34g-red-stiletto.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170225531"
+      ]
+    },
+    {
+      "barcode": "0088300605538",
+      "slug": "calvin-klein-eternity-for-men-aftershave-lotion-100ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.5,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300605538/calvin-klein-eternity-for-men-aftershave-lotion-100ml.jpg",
+          "path": "images/0088300605538/calvin-klein-eternity-for-men-aftershave-lotion-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.76,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300605538/calvin-klein-eternity-for-men-aftershave-lotion-100ml-with-box.jpg",
+          "path": "images/0088300605538/calvin-klein-eternity-for-men-aftershave-lotion-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805390600",
+      "slug": "elizabeth-arden-5th-avenue-eau-de-parfum-125ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.03,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805390600/elizabeth-arden-5th-avenue-eau-de-parfum-125ml.jpg",
+          "path": "images/0085805390600/elizabeth-arden-5th-avenue-eau-de-parfum-125ml.jpg"
+        },
+        "box": {
+          "source_px": "907x907",
+          "method": "white-background cut-out",
+          "upscale": 2.19,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805390600/elizabeth-arden-5th-avenue-eau-de-parfum-125ml-with-box.jpg",
+          "path": "images/0085805390600/elizabeth-arden-5th-avenue-eau-de-parfum-125ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805574598",
+      "slug": "elizabeth-arden-advanced-ceramide-capsules-daily-youth-restoring-serum-60-capsules",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.65,
+          "product_share_of_source": 0.85,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805574598/elizabeth-arden-advanced-ceramide-capsules-daily-youth-restoring-serum-60-capsules.jpg",
+          "path": "images/0085805574598/elizabeth-arden-advanced-ceramide-capsules-daily-youth-restoring-serum-60-capsules.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805574598"
+      ]
+    },
+    {
+      "barcode": "0085805785345",
+      "slug": "elizabeth-arden-beauty-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805785345/elizabeth-arden-beauty-eau-de-parfum-100ml.jpg",
+          "path": "images/0085805785345/elizabeth-arden-beauty-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.52,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805785345/elizabeth-arden-beauty-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085805785345/elizabeth-arden-beauty-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805268848",
+      "slug": "elizabeth-arden-green-tea-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 1.42,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805268848/elizabeth-arden-green-tea-eau-de-parfum-100ml.jpg",
+          "path": "images/0085805268848/elizabeth-arden-green-tea-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1535x1535",
+          "method": "white-background cut-out",
+          "upscale": 1.35,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805268848/elizabeth-arden-green-tea-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085805268848/elizabeth-arden-green-tea-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805076450",
+      "slug": "elizabeth-arden-green-tea-lotus-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.02,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805076450/elizabeth-arden-green-tea-lotus-eau-de-toilette-100ml.jpg",
+          "path": "images/0085805076450/elizabeth-arden-green-tea-lotus-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.1,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805076450/elizabeth-arden-green-tea-lotus-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0085805076450/elizabeth-arden-green-tea-lotus-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805248734",
+      "slug": "elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml.jpg",
+          "path": "images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.01,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805199425",
+      "slug": "elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1147x1147",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml.jpg",
+          "path": "images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805069308",
+      "slug": "elizabeth-arden-green-tea-tropical-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1021x1021",
+          "method": "white-background cut-out",
+          "upscale": 7.31,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805069308/elizabeth-arden-green-tea-tropical-eau-de-toilette-100ml.jpg",
+          "path": "images/0085805069308/elizabeth-arden-green-tea-tropical-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805069308/elizabeth-arden-green-tea-tropical-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0085805069308/elizabeth-arden-green-tea-tropical-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805063665",
+      "slug": "elizabeth-arden-mediterranean-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "482x482",
+          "method": "white-background cut-out",
+          "upscale": 3.72,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805063665/elizabeth-arden-mediterranean-eau-de-parfum-100ml.jpg",
+          "path": "images/0085805063665/elizabeth-arden-mediterranean-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.65,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805063665/elizabeth-arden-mediterranean-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085805063665/elizabeth-arden-mediterranean-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805219741",
+      "slug": "elizabeth-arden-my-5th-avenue-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "948x948",
+          "method": "white-background cut-out",
+          "upscale": 9.98,
+          "product_share_of_source": 0.02,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805219741/elizabeth-arden-my-5th-avenue-eau-de-parfum-100ml.jpg",
+          "path": "images/0085805219741/elizabeth-arden-my-5th-avenue-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805219741/elizabeth-arden-my-5th-avenue-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085805219741/elizabeth-arden-my-5th-avenue-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "0737052355054",
+      "slug": "hugo-boss-boss-bottled-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.17,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052355054/hugo-boss-boss-bottled-deodorant-spray-150ml.jpg",
+          "path": "images/0737052355054/hugo-boss-boss-bottled-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0737052355054"
+      ]
+    },
+    {
+      "barcode": "5056179303492",
+      "slug": "yardley-gardenia-coconut-milk-botanical-hand-wash-500ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.05,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179303492/yardley-gardenia-coconut-milk-botanical-hand-wash-500ml.jpg",
+          "path": "images/5056179303492/yardley-gardenia-coconut-milk-botanical-hand-wash-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179303492"
+      ]
+    },
+    {
+      "barcode": "5060322952376",
+      "slug": "yardley-lily-of-the-valley-body-lotion-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.24,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952376/yardley-lily-of-the-valley-body-lotion-250ml.jpg",
+          "path": "images/5060322952376/yardley-lily-of-the-valley-body-lotion-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952376"
+      ]
+    },
+    {
+      "barcode": "5060322952406",
+      "slug": "yardley-lily-of-the-valley-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.1,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952406/yardley-lily-of-the-valley-body-spray-75ml.jpg",
+          "path": "images/5060322952406/yardley-lily-of-the-valley-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322952406"
+      ]
+    }
+  ]
+}
