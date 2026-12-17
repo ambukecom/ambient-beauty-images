@@ -9043,5 +9043,162 @@
   "reason": "only the main bottle photo is attached (good); no with-box photo",
   "date": "17/12/2026",
   "title": "Rasasi Daarej Pour Homme Eau de Parfum 100ml"
+ },
+ "0716170225531": {
+  "media": [
+   "76226088567124"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo attached (correct product, clean cut-out); no box photo needed for makeup",
+  "date": "17/12/2026",
+  "title": "Bobbi Brown Luxe Shine Intense Lipstick 3.4g – Red Stiletto"
+ },
+ "0088300605538": {
+  "media": [
+   "76226088632660",
+   "76226088665428"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Calvin Klein Eternity for Men Aftershave Lotion 100ml"
+ },
+ "0085805390600": {
+  "media": [
+   "76226088829268",
+   "76226088862036"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml"
+ },
+ "0085805574598": {
+  "media": [
+   "76226088894804"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo attached (correct product, clean cut-out); no box photo needed for skincare",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Advanced Ceramide Capsules Daily Youth Restoring Serum – 60 Capsules"
+ },
+ "0085805785345": {
+  "media": [
+   "76226088927572",
+   "76226088960340"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Beauty Eau de Parfum 100ml"
+ },
+ "0085805268848": {
+  "media": [
+   "76226088993108"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the main photo is attached (correct product, clean); box photo rejected – blotchy grey artefacts in the cut-out around the white box",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Green Tea Eau de Parfum 100ml"
+ },
+ "0085805076450": {
+  "media": [
+   "76226089091412",
+   "76226089124180"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Green Tea Lotus Eau de Toilette 100ml"
+ },
+ "0085805248734": {
+  "media": [
+   "76226089189716",
+   "76226089222484"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Green Tea Lychee Lime Eau de Toilette 100ml"
+ },
+ "0085805199425": {
+  "media": [
+   "76226089255252",
+   "76226089288020"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Green Tea Mimosa Eau de Toilette 100ml"
+ },
+ "0085805069308": {
+  "media": [
+   "76226089320788"
+  ],
+  "verdict": "one",
+  "issue": "Product too small or cropped",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – close-up of the cap only, bottle not visible",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Green Tea Tropical Eau de Toilette 100ml"
+ },
+ "0085805063665": {
+  "media": [
+   "76226089386324",
+   "76226089419092"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main + with-box photos correct and clean",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden Mediterranean Eau de Parfum 100ml"
+ },
+ "0085805219741": {
+  "media": [
+   "76226089681236"
+  ],
+  "verdict": "one",
+  "issue": "Product too small or cropped",
+  "reason": "Only the with-box photo is attached (correct product, clean); main photo rejected – close-up of the cap only, bottle not visible",
+  "date": "17/12/2026",
+  "title": "Elizabeth Arden My 5th Avenue Eau de Parfum 100ml"
+ },
+ "0737052355054": {
+  "media": [
+   "76226089714004"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo attached (correct product, clean cut-out); deodorant spray sold without a box",
+  "date": "17/12/2026",
+  "title": "Hugo Boss Boss Bottled Deodorant Spray 150ml"
+ },
+ "5056179303492": {
+  "media": [
+   "76226089845076"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo attached (correct product, clean cut-out); hand wash sold without a box",
+  "date": "17/12/2026",
+  "title": "Yardley Gardenia & Coconut Milk Botanical Hand Wash 500ml"
+ },
+ "5060322952406": {
+  "media": [
+   "76226089877844"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo attached (correct product, clean cut-out); body spray sold without a box",
+  "date": "17/12/2026",
+  "title": "Yardley Lily of the Valley Body Spray 75ml"
  }
 }
