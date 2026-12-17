@@ -1,0 +1,170 @@
+{
+  "job_id": "2026-12-17-b3-photos",
+  "items": [
+    {
+      "barcode": "0085805004675",
+      "slug": "elizabeth-arden-provocative-woman-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805004675/elizabeth-arden-provocative-woman-eau-de-parfum-100ml.jpg",
+          "path": "images/0085805004675/elizabeth-arden-provocative-woman-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805004675/elizabeth-arden-provocative-woman-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0085805004675/elizabeth-arden-provocative-woman-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805558420",
+      "slug": "elizabeth-arden-red-door-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.05,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805558420/elizabeth-arden-red-door-eau-de-toilette-100ml.jpg",
+          "path": "images/0085805558420/elizabeth-arden-red-door-eau-de-toilette-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805558420"
+      ]
+    },
+    {
+      "barcode": "0085805784546",
+      "slug": "elizabeth-arden-sunflowers-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1046x1046",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805784546/elizabeth-arden-sunflowers-deodorant-spray-150ml.jpg",
+          "path": "images/0085805784546/elizabeth-arden-sunflowers-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805784546"
+      ]
+    },
+    {
+      "barcode": "0085805757748",
+      "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.18,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805757748/elizabeth-arden-sunflowers-eau-de-toilette-100ml.jpg",
+          "path": "images/0085805757748/elizabeth-arden-sunflowers-eau-de-toilette-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085805757748"
+      ]
+    },
+    {
+      "barcode": "0719346450508",
+      "slug": "elizabeth-taylor-diamonds-emeralds-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.27,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346450508/elizabeth-taylor-diamonds-emeralds-eau-de-toilette-100ml.jpg",
+          "path": "images/0719346450508/elizabeth-taylor-diamonds-emeralds-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346450508/elizabeth-taylor-diamonds-emeralds-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/0719346450508/elizabeth-taylor-diamonds-emeralds-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060539182344",
+      "slug": "elle-fleur-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.69,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060539182344/elle-fleur-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg",
+          "path": "images/5060539182344/elle-fleur-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.41,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060539182344/elle-fleur-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion-with-box.jpg",
+          "path": "images/5060539182344/elle-fleur-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322953922",
+      "slug": "yardley-lily-of-the-valley-fragrance-mist-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.86,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322953922/yardley-lily-of-the-valley-fragrance-mist-200ml.jpg",
+          "path": "images/5060322953922/yardley-lily-of-the-valley-fragrance-mist-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060322953922"
+      ]
+    },
+    {
+      "barcode": "5056179307759",
+      "slug": "yardley-lily-of-the-valley-hand-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.33,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179307759/yardley-lily-of-the-valley-hand-cream-75ml.jpg",
+          "path": "images/5056179307759/yardley-lily-of-the-valley-hand-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179307759"
+      ]
+    }
+  ]
+}
