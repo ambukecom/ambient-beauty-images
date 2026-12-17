@@ -125,7 +125,14 @@ collectionsToJoin` not `collectionAddProducts`, `collectionCreate(collection:)` 
 The owner ticks **Fixed ✓** in the `Picture Fixes` tab after replacing photos in a product's Drive folder.
 A tick means "please process my new photos". **They are still checked like any other photo**: good ones
 are uploaded, bad ones stay in Picture Fixes with the new reason.
-1. Read `'Picture Fixes'!A3:K`. Take every row with A = TRUE.
+1. Read `'Picture Fixes'!A1:K` and save it as existing_6a.json. Take every row with A = TRUE.
+   **Count the ticks first** (before anything is unticked):
+   `python3 workflow/picture_fixes.py ticks existing_6a.json workflow/picture_fix_ticks.json <yyyy-mm-dd>-b<n>`.
+   It adds 1 to each ticked fix (same barcode + same issue; a new issue restarts the count, and a run id is
+   only counted once). A fix ticked **3 times is accepted** ("accepted": true): step 6b moves it to
+   `Picture Fixes Verified` even if the photos are still not perfect, because the owner has done all they can
+   (e.g. only one photo exists on the web). Still process its new photos below as normal.
+   Commit `workflow/picture_fix_ticks.json` with the run.
 2. For each, find the Drive folder (G link / barcode E). If the folder is not named with the barcode only,
    rename it to the barcode (Drive `update_file`) so the image robot can find it.
 3. Add them to a robot job `jobs/<yyyy-mm-dd>-b<n>-fixes.json` (same format as step 6) with
@@ -182,7 +189,10 @@ whenever they change. `workflow/photo_checks.json` remembers each check:
    the robot's image: the file name in the media URL (after `/files/`, before `?`) is
    `images/<barcode>/<that name>` in this repo. Make contact sheets (8 products each, labelled MAIN / BOX)
    and **look at every image**.
-3. Verdicts: `ok` = two good photos (main + with box); `one` = only one photo attached and it is good;
+3. Verdicts: `ok` = two good photos (main + with box); `one` = only one photo attached and it is good
+   (for Bath & Body, Haircare, Skincare, Makeup and their gift sets, and for body/hair mists and body sprays,
+   `one` is accepted: one good photo is enough, so the product leaves Picture Fixes. Fragrances still need
+   main + box – `picture_fixes.needs_box()` decides from Products columns C and G);
    `fail` = any attached photo is wrong product, cut-out broken, cropped / cap only, watermark, advert or
    graphic, or both photos are the same shot. Use the issue names from `workflow/picture_fixes.py` ISSUES.
    A failed photo stays on the draft (drafts are not live) until a good replacement is uploaded in step 6a.
@@ -192,11 +202,12 @@ whenever they change. `workflow/photo_checks.json` remembers each check:
 1. Save to files: `Products!A3:Y` (get_values), `'Daily Plan'!A1:N`, state.json from step 6c,
    `'Picture Fixes Verified'!A1:I`, and **re-read `'Picture Fixes'!A1:K` now** (the owner may have ticked
    boxes during the run).
-2. Run `python3 workflow/picture_fixes.py build prod.json plan.json state.json existing.json workflow/photo_checks.json verified.json > pf.json`.
+2. Run `python3 workflow/picture_fixes.py build prod.json plan.json state.json existing.json workflow/photo_checks.json verified.json workflow/picture_fix_ticks.json > pf.json`.
    It lists every non-live draft with no photos or a failed / incomplete check (most common issue first),
    keeps ticks and run results, and returns:
    - `sheet_rows` + `format` for Picture Fixes (rows whose photos now pass are dropped, so the list shrinks);
-   - `verified`: products that were on the list and now pass the check – append them to
+   - `verified`: products that were on the list and now pass the check, non-fragrance products with one good
+     photo, and fixes ticked 3 times – append them to
      `'Picture Fixes Verified'` (A–I; write the barcode as plain text, links as HYPERLINK formulas);
    - `notes`: {worksheet row: "[Photo check dd/MM: …]"} for Products column Y;
    - `unchecked`: must be empty – if not, go back to step 6c.
@@ -212,10 +223,20 @@ whenever they change. `workflow/photo_checks.json` remembers each check:
 ## Step 7 – finish
 1. Commit `runs/…` and any lib.py changes, push.
 2. Send the owner one short message (SendUserMessage): batch n of 4 for <date>; drafts created (titles);
-   ticked picture fixes uploaded / still wrong (and why); products moved to Picture Fixes Verified;
+   ticked picture fixes uploaded / still wrong (and why); products moved to Picture Fixes Verified
+   (say how many were one-photo accepts and how many were accepted after 3 ticks);
    Picture Fixes rows left by issue;
    skipped items and why; needs-review items and why; photos attached / rejected; items left in the
    Clean Variant tabs. If anything failed, say exactly what and what was left undone.
+
+## Picture Fixes accuracy rules (owner, 17 Dec 2026)
+- One good photo is enough for Bath & Body, Haircare, Skincare, Makeup and gift sets in those categories
+  (many have only one photo on the web and no box). They are not listed as "Only one photo attached"; if they
+  were listed, they move to `Picture Fixes Verified`.
+- Fragrances always come in a box: main + box are both required (body/hair mists and body sprays filed under
+  Fragrances are the exception). Their one-photo rows stay listed.
+- Every other issue (wrong product, cut-out broken, cropped, watermark, missing photo...) stays listed until fixed.
+- A fix ticked 3 times is accepted and moves to `Picture Fixes Verified` (counted in `workflow/picture_fix_ticks.json`).
 
 ## Safety rules
 - Every photo is reviewed before it is attached, including photos the owner ticked in Picture Fixes.
