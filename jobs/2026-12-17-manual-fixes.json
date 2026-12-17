@@ -1,0 +1,394 @@
+{
+ "job_id": "2026-12-17-manual-fixes",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "0614514178010",
+   "slug": "rasasi-daarej-pour-homme-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "0085715169303",
+   "slug": "abercrombie-fitch-away-tonight-man-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "0887167697232",
+   "slug": "estee-lauder-beautiful-eau-de-parfum-75ml-gift-set-with-10ml-eau-de-parfum-and-75ml-body-lotion-fix20261217"
+  },
+  {
+   "barcode": "3423222092894",
+   "slug": "issey-miyake-leau-dissey-eau-de-toilette-50ml-gift-set-with-body-lotion-and-shower-cream-fix20261217"
+  },
+  {
+   "barcode": "3423222028589",
+   "slug": "issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-50ml-shower-gel-fix20261217"
+  },
+  {
+   "barcode": "0783320422393",
+   "slug": "bvlgari-rose-goldea-blossom-delight-eau-de-parfum-50ml-gift-set-with-75ml-body-milk-fix20261217"
+  },
+  {
+   "barcode": "3614273843195",
+   "slug": "cacharel-anais-anais-loriginal-eau-de-toilette-100ml-gift-set-with-2-x-50ml-body-lotion-fix20261217"
+  },
+  {
+   "barcode": "6299800205362",
+   "slug": "louis-cardin-saba-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6299800204297",
+   "slug": "louis-cardin-scenty-diamond-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6299800203931",
+   "slug": "louis-cardin-unique-men-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6290360378817",
+   "slug": "fragrance-world-imperium-intense-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6291108326190",
+   "slug": "french-avenue-divin-asylum-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6290360370774",
+   "slug": "french-avenue-francique-6355-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6291108730089",
+   "slug": "maison-alhambra-como-moiselle-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6290362349167",
+   "slug": "maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6290360599366",
+   "slug": "maison-alhambra-tonic-malt-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "0022548151631",
+   "slug": "tommy-hilfiger-tommy-eau-de-toilette-50ml-gift-set-fix20261217"
+  },
+  {
+   "barcode": "8011003822195",
+   "slug": "versace-bright-crystal-absolu-eau-de-parfum-2-x-30ml-gift-set-fix20261217"
+  },
+  {
+   "barcode": "0719346191814",
+   "slug": "britney-spears-fantasy-intimate-edition-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "0088300162543",
+   "slug": "calvin-klein-euphoria-eau-de-parfum-50ml-fix20261217"
+  },
+  {
+   "barcode": "0085715961051",
+   "slug": "dkny-be-delicious-eau-de-parfum-100ml-gift-set-fix20261217"
+  },
+  {
+   "barcode": "0022548386910",
+   "slug": "dkny-nectar-love-eau-de-parfum-50ml-fix20261217"
+  },
+  {
+   "barcode": "3423222089337",
+   "slug": "issey-miyake-leau-dissey-pour-homme-eau-de-toilette-75ml-gift-set-with-75g-deodorant-stick-fix20261217"
+  },
+  {
+   "barcode": "0679602148962",
+   "slug": "police-potion-power-eau-de-parfum-30ml-gift-set-with-100ml-shower-gel-fix20261217"
+  },
+  {
+   "barcode": "8411061804995",
+   "slug": "antonio-banderas-blue-seduction-for-women-deodorant-spray-150ml-fix20261217"
+  },
+  {
+   "barcode": "3614225971518",
+   "slug": "calvin-klein-ck-one-deodorant-spray-150ml-fix20261217"
+  },
+  {
+   "barcode": "6290171073925",
+   "slug": "afnan-portrait-abstract-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6290171075059",
+   "slug": "rue-broca-league-premiere-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6290171010463",
+   "slug": "rue-broca-penthouse-versailles-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "6295124047763",
+   "slug": "swiss-arabian-incense-01-extrait-de-parfum-50ml-fix20261217"
+  },
+  {
+   "barcode": "6295124036798",
+   "slug": "swiss-arabian-musk-01-eau-de-parfum-50ml-fix20261217"
+  },
+  {
+   "barcode": "5030805003482",
+   "slug": "molton-brown-orange-bergamot-hand-lotion-300ml-fix20261217"
+  },
+  {
+   "barcode": "5030805024036",
+   "slug": "molton-brown-sunlit-clementine-vetiver-body-lotion-300ml-fix20261217"
+  },
+  {
+   "barcode": "0810023678694",
+   "slug": "sabrina-carpenter-sweet-tooth-body-mist-236ml-fix20261217"
+  },
+  {
+   "barcode": "0810023678700",
+   "slug": "sabrina-carpenter-sweet-tooth-caramel-dream-body-mist-236ml-fix20261217"
+  },
+  {
+   "barcode": "5060426151958",
+   "slug": "sarah-jessica-parker-lovely-body-mist-250ml-fix20261217"
+  },
+  {
+   "barcode": "8411061964651",
+   "slug": "shakira-dream-deodorant-spray-150ml-fix20261217"
+  },
+  {
+   "barcode": "0810912034150",
+   "slug": "sol-de-janeiro-beija-flor-jet-set-gift-set-body-wash-90ml-elasti-cream-50ml-perfume-mist-30ml-fix20261217"
+  },
+  {
+   "barcode": "0851604006710",
+   "slug": "sol-de-janeiro-bom-dia-bright-body-cream-75ml-fix20261217"
+  },
+  {
+   "barcode": "0810912034730",
+   "slug": "sol-de-janeiro-bom-dia-jet-set-gift-set-clarifying-body-wash-90ml-bright-cream-50ml-cheirosa-40-perfume-mist-30ml-fix20261217"
+  },
+  {
+   "barcode": "0810912036314",
+   "slug": "sol-de-janeiro-cheirosa-76-perfume-mist-90ml-fix20261217"
+  },
+  {
+   "barcode": "0810912032255",
+   "slug": "sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-90ml-fix20261217"
+  },
+  {
+   "barcode": "0810912035577",
+   "slug": "sol-de-janeiro-delicia-drench-shower-oil-385ml-fix20261217"
+  },
+  {
+   "barcode": "5013692281515",
+   "slug": "umbro-inspire-alcohol-free-anti-perspirant-roll-on-50ml-fix20261217"
+  },
+  {
+   "barcode": "5013692281539",
+   "slug": "umbro-inspire-deodorant-spray-150ml-fix20261217"
+  },
+  {
+   "barcode": "0197575023210",
+   "slug": "victorias-secret-velvet-petals-shimmer-body-mist-250ml-fix20261217"
+  },
+  {
+   "barcode": "5060322952307",
+   "slug": "yardley-english-lavender-cologne-stick-20ml-fix20261217"
+  },
+  {
+   "barcode": "5017101031654",
+   "slug": "yardley-english-lavender-soap-3-x-100g-fix20261217"
+  },
+  {
+   "barcode": "0085715167026",
+   "slug": "abercrombie-fitch-first-instinct-blue-eau-de-toilette-50ml-fix20261217"
+  },
+  {
+   "barcode": "8809640734519",
+   "slug": "anua-bha-2-gentle-exfoliating-toner-150ml-fix20261217"
+  },
+  {
+   "barcode": "8809640730283",
+   "slug": "anua-heartleaf-80-soothing-ampoule-30ml-fix20261217"
+  },
+  {
+   "barcode": "0840881132014",
+   "slug": "andrew-hilfiger-american-tobacco-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "0840881132021",
+   "slug": "andrew-hilfiger-irish-chestnut-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "8809525249565",
+   "slug": "beauty-of-joseon-dynasty-cream-50ml-fix20261217"
+  },
+  {
+   "barcode": "0812256024279",
+   "slug": "ariana-grande-thank-u-next-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "0716170176819",
+   "slug": "bobbi-brown-art-stick-liquid-lip-5ml-azalea-fix20261217"
+  },
+  {
+   "barcode": "0850051296125",
+   "slug": "atralia-equest-trot-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "8809968130246",
+   "slug": "beauty-of-joseon-ground-rice-and-honey-glow-mask-150ml-fix20261217"
+  },
+  {
+   "barcode": "8809657114960",
+   "slug": "beauty-of-joseon-glow-serum-propolis-niacinamide-30ml-fix20261217"
+  },
+  {
+   "barcode": "0716170134963",
+   "slug": "bobbi-brown-bronzing-powder-8g-14-elvis-duran-fix20261217"
+  },
+  {
+   "barcode": "0716170176215",
+   "slug": "bobbi-brown-cheek-glow-palette-88g-bronze-sun-milk-chocolate-fix20261217"
+  },
+  {
+   "barcode": "6291107166537",
+   "slug": "beverly-hills-polo-club-sport-1-eau-de-toilette-100ml-gift-set-with-175ml-deodorant-fix20261217"
+  },
+  {
+   "barcode": "0669316408063",
+   "slug": "american-crew-fiber-cream-100ml-fix20261217"
+  },
+  {
+   "barcode": "6291107168234",
+   "slug": "beverly-hills-polo-club-sport-2-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "6291107166568",
+   "slug": "beverly-hills-polo-club-sport-2-eau-de-toilette-100ml-gift-set-with-175ml-deodorant-fix20261217"
+  },
+  {
+   "barcode": "8718719850060",
+   "slug": "beverly-hills-polo-club-sport-8-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "6291107162737",
+   "slug": "beverly-hills-polo-club-sport-8-pour-femme-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "8809968133179",
+   "slug": "beauty-of-joseon-revive-firming-moisturiser-60ml-fix20261217"
+  },
+  {
+   "barcode": "3614274506433",
+   "slug": "biotherm-aquasource-vitamin-glow-gel-50ml-fix20261217"
+  },
+  {
+   "barcode": "0716170214900",
+   "slug": "bobbi-brown-crushed-liquid-lip-5ml-bitter-sweet-fix20261217"
+  },
+  {
+   "barcode": "6291107168210",
+   "slug": "beverly-hills-polo-club-sport-9-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "3367729022599",
+   "slug": "biotherm-homme-sensitive-shaving-foam-gift-set-3-x-50ml-fix20261217"
+  },
+  {
+   "barcode": "8411061934524",
+   "slug": "carolina-herrera-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "0719346218535",
+   "slug": "christina-aguilera-by-night-eau-de-parfum-15ml-fix20261217"
+  },
+  {
+   "barcode": "0716170214887",
+   "slug": "bobbi-brown-crushed-liquid-lip-5ml-main-squeeze-fix20261217"
+  },
+  {
+   "barcode": "0719346265980",
+   "slug": "christina-aguilera-definition-eau-de-parfum-75ml-fix20261217"
+  },
+  {
+   "barcode": "3386460113748",
+   "slug": "coach-blue-eau-de-toilette-60ml-fix20261217"
+  },
+  {
+   "barcode": "3386460151979",
+   "slug": "coach-dreams-moonlight-eau-de-parfum-60ml-fix20261217"
+  },
+  {
+   "barcode": "3386460146968",
+   "slug": "coach-love-eau-de-parfum-50ml-gift-set-with-75ml-travel-spray-fix20261217"
+  },
+  {
+   "barcode": "3380810378801",
+   "slug": "clarins-soothing-toning-lotion-200ml-fix20261217"
+  },
+  {
+   "barcode": "0716170235462",
+   "slug": "bobbi-brown-crushed-oil-infused-gloss-6ml-force-of-nature-fix20261217"
+  },
+  {
+   "barcode": "0716170228938",
+   "slug": "bobbi-brown-crushed-oil-infused-gloss-6ml-new-romantic-fix20261217"
+  },
+  {
+   "barcode": "0716170219738",
+   "slug": "bobbi-brown-day-to-night-glow-eye-cheek-lip-set-4-pieces-fix20261217"
+  },
+  {
+   "barcode": "3423222081416",
+   "slug": "narciso-rodriguez-all-of-me-shower-gel-200ml-fix20261217"
+  },
+  {
+   "barcode": "0022548432655",
+   "slug": "dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-30ml-7ml-fix20261217"
+  },
+  {
+   "barcode": "0085715952172",
+   "slug": "dkny-be-delicious-fresh-blossom-eau-de-parfum-gift-set-2-x-30ml-fix20261217"
+  },
+  {
+   "barcode": "8809598452442",
+   "slug": "cosrx-advanced-snail-mucin-power-sheet-mask-25ml-fix20261217"
+  },
+  {
+   "barcode": "0716170192888",
+   "slug": "bobbi-brown-extra-lip-tint-23g-bare-raspberry-fix20261217"
+  },
+  {
+   "barcode": "5056179307742",
+   "slug": "yardley-english-rose-hand-cream-75ml-fix20261217"
+  },
+  {
+   "barcode": "7640233341025",
+   "slug": "elie-saab-le-parfum-eau-de-parfum-intense-90ml-fix20261217"
+  },
+  {
+   "barcode": "0085805197865",
+   "slug": "elizabeth-arden-advanced-ceramide-capsules-daily-youth-restoring-serum-30-capsules-fix20261217"
+  },
+  {
+   "barcode": "0716170090924",
+   "slug": "bobbi-brown-lip-gloss-7ml-petal-fix20261217"
+  },
+  {
+   "barcode": "0085805260101",
+   "slug": "elizabeth-arden-green-tea-coconut-breeze-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "0085805268848",
+   "slug": "elizabeth-arden-green-tea-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "0085805069308",
+   "slug": "elizabeth-arden-green-tea-tropical-eau-de-toilette-100ml-fix20261217"
+  },
+  {
+   "barcode": "0085805219741",
+   "slug": "elizabeth-arden-my-5th-avenue-eau-de-parfum-100ml-fix20261217"
+  },
+  {
+   "barcode": "5060322952376",
+   "slug": "yardley-lily-of-the-valley-body-lotion-250ml-fix20261217"
+  }
+ ]
+}
