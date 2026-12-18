@@ -10176,5 +10176,77 @@
   "reason": "Only the box photo is attached – main photo rejected: close-up of the cap only, bottle not shown",
   "date": "18/12/2026",
   "title": "Givenchy Irresistible Nude Velvet Eau de Parfum 80ml"
+ },
+ "5060523018031": {
+  "media": [
+   "75440285352276",
+   "75440285385044"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "18/12/2026",
+  "title": "Ted Baker Kasia Eau de Toilette 15ml Cracker Gift Set with Lip Gloss"
+ },
+ "3380810368857": {
+  "media": [
+   "76251371274580"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main photo rejected: cropped close-up of the tube (cap and edges cut off)",
+  "date": "18/12/2026",
+  "title": "Clarins Lip Milky Mousse 10ml – 01 Milky Strawberry"
+ },
+ "3380810368895": {
+  "media": [
+   "76251371307348"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: box and tube cut off at the bottom and right",
+  "date": "18/12/2026",
+  "title": "Clarins Lip Milky Mousse 10ml – 05 Milky Rosewood"
+ },
+ "3380810283341": {
+  "media": [
+   "76251371372884"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – box photo rejected: compact cut off at the bottom",
+  "date": "18/12/2026",
+  "title": "Clarins Ombre Sparkle Eyeshadow 1.5g – 101 Gold Diamond"
+ },
+ "3380810482379": {
+  "media": [
+   "76251371405652",
+   "76251371438420"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "18/12/2026",
+  "title": "Clarins Skin Illusion Velvet Foundation 30ml – 105N Nude"
+ },
+ "5056179303508": {
+  "media": [
+   "76251371471188"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "18/12/2026",
+  "title": "Yardley Yuzu & Orange Blossom Botanical Hand Wash 500ml"
+ },
+ "3614271717092": {
+  "media": [
+   "76251371536724"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in folder",
+  "date": "18/12/2026",
+  "title": "Yves Saint Laurent Y Deodorant Stick 75g"
  }
 }
