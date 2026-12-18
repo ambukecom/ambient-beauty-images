@@ -72,7 +72,7 @@ BRAND_COL = {
     "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
     "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
     "Fresh": "741065359700", "Ellen Tracy": "741065392468",
-    "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316",
+    "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316", "Pendora Scents": "741476499796",
 }
 
 # ---- taxonomy + Google product category ----
