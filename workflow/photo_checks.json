@@ -7281,12 +7281,16 @@
  "6290171073482": {
   "verdict": "ok",
   "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
+  "reason": "Main + box checked ok (11/12); 4 extra marketing images (scent notes card, ingredients, why you'll love it, studio) were added outside the workflow on 18/12 – left as they are, not robot images",
   "media": [
    "76051477791060",
-   "76051477823828"
+   "76051477823828",
+   "76237955826004",
+   "76237955858772",
+   "76237955891540",
+   "76237955924308"
   ],
-  "date": "11/12/2026",
+  "date": "18/12/2026",
   "title": "Zimaya Bouquet Red Eau de Parfum 100ml"
  },
  "6290171074908": {
@@ -10248,5 +10252,47 @@
   "reason": "Only the main photo is attached – no box photo in folder",
   "date": "18/12/2026",
   "title": "Yves Saint Laurent Y Deodorant Stick 75g"
+ },
+ "3380810482447": {
+  "media": [
+   "76257853014356"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo good (correct Clarins Skin Illusion Velvet bottle, clean cut-out); no box photo in folder",
+  "date": "18/12/2026",
+  "title": "Clarins Skin Illusion Velvet Foundation 30ml – 108.5W Cashew"
+ },
+ "0020714192334": {
+  "media": [
+   "76257853047124",
+   "76257853079892"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product (01 Black), clean cut-out, main + box",
+  "date": "18/12/2026",
+  "title": "Clinique High Impact Mascara 7ml – 01 Black"
+ },
+ "9362014000621": {
+  "media": [
+   "75377194336596",
+   "75377194369364"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out, main + box",
+  "date": "18/12/2026",
+  "title": "Bujairami Boujee Eau de Parfum 100ml"
+ },
+ "5060523019397": {
+  "media": [
+   "75440285319508"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the with-box set photo is attached – it is good (correct Celeste set, clean cut-out)",
+  "date": "18/12/2026",
+  "title": "Ted Baker Celeste Eau de Toilette 50ml Gift Set with 100ml Body Lotion"
  }
 }

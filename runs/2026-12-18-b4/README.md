@@ -1,0 +1,13 @@
+# 2026-12-18 batch 4 (18:10)
+Plan existed but b4 had only 3 rows (Daily Plan 1174–1176, all Makeup – tabs ran short at 00:10). New rows had since arrived in the Fragrance and Bath and Body Clean Variant tabs, so b4 was topped up to 10 (Daily Plan 1177–1183, 7 new Drive folders): 5 Fragrance + 2 Bath and Body.
+Duplicate checks (barcode + individual title searches) found 12 of the new Fragrance rows already in Shopify → Website Stock A3038:B3049 qty 0, not planned: AAM Moon Series Rhea, Armaf High Street, Armaf Mirage Man, Armaf Mirage Woman, Khadlaj Shiyaaka Blue / Shadow / Snow, Khadlaj Titan, Khadlaj Zayaan Silver, Lattafa Opulent Dubai, Lattafa Al Noble Wazeer, Lattafa Ana Abiyedh Coral.
+Not planned (identity unclear): Armaf Luna EDP 100ml (6295199810378) – Shopify has an 'Armaf Pride Luna' DRAFT; may or may not be the same – not added to Website Stock.
+Research: 2 agents, 2+ sources each (sources in each Products Y note). Written to the 02/12 listing standard (build.py).
+- done (7): Khadlaj Shiyaaka White EDP 100ml; Lattafa Ana Abiyedh EDP 60ml; Clarins SIV 30ml 108.5W Cashew; Clarins SIV 30ml 114N Cappuccino; Clinique High Impact Mascara 7ml 01 Black; Lattafa Angham + Eclaire Perfumed Body Mist 250ml.
+- needs-review (3): Zimaya Fatima Velvet Love (Extrait vs EDP; vendor Zimaya, supplier brand Afnan); D&G Q EDP Intense 100ml (EAN not tied to a size online); Khadlaj Rose & Romance (EAN = 'In Gold' edition on Galaxus).
+lib.py: BRAND_COL Khadlaj 668574187860 (existing collection).
+Drafts: Products 1284–1293 (+50 empty rows appended to the grid), Drafts Stock A1284:Q1293, Website Stock A3050:B3059, Daily Plan J:L 1174–1183. productSet 3+3+4, metafieldsSet 5+5, collections+publish 10: all userErrors empty. All DRAFT.
+6a: no ticks. 6: no folder changes since b3 except this run's new folders; 2 of this batch's folders were already ready (Cashew, mascara) → job 2026-12-18-b4-photos. Attached: mascara main+box; Cashew main only (no box in folder). 114N folder not renamed yet. contact_1.jpg.
+6c: 416 draft/unlisted (81 fewer than b3 – went live). Checked: Bujairami Boujee (back to UNLISTED, main+box ok), Ted Baker Celeste set (one, ok photo), Zimaya Bouquet Red (4 extra marketing images added outside the workflow on 18/12 – left, main+box ok).
+6b: Picture Fixes 85 rows (one-photo 35, missing 26, cut-out 8, wrong product 7, cropped 4, can't confirm 2, file name 2, not product 1); rows 4–87 rewritten; 0 moved to Verified; 1 Products note changed (row 290).
+Clean Variant after refresh: Fragrance ~20 rows (14 plannable), Makeup 0, Bath and Body 7 (4 plannable Lattafa mists), Skincare 0, Haircare 0.
