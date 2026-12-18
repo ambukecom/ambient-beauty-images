@@ -1,0 +1,550 @@
+{
+  "job_id": "2026-12-18-b2-photos",
+  "items": [
+    {
+      "barcode": "6297000669250",
+      "slug": "yardley-royal-bouquet-body-lotion-400ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.65,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297000669250/yardley-royal-bouquet-body-lotion-400ml.jpg",
+          "path": "images/6297000669250/yardley-royal-bouquet-body-lotion-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6297000669250"
+      ]
+    },
+    {
+      "barcode": "5056179305229",
+      "slug": "yardley-scentz-4-me-very-berry-fragranced-body-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305229/yardley-scentz-4-me-very-berry-fragranced-body-mist-100ml.jpg",
+          "path": "images/5056179305229/yardley-scentz-4-me-very-berry-fragranced-body-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179305229"
+      ]
+    },
+    {
+      "barcode": "5056179305236",
+      "slug": "yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.03,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305236/yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml.jpg",
+          "path": "images/5056179305236/yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179305236"
+      ]
+    },
+    {
+      "barcode": "0716170124360",
+      "slug": "bobbi-brown-skin-foundation-stick-9g-walnut",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170124360/bobbi-brown-skin-foundation-stick-9g-walnut.jpg",
+          "path": "images/0716170124360/bobbi-brown-skin-foundation-stick-9g-walnut.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170124360"
+      ]
+    },
+    {
+      "barcode": "6295648972367",
+      "slug": "pendora-scents-sublime-elements-poppy-pulse-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.36,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295648972367/pendora-scents-sublime-elements-poppy-pulse-eau-de-parfum-100ml.jpg",
+          "path": "images/6295648972367/pendora-scents-sublime-elements-poppy-pulse-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6295648972367"
+      ]
+    },
+    {
+      "barcode": "6423080726402",
+      "slug": "pendora-scents-nuit-de-passion-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6423080726402/pendora-scents-nuit-de-passion-eau-de-parfum-100ml.jpg",
+          "path": "images/6423080726402/pendora-scents-nuit-de-passion-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.82,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6423080726402/pendora-scents-nuit-de-passion-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6423080726402/pendora-scents-nuit-de-passion-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6423080726013",
+      "slug": "pendora-scents-milano-prive-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6423080726013/pendora-scents-milano-prive-eau-de-parfum-100ml.jpg",
+          "path": "images/6423080726013/pendora-scents-milano-prive-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.83,
+          "product_share_of_source": 0.86,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6423080726013/pendora-scents-milano-prive-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6423080726013/pendora-scents-milano-prive-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872485037",
+      "slug": "givenchy-very-irresistible-eau-de-toilette-80ml",
+      "images": {
+        "main": {
+          "source_px": "1515x1515",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.5,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872485037/givenchy-very-irresistible-eau-de-toilette-80ml.jpg",
+          "path": "images/3274872485037/givenchy-very-irresistible-eau-de-toilette-80ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.98,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872485037/givenchy-very-irresistible-eau-de-toilette-80ml-with-box.jpg",
+          "path": "images/3274872485037/givenchy-very-irresistible-eau-de-toilette-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872485006",
+      "slug": "givenchy-very-irresistible-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872485006/givenchy-very-irresistible-eau-de-parfum-80ml.jpg",
+          "path": "images/3274872485006/givenchy-very-irresistible-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872485006/givenchy-very-irresistible-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/3274872485006/givenchy-very-irresistible-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872447561",
+      "slug": "givenchy-irresistible-rose-velvet-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.7,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872447561/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml.jpg",
+          "path": "images/3274872447561/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "1032x1032",
+          "method": "white-background cut-out",
+          "upscale": 2.29,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872447561/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/3274872447561/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179305250",
+      "slug": "yardley-scentz-4-me-mellow-marshmallow-fragranced-body-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.04,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305250/yardley-scentz-4-me-mellow-marshmallow-fragranced-body-mist-100ml.jpg",
+          "path": "images/5056179305250/yardley-scentz-4-me-mellow-marshmallow-fragranced-body-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179305250"
+      ]
+    },
+    {
+      "barcode": "5056179305212",
+      "slug": "yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.02,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305212/yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml.jpg",
+          "path": "images/5056179305212/yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179305212"
+      ]
+    },
+    {
+      "barcode": "0716170124339",
+      "slug": "bobbi-brown-skin-foundation-stick-9g-honey",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.85,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170124339/bobbi-brown-skin-foundation-stick-9g-honey.jpg",
+          "path": "images/0716170124339/bobbi-brown-skin-foundation-stick-9g-honey.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170124339"
+      ]
+    },
+    {
+      "barcode": "3274872469013",
+      "slug": "givenchy-irresistible-very-floral-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.59,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872469013/givenchy-irresistible-very-floral-eau-de-parfum-80ml.jpg",
+          "path": "images/3274872469013/givenchy-irresistible-very-floral-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.86,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872469013/givenchy-irresistible-very-floral-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/3274872469013/givenchy-irresistible-very-floral-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872479753",
+      "slug": "givenchy-irresistible-nude-velvet-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "950x950",
+          "method": "white-background cut-out",
+          "upscale": 7.41,
+          "product_share_of_source": 0.05,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872479753/givenchy-irresistible-nude-velvet-eau-de-parfum-80ml.jpg",
+          "path": "images/3274872479753/givenchy-irresistible-nude-velvet-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.17,
+          "product_share_of_source": 0.33,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872479753/givenchy-irresistible-nude-velvet-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/3274872479753/givenchy-irresistible-nude-velvet-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456998630",
+      "slug": "f1-parfums-turn-1-eau-de-toilette-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998630/f1-parfums-turn-1-eau-de-toilette-75ml.jpg",
+          "path": "images/5050456998630/f1-parfums-turn-1-eau-de-toilette-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998630/f1-parfums-turn-1-eau-de-toilette-75ml-with-box.jpg",
+          "path": "images/5050456998630/f1-parfums-turn-1-eau-de-toilette-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456998593",
+      "slug": "f1-parfums-overtake-320-eau-de-toilette-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998593/f1-parfums-overtake-320-eau-de-toilette-75ml.jpg",
+          "path": "images/5050456998593/f1-parfums-overtake-320-eau-de-toilette-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998593/f1-parfums-overtake-320-eau-de-toilette-75ml-with-box.jpg",
+          "path": "images/5050456998593/f1-parfums-overtake-320-eau-de-toilette-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456998579",
+      "slug": "f1-parfums-neeeum-white-eau-de-toilette-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998579/f1-parfums-neeeum-white-eau-de-toilette-75ml.jpg",
+          "path": "images/5050456998579/f1-parfums-neeeum-white-eau-de-toilette-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998579/f1-parfums-neeeum-white-eau-de-toilette-75ml-with-box.jpg",
+          "path": "images/5050456998579/f1-parfums-neeeum-white-eau-de-toilette-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5050456998616",
+      "slug": "f1-parfums-carbon-reign-eau-de-toilette-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998616/f1-parfums-carbon-reign-eau-de-toilette-75ml.jpg",
+          "path": "images/5050456998616/f1-parfums-carbon-reign-eau-de-toilette-75ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5050456998616/f1-parfums-carbon-reign-eau-de-toilette-75ml-with-box.jpg",
+          "path": "images/5050456998616/f1-parfums-carbon-reign-eau-de-toilette-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179301528",
+      "slug": "yardley-blossom-peach-body-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "1323x1323",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179301528/yardley-blossom-peach-body-spray-75ml.jpg",
+          "path": "images/5056179301528/yardley-blossom-peach-body-spray-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179301528"
+      ]
+    },
+    {
+      "barcode": "0716170286648",
+      "slug": "bobbi-brown-natural-brow-shaper-44ml-slate",
+      "images": {
+        "main": {
+          "source_px": "483x483",
+          "method": "white-background cut-out",
+          "upscale": 4.27,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170286648/bobbi-brown-natural-brow-shaper-44ml-slate.jpg",
+          "path": "images/0716170286648/bobbi-brown-natural-brow-shaper-44ml-slate.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170286648"
+      ]
+    },
+    {
+      "barcode": "0716170292298",
+      "slug": "bobbi-brown-natural-brow-shaper-hair-touch-up-42ml-clear",
+      "images": {
+        "main": {
+          "source_px": "664x664",
+          "method": "white-background cut-out",
+          "upscale": 2.78,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170292298/bobbi-brown-natural-brow-shaper-hair-touch-up-42ml-clear.jpg",
+          "path": "images/0716170292298/bobbi-brown-natural-brow-shaper-hair-touch-up-42ml-clear.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170292298"
+      ]
+    },
+    {
+      "barcode": "0716170311197",
+      "slug": "bobbi-brown-long-wear-cream-shadow-stick-16g-bronze",
+      "images": {
+        "main": {
+          "source_px": "800x800",
+          "method": "white-background cut-out",
+          "upscale": 2.86,
+          "product_share_of_source": 0.13,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170311197/bobbi-brown-long-wear-cream-shadow-stick-16g-bronze.jpg",
+          "path": "images/0716170311197/bobbi-brown-long-wear-cream-shadow-stick-16g-bronze.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170311197"
+      ]
+    },
+    {
+      "barcode": "4035773063743",
+      "slug": "yardley-english-rose-luxury-soap-100g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.53,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4035773063743/yardley-english-rose-luxury-soap-100g.jpg",
+          "path": "images/4035773063743/yardley-english-rose-luxury-soap-100g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 4035773063743"
+      ]
+    },
+    {
+      "barcode": "3614274170429",
+      "slug": "biotherm-lait-corporel-active-recovery-body-milk-400ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.18,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274170429/biotherm-lait-corporel-active-recovery-body-milk-400ml.jpg",
+          "path": "images/3614274170429/biotherm-lait-corporel-active-recovery-body-milk-400ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614274170429"
+      ]
+    },
+    {
+      "barcode": "0716170214948",
+      "slug": "bobbi-brown-crushed-liquid-lip-5ml-cool-beets",
+      "images": {
+        "main": {
+          "source_px": "2010x2010",
+          "method": "white-background cut-out",
+          "upscale": 0.87,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170214948/bobbi-brown-crushed-liquid-lip-5ml-cool-beets.jpg",
+          "path": "images/0716170214948/bobbi-brown-crushed-liquid-lip-5ml-cool-beets.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170214948"
+      ]
+    }
+  ]
+}
