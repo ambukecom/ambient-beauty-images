@@ -1,0 +1,48 @@
+{
+  "job_id": "2026-12-18-b4-photos",
+  "items": [
+    {
+      "barcode": "3380810482447",
+      "slug": "clarins-skin-illusion-velvet-foundation-30ml-1085w-cashew",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.52,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482447/clarins-skin-illusion-velvet-foundation-30ml-1085w-cashew.jpg",
+          "path": "images/3380810482447/clarins-skin-illusion-velvet-foundation-30ml-1085w-cashew.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3380810482447"
+      ]
+    },
+    {
+      "barcode": "0020714192334",
+      "slug": "clinique-high-impact-mascara-7ml-01-black",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.26,
+          "product_share_of_source": 0.13,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714192334/clinique-high-impact-mascara-7ml-01-black.jpg",
+          "path": "images/0020714192334/clinique-high-impact-mascara-7ml-01-black.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714192334/clinique-high-impact-mascara-7ml-01-black-with-box.jpg",
+          "path": "images/0020714192334/clinique-high-impact-mascara-7ml-01-black-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
