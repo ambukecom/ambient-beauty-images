@@ -1,0 +1,166 @@
+{
+  "job_id": "2026-12-18-b3-photos",
+  "items": [
+    {
+      "barcode": "3380810368857",
+      "slug": "clarins-lip-milky-mousse-10ml-01-milky-strawberry",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 5.12,
+          "product_share_of_source": 0.07,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810368857/clarins-lip-milky-mousse-10ml-01-milky-strawberry.jpg",
+          "path": "images/3380810368857/clarins-lip-milky-mousse-10ml-01-milky-strawberry.jpg"
+        },
+        "box": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.95,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810368857/clarins-lip-milky-mousse-10ml-01-milky-strawberry-with-box.jpg",
+          "path": "images/3380810368857/clarins-lip-milky-mousse-10ml-01-milky-strawberry-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810368895",
+      "slug": "clarins-lip-milky-mousse-10ml-05-milky-rosewood",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810368895/clarins-lip-milky-mousse-10ml-05-milky-rosewood.jpg",
+          "path": "images/3380810368895/clarins-lip-milky-mousse-10ml-05-milky-rosewood.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 4.04,
+          "product_share_of_source": 0.06,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810368895/clarins-lip-milky-mousse-10ml-05-milky-rosewood-with-box.jpg",
+          "path": "images/3380810368895/clarins-lip-milky-mousse-10ml-05-milky-rosewood-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810283341",
+      "slug": "clarins-ombre-sparkle-eyeshadow-15g-101-gold-diamond",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.03,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810283341/clarins-ombre-sparkle-eyeshadow-15g-101-gold-diamond.jpg",
+          "path": "images/3380810283341/clarins-ombre-sparkle-eyeshadow-15g-101-gold-diamond.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810283341/clarins-ombre-sparkle-eyeshadow-15g-101-gold-diamond-with-box.jpg",
+          "path": "images/3380810283341/clarins-ombre-sparkle-eyeshadow-15g-101-gold-diamond-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810482355",
+      "slug": "clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain",
+      "images": {
+        "main": {
+          "source_px": "814x814",
+          "method": "white-background cut-out",
+          "upscale": 4.45,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482355/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain.jpg",
+          "path": "images/3380810482355/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.03,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482355/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-with-box.jpg",
+          "path": "images/3380810482355/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810482379",
+      "slug": "clarins-skin-illusion-velvet-foundation-30ml-105n-nude",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.2,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482379/clarins-skin-illusion-velvet-foundation-30ml-105n-nude.jpg",
+          "path": "images/3380810482379/clarins-skin-illusion-velvet-foundation-30ml-105n-nude.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482379/clarins-skin-illusion-velvet-foundation-30ml-105n-nude-with-box.jpg",
+          "path": "images/3380810482379/clarins-skin-illusion-velvet-foundation-30ml-105n-nude-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179303508",
+      "slug": "yardley-yuzu-orange-blossom-botanical-hand-wash-500ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179303508/yardley-yuzu-orange-blossom-botanical-hand-wash-500ml.jpg",
+          "path": "images/5056179303508/yardley-yuzu-orange-blossom-botanical-hand-wash-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179303508"
+      ]
+    },
+    {
+      "barcode": "3614271717092",
+      "slug": "yves-saint-laurent-y-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.03,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614271717092/yves-saint-laurent-y-deodorant-stick-75g.jpg",
+          "path": "images/3614271717092/yves-saint-laurent-y-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614271717092"
+      ]
+    }
+  ]
+}
