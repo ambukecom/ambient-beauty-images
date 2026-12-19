@@ -7608,12 +7608,17 @@
  },
  "0197575027522": {
   "media": [
-   "76078803583316"
+   "76078803583316",
+   "76249873875284",
+   "76249873908052",
+   "76249873940820",
+   "76249873973588",
+   "76249874006356"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
-  "date": "12/12/2026",
+  "reason": "Main photo checked ok (12/12, correct product, clean cut-out); no box photo in folder. 5 marketing images (scent notes card, signature pairing, why you'll love it, close-up, studio) were added outside the workflow by 19/12 – correct product, left as they are, not robot images",
+  "date": "19/12/2026",
   "title": "Victoria's Secret Love Spell Fragrance Mist 250ml"
  },
  "0667557895451": {
