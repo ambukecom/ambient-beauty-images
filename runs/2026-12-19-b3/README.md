@@ -1,0 +1,5 @@
+# 2026-12-19 batch 3 (12:10)
+No Daily Plan rows for batch 3 (b1 found only 10 plannable items). Clean Variant tabs unchanged since b1/b2 (Fragrance 7, Bath and Body 3, Skincare/Haircare/Makeup 0); all remaining rows unplannable for the reasons in the b1 README (no barcode, identity/size unclear, or already planned on an earlier date). No drafts created.
+6a: no ticks in Picture Fixes. 6: no files or folders under Product Images created/modified since 00:30 UTC → nothing to attach.
+6c: 423 draft/unlisted (was 428). 5 products set ACTIVE by the owner ~09:07 UTC (not by this workflow): L'Oréal Vitamino Color Spectrum Shampoo 300ml, Vera Wang Embrace Periwinkle & Iris Body Mist 240ml, Issey Miyake L'Eau d'Issey PH Eau & Cèdre EDT Intense 50ml, Swiss Arabian Valencia EDP 100ml, Bujairami Unforgettable EDP 100ml. No media changes; 0 unchecked.
+6b: Issey Miyake Eau & Cèdre row dropped (now live) → Picture Fixes rows 65–96 rewritten, row 97 blanked, formats reapplied. 94 items (missing 36, one-photo 34, cut-out 8, wrong product 7, cropped 4, can't confirm 2, file name 2, not product 1). 0 to Verified; no Products notes changed.
