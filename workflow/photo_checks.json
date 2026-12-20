@@ -6783,12 +6783,16 @@
  "6290171077213": {
   "verdict": "ok",
   "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
+  "reason": "Main + box checked ok (11/12); 4 extra marketing images (scent notes card, ingredients, why you'll love it, studio) were added outside the workflow by 20/12 – correct product, left as they are, not robot images",
   "media": [
    "76046155678036",
-   "76046155710804"
+   "76046155710804",
+   "76260019175764",
+   "76260019208532",
+   "76260019241300",
+   "76260019274068"
   ],
-  "date": "11/12/2026",
+  "date": "20/12/2026",
   "title": "Zimaya Sharaf Divine Extrait de Parfum 100ml"
  },
  "6290171077510": {
@@ -7387,12 +7391,17 @@
  },
  "5060412679763": {
   "media": [
-   "76072808481108"
+   "76072808481108",
+   "76260444209492",
+   "76260444242260",
+   "76260444275028",
+   "76260444307796",
+   "76260444340564"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
-  "date": "12/12/2026",
+  "reason": "Main photo checked ok (12/12, correct product, clean cut-out); no box photo in folder. 5 marketing images (close-up, scent notes card, ingredients, why you'll love it, studio) were added outside the workflow by 20/12 – correct product, left as they are, not robot images",
+  "date": "20/12/2026",
   "title": "Ted Baker Enigmatic Gift Set – Body Spray Deodorant 200ml & Cardholder"
  },
  "5060412679008": {

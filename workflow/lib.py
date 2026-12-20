@@ -69,7 +69,7 @@ BRAND_COL = {
     "Roger & Gallet": "713861595476", "Puma": "740501586260", "Sabrina Carpenter": "714017636692", "Taylor of London": "713980510548", "Umbro": "714551132500",
     "Vera Wang": "740636066132", "Acqua di Parma": "669661462868", "American Crew": "735309365588", "bareMinerals": "668885647700", "Victoria's Secret": "740636098900", "Yardley": "740674765140",
     "Anua": "715586371924", "Beauty of Joseon": "740752949588", "Aramis": "740711268692", "Agent Provocateur": "709020549460",
-    "Alyssa Ashley": "741681398100", "Angel Schlesser": "741681430868", "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
+    "Alyssa Ashley": "741681398100", "Angel Schlesser": "741681430868", "Antonio Puig": "741720555860", "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
     "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
     "Fresh": "741065359700", "Ellen Tracy": "741065392468",
     "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316", "Pendora Scents": "741476499796", "Yves Saint Laurent": "636871672148", "Khadlaj": "668574187860",
