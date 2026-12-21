@@ -4100,12 +4100,16 @@
  "5060523017881": {
   "media": [
    "75864396923220",
-   "75864396955988"
+   "75864396955988",
+   "76250619740500",
+   "76250619773268",
+   "76250619806036",
+   "76250619838804"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "05/12/2026",
+  "reason": "Photos checked: correct product, clean cut-out (extra marketing images added 18/12 outside the workflow – robot photos unchanged)",
+  "date": "21/12/2026",
   "title": "Ted Baker Tailored Amber Eau de Parfum 100ml"
  },
  "5060523017638": {
@@ -4916,12 +4920,17 @@
  },
  "0719346621236": {
   "media": [
-   "75944258896212"
+   "75944258896212",
+   "76245805990228",
+   "76245806022996",
+   "76245806055764",
+   "76245806088532",
+   "76245806121300"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
-  "date": "07/12/2026",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder (extra marketing images added 18/12 outside the workflow – robot photos unchanged)",
+  "date": "21/12/2026",
   "title": "Britney Spears Curious Fine Fragrance Mist 236ml"
  },
  "0812256027591": {
@@ -10965,5 +10974,101 @@
   ],
   "date": "21/12/2026",
   "title": "Beauty of Joseon Red Bean Refreshing Pore Mask 140ml"
+ },
+ "4011700907014": {
+  "media": [
+   "76321273348436",
+   "76321273381204"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product (90ml on box), clean cut-out",
+  "date": "21/12/2026",
+  "title": "Baldessarini Ambré Eau Fraîche Eau de Toilette 90ml"
+ },
+ "4011700906192": {
+  "media": [
+   "76321273413972",
+   "76321273446740"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct set (EDT + shower gel), clean cut-out",
+  "date": "21/12/2026",
+  "title": "Baldessarini Ambré Eau de Toilette 50ml Gift Set with 200ml Shower Gel"
+ },
+ "4011700908103": {
+  "media": [
+   "76321273512276",
+   "76321273545044"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product (50ml on box), clean cut-out",
+  "date": "21/12/2026",
+  "title": "Baldessarini Signature Eau de Toilette 50ml"
+ },
+ "4011700908110": {
+  "media": [
+   "76321273741652",
+   "76321273774420"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product (90ml on box), clean cut-out",
+  "date": "21/12/2026",
+  "title": "Baldessarini Signature Eau de Toilette 90ml"
+ },
+ "4011700908172": {
+  "media": [
+   "76321273807188",
+   "76321273839956"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct set (EDT + shower gel), clean cut-out",
+  "date": "21/12/2026",
+  "title": "Baldessarini Signature Eau de Toilette 50ml Gift Set with 200ml Shower Gel"
+ },
+ "3614272975064": {
+  "media": [
+   "76321273872724"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); box photo rejected – bottle washed out, label text lost",
+  "date": "21/12/2026",
+  "title": "Biotherm Homme Aquapower Comfort Gel 75ml"
+ },
+ "3666057097973": {
+  "media": [
+   "76321273938260"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); box photo rejected – ragged cut-out, grey shadow patches left around box and jar",
+  "date": "21/12/2026",
+  "title": "Clarins Hydra-Essentiel [HA²] Silky Cream 30ml"
+ },
+ "0018084037331": {
+  "media": [
+   "76321273971028"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+  "date": "21/12/2026",
+  "title": "Aveda Color Control Conditioner 200ml"
+ },
+ "6295138426585": {
+  "media": [
+   "75229161587028",
+   "75229161619796"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "21/12/2026",
+  "title": "Paris Corner Indomitable Eau de Parfum 100ml"
  }
 }
