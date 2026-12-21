@@ -71,7 +71,7 @@ BRAND_COL = {
     "Anua": "715586371924", "Beauty of Joseon": "740752949588", "Aramis": "740711268692", "Agent Provocateur": "709020549460",
     "Alyssa Ashley": "741681398100", "Angel Schlesser": "741681430868", "Antonio Puig": "741720555860", "Aromatherapy Associates": "741768233300", "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
     "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
-    "Fresh": "741065359700", "Ellen Tracy": "741065392468",
+    "Fresh": "741065359700", "Auraa Desire": "741778653524", "Aveda": "741778686292", "Rituals": "741778719060", "Basic Essentiel": "741778751828", "Ellen Tracy": "741065392468",
     "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316", "Pendora Scents": "741476499796", "Yves Saint Laurent": "636871672148", "Khadlaj": "668574187860",
 }
 
@@ -84,7 +84,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "bath-bomb": "hb-3-2-1-11", "shaving-cream": "hb-3-14-11", "pre-shave-oil": "hb-3-14-20", "hair-spray": "hb-3-10-10-6", "foundation": "hb-3-2-6-4-4-4", "acne-treatment": "hb-3-2-9-1", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1", "bath-gift-set": "hb-3-2-2",
          "face-toner": "hb-3-2-9-17-2", "face-serum": "hb-3-2-9-21", "hair-powder": "hb-3-10-10-5",
          "compact-mirror": "hb-3-2-5-1-6-1", "luminizer": "hb-3-2-6-4-5",
-         "lipstick": "hb-3-2-6-5-6", "hair-gel": "hb-3-10-10-2", "hair-wax": "hb-3-10-10-4", "face-cleanser": "hb-3-2-9-6",
+         "lipstick": "hb-3-2-6-5-6", "hair-gel": "hb-3-10-10-2", "hair-wax": "hb-3-10-10-4", "face-cleanser": "hb-3-2-9-6", "beard-oil": "hb-3-14-17",
          "face-moisturizer": "hb-3-2-9-20", "candle": "hg-3-40-2", "eyebrow": "hb-3-2-6-3-3",
          "eyeshadow-palette": "hb-3-2-6-3-2-1", "liquid-lipstick": "hb-3-2-6-5-6-2",
          "face-mask": "hb-3-2-9-13", "hair-cream": "hb-3-10-10-1", "bronzer": "hb-3-2-6-4-1-2", "blush": "hb-3-2-6-4-1-1",
