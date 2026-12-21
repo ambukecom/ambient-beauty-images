@@ -1,0 +1,1129 @@
+{
+  "job_id": "2026-12-21-b2r-photos",
+  "items": [
+    {
+      "barcode": "0716170184050",
+      "slug": "bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond",
+      "images": {
+        "main": {
+          "source_px": "1444x1444",
+          "method": "white-background cut-out",
+          "upscale": 1.43,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170184050/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond.jpg",
+          "path": "images/0716170184050/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170184050"
+      ]
+    },
+    {
+      "barcode": "3380810368888",
+      "slug": "clarins-lip-milky-mousse-10ml-04-milky-tea-rose",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810368888/clarins-lip-milky-mousse-10ml-04-milky-tea-rose.jpg",
+          "path": "images/3380810368888/clarins-lip-milky-mousse-10ml-04-milky-tea-rose.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3380810368888"
+      ]
+    },
+    {
+      "barcode": "8411061923221",
+      "slug": "antonio-puig-quorum-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.4,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061923221/antonio-puig-quorum-eau-de-toilette-100ml.jpg",
+          "path": "images/8411061923221/antonio-puig-quorum-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061923221/antonio-puig-quorum-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8411061923221/antonio-puig-quorum-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291106069525",
+      "slug": "lattafa-velvet-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106069525/lattafa-velvet-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/6291106069525/lattafa-velvet-oud-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291106069525"
+      ]
+    },
+    {
+      "barcode": "6290362348771",
+      "slug": "lattafa-mayar-natural-intense-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348771/lattafa-mayar-natural-intense-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348771/lattafa-mayar-natural-intense-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348771"
+      ]
+    },
+    {
+      "barcode": "6290360832173",
+      "slug": "auraa-desire-beyond-time-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832173/auraa-desire-beyond-time-extrait-de-parfum-100ml.jpg",
+          "path": "images/6290360832173/auraa-desire-beyond-time-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.78,
+          "product_share_of_source": 0.97,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832173/auraa-desire-beyond-time-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360832173/auraa-desire-beyond-time-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360832388",
+      "slug": "auraa-desire-desert-dew-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.15,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832388/auraa-desire-desert-dew-extrait-de-parfum-100ml.jpg",
+          "path": "images/6290360832388/auraa-desire-desert-dew-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832388/auraa-desire-desert-dew-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360832388/auraa-desire-desert-dew-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0850051296019",
+      "slug": "atralia-amazonas-solstice-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 3.63,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296019/atralia-amazonas-solstice-eau-de-parfum-100ml.jpg",
+          "path": "images/0850051296019/atralia-amazonas-solstice-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.33,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296019/atralia-amazonas-solstice-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850051296019/atralia-amazonas-solstice-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6297000324838",
+      "slug": "atralia-prestige-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 3.9,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297000324838/atralia-prestige-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/6297000324838/atralia-prestige-oud-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "982x982",
+          "method": "white-background cut-out",
+          "upscale": 1.82,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297000324838/atralia-prestige-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6297000324838/atralia-prestige-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0738678002742",
+      "slug": "american-crew-heavy-hold-pomade-85g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.32,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678002742/american-crew-heavy-hold-pomade-85g.jpg",
+          "path": "images/0738678002742/american-crew-heavy-hold-pomade-85g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678002742"
+      ]
+    },
+    {
+      "barcode": "3666057161551",
+      "slug": "clarins-tinted-oleo-serum-30ml-04",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.41,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161551/clarins-tinted-oleo-serum-30ml-04.jpg",
+          "path": "images/3666057161551/clarins-tinted-oleo-serum-30ml-04.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3666057161551"
+      ]
+    },
+    {
+      "barcode": "0642498015663",
+      "slug": "aromatherapy-associates-deep-relax-sleep-well-body-butter-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.97,
+          "product_share_of_source": 0.64,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0642498015663/aromatherapy-associates-deep-relax-sleep-well-body-butter-50ml.jpg",
+          "path": "images/0642498015663/aromatherapy-associates-deep-relax-sleep-well-body-butter-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0642498015663"
+      ]
+    },
+    {
+      "barcode": "8058045426707",
+      "slug": "angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.17,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426707/angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml.jpg",
+          "path": "images/8058045426707/angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1422x1422",
+          "method": "white-background cut-out",
+          "upscale": 1.43,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426707/angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8058045426707/angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8414135877673",
+      "slug": "antonio-puig-sport-man-eau-de-toilette-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.61,
+          "product_share_of_source": 0.1,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8414135877673/antonio-puig-sport-man-eau-de-toilette-250ml.jpg",
+          "path": "images/8414135877673/antonio-puig-sport-man-eau-de-toilette-250ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8414135877673/antonio-puig-sport-man-eau-de-toilette-250ml-with-box.jpg",
+          "path": "images/8414135877673/antonio-puig-sport-man-eau-de-toilette-250ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548445563",
+      "slug": "aramis-intuition-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.08,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548445563/aramis-intuition-eau-de-parfum-50ml.jpg",
+          "path": "images/0022548445563/aramis-intuition-eau-de-parfum-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0022548445563"
+      ]
+    },
+    {
+      "barcode": "8411061084052",
+      "slug": "antonio-banderas-blue-seduction-summer-essence-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.79,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061084052/antonio-banderas-blue-seduction-summer-essence-eau-de-toilette-100ml.jpg",
+          "path": "images/8411061084052/antonio-banderas-blue-seduction-summer-essence-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061084052/antonio-banderas-blue-seduction-summer-essence-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8411061084052/antonio-banderas-blue-seduction-summer-essence-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107454412",
+      "slug": "lattafa-ana-abiyedh-rouge-eau-de-parfum-60ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.06,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107454412/lattafa-ana-abiyedh-rouge-eau-de-parfum-60ml.jpg",
+          "path": "images/6291107454412/lattafa-ana-abiyedh-rouge-eau-de-parfum-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.2,
+          "product_share_of_source": 0.37,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107454412/lattafa-ana-abiyedh-rouge-eau-de-parfum-60ml-with-box.jpg",
+          "path": "images/6291107454412/lattafa-ana-abiyedh-rouge-eau-de-parfum-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362348825",
+      "slug": "lattafa-layaan-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348825/lattafa-layaan-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348825/lattafa-layaan-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348825"
+      ]
+    },
+    {
+      "barcode": "6290362348795",
+      "slug": "lattafa-haya-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348795/lattafa-haya-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348795/lattafa-haya-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348795"
+      ]
+    },
+    {
+      "barcode": "3495080352106",
+      "slug": "alyssa-ashley-cedro-musk-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 2.56,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080352106/alyssa-ashley-cedro-musk-eau-de-parfum-100ml.jpg",
+          "path": "images/3495080352106/alyssa-ashley-cedro-musk-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.25,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080352106/alyssa-ashley-cedro-musk-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3495080352106/alyssa-ashley-cedro-musk-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171074700",
+      "slug": "zimaya-zukhruf-cherry-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.07,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074700/zimaya-zukhruf-cherry-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171074700/zimaya-zukhruf-cherry-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074700/zimaya-zukhruf-cherry-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171074700/zimaya-zukhruf-cherry-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171071068",
+      "slug": "zimaya-fatima-velvet-love-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171071068/zimaya-fatima-velvet-love-extrait-de-parfum-100ml.jpg",
+          "path": "images/6290171071068/zimaya-fatima-velvet-love-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171071068/zimaya-fatima-velvet-love-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171071068/zimaya-fatima-velvet-love-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810912031968",
+      "slug": "sol-de-janeiro-brazilian-crush-cheirosa-40-hair-body-fragrance-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912031968/sol-de-janeiro-brazilian-crush-cheirosa-40-hair-body-fragrance-mist-240ml.jpg",
+          "path": "images/0810912031968/sol-de-janeiro-brazilian-crush-cheirosa-40-hair-body-fragrance-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912031968"
+      ]
+    },
+    {
+      "barcode": "8719134155068",
+      "slug": "rituals-the-ritual-of-sakura-shampoo-body-bar-100g",
+      "images": {
+        "main": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 1.51,
+          "product_share_of_source": 0.66,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134155068/rituals-the-ritual-of-sakura-shampoo-body-bar-100g.jpg",
+          "path": "images/8719134155068/rituals-the-ritual-of-sakura-shampoo-body-bar-100g.jpg"
+        },
+        "box": {
+          "source_px": "1410x1410",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134155068/rituals-the-ritual-of-sakura-shampoo-body-bar-100g-with-box.jpg",
+          "path": "images/8719134155068/rituals-the-ritual-of-sakura-shampoo-body-bar-100g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3666057161568",
+      "slug": "clarins-tinted-oleo-serum-30ml-05",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161568/clarins-tinted-oleo-serum-30ml-05.jpg",
+          "path": "images/3666057161568/clarins-tinted-oleo-serum-30ml-05.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161568/clarins-tinted-oleo-serum-30ml-05-with-box.jpg",
+          "path": "images/3666057161568/clarins-tinted-oleo-serum-30ml-05-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084018590",
+      "slug": "aveda-botanical-repair-step-1-equalizing-primer-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084018590/aveda-botanical-repair-step-1-equalizing-primer-250ml.jpg",
+          "path": "images/0018084018590/aveda-botanical-repair-step-1-equalizing-primer-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084018590"
+      ]
+    },
+    {
+      "barcode": "6290360832197",
+      "slug": "auraa-desire-destiny-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832197/auraa-desire-destiny-extrait-de-parfum-100ml.jpg",
+          "path": "images/6290360832197/auraa-desire-destiny-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.78,
+          "product_share_of_source": 0.97,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832197/auraa-desire-destiny-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360832197/auraa-desire-destiny-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0642498000829",
+      "slug": "aromatherapy-associates-revive-body-gel-200ml",
+      "images": {
+        "main": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out",
+          "upscale": 1.07,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0642498000829/aromatherapy-associates-revive-body-gel-200ml.jpg",
+          "path": "images/0642498000829/aromatherapy-associates-revive-body-gel-200ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.0,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0642498000829/aromatherapy-associates-revive-body-gel-200ml-with-box.jpg",
+          "path": "images/0642498000829/aromatherapy-associates-revive-body-gel-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0738678002797",
+      "slug": "american-crew-medium-hold-pomade-50g",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.8,
+          "product_share_of_source": 0.9,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0738678002797/american-crew-medium-hold-pomade-50g.jpg",
+          "path": "images/0738678002797/american-crew-medium-hold-pomade-50g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0738678002797"
+      ]
+    },
+    {
+      "barcode": "0642498019395",
+      "slug": "aromatherapy-associates-radiance-boost-serum-30ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.97,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0642498019395/aromatherapy-associates-radiance-boost-serum-30ml.jpg",
+          "path": "images/0642498019395/aromatherapy-associates-radiance-boost-serum-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0642498019395"
+      ]
+    },
+    {
+      "barcode": "0850051296361",
+      "slug": "atralia-grandeur-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296361/atralia-grandeur-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/0850051296361/atralia-grandeur-oud-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296361/atralia-grandeur-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850051296361/atralia-grandeur-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061934227",
+      "slug": "antonio-puig-aqua-quorum-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061934227/antonio-puig-aqua-quorum-eau-de-toilette-100ml.jpg",
+          "path": "images/8411061934227/antonio-puig-aqua-quorum-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1772x1772",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061934227/antonio-puig-aqua-quorum-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8411061934227/antonio-puig-aqua-quorum-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8059049001518",
+      "slug": "angel-schlesser-mysterious-amber-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1440x1440",
+          "method": "white-background cut-out",
+          "upscale": 1.39,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8059049001518/angel-schlesser-mysterious-amber-eau-de-parfum-100ml.jpg",
+          "path": "images/8059049001518/angel-schlesser-mysterious-amber-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8059049001518/angel-schlesser-mysterious-amber-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8059049001518/angel-schlesser-mysterious-amber-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8058045426998",
+      "slug": "angel-schlesser-les-eaux-dun-instant-absolu-sublime-rose-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.52,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426998/angel-schlesser-les-eaux-dun-instant-absolu-sublime-rose-eau-de-parfum-100ml.jpg",
+          "path": "images/8058045426998/angel-schlesser-les-eaux-dun-instant-absolu-sublime-rose-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426998/angel-schlesser-les-eaux-dun-instant-absolu-sublime-rose-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8058045426998/angel-schlesser-les-eaux-dun-instant-absolu-sublime-rose-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8058045426790",
+      "slug": "angel-schlesser-instinctive-marine-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.42,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426790/angel-schlesser-instinctive-marine-eau-de-toilette-100ml.jpg",
+          "path": "images/8058045426790/angel-schlesser-instinctive-marine-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.46,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426790/angel-schlesser-instinctive-marine-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8058045426790/angel-schlesser-instinctive-marine-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8058045431008",
+      "slug": "angel-schlesser-femme-magique-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.2,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045431008/angel-schlesser-femme-magique-eau-de-parfum-100ml.jpg",
+          "path": "images/8058045431008/angel-schlesser-femme-magique-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.38,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045431008/angel-schlesser-femme-magique-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8058045431008/angel-schlesser-femme-magique-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3495080322109",
+      "slug": "alyssa-ashley-rose-musk-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 2.53,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080322109/alyssa-ashley-rose-musk-eau-de-parfum-100ml.jpg",
+          "path": "images/3495080322109/alyssa-ashley-rose-musk-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.31,
+          "product_share_of_source": 0.15,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080322109/alyssa-ashley-rose-musk-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3495080322109/alyssa-ashley-rose-musk-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3495080362105",
+      "slug": "alyssa-ashley-red-berry-musk-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 2.57,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080362105/alyssa-ashley-red-berry-musk-eau-de-parfum-100ml.jpg",
+          "path": "images/3495080362105/alyssa-ashley-red-berry-musk-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3495080362105"
+      ]
+    },
+    {
+      "barcode": "3495080382103",
+      "slug": "alyssa-ashley-oud-patchouli-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 2.55,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080382103/alyssa-ashley-oud-patchouli-eau-de-parfum-100ml.jpg",
+          "path": "images/3495080382103/alyssa-ashley-oud-patchouli-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080382103/alyssa-ashley-oud-patchouli-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3495080382103/alyssa-ashley-oud-patchouli-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3495080222102",
+      "slug": "alyssa-ashley-ambre-rouge-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080222102/alyssa-ashley-ambre-rouge-eau-de-parfum-100ml.jpg",
+          "path": "images/3495080222102/alyssa-ashley-ambre-rouge-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.75,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3495080222102/alyssa-ashley-ambre-rouge-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3495080222102/alyssa-ashley-ambre-rouge-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362348863",
+      "slug": "lattafa-teriaq-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348863/lattafa-teriaq-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348863/lattafa-teriaq-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348863"
+      ]
+    },
+    {
+      "barcode": "6290171074892",
+      "slug": "zimaya-anhaar-dune-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.06,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074892/zimaya-anhaar-dune-eau-de-parfum-100ml.jpg",
+          "path": "images/6290171074892/zimaya-anhaar-dune-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.76,
+          "product_share_of_source": 0.95,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074892/zimaya-anhaar-dune-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171074892/zimaya-anhaar-dune-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360590127",
+      "slug": "lattafa-pride-thouq-eau-de-parfum-80ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360590127/lattafa-pride-thouq-eau-de-parfum-80ml.jpg",
+          "path": "images/6290360590127/lattafa-pride-thouq-eau-de-parfum-80ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.61,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360590127/lattafa-pride-thouq-eau-de-parfum-80ml-with-box.jpg",
+          "path": "images/6290360590127/lattafa-pride-thouq-eau-de-parfum-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291106064070",
+      "slug": "lattafa-raghba-wood-intense-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106064070/lattafa-raghba-wood-intense-eau-de-parfum-100ml.jpg",
+          "path": "images/6291106064070/lattafa-raghba-wood-intense-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.68,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106064070/lattafa-raghba-wood-intense-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291106064070/lattafa-raghba-wood-intense-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362348801",
+      "slug": "lattafa-eclaire-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348801/lattafa-eclaire-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348801/lattafa-eclaire-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348801"
+      ]
+    },
+    {
+      "barcode": "6290362348832",
+      "slug": "lattafa-angham-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.13,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348832/lattafa-angham-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348832/lattafa-angham-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348832"
+      ]
+    },
+    {
+      "barcode": "6291106066890",
+      "slug": "lattafa-ana-abiyedh-eau-de-parfum-60ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 3.28,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml.jpg",
+          "path": "images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.68,
+          "product_share_of_source": 0.06,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml-with-box.jpg",
+          "path": "images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107970370",
+      "slug": "khadlaj-rose-romance-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 2.59,
+          "product_share_of_source": 0.08,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107970370/khadlaj-rose-romance-eau-de-parfum-100ml.jpg",
+          "path": "images/6291107970370/khadlaj-rose-romance-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.32,
+          "product_share_of_source": 0.21,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107970370/khadlaj-rose-romance-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291107970370/khadlaj-rose-romance-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971187829",
+      "slug": "dolce-gabbana-q-eau-de-parfum-intense-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971187829/dolce-gabbana-q-eau-de-parfum-intense-100ml.jpg",
+          "path": "images/8057971187829/dolce-gabbana-q-eau-de-parfum-intense-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.78,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971187829/dolce-gabbana-q-eau-de-parfum-intense-100ml-with-box.jpg",
+          "path": "images/8057971187829/dolce-gabbana-q-eau-de-parfum-intense-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810482522",
+      "slug": "clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino",
+      "images": {
+        "main": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 2.51,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482522/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino.jpg",
+          "path": "images/3380810482522/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482522/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino-with-box.jpg",
+          "path": "images/3380810482522/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
