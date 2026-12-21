@@ -625,12 +625,14 @@
  },
  "0679602148962": {
   "issue": "Only one photo attached",
-  "count": 1,
+  "count": 2,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-17-manual-fixes",
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "17/12/2026",
+   "21/12/2026"
   ],
   "title": "Police Potion Power Eau de Parfum 30ml Gift Set with 100ml Shower Gel"
  },
@@ -669,12 +671,14 @@
  },
  "0022548151631": {
   "issue": "Only one photo attached",
-  "count": 1,
+  "count": 2,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-17-manual-fixes",
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "17/12/2026",
+   "21/12/2026"
   ],
   "title": "Tommy Hilfiger Tommy Eau de Toilette 50ml Gift Set"
  },
@@ -723,46 +727,46 @@
   "title": "Beauty of Joseon Revive Firming Moisturiser 60ml"
  },
  "6291107168234": {
-  "issue": "Photo missing",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "Beverly Hills Polo Club Sport 2 Eau de Toilette 100ml"
  },
  "6291107166568": {
-  "issue": "Photo missing",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "Beverly Hills Polo Club Sport 2 Eau de Toilette 100ml Gift Set with 175ml Deodorant"
  },
  "8718719850060": {
-  "issue": "Photo missing",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "Beverly Hills Polo Club Sport 8 Eau de Toilette 100ml"
  },
  "6291107162737": {
-  "issue": "Photo missing",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "Beverly Hills Polo Club Sport 8 Pour Femme Eau de Parfum 100ml"
  },
@@ -1032,34 +1036,38 @@
  },
  "3614273843195": {
   "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "count": 1,
+  "count": 2,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-17-manual-fixes",
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "17/12/2026",
+   "21/12/2026"
   ],
   "title": "Cacharel Anaïs Anaïs L'Original Eau de Toilette 100ml Gift Set with 2 x 50ml Body Lotion"
  },
  "8411061934524": {
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "Carolina Herrera Eau de Toilette 100ml"
  },
  "3386460146968": {
   "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "count": 1,
+  "count": 2,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-17-manual-fixes",
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "17/12/2026",
+   "21/12/2026"
   ],
   "title": "Coach Love Eau de Parfum 50ml Gift Set with 7.5ml Travel Spray"
  },
@@ -1306,13 +1314,13 @@
   "title": "Coach Blue Eau de Toilette 60ml"
  },
  "0022548432655": {
-  "issue": "Product too small or cropped",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "DKNY Be Delicious Fresh Blossom Eau de Parfum Gift Set 30ml + 7ml"
  },
@@ -1405,13 +1413,13 @@
   "title": "Victoria's Secret Velvet Petals Shimmer Body Mist 250ml"
  },
  "0085805069308": {
-  "issue": "Product too small or cropped",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
   "count": 1,
   "runs": [
-   "2026-12-17-manual-fixes"
+   "2026-12-21-b2r"
   ],
   "dates": [
-   "17/12/2026"
+   "21/12/2026"
   ],
   "title": "Elizabeth Arden Green Tea Tropical Eau de Toilette 100ml"
  },
@@ -1425,5 +1433,335 @@
    "17/12/2026"
   ],
   "title": "Elizabeth Arden My 5th Avenue Eau de Parfum 100ml"
+ },
+ "0085715169914": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Abercrombie & Fitch Away Tonight Woman Eau de Parfum 50ml"
+ },
+ "3534886898019": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Alor Homme Sport Eau de Parfum 100ml"
+ },
+ "3534886897319": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Alton Eau de Parfum 100ml"
+ },
+ "3534886897333": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Baraccat Red 540 Eau de Parfum 100ml"
+ },
+ "3534886898064": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Billionaire Eau de Parfum 100ml"
+ },
+ "3534886898026": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Black Opal Eau de Parfum 100ml"
+ },
+ "3534886896589": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Blue De Chance Eau de Parfum 90ml"
+ },
+ "3534886896572": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Bomb Shell Eau de Parfum 100ml"
+ },
+ "3534886898217": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Bulgaria Tiger Eau de Parfum 100ml"
+ },
+ "3534886896565": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Cool Girl Eau de Parfum 100ml"
+ },
+ "3534886897432": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier D'Or Homme Eau de Parfum 100ml"
+ },
+ "3534886898033": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Donedeal Disert Eau de Parfum 100ml"
+ },
+ "3534886896558": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Cavalier Eclat Eau de Parfum 100ml"
+ },
+ "0085715809964": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Dunhill Driven Eau de Toilette 100ml Gift Set with 15ml Spray and 90ml Shower Gel"
+ },
+ "0085805558420": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Elizabeth Arden Red Door Eau de Toilette 100ml"
+ },
+ "0849017014606": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Ellen Tracy Quilted Vanilla Eau de Parfum 100ml"
+ },
+ "3274872485006": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Givenchy Very Irresistible Eau de Parfum 80ml"
+ },
+ "3274872485037": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Givenchy Very Irresistible Eau de Toilette 80ml"
+ },
+ "6295648972367": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Pendora Scents Sublime Elements Poppy Pulse Eau de Parfum 100ml"
+ },
+ "5060523019397": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Ted Baker Celeste Eau de Toilette 50ml Gift Set with 100ml Body Lotion"
+ },
+ "3614272761445": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Valentino Donna Born in Roma Eau de Parfum 100ml"
+ },
+ "3614274170429": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Biotherm Lait Corporel Active Recovery Body Milk 400ml"
+ },
+ "0085805757748": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Elizabeth Arden Sunflowers Eau de Toilette 100ml"
+ },
+ "0849017013890": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Ellen Tracy Courageous Eau de Parfum 100ml Gift Set with 100ml Body Lotion"
+ },
+ "0849017015481": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Ellen Tracy English Garden White Freesia Eau de Parfum 100ml"
+ },
+ "5056179307759": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Yardley Lily of the Valley Hand Cream 75ml"
+ },
+ "3380810482355": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Clarins Skin Illusion Velvet Foundation 30ml – 102.5C Porcelain"
+ },
+ "3274872479753": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Givenchy Irresistible Nude Velvet Eau de Parfum 80ml"
+ },
+ "6297000669250": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Yardley Royal Bouquet Body Lotion 400ml"
+ },
+ "5056179305250": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-21-b2r"
+  ],
+  "dates": [
+   "21/12/2026"
+  ],
+  "title": "Yardley Scentz 4 Me Mellow Marshmallow Fragranced Body Mist 100ml"
  }
 }
