@@ -1,0 +1,2730 @@
+[
+  [
+    "Tick 'Fixed ✓' once you have replaced the photos in the product's Drive folder (main.jpg = product, box.jpg = with box). The next scheduled run processes and checks them: good photos are uploaded and the row moves to 'Picture Fixes Verified'; photos that are still wrong stay here with the new reason. One good photo is enough for bath & body, haircare, skincare, makeup and gift sets (fragrances need main + box). A fix ticked 3 times is accepted and moves to 'Picture Fixes Verified'. Most common issues are listed first."
+  ],
+  [
+    "Fixed ✓",
+    "Issue",
+    "What's wrong",
+    "What to do",
+    "Barcode (folder)",
+    "Product title",
+    "Drive folder",
+    "Shopify",
+    "Status",
+    "Photos now",
+    "Last run result"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – main rejected: ghost outlines above the bottle and base cut off",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3495080222102",
+    "Alyssa Ashley Ambre Rouge Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – main rejected: ghost outlines above the bottle and base cut off",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3495080382103",
+    "Alyssa Ashley Oud Patchouli Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "0022548445563",
+    "Aramis Intuition Eau de Parfum 50ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – main rejected: bottle cropped (base and sides cut off)",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6297000324838",
+    "Atralia Prestige Oud Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Box photo uploaded (clean); no main.jpg in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6291107168234",
+    "Beverly Hills Polo Club Sport 2 Eau de Toilette 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Box/set photo uploaded (clean); no main.jpg in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6291107166568",
+    "Beverly Hills Polo Club Sport 2 Eau de Toilette 100ml Gift Set with 175ml Deodorant",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Box photo uploaded (clean); no main.jpg in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "8718719850060",
+    "Beverly Hills Polo Club Sport 8 Eau de Toilette 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Box photo uploaded (clean); no main.jpg in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6291107162737",
+    "Beverly Hills Polo Club Sport 8 Pour Femme Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "7640372090518",
+    "Britney Spears Fantasy Eau de Parfum 50ml Gift Set with 236ml Body Mist",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – main photo is a different product (Chanel Allure Homme Sport bottle), not Cavalier Alor",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886898019",
+    "Cavalier Alor Homme Sport Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: main is still Chanel Allure Homme Sport, not Cavalier Alor – not uploaded; box unchanged"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886897319",
+    "Cavalier Alton Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886897333",
+    "Cavalier Baraccat Red 540 Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder (main shows bottle with box)",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886898064",
+    "Cavalier Billionaire Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no box.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886898026",
+    "Cavalier Black Opal Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder (main shows bottle with box)",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886896589",
+    "Cavalier Blue De Chance Eau de Parfum 90ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no box.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886896572",
+    "Cavalier Bomb Shell Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the with-box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886898217",
+    "Cavalier Bulgaria Tiger Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the with-box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886896565",
+    "Cavalier Cool Girl Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886897432",
+    "Cavalier D'Or Homme Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no box.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the with-box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886898033",
+    "Cavalier Donedeal Disert Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached – no main photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3534886896558",
+    "Cavalier Eclat Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1",
+    "Rechecked 21/12: same photos as before (no new file in folder); no main.jpg in folder – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "0085805757748",
+    "Elizabeth Arden Sunflowers Eau de Toilette 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: main uploaded; no box photo in folder"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "0849017013890",
+    "Ellen Tracy Courageous Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: main uploaded; no box photo in folder"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – box washed out (box text unreadable) – not uploaded",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "0849017015481",
+    "Ellen Tracy English Garden White Freesia Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 21/12: main uploaded; box washed out (box text unreadable) – not uploaded"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Checked 17/12 run 4: main uploaded – no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "0849017016716",
+    "Ellen Tracy Sugar Kiss Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the with-box photo is attached (correct product, Intense 50ml); the robot main image is a close-up of the wooden cap only, so no main photo",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3423222048037",
+    "Issey Miyake L'Eau d'Issey Pour Homme Eau & Cèdre Eau de Toilette Intense 50ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the box photo is attached; no main photo in folder; box photo attached",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3386460148566",
+    "Jimmy Choo Eau de Parfum 60ml Gift Set with 100ml Body Lotion",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo on the product",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3386460149211",
+    "Lacoste L.12.12 Rose Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – box rejected: cut-out broken – white box lost, ragged edges",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6291107454412",
+    "Lattafa Ana Abiyedh Rouge Eau de Parfum 60ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached – no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6291106069525",
+    "Lattafa Velvet Oud Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "3423222142261",
+    "Narciso Rodriguez Narciso Radiante Eau de Parfum 50ml Gift Set with Body Lotion and Shower Gel",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 10/12: main uploaded; no box photo in folder"
+  ],
+  [
+    "FALSE",
+    "Only one photo attached",
+    "Main uploaded (clean); no box photo in folder – fragrances need main + box",
+    "Add the missing photo (main.jpg = product, box.jpg = with box) or replace the rejected one.",
+    "6295124036798",
+    "Swiss Arabian Musk 01 Eau de Parfum 50ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "1",
+    "Rechecked 17/12 (manual run) – see What's wrong"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "8058045426714",
+    "Angel Schlesser Intimate White Flowers Eau de Toilette 150ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "8411061582350",
+    "Antonio Puig Quorum Silver Eau de Toilette 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0022548445730",
+    "Aramis Intuition Intense Eau de Parfum 50ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0642498019760",
+    "Aromatherapy Associates Oil to Foam Cleanser 140ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0642498013164",
+    "Aromatherapy Associates Rose Pink Clay Mask 200ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0850051296330",
+    "Atralia Royal Oud Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0018084053959",
+    "Aveda Be Curly Advanced Curl Enhancer Cream 200ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0098132578191",
+    "bareMinerals Original Liquid Mineral Foundation SPF20 30ml – 30 Deepest Deep",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "3430750078399",
+    "Basic Essentiel Bare Essentiels Nourishing Skin, Beard & Hair Oil for Men 30ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "Wrong product (hand creams)",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0017854110175",
+    "Baylis & Harding Jojoba, Vanilla & Almond Oil Bath Fizzer Gift Set 3 x 120g",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170227290",
+    "Bobbi Brown Autumn Avenue Eye Shadow Palette 10.5g",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170086521",
+    "Bobbi Brown Creamy Concealer Kit 3.1g - Ivory",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170141480",
+    "Bobbi Brown Lip Pencil 1.15g – Beige",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Checked 17/12 b1: folder not ready"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170132273",
+    "Bobbi Brown Perfectly Defined Gel Eyeliner 0.35g – Chocolate Truffle",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170012551",
+    "Bobbi Brown Sheer Finish Loose Powder 12g – 03 Golden Orange",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170259017",
+    "Bobbi Brown Skin Corrector Stick 3g – Very Deep Peach",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170184234",
+    "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml – Golden Natural",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0716170184166",
+    "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml – Warm Porcelain",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "Photo shows 70g, listing 75g",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "3607342020849",
+    "Calvin Klein CK Free Deodorant Stick 75g",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No main photo in folder; box photo shows the box only, no bottle",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "3534886897371",
+    "Cavalier Parfums De Mary Hilton Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "0",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "3666057161537",
+    "Clarins Tinted Oleo-Serum 30ml – 02.5",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "0849017013883",
+    "Ellen Tracy Sparkling Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "6291107971186",
+    "Khadlaj Shiyaaka White Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "5060967730384",
+    "Sarah Jessica Parker Lovely You Body Mist 150ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "5013692281348",
+    "Umbro Active Deodorant Spray 150ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Photo missing",
+    "No photos have been added yet",
+    "Add main.jpg (product on its own) and box.jpg (product with its box) to the folder.",
+    "5013692281362",
+    "Umbro Balance Deodorant Spray 150ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Main photo is still Odyssey Wild One Gold Edition, a different edition (no new photo in folder); no box photo",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "6294015190694",
+    "Armaf Odyssey Wild One Body Spray 200ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Rechecked 10/12: new main box reads 80ml / 2.72 fl oz, but the product is 100ml – please check the size",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "6290360375021",
+    "Fragrance World Arabian Incense Artisan Perfumery Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 12/12: not uploaded – new box still reads 80ml / 2.72 fl oz (product is 100ml); main is the same bottle, size can't be confirmed"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Rechecked 10/12: new main still shows a 'Happy Kenzo' set box – 'La Récolte Parisienne' not visible, can't confirm edition",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "3274872483835",
+    "Kenzo Flower by Kenzo La Récolte Parisienne Eau de Parfum 75ml Gift Set with 10ml Eau de Parfum and 75ml Body Lotion",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 10/12: not uploaded – new main still shows a 'Happy Kenzo' set box; 'La Récolte Parisienne' not visible"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Can label reads 'Compassion Irresistible', not 'Compassion 2' – can't confirm it's this product",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "6299800204693",
+    "Louis Cardin Compassion 2 Perfumed Deodorant Body Spray 200ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 10/12: not uploaded – can label reads 'Compassion Irresistible', not 'Compassion 2' – can't confirm it's this product"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Rechecked 08/12: no new photos – still no 'Intense' on bottle or box (can't confirm edition)",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "3423222133849",
+    "Narciso Rodriguez All Of Me Eau de Parfum Intense 50ml Gift Set with Body Lotion and Shower Gel",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 10/12: no new photos added to the folder since the last check (9 Dec) – nothing changed"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Main: main photo shows a different product (an Elasti-Cream jar lid), not the body wash, with stray fragments; no box photo in folder",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "0810912033757",
+    "Sol de Janeiro Beija Flor Body Wash 385ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Checked 11/12 run 3: main rejected (wrong product)"
+  ],
+  [
+    "FALSE",
+    "Wrong product in photo",
+    "Main photo is still the old Ted Baker WOMAN set shot – the new main (12/12) still has a torn/ragged cut-out along the box edge; new box photo uploaded 12/12",
+    "Replace with photos of this exact product – check name, edition, size and set contents match the title.",
+    "5060523017867",
+    "Ted Baker Original Skinwear Eau de Toilette 200ml Gift Set with Socks",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "2",
+    "Rechecked 12/12: new box uploaded; new main not uploaded – cut-out still torn/ragged along the box edge"
+  ],
+  [
+    "FALSE",
+    "Cut-out broken (bottle lost, washed out or ragged)",
+    "Main: ghost outlines above the bottle and base cut off; box: ragged cut-out",
+    "Re-shoot on a plain coloured (not white) background with good contrast, so the bottle cuts out cleanly.",
+    "3495080352106",
+    "Alyssa Ashley Cedro Musk Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Cut-out broken (bottle lost, washed out or ragged)",
+    "Main: ghost outlines above the bottle and base cut off; box: cut-out broken (fragments only)",
+    "Re-shoot on a plain coloured (not white) background with good contrast, so the bottle cuts out cleanly.",
+    "3495080322109",
+    "Alyssa Ashley Rose Musk Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Cut-out broken (bottle lost, washed out or ragged)",
+    "Main and box: cut-out broken – white box lost, only fragments left",
+    "Re-shoot on a plain coloured (not white) background with good contrast, so the bottle cuts out cleanly.",
+    "6291106066890",
+    "Lattafa Ana Abiyedh Eau de Parfum 60ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Cut-out broken (bottle lost, washed out or ragged)",
+    "Main: washed out – bottle top and label lost",
+    "Re-shoot on a plain coloured (not white) background with good contrast, so the bottle cuts out cleanly.",
+    "0810912031968",
+    "Sol de Janeiro Brazilian Crush Cheirosa '40 Hair & Body Fragrance Mist 240ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "Can't confirm it's this product",
+    "Main and box photos are the same shots as the Champagne shade – Pink Pearl not shown, can't confirm it's this product",
+    "Add a clear photo where the product name / edition is readable on the bottle or box.",
+    "0194248097585",
+    "bareMinerals Complexion Rescue All Over Luminizer SPF20 35ml - Pink Pearl",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Checked 14/12 run 1: main + box rejected – nothing uploaded"
+  ],
+  [
+    "FALSE",
+    "Can't confirm it's this product",
+    "Can't confirm it's this product: new photo shows a Signature Collection bath bomb box without the Sweet Mandarin & Grapefruit name; no box photo",
+    "Add a clear photo where the product name / edition is readable on the bottle or box.",
+    "0017854109698",
+    "Baylis & Harding Sweet Mandarin & Grapefruit Bath Bomb Gift Set 4 x 125g",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 12/12: not uploaded – new main is labelled Signature Collection bath bombs; Sweet Mandarin & Grapefruit not readable; no box photo"
+  ],
+  [
+    "FALSE",
+    "Can't confirm it's this product",
+    "Main: tube looks bright red – cannot confirm it is shade 04 Milky Tea Rose",
+    "Add a clear photo where the product name / edition is readable on the bottle or box.",
+    "3380810368888",
+    "Clarins Lip Milky Mousse 10ml – 04 Milky Tea Rose",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE",
+    "File named wrongly",
+    "Photo file named wrongly ('HRX-Escape-Deodorant-250ml-Spray-1.jpg'); rename it to main.jpg",
+    "Rename the files to main.jpg (product) and box.jpg (with box).",
+    "8901027701043",
+    "HRX Escape Deodorant Body Spray 250ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0",
+    "Rechecked 12/12: no new photos added to the folder since the last check"
+  ],
+  [
+    "FALSE",
+    "File named wrongly",
+    "Photo named 'shopping.jpg' – rename to main.jpg (no main.* or box.* in folder)",
+    "Rename the files to main.jpg (product) and box.jpg (with box).",
+    "0008080149992",
+    "Molton Brown Blissful Templetree Body Lotion 300ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "0",
+    "Rechecked 12/12: no new photos added to the folder since the last check"
+  ],
+  [
+    "FALSE",
+    "Not a product photo",
+    "Rechecked 08/12: box photo still the same jar shot as the main, no box – not uploaded; old promo graphic still attached",
+    "Replace with a real photo of the bottle (main) and the bottle with its box (box).",
+    "3474636976058",
+    "L'Oréal Professionnel Serie Expert Vitamino Color Mask 250ml",
+    "Open folder",
+    "Open in Shopify",
+    "Unlisted",
+    "2",
+    "Rechecked 12/12: no new photos added to the folder since the last check"
+  ],
+  [
+    "FALSE",
+    "Product too small or cropped",
+    "Main: ghost outlines above the bottle and base cut off",
+    "Take a closer photo with the whole product in frame (not cropped, product filling most of the picture).",
+    "3495080362105",
+    "Alyssa Ashley Red Berry Musk Eau de Parfum 100ml",
+    "Open folder",
+    "Open in Shopify",
+    "Draft",
+    "0"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ],
+  [
+    "FALSE"
+  ]
+]
