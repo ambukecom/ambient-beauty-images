@@ -89,7 +89,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "eyeshadow-palette": "hb-3-2-6-3-2-1", "liquid-lipstick": "hb-3-2-6-5-6-2",
          "face-mask": "hb-3-2-9-13", "hair-cream": "hb-3-10-10-1", "bronzer": "hb-3-2-6-4-1-2", "blush": "hb-3-2-6-4-1-1",
          "concealer": "hb-3-2-6-4-4-3", "eye-cream": "hb-3-2-9-19", "lip-gloss": "hb-3-2-6-5-2", "makeup-kit": "hb-3-2-6-8", "lip-balm": "hb-3-2-9-9-1",
-         "lip-liner": "hb-3-2-6-5-3", "cream-eyeshadow": "hb-3-2-6-3-2-2", "eyeliner": "hb-3-2-6-3-4", "face-powder": "hb-3-2-6-4-2", "single-eyeshadow": "hb-3-2-6-3-2-4"}
+         "lip-liner": "hb-3-2-6-5-3", "cream-eyeshadow": "hb-3-2-6-3-2-2", "eyeliner": "hb-3-2-6-3-4", "face-powder": "hb-3-2-6-4-2", "single-eyeshadow": "hb-3-2-6-3-2-4", "hair-color": "hb-3-10-2"}
 GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915, "lipstick": 2645, "candle": 588, "makeup": 477}
 
 # ---- metaobject IDs (category metafields) ----
