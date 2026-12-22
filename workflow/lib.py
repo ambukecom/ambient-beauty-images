@@ -73,6 +73,7 @@ BRAND_COL = {
     "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
     "Fresh": "741065359700", "Auraa Desire": "741778653524", "Aveda": "741778686292", "Rituals": "741778719060", "Basic Essentiel": "741778751828", "Ellen Tracy": "741065392468",
     "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316", "Pendora Scents": "741476499796", "Yves Saint Laurent": "636871672148", "Khadlaj": "668574187860", "Baldessarini": "741808177492", "Boucheron": "741942034772", "Bharara": "741942067540", "Elemis": "716003443028",
+    "Chloé": "742030049620", "Clean Reserve": "742030082388", "Cristiano Ronaldo": "669660840276",
 }
 
 # ---- taxonomy + Google product category ----

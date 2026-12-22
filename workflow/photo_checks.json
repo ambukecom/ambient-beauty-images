@@ -2848,13 +2848,18 @@
  "3760060769565": {
   "media": [
    "75724747604308",
-   "75724747637076"
+   "75724747637076",
+   "76340833583444",
+   "76340833616212",
+   "76340833648980",
+   "76340833681748"
   ],
   "verdict": "ok",
   "issue": "",
   "reason": "Main and box photos correct and clean",
   "date": "01/12/2026",
-  "title": "Dumont Nitro Red Intensely Extrait de Parfum 100ml"
+  "title": "Dumont Nitro Red Intensely Extrait de Parfum 100ml",
+  "note": "product-page gallery images (notes card, explosion, why-you'll-love-it, studio) added outside this workflow – accepted 22/12 (b4)"
  },
  "6299800204365": {
   "media": [
@@ -11316,5 +11321,37 @@
   "reason": "Photos checked: correct product, clean cut-out (first check 22/12 – product became unlisted)",
   "date": "22/12/2026",
   "title": "Swiss Arabian Shaghaf Oud Marine Eau de Parfum 75ml"
+ },
+ "6290360379876": {
+  "media": [
+   "74635005788500",
+   "74635005821268"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "22/12/2026",
+  "title": "Street Origins Bisous Bisous Paris Extrait de Parfum 75ml"
+ },
+ "6290360379807": {
+  "media": [
+   "74635005952340",
+   "74635005985108"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "22/12/2026",
+  "title": "Street Origins I Do I Do Vegas Extrait de Parfum 75ml"
+ },
+ "6298042001404": {
+  "media": [
+   "74635005919572"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – main is correct and clean; no box photo on the product",
+  "date": "22/12/2026",
+  "title": "Street Origins Hawaii Ting Eau de Parfum 75ml"
  }
 }
