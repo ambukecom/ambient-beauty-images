@@ -72,7 +72,7 @@ BRAND_COL = {
     "Alyssa Ashley": "741681398100", "Angel Schlesser": "741681430868", "Antonio Puig": "741720555860", "Aromatherapy Associates": "741768233300", "Andrew Hilfiger": "740813373780", "Atelier Cologne": "740813406548", "Bobbi Brown": "670227726676",
     "Beverly Hills Polo Club": "740962206036", "Christina Aguilera": "741003428180",
     "Fresh": "741065359700", "Auraa Desire": "741778653524", "Aveda": "741778686292", "Rituals": "741778719060", "Basic Essentiel": "741778751828", "Ellen Tracy": "741065392468",
-    "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316", "Pendora Scents": "741476499796", "Yves Saint Laurent": "636871672148", "Khadlaj": "668574187860", "Baldessarini": "741808177492", "Boucheron": "741942034772", "Bharara": "741942067540",
+    "Coach": "714079469908", "Givenchy": "709124751700", "Cuba": "741167071572", "COSRX": "715909955924", "Dodge": "741235589460", "Elle": "709847810388", "F1 Parfums": "741464703316", "Pendora Scents": "741476499796", "Yves Saint Laurent": "636871672148", "Khadlaj": "668574187860", "Baldessarini": "741808177492", "Boucheron": "741942034772", "Bharara": "741942067540", "Elemis": "716003443028",
 }
 
 # ---- taxonomy + Google product category ----
@@ -89,7 +89,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "eyeshadow-palette": "hb-3-2-6-3-2-1", "liquid-lipstick": "hb-3-2-6-5-6-2",
          "face-mask": "hb-3-2-9-13", "hair-cream": "hb-3-10-10-1", "bronzer": "hb-3-2-6-4-1-2", "blush": "hb-3-2-6-4-1-1",
          "concealer": "hb-3-2-6-4-4-3", "eye-cream": "hb-3-2-9-19", "lip-gloss": "hb-3-2-6-5-2", "makeup-kit": "hb-3-2-6-8", "lip-balm": "hb-3-2-9-9-1",
-         "lip-liner": "hb-3-2-6-5-3", "cream-eyeshadow": "hb-3-2-6-3-2-2", "eyeliner": "hb-3-2-6-3-4", "face-powder": "hb-3-2-6-4-2", "single-eyeshadow": "hb-3-2-6-3-2-4", "hair-color": "hb-3-10-2"}
+         "lip-liner": "hb-3-2-6-5-3", "cream-eyeshadow": "hb-3-2-6-3-2-2", "eyeliner": "hb-3-2-6-3-4", "face-powder": "hb-3-2-6-4-2", "single-eyeshadow": "hb-3-2-6-3-2-4", "hair-color": "hb-3-10-2", "hair-mousse": "hb-3-10-10-3"}
 GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915, "lipstick": 2645, "candle": 588, "makeup": 477}
 
 # ---- metaobject IDs (category metafields) ----
@@ -248,7 +248,7 @@ def collections_and_publish(p_json, pids):
 # Product Specifications, Why You'll Love It (3-4 bold lead-ins), Frequently Asked Questions (3, product-specific).
 # SEO title: Brand + Name + Concentration + Size – Gender + family (aim <= 70). Meta description 140-155 chars.
 FLOZ = {"20": "0.7 fl oz", "30": "1 fl oz", "50": "1.7 fl oz", "60": "2 fl oz", "75": "2.5 fl oz", "80": "2.7 fl oz", "85": "2.9 fl oz",
-        "90": "3 fl oz", "95": "3.2 fl oz", "100": "3.4 fl oz", "105": "3.5 fl oz"}
+        "90": "3 fl oz", "95": "3.2 fl oz", "100": "3.4 fl oz", "105": "3.5 fl oz", "125": "4.2 fl oz", "150": "5 fl oz", "200": "6.8 fl oz"}
 
 def std_body(hook, opening, blocks, specs, love, faqs):
     """blocks = [(h2 title, html)], specs = [(label, value)], love = [(lead-in, text)], faqs = [(q, a)] x3."""
