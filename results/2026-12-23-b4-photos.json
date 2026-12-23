@@ -1,0 +1,125 @@
+{
+  "job_id": "2026-12-23-b4-photos",
+  "items": [
+    {
+      "barcode": "0729238145306",
+      "slug": "shiseido-extra-rich-cleansing-milk-125ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238145306/shiseido-extra-rich-cleansing-milk-125ml.jpg",
+          "path": "images/0729238145306/shiseido-extra-rich-cleansing-milk-125ml.jpg"
+        },
+        "box": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out",
+          "upscale": 1.13,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238145306/shiseido-extra-rich-cleansing-milk-125ml-with-box.jpg",
+          "path": "images/0729238145306/shiseido-extra-rich-cleansing-milk-125ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238182875",
+      "slug": "shiseido-essential-energy-hydrating-day-cream-spf20-50ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.8,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238182875/shiseido-essential-energy-hydrating-day-cream-spf20-50ml.jpg",
+          "path": "images/0729238182875/shiseido-essential-energy-hydrating-day-cream-spf20-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.31,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238182875/shiseido-essential-energy-hydrating-day-cream-spf20-50ml-with-box.jpg",
+          "path": "images/0729238182875/shiseido-essential-energy-hydrating-day-cream-spf20-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8054754400595",
+      "slug": "dolce-gabbana-k-eau-de-toilette-100ml-gift-set-with-aftershave-balm-and-shower-gel",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.84,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754400595/dolce-gabbana-k-eau-de-toilette-100ml-gift-set-with-aftershave-balm-and-shower-gel.jpg",
+          "path": "images/8054754400595/dolce-gabbana-k-eau-de-toilette-100ml-gift-set-with-aftershave-balm-and-shower-gel.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8054754400595"
+      ]
+    },
+    {
+      "barcode": "0729238208506",
+      "slug": "shiseido-men-hydrating-lotion-150ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 4.27,
+          "product_share_of_source": 0.05,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238208506/shiseido-men-hydrating-lotion-150ml.jpg",
+          "path": "images/0729238208506/shiseido-men-hydrating-lotion-150ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 3.03,
+          "product_share_of_source": 0.01,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238208506/shiseido-men-hydrating-lotion-150ml-with-box.jpg",
+          "path": "images/0729238208506/shiseido-men-hydrating-lotion-150ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "8057971187904",
+      "slug": "dolce-gabbana-k-eau-de-parfum-intense-50ml",
+      "images": {
+        "main": {
+          "source_px": "640x640",
+          "method": "white-background cut-out",
+          "upscale": 2.77,
+          "product_share_of_source": 0.54,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971187904/dolce-gabbana-k-eau-de-parfum-intense-50ml.jpg",
+          "path": "images/8057971187904/dolce-gabbana-k-eau-de-parfum-intense-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971187904/dolce-gabbana-k-eau-de-parfum-intense-50ml-with-box.jpg",
+          "path": "images/8057971187904/dolce-gabbana-k-eau-de-parfum-intense-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
