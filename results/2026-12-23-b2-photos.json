@@ -1,0 +1,268 @@
+{
+  "job_id": "2026-12-23-b2-photos",
+  "items": [
+    {
+      "barcode": "6290360375021",
+      "slug": "fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "554x554",
+          "method": "white-background cut-out",
+          "upscale": 3.52,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml.jpg",
+          "path": "images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.02,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290360375021/fragrance-world-arabian-incense-artisan-perfumery-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015190694",
+      "slug": "armaf-odyssey-wild-one-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "549x823",
+          "method": "white-background cut-out",
+          "upscale": 3.28,
+          "product_share_of_source": 0.22,
+          "source_file": "main.webp",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015190694/armaf-odyssey-wild-one-body-spray-200ml.jpg",
+          "path": "images/6294015190694/armaf-odyssey-wild-one-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6294015190694"
+      ]
+    },
+    {
+      "barcode": "6299800204693",
+      "slug": "louis-cardin-compassion-2-perfumed-deodorant-body-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.97,
+          "product_share_of_source": 0.2,
+          "source_file": "main (4).jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204693/louis-cardin-compassion-2-perfumed-deodorant-body-spray-200ml.jpg",
+          "path": "images/6299800204693/louis-cardin-compassion-2-perfumed-deodorant-body-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800204693"
+      ]
+    },
+    {
+      "barcode": "8057971187904",
+      "slug": "dolce-gabbana-k-eau-de-parfum-intense-50ml",
+      "images": {},
+      "problems": [
+        "no Drive folder named 8057971187904"
+      ]
+    },
+    {
+      "barcode": "3423473049456",
+      "slug": "dolce-gabbana-k-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423473049456/dolce-gabbana-k-eau-de-toilette-100ml.jpg",
+          "path": "images/3423473049456/dolce-gabbana-k-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423473049456/dolce-gabbana-k-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/3423473049456/dolce-gabbana-k-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8054754400595",
+      "slug": "dolce-gabbana-k-eau-de-toilette-100ml-gift-set-with-aftershave-balm-and-shower-gel",
+      "images": {},
+      "problems": [
+        "no Drive folder named 8054754400595"
+      ]
+    },
+    {
+      "barcode": "8054754405095",
+      "slug": "dolce-gabbana-k-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754405095/dolce-gabbana-k-parfum-100ml.jpg",
+          "path": "images/8054754405095/dolce-gabbana-k-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.79,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754405095/dolce-gabbana-k-parfum-100ml-with-box.jpg",
+          "path": "images/8054754405095/dolce-gabbana-k-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971181407",
+      "slug": "dolce-gabbana-light-blue-eau-intense-pour-homme-eau-de-parfum-200ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.89,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971181407/dolce-gabbana-light-blue-eau-intense-pour-homme-eau-de-parfum-200ml.jpg",
+          "path": "images/8057971181407/dolce-gabbana-light-blue-eau-intense-pour-homme-eau-de-parfum-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971181407/dolce-gabbana-light-blue-eau-intense-pour-homme-eau-de-parfum-200ml-with-box.jpg",
+          "path": "images/8057971181407/dolce-gabbana-light-blue-eau-intense-pour-homme-eau-de-parfum-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971183579",
+      "slug": "dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 2.29,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml.jpg",
+          "path": "images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.58,
+          "product_share_of_source": 0.35,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-with-box.jpg",
+          "path": "images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0641628401734",
+      "slug": "elemis-superfood-day-cream-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.53,
+          "product_share_of_source": 0.1,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628401734/elemis-superfood-day-cream-50ml.jpg",
+          "path": "images/0641628401734/elemis-superfood-day-cream-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628401734/elemis-superfood-day-cream-50ml-with-box.jpg",
+          "path": "images/0641628401734/elemis-superfood-day-cream-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0641628601233",
+      "slug": "elemis-superfood-glow-cleansing-butter-90ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628601233/elemis-superfood-glow-cleansing-butter-90ml.jpg",
+          "path": "images/0641628601233/elemis-superfood-glow-cleansing-butter-90ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.24,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628601233/elemis-superfood-glow-cleansing-butter-90ml-with-box.jpg",
+          "path": "images/0641628601233/elemis-superfood-glow-cleansing-butter-90ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084807606",
+      "slug": "aveda-phomollient-styling-foam-200ml-refill",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084807606/aveda-phomollient-styling-foam-200ml-refill.jpg",
+          "path": "images/0018084807606/aveda-phomollient-styling-foam-200ml-refill.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084807606"
+      ]
+    },
+    {
+      "barcode": "0018084945520",
+      "slug": "aveda-phomollient-styling-foam-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.21,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084945520/aveda-phomollient-styling-foam-50ml.jpg",
+          "path": "images/0018084945520/aveda-phomollient-styling-foam-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084945520"
+      ]
+    }
+  ]
+}
