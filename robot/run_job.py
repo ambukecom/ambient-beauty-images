@@ -8,6 +8,7 @@ Job file (written by Claude), e.g. jobs/2026-10-29-street-origins.json:
 }
 For each item the robot looks in Drive folder <drive_root>/<barcode>/ for files named main.* and box.*,
 processes them and writes images/<barcode>/<slug>.jpg and images/<barcode>/<slug>-with-box.jpg.
+Optional per item: "cutout": "ai" | "white-keep-base" (see processor.process) and "only": ["main"] or ["box"].
 Results (sizes, method, public URLs, problems) go to results/<job_id>.json.
 """
 import io, json, os, glob, sys, traceback
@@ -88,6 +89,8 @@ def run(job_path):
                 continue
             files = q(svc, f"'{folders[0]['id']}' in parents and trashed = false")
             for kind, suffix in (("main", ""), ("box", "-with-box")):
+                if kind not in it.get("only", ("main", "box")):
+                    continue
                 cands = [f for f in files if f["name"].lower().startswith(kind)
                          and f["mimeType"].startswith(IMG_TYPES)]
                 # newest first: when the owner adds a replacement (e.g. "main (2).jpg") next to an old main.*
@@ -102,7 +105,7 @@ def run(job_path):
                 rel = f"images/{bc}/{slug}{suffix}.jpg"
                 os.makedirs(os.path.dirname(rel), exist_ok=True)
                 try:
-                    info = processor.process(src, rel)
+                    info = processor.process(src, rel, it.get("cutout", "auto"))
                     info.update(source_file=cands[0]["name"], url=RAW + rel, path=rel)
                     if info["product_share_of_source"] < 0.04:
                         r["problems"].append(f"{kind}: product is tiny in the source photo, check the result")

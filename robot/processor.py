@@ -64,7 +64,7 @@ def trim_reflection(a, fg):
     return fg
 
 
-def cutout_white(img):
+def cutout_white(img, trim=True):
     a = np.asarray(img.convert("RGB")).astype(np.int16)
     nearwhite = (255 - a).max(axis=2) <= TOL
     lab, _ = ndimage.label(nearwhite)
@@ -72,7 +72,8 @@ def cutout_white(img):
     bg = np.isin(lab, border[border > 0])
     fg = ndimage.binary_fill_holes(~bg)
     fg = ndimage.binary_opening(fg, iterations=1)
-    fg = trim_reflection(a, fg)
+    if trim:
+        fg = trim_reflection(a, fg)
     alpha = Image.fromarray((fg * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.8))
     rgba = img.convert("RGBA")
     rgba.putalpha(alpha)
@@ -123,11 +124,16 @@ def compose(product):
     return canvas.convert("RGB"), s
 
 
-def process(src, dst):
+def process(src, dst, cutout="auto"):
+    """cutout: "auto" (default), "ai" (force AI removal: white/clear products on white, which the
+    flood cut-out eats into) or "white-keep-base" (flood cut-out without the reflection trim, which
+    can remove a pale body or base below a dark cap)."""
     img, has_alpha = load(src)
     if has_alpha:
         rgba, method = img, "transparent source"
-    elif white_background(img):
+    elif cutout == "white-keep-base":
+        rgba, method = cutout_white(img, trim=False), "white-background cut-out, base kept"
+    elif cutout != "ai" and white_background(img):
         rgba, method = cutout_white(img), "white-background cut-out"
     else:
         rgba, method = cutout_ai(img), f"AI cut-out ({getattr(_session(), 'model_name_used', '?')})"

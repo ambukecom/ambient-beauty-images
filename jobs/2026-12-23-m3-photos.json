@@ -1,0 +1,2706 @@
+{
+ "job_id": "2026-12-23-m3-photos",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "5060480280694",
+   "slug": "waterless-zerreau-towel-off-textured-hair-shampoo-foam-180ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060480280694",
+   "slug": "waterless-zerreau-towel-off-textured-hair-shampoo-foam-180ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376050549",
+   "slug": "revlon-revlonissimo-color-excel-gloss-energizer-4-vol-12-developer-900ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376050549",
+   "slug": "revlon-revlonissimo-color-excel-gloss-energizer-4-vol-12-developer-900ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376054721",
+   "slug": "revlon-revlonissimo-color-excel-gloss-energizer-4-vol-12-developer-70ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376054721",
+   "slug": "revlon-revlonissimo-color-excel-gloss-energizer-4-vol-12-developer-70ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8005610577173",
+   "slug": "wella-professionals-oil-reflections-light-luminous-reflective-oil-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8005610577173",
+   "slug": "wella-professionals-oil-reflections-light-luminous-reflective-oil-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8432225129891",
+   "slug": "revlon-uniq-one-all-in-one-coconut-hair-treatment-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8432225129891",
+   "slug": "revlon-uniq-one-all-in-one-coconut-hair-treatment-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8432225129853",
+   "slug": "revlon-uniq-one-all-in-one-green-tea-hair-treatment-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8432225129853",
+   "slug": "revlon-uniq-one-all-in-one-green-tea-hair-treatment-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8432225129877",
+   "slug": "revlon-uniq-one-all-in-one-lotus-flower-hair-treatment-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8432225129877",
+   "slug": "revlon-uniq-one-all-in-one-lotus-flower-hair-treatment-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8906096160241",
+   "slug": "embark-my-passion-for-him-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8906096160241",
+   "slug": "embark-my-passion-for-him-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060322952314",
+   "slug": "yardley-lily-of-the-valley-eau-de-toilette-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060322952314",
+   "slug": "yardley-lily-of-the-valley-eau-de-toilette-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715321237",
+   "slug": "guess-dare-for-men-eau-de-toilette-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715321237",
+   "slug": "guess-dare-for-men-eau-de-toilette-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805376994",
+   "slug": "elizabeth-arden-visible-brightening-clearly-radiant-bounce-cream-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805376994",
+   "slug": "elizabeth-arden-visible-brightening-clearly-radiant-bounce-cream-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805445942",
+   "slug": "elizabeth-arden-visible-difference-refining-moisture-cream-75ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085805445942",
+   "slug": "elizabeth-arden-visible-difference-refining-moisture-cream-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362164449",
+   "slug": "gulf-orchid-alqasr-dahab-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362164449",
+   "slug": "gulf-orchid-alqasr-dahab-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162247",
+   "slug": "gulf-orchid-awham-eau-de-parfum-110ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162247",
+   "slug": "gulf-orchid-awham-eau-de-parfum-110ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162667",
+   "slug": "gulf-orchid-dark-chocolate-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162667",
+   "slug": "gulf-orchid-dark-chocolate-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715331502",
+   "slug": "guess-seductive-charm-eau-de-toilette-75ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715331502",
+   "slug": "guess-seductive-charm-eau-de-toilette-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715002501",
+   "slug": "guess-uomo-intenso-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715002501",
+   "slug": "guess-uomo-intenso-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872367388",
+   "slug": "givenchy-eau-de-givenchy-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3274872367388",
+   "slug": "givenchy-eau-de-givenchy-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3274872444126",
+   "slug": "givenchy-gentleman-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872444126",
+   "slug": "givenchy-gentleman-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872428690",
+   "slug": "givenchy-iii-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872428690",
+   "slug": "givenchy-iii-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162636",
+   "slug": "gulf-orchid-exotic-oud-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162636",
+   "slug": "gulf-orchid-exotic-oud-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362160618",
+   "slug": "gulf-orchid-hikma-eau-de-parfum-110ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362160618",
+   "slug": "gulf-orchid-hikma-eau-de-parfum-110ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "4064666218090",
+   "slug": "wella-professionals-elements-renewing-leave-in-spray-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666218090",
+   "slug": "wella-professionals-elements-renewing-leave-in-spray-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940156",
+   "slug": "isntree-chestnut-bha-09-clear-toner-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940156",
+   "slug": "isntree-chestnut-bha-09-clear-toner-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666315713",
+   "slug": "wella-professionals-fusion-intense-repair-conditioner-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666315713",
+   "slug": "wella-professionals-fusion-intense-repair-conditioner-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666318233",
+   "slug": "wella-professionals-fusion-intense-repair-shampoo-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666318233",
+   "slug": "wella-professionals-fusion-intense-repair-shampoo-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666582931",
+   "slug": "wella-professionals-fusion-intense-repair-shampoo-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666582931",
+   "slug": "wella-professionals-fusion-intense-repair-shampoo-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666041568",
+   "slug": "wella-professionals-nutricurls-curlixir-balm-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4064666041568",
+   "slug": "wella-professionals-nutricurls-curlixir-balm-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376047075",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-100ml-300-yellow-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376047075",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-100ml-300-yellow-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809738322154",
+   "slug": "isntree-green-tea-fresh-serum-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809738322154",
+   "slug": "isntree-green-tea-fresh-serum-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809686389391",
+   "slug": "isntree-hyaluronic-acid-low-ph-cleansing-foam-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809686389391",
+   "slug": "isntree-hyaluronic-acid-low-ph-cleansing-foam-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809540517533",
+   "slug": "isntree-hyaluronic-acid-toner-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809540517533",
+   "slug": "isntree-hyaluronic-acid-toner-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376047167",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-100ml-054-coral-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376047167",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-100ml-054-coral-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376047174",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-100ml-097-turquoise-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376047174",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-100ml-097-turquoise-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376058767",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-240ml-1011-intense-silver-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376058767",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-240ml-1011-intense-silver-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294019033447",
+   "slug": "le-falcone-muharib-hero-extrait-de-parfum-85ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6294019033447",
+   "slug": "le-falcone-muharib-hero-extrait-de-parfum-85ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460149327",
+   "slug": "lacoste-red-eau-de-toilette-75ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460149327",
+   "slug": "lacoste-red-eau-de-toilette-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362346548",
+   "slug": "lattafa-asad-elixir-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362346548",
+   "slug": "lattafa-asad-elixir-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460103688",
+   "slug": "jimmy-choo-floral-eau-de-toilette-90ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460103688",
+   "slug": "jimmy-choo-floral-eau-de-toilette-90ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460145053",
+   "slug": "kate-spade-bloom-eau-de-toilette-60ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460145053",
+   "slug": "kate-spade-bloom-eau-de-toilette-60ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294015118964",
+   "slug": "jenny-glow-oak-berries-eau-de-parfum-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294015118964",
+   "slug": "jenny-glow-oak-berries-eau-de-parfum-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5203069117015",
+   "slug": "korres-avgoustos-eau-de-toilette-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069117015",
+   "slug": "korres-avgoustos-eau-de-toilette-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090639",
+   "slug": "korres-black-pepper-eau-de-toilette-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090639",
+   "slug": "korres-black-pepper-eau-de-toilette-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090592",
+   "slug": "korres-black-sugar-eau-de-toilette-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090592",
+   "slug": "korres-black-sugar-eau-de-toilette-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090660",
+   "slug": "korres-blue-sage-eau-de-toilette-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090660",
+   "slug": "korres-blue-sage-eau-de-toilette-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362340584",
+   "slug": "maison-alhambra-victorioso-heroic-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362340584",
+   "slug": "maison-alhambra-victorioso-heroic-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362340607",
+   "slug": "maison-alhambra-victorioso-legacy-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362340607",
+   "slug": "maison-alhambra-victorioso-legacy-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362341000",
+   "slug": "maison-alhambra-your-touch-oud-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362341000",
+   "slug": "maison-alhambra-your-touch-oud-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6294019015030",
+   "slug": "le-falcone-qannas-eau-de-parfum-90ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294019015030",
+   "slug": "le-falcone-qannas-eau-de-parfum-90ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294019026876",
+   "slug": "le-falcone-risala-for-you-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6294019026876",
+   "slug": "le-falcone-risala-for-you-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6294019027316",
+   "slug": "le-falcone-symphony-harmony-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6294019027316",
+   "slug": "le-falcone-symphony-harmony-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872480728",
+   "slug": "kenzo-flower-ikebana-indigo-eau-de-parfum-75ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3274872480728",
+   "slug": "kenzo-flower-ikebana-indigo-eau-de-parfum-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3274872423336",
+   "slug": "kenzo-homme-eau-de-toilette-110ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872423336",
+   "slug": "kenzo-homme-eau-de-toilette-110ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460143295",
+   "slug": "mont-blanc-vetiver-glacier-eau-de-parfum-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460143295",
+   "slug": "mont-blanc-vetiver-glacier-eau-de-parfum-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3760260453820",
+   "slug": "montale-intense-pepper-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3760260453820",
+   "slug": "montale-intense-pepper-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3360372009641",
+   "slug": "guy-laroche-fidji-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3360372009641",
+   "slug": "guy-laroche-fidji-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5203069123146",
+   "slug": "korres-lefko-eau-de-toilette-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069123146",
+   "slug": "korres-lefko-eau-de-toilette-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069127021",
+   "slug": "korres-mountain-pepper-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069127021",
+   "slug": "korres-mountain-pepper-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090653",
+   "slug": "korres-vetiver-root-eau-de-toilette-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5203069090653",
+   "slug": "korres-vetiver-root-eau-de-toilette-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3616305821089",
+   "slug": "hugo-boss-boss-bottled-bold-citrus-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3616305821089",
+   "slug": "hugo-boss-boss-bottled-bold-citrus-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0000030163478",
+   "slug": "loreal-professionnel-serie-expert-metal-detox-mask-500ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0000030163478",
+   "slug": "loreal-professionnel-serie-expert-metal-detox-mask-500ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028574",
+   "slug": "goldwell-dualsenses-blondes-highlights-anti-yellow-shampoo-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028574",
+   "slug": "goldwell-dualsenses-blondes-highlights-anti-yellow-shampoo-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609062288",
+   "slug": "goldwell-dualsenses-bond-pro-fortifying-conditioner-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609062288",
+   "slug": "goldwell-dualsenses-bond-pro-fortifying-conditioner-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609061045",
+   "slug": "goldwell-dualsenses-color-brilliance-conditioner-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609061045",
+   "slug": "goldwell-dualsenses-color-brilliance-conditioner-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3474637217914",
+   "slug": "loreal-professionnel-serie-expert-absolut-repair-molecular-mask-500ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3474637217914",
+   "slug": "loreal-professionnel-serie-expert-absolut-repair-molecular-mask-500ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185168",
+   "slug": "color-wow-dream-cocktail-kale-infused-leave-in-treatment-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185168",
+   "slug": "color-wow-dream-cocktail-kale-infused-leave-in-treatment-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185489",
+   "slug": "color-wow-dream-filter-pre-shampoo-mineral-remover-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185489",
+   "slug": "color-wow-dream-filter-pre-shampoo-mineral-remover-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185083",
+   "slug": "color-wow-extra-mist-ical-shine-spray-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185083",
+   "slug": "color-wow-extra-mist-ical-shine-spray-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185243",
+   "slug": "color-wow-get-in-shape-2-in-1-working-hairspray-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185243",
+   "slug": "color-wow-get-in-shape-2-in-1-working-hairspray-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185915",
+   "slug": "color-wow-insta-wow-advanced-dry-shampoo-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185915",
+   "slug": "color-wow-insta-wow-advanced-dry-shampoo-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0018084813027",
+   "slug": "aveda-witch-hazel-light-hold-hair-spray-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0018084813027",
+   "slug": "aveda-witch-hazel-light-hold-hair-spray-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7640171196381",
+   "slug": "lalique-soleil-hair-mist-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7640171196381",
+   "slug": "lalique-soleil-hair-mist-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0810177860273",
+   "slug": "olaplex-no3-plus-complete-repair-treatment-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0810177860273",
+   "slug": "olaplex-no3-plus-complete-repair-treatment-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028635",
+   "slug": "goldwell-dualsenses-color-brilliance-shampoo-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028635",
+   "slug": "goldwell-dualsenses-color-brilliance-shampoo-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028437",
+   "slug": "goldwell-dualsenses-color-extra-rich-brilliance-shampoo-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028437",
+   "slug": "goldwell-dualsenses-color-extra-rich-brilliance-shampoo-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609062226",
+   "slug": "goldwell-dualsenses-curls-waves-hydrating-conditioner-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609062226",
+   "slug": "goldwell-dualsenses-curls-waves-hydrating-conditioner-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028901",
+   "slug": "goldwell-dualsenses-just-smooth-taming-shampoo-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028901",
+   "slug": "goldwell-dualsenses-just-smooth-taming-shampoo-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609061434",
+   "slug": "goldwell-dualsenses-rich-repair-restoring-conditioner-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609061434",
+   "slug": "goldwell-dualsenses-rich-repair-restoring-conditioner-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376075085",
+   "slug": "revlon-nutri-nourishing-colour-mask-200ml-000-crystal-clear-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376075085",
+   "slug": "revlon-nutri-nourishing-colour-mask-200ml-000-crystal-clear-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8432225146690",
+   "slug": "revlon-orofluido-argan-oil-elixir-85ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8432225146690",
+   "slug": "revlon-orofluido-argan-oil-elixir-85ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060150185250",
+   "slug": "color-wow-raise-the-root-thicken-lift-spray-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185250",
+   "slug": "color-wow-raise-the-root-thicken-lift-spray-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185700",
+   "slug": "color-wow-curl-wow-snag-free-pre-shampoo-detangler-295ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185700",
+   "slug": "color-wow-curl-wow-snag-free-pre-shampoo-detangler-295ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185236",
+   "slug": "color-wow-speed-dry-blow-dry-spray-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185236",
+   "slug": "color-wow-speed-dry-blow-dry-spray-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028505",
+   "slug": "goldwell-dualsenses-rich-repair-restoring-shampoo-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609028505",
+   "slug": "goldwell-dualsenses-rich-repair-restoring-shampoo-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609061526",
+   "slug": "goldwell-dualsenses-ultra-volume-bodifying-conditioner-1000ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4021609061526",
+   "slug": "goldwell-dualsenses-ultra-volume-bodifying-conditioner-1000ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185151",
+   "slug": "color-wow-dream-cocktail-carb-infused-leave-in-treatment-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185151",
+   "slug": "color-wow-dream-cocktail-carb-infused-leave-in-treatment-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3474637268985",
+   "slug": "loreal-professionnel-vitamino-color-spectrum-deep-conditioner-750ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3474637268985",
+   "slug": "loreal-professionnel-vitamino-color-spectrum-deep-conditioner-750ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185106",
+   "slug": "color-wow-color-security-shampoo-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060150185106",
+   "slug": "color-wow-color-security-shampoo-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850018802567",
+   "slug": "olaplex-no4d-clean-volume-detox-dry-shampoo-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850018802567",
+   "slug": "olaplex-no4d-clean-volume-detox-dry-shampoo-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850018802659",
+   "slug": "olaplex-no5-bond-maintenance-conditioner-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850018802659",
+   "slug": "olaplex-no5-bond-maintenance-conditioner-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850056933889",
+   "slug": "olaplex-weightless-nourishing-mask-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850056933889",
+   "slug": "olaplex-weightless-nourishing-mask-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8432225115023",
+   "slug": "revlon-proyou-the-twister-waves-beach-style-activator-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8432225115023",
+   "slug": "revlon-proyou-the-twister-waves-beach-style-activator-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8432225146843",
+   "slug": "revlon-re-start-colour-gift-set-protective-micellar-shampoo-250ml-balayage-care-cream-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8432225146843",
+   "slug": "revlon-re-start-colour-gift-set-protective-micellar-shampoo-250ml-balayage-care-cream-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3474636975518",
+   "slug": "loreal-professionnel-serie-expert-vitamino-color-shampoo-300ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3474636975518",
+   "slug": "loreal-professionnel-serie-expert-vitamino-color-shampoo-300ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6297000442013",
+   "slug": "yardley-almond-aloe-vera-hair-cream-150g-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6297000442013",
+   "slug": "yardley-almond-aloe-vera-hair-cream-150g-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8719134208641",
+   "slug": "rituals-hydrating-hair-care-gift-set-shampoo-70ml-conditioner-70ml-dry-shampoo-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8719134208641",
+   "slug": "rituals-hydrating-hair-care-gift-set-shampoo-70ml-conditioner-70ml-dry-shampoo-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "4550516475961",
+   "slug": "shiseido-fino-premium-touch-shampoo-550ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "4550516475961",
+   "slug": "shiseido-fino-premium-touch-shampoo-550ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0810912032057",
+   "slug": "sol-de-janeiro-brazilian-glossy-nourishing-hair-oil-58ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0810912032057",
+   "slug": "sol-de-janeiro-brazilian-glossy-nourishing-hair-oil-58ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3760260452755",
+   "slug": "montale-musk-to-musk-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3760260452755",
+   "slug": "montale-musk-to-musk-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832401",
+   "slug": "nylaa-dark-angel-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832401",
+   "slug": "nylaa-dark-angel-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832432",
+   "slug": "nylaa-uhura-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832432",
+   "slug": "nylaa-uhura-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3349666007983",
+   "slug": "paco-rabanne-1-million-aftershave-lotion-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3349666007983",
+   "slug": "paco-rabanne-1-million-aftershave-lotion-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3349668562671",
+   "slug": "paco-rabanne-1-million-lucky-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3349668562671",
+   "slug": "paco-rabanne-1-million-lucky-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8018365140103",
+   "slug": "versace-lhomme-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8018365140103",
+   "slug": "versace-lhomme-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179301542",
+   "slug": "yardley-bluebell-sweet-pea-eau-de-toilette-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179301542",
+   "slug": "yardley-bluebell-sweet-pea-eau-de-toilette-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179306325",
+   "slug": "yardley-english-daffodil-eau-de-toilette-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056179306325",
+   "slug": "yardley-english-daffodil-eau-de-toilette-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056179305441",
+   "slug": "yardley-english-jasmine-eau-de-toilette-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056179305441",
+   "slug": "yardley-english-jasmine-eau-de-toilette-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460153867",
+   "slug": "rochas-audace-eau-de-parfum-90ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460153867",
+   "slug": "rochas-audace-eau-de-parfum-90ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8032529110542",
+   "slug": "salvatore-ferragamo-incanto-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8032529110542",
+   "slug": "salvatore-ferragamo-incanto-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423222108380",
+   "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-50ml-gift-set-with-50ml-body-lotion-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222108380",
+   "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-50ml-gift-set-with-50ml-body-lotion-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7611160127662",
+   "slug": "victorinox-first-snow-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7611160127662",
+   "slug": "victorinox-first-snow-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832487",
+   "slug": "nylaa-nectar-of-eternity-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832487",
+   "slug": "nylaa-nectar-of-eternity-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360832395",
+   "slug": "nylaa-oud-al-farah-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290360832395",
+   "slug": "nylaa-oud-al-farah-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6297000442839",
+   "slug": "yardley-gentleman-grandiose-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6297000442839",
+   "slug": "yardley-gentleman-grandiose-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8800289469367",
+   "slug": "medicube-kojic-acid-turmeric-pad-70-pads-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289469367",
+   "slug": "medicube-kojic-acid-turmeric-pad-70-pads-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7630042401324",
+   "slug": "victorinox-forget-me-not-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7630042401324",
+   "slug": "victorinox-forget-me-not-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809540517557",
+   "slug": "isntree-hyaluronic-acid-toner-plus-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809540517557",
+   "slug": "isntree-hyaluronic-acid-toner-plus-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809626566431",
+   "slug": "isntree-hyaluronic-acid-water-essence-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809626566431",
+   "slug": "isntree-hyaluronic-acid-water-essence-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289479977",
+   "slug": "medicube-deep-vita-c-capsule-serum-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289479977",
+   "slug": "medicube-deep-vita-c-capsule-serum-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0730852143449",
+   "slug": "shiseido-instant-eye-and-lip-makeup-remover-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0730852143449",
+   "slug": "shiseido-instant-eye-and-lip-makeup-remover-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238145313",
+   "slug": "shiseido-treatment-softener-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238145313",
+   "slug": "shiseido-treatment-softener-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060565101357",
+   "slug": "revox-b77-just-hyaluronic-acid-5-hydrating-fluid-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101357",
+   "slug": "revox-b77-just-hyaluronic-acid-5-hydrating-fluid-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565103887",
+   "slug": "revox-b77-just-mandelic-acid-10-ha-mild-exfoliator-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565103887",
+   "slug": "revox-b77-just-mandelic-acid-10-ha-mild-exfoliator-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101364",
+   "slug": "revox-b77-just-niacinamide-10-daily-moisturiser-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101364",
+   "slug": "revox-b77-just-niacinamide-10-daily-moisturiser-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565105928",
+   "slug": "revox-b77-just-retinol-rejuvenating-toner-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060565105928",
+   "slug": "revox-b77-just-retinol-rejuvenating-toner-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238139589",
+   "slug": "shiseido-waso-clear-mega-hydrating-cream-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238139589",
+   "slug": "shiseido-waso-clear-mega-hydrating-cream-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289473852",
+   "slug": "medicube-pdrn-hydrating-gel-cleanser-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289473852",
+   "slug": "medicube-pdrn-hydrating-gel-cleanser-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289470455",
+   "slug": "medicube-pdrn-lip-sleeping-mask-10g-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289470455",
+   "slug": "medicube-pdrn-lip-sleeping-mask-10g-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238155947",
+   "slug": "shiseido-complete-cleansing-microfoam-180ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238155947",
+   "slug": "shiseido-complete-cleansing-microfoam-180ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238145283",
+   "slug": "shiseido-deep-cleansing-foam-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238145283",
+   "slug": "shiseido-deep-cleansing-foam-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3574661287256",
+   "slug": "neutrogena-hydro-boost-gel-cream-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3574661287256",
+   "slug": "neutrogena-hydro-boost-gel-cream-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101319",
+   "slug": "revox-b77-just-argan-oil-100-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101319",
+   "slug": "revox-b77-just-argan-oil-100-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565102835",
+   "slug": "revox-b77-just-azelaic-acid-10-brightening-solution-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565102835",
+   "slug": "revox-b77-just-azelaic-acid-10-brightening-solution-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183602901",
+   "slug": "skin-proud-jelly-bright-moisture-boosting-essence-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183602901",
+   "slug": "skin-proud-jelly-bright-moisture-boosting-essence-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183607487",
+   "slug": "skin-proud-proud-pods-100-squalane-skin-capsules-30-x-03ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183607487",
+   "slug": "skin-proud-proud-pods-100-squalane-skin-capsules-30-x-03ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183601966",
+   "slug": "skin-proud-recharge-overnight-05-retinol-serum-25ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183601966",
+   "slug": "skin-proud-recharge-overnight-05-retinol-serum-25ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238149366",
+   "slug": "shiseido-waso-purifying-peel-off-mask-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238149366",
+   "slug": "shiseido-waso-purifying-peel-off-mask-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238149335",
+   "slug": "shiseido-white-lucent-overnight-cream-and-mask-75ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238149335",
+   "slug": "shiseido-white-lucent-overnight-cream-and-mask-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289462726",
+   "slug": "medicube-pdrn-pink-peptide-serum-ultra-light-110ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289462726",
+   "slug": "medicube-pdrn-pink-peptide-serum-ultra-light-110ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809883882251",
+   "slug": "medicube-red-cream-20-plus-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809883882251",
+   "slug": "medicube-red-cream-20-plus-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060565103818",
+   "slug": "revox-b77-just-squalane-cleanser-facial-impurities-makeup-remover-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565103818",
+   "slug": "revox-b77-just-squalane-cleanser-facial-impurities-makeup-remover-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809921779109",
+   "slug": "medicube-red-erasing-cream-20-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809921779109",
+   "slug": "medicube-red-erasing-cream-20-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809517411352",
+   "slug": "medicube-red-foam-cleanser-230ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809517411352",
+   "slug": "medicube-red-foam-cleanser-230ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576260724",
+   "slug": "skin1004-madagascar-centella-hyalu-cica-sleeping-pack-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576260724",
+   "slug": "skin1004-madagascar-centella-hyalu-cica-sleeping-pack-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261110",
+   "slug": "skin1004-madagascar-centella-light-cleansing-oil-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809576261110",
+   "slug": "skin1004-madagascar-centella-light-cleansing-oil-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809913833130",
+   "slug": "skin1004-madagascar-centella-poremizing-clarifying-mask-23ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913833130",
+   "slug": "skin1004-madagascar-centella-poremizing-clarifying-mask-23ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261462",
+   "slug": "skin1004-madagascar-centella-poremizing-fresh-ampoule-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261462",
+   "slug": "skin1004-madagascar-centella-poremizing-fresh-ampoule-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800256119653",
+   "slug": "medicube-pdrn-pink-niacinamide-milky-toner-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800256119653",
+   "slug": "medicube-pdrn-pink-niacinamide-milky-toner-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238184084",
+   "slug": "shiseido-men-total-revitalizer-cream-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238184084",
+   "slug": "shiseido-men-total-revitalizer-cream-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101388",
+   "slug": "revox-b77-just-coenzyme-q10-anti-ageing-serum-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565101388",
+   "slug": "revox-b77-just-coenzyme-q10-anti-ageing-serum-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060565104976",
+   "slug": "revox-b77-just-hyaluronic-acid-3-hydrating-face-wash-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5060565104976",
+   "slug": "revox-b77-just-hyaluronic-acid-3-hydrating-face-wash-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809883882275",
+   "slug": "medicube-red-toner-20-plus-200ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809883882275",
+   "slug": "medicube-red-toner-20-plus-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800256114351",
+   "slug": "medicube-triple-collagen-serum-40-55ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800256114351",
+   "slug": "medicube-triple-collagen-serum-40-55ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800256114320",
+   "slug": "medicube-triple-collagen-toner-40-140ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8800256114320",
+   "slug": "medicube-triple-collagen-toner-40-140ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809576260663",
+   "slug": "skin1004-madagascar-centella-ampoule-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576260663",
+   "slug": "skin1004-madagascar-centella-ampoule-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576260618",
+   "slug": "skin1004-madagascar-centella-ampoule-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809576260618",
+   "slug": "skin1004-madagascar-centella-ampoule-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183602918",
+   "slug": "skin-proud-frozen-over-gel-to-ice-hydrator-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183602918",
+   "slug": "skin-proud-frozen-over-gel-to-ice-hydrator-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809576261875",
+   "slug": "skin1004-madagascar-centella-poremizing-fresh-ampoule-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261875",
+   "slug": "skin1004-madagascar-centella-poremizing-fresh-ampoule-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913830115",
+   "slug": "skin1004-madagascar-centella-poremizing-fresh-ampoule-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913830115",
+   "slug": "skin1004-madagascar-centella-poremizing-fresh-ampoule-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261646",
+   "slug": "skin1004-madagascar-centella-poremizing-light-gel-cream-75ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261646",
+   "slug": "skin1004-madagascar-centella-poremizing-light-gel-cream-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913830085",
+   "slug": "skin1004-madagascar-centella-poremizing-quick-clay-stick-mask-27g-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913830085",
+   "slug": "skin1004-madagascar-centella-poremizing-quick-clay-stick-mask-27g-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809576261165",
+   "slug": "skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809576261165",
+   "slug": "skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809913831228",
+   "slug": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809913831228",
+   "slug": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809913833826",
+   "slug": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913833826",
+   "slug": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913833116",
+   "slug": "skin1004-madagascar-centella-tone-brightening-glow-mask-25ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809913833116",
+   "slug": "skin1004-madagascar-centella-tone-brightening-glow-mask-25ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  }
+ ]
+}
