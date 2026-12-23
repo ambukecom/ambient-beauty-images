@@ -12406,5 +12406,56 @@
   "reason": "One good photo (main) – accepted for haircare",
   "date": "23/12/2026",
   "title": "Aveda Sap Moss Weightless Hydration Shampoo 200ml"
+ },
+ "0729238145306": {
+  "media": [
+   "76371997327700",
+   "76371997360468"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "title": "Shiseido Extra Rich Cleansing Milk 125ml",
+  "date": "23/12/2026"
+ },
+ "0729238182875": {
+  "media": [
+   "76371997393236",
+   "76371997426004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "title": "Shiseido Essential Energy Hydrating Day Cream SPF20 50ml",
+  "date": "23/12/2026"
+ },
+ "8054754400595": {
+  "media": [
+   "76371997458772"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box photo in the folder (set photo shows EDT, aftershave balm and shower gel, clean cut-out)",
+  "title": "Dolce & Gabbana K Eau de Toilette 100ml Gift Set with Aftershave Balm and Shower Gel",
+  "date": "23/12/2026"
+ },
+ "8057971187904": {
+  "media": [
+   "76371997491540",
+   "76371997524308"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "title": "Dolce & Gabbana K Eau de Parfum Intense 50ml",
+  "date": "23/12/2026"
+ },
+ "0729238208506": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main and box rejected: main cut-out is a blank grey box shape (bottle lost, no label visible); box photo product is tiny and the cut-out left only a thin line",
+  "title": "Shiseido Men Hydrating Lotion 150ml",
+  "date": "23/12/2026"
  }
 }
