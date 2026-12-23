@@ -1,0 +1,949 @@
+{
+  "job_id": "2026-12-23-m4-photos",
+  "items": [
+    {
+      "barcode": "0018084945520",
+      "slug": "aveda-phomollient-styling-foam-50ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.93,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084945520/aveda-phomollient-styling-foam-50ml-v2.jpg",
+          "path": "images/0018084945520/aveda-phomollient-styling-foam-50ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084945520",
+      "slug": "aveda-phomollient-styling-foam-50ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.21,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084945520/aveda-phomollient-styling-foam-50ml-v3.jpg",
+          "path": "images/0018084945520/aveda-phomollient-styling-foam-50ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805255800",
+      "slug": "elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v2",
+      "images": {
+        "main": {
+          "source_px": "717x717",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.01,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805255800/elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v2.jpg",
+          "path": "images/0085805255800/elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805255800",
+      "slug": "elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v3",
+      "images": {
+        "main": {
+          "source_px": "717x717",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.85,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805255800/elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v3.jpg",
+          "path": "images/0085805255800/elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346373906",
+      "slug": "elizabeth-arden-true-love-eau-de-toilette-100ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.32,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v2.jpg",
+          "path": "images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v2-with-box.jpg",
+          "path": "images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346373906",
+      "slug": "elizabeth-arden-true-love-eau-de-toilette-100ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.22,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v3.jpg",
+          "path": "images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.9,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v3-with-box.jpg",
+          "path": "images/0719346373906/elizabeth-arden-true-love-eau-de-toilette-100ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805546649",
+      "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v2",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.12,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805546649/elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v2.jpg",
+          "path": "images/0085805546649/elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805546649",
+      "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.99,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805546649/elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v3.jpg",
+          "path": "images/0085805546649/elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084998083",
+      "slug": "aveda-shampure-nurturing-conditioner-250ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1350x1350",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.53,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084998083/aveda-shampure-nurturing-conditioner-250ml-v2.jpg",
+          "path": "images/0018084998083/aveda-shampure-nurturing-conditioner-250ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084998083",
+      "slug": "aveda-shampure-nurturing-conditioner-250ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1350x1350",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.52,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084998083/aveda-shampure-nurturing-conditioner-250ml-v3.jpg",
+          "path": "images/0018084998083/aveda-shampure-nurturing-conditioner-250ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096161583",
+      "slug": "embark-my-journey-kashmir-eau-de-parfum-100ml-v2",
+      "images": {
+        "box": {
+          "source_px": "1800x1800",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161583/embark-my-journey-kashmir-eau-de-parfum-100ml-v2-with-box.jpg",
+          "path": "images/8906096161583/embark-my-journey-kashmir-eau-de-parfum-100ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096161583",
+      "slug": "embark-my-journey-kashmir-eau-de-parfum-100ml-v3",
+      "images": {
+        "box": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.01,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161583/embark-my-journey-kashmir-eau-de-parfum-100ml-v3-with-box.jpg",
+          "path": "images/8906096161583/embark-my-journey-kashmir-eau-de-parfum-100ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362162933",
+      "slug": "gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v2",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v2.jpg",
+          "path": "images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v2-with-box.jpg",
+          "path": "images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362162933",
+      "slug": "gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.92,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v3.jpg",
+          "path": "images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.91,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v3-with-box.jpg",
+          "path": "images/6290362162933/gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107019741",
+      "slug": "gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.61,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v2.jpg",
+          "path": "images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.18,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v2-with-box.jpg",
+          "path": "images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291107019741",
+      "slug": "gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.61,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v3.jpg",
+          "path": "images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.05,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v3-with-box.jpg",
+          "path": "images/6291107019741/gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362164722",
+      "slug": "gulf-orchid-vanille-cream-eau-de-parfum-100ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.74,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362164722/gulf-orchid-vanille-cream-eau-de-parfum-100ml-v2.jpg",
+          "path": "images/6290362164722/gulf-orchid-vanille-cream-eau-de-parfum-100ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362164722",
+      "slug": "gulf-orchid-vanille-cream-eau-de-parfum-100ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.74,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362164722/gulf-orchid-vanille-cream-eau-de-parfum-100ml-v3.jpg",
+          "path": "images/6290362164722/gulf-orchid-vanille-cream-eau-de-parfum-100ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179301658",
+      "slug": "yardley-freesia-bergamot-eau-de-toilette-125ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.83,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179301658/yardley-freesia-bergamot-eau-de-toilette-125ml-v2.jpg",
+          "path": "images/5056179301658/yardley-freesia-bergamot-eau-de-toilette-125ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179301658",
+      "slug": "yardley-freesia-bergamot-eau-de-toilette-125ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.83,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179301658/yardley-freesia-bergamot-eau-de-toilette-125ml-v3.jpg",
+          "path": "images/5056179301658/yardley-freesia-bergamot-eau-de-toilette-125ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179305335",
+      "slug": "yardley-gardenia-cassis-eau-de-toilette-125ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.37,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305335/yardley-gardenia-cassis-eau-de-toilette-125ml-v2.jpg",
+          "path": "images/5056179305335/yardley-gardenia-cassis-eau-de-toilette-125ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179305335",
+      "slug": "yardley-gardenia-cassis-eau-de-toilette-125ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.37,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305335/yardley-gardenia-cassis-eau-de-toilette-125ml-v3.jpg",
+          "path": "images/5056179305335/yardley-gardenia-cassis-eau-de-toilette-125ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940637",
+      "slug": "isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.17,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940637/isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v2.jpg",
+          "path": "images/8809800940637/isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940637",
+      "slug": "isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.16,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940637/isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v3.jpg",
+          "path": "images/8809800940637/isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800942204",
+      "slug": "isntree-onion-newpair-ampoule-plus-50ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.34,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800942204/isntree-onion-newpair-ampoule-plus-50ml-v2.jpg",
+          "path": "images/8809800942204/isntree-onion-newpair-ampoule-plus-50ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800942204",
+      "slug": "isntree-onion-newpair-ampoule-plus-50ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.29,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800942204/isntree-onion-newpair-ampoule-plus-50ml-v3.jpg",
+          "path": "images/8809800942204/isntree-onion-newpair-ampoule-plus-50ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3600524122881",
+      "slug": "loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v2",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v2.jpg",
+          "path": "images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v2-with-box.jpg",
+          "path": "images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3600524122881",
+      "slug": "loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.93,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v3.jpg",
+          "path": "images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.93,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v3-with-box.jpg",
+          "path": "images/3600524122881/loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8800240573188",
+      "slug": "medicube-age-r-glutathione-glow-capsule-cream-50ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.63,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800240573188/medicube-age-r-glutathione-glow-capsule-cream-50ml-v2.jpg",
+          "path": "images/8800240573188/medicube-age-r-glutathione-glow-capsule-cream-50ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8800240573188",
+      "slug": "medicube-age-r-glutathione-glow-capsule-cream-50ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.26,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800240573188/medicube-age-r-glutathione-glow-capsule-cream-50ml-v3.jpg",
+          "path": "images/8800240573188/medicube-age-r-glutathione-glow-capsule-cream-50ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8800240576783",
+      "slug": "medicube-collagen-glow-bubble-serum-100ml-v2",
+      "images": {
+        "main": {
+          "source_px": "906x906",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.9,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800240576783/medicube-collagen-glow-bubble-serum-100ml-v2.jpg",
+          "path": "images/8800240576783/medicube-collagen-glow-bubble-serum-100ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8800240576783",
+      "slug": "medicube-collagen-glow-bubble-serum-100ml-v3",
+      "images": {
+        "main": {
+          "source_px": "906x906",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.9,
+          "product_share_of_source": 0.79,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8800240576783/medicube-collagen-glow-bubble-serum-100ml-v3.jpg",
+          "path": "images/8800240576783/medicube-collagen-glow-bubble-serum-100ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940460",
+      "slug": "isntree-onion-newpair-clear-pads-60-pieces-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.68,
+          "product_share_of_source": 0.79,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940460/isntree-onion-newpair-clear-pads-60-pieces-v2.jpg",
+          "path": "images/8809800940460/isntree-onion-newpair-clear-pads-60-pieces-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940460",
+      "slug": "isntree-onion-newpair-clear-pads-60-pieces-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.68,
+          "product_share_of_source": 0.78,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940460/isntree-onion-newpair-clear-pads-60-pieces-v3.jpg",
+          "path": "images/8809800940460/isntree-onion-newpair-clear-pads-60-pieces-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940675",
+      "slug": "isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v2",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.59,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940675/isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v2.jpg",
+          "path": "images/8809800940675/isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940675",
+      "slug": "isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v3",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.57,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940675/isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v3.jpg",
+          "path": "images/8809800940675/isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940644",
+      "slug": "isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.14,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940644/isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v2.jpg",
+          "path": "images/8809800940644/isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809800940644",
+      "slug": "isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.14,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809800940644/isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v3.jpg",
+          "path": "images/8809800940644/isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238141681",
+      "slug": "shiseido-refreshing-cleansing-water-180ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.72,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v2.jpg",
+          "path": "images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 2.07,
+          "product_share_of_source": 0.18,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v2-with-box.jpg",
+          "path": "images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238141681",
+      "slug": "shiseido-refreshing-cleansing-water-180ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.72,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v3.jpg",
+          "path": "images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.03,
+          "product_share_of_source": 0.19,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v3-with-box.jpg",
+          "path": "images/0729238141681/shiseido-refreshing-cleansing-water-180ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0730852143463",
+      "slug": "shiseido-protective-lip-conditioner-spf10-4g-v2",
+      "images": {
+        "main": {
+          "source_px": "1081x1081",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.96,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0730852143463/shiseido-protective-lip-conditioner-spf10-4g-v2.jpg",
+          "path": "images/0730852143463/shiseido-protective-lip-conditioner-spf10-4g-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0730852143463",
+      "slug": "shiseido-protective-lip-conditioner-spf10-4g-v3",
+      "images": {
+        "main": {
+          "source_px": "1081x1081",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.95,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0730852143463/shiseido-protective-lip-conditioner-spf10-4g-v3.jpg",
+          "path": "images/0730852143463/shiseido-protective-lip-conditioner-spf10-4g-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183609375",
+      "slug": "skin-proud-velvet-cloud-cleansing-foam-150ml-v2",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.86,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609375/skin-proud-velvet-cloud-cleansing-foam-150ml-v2.jpg",
+          "path": "images/5056183609375/skin-proud-velvet-cloud-cleansing-foam-150ml-v2.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183609375",
+      "slug": "skin-proud-velvet-cloud-cleansing-foam-150ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.86,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609375/skin-proud-velvet-cloud-cleansing-foam-150ml-v3.jpg",
+          "path": "images/5056183609375/skin-proud-velvet-cloud-cleansing-foam-150ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238114906",
+      "slug": "shiseido-gentle-cleansing-cream-125ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1750x1750",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.03,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v2.jpg",
+          "path": "images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.79,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v2-with-box.jpg",
+          "path": "images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238114906",
+      "slug": "shiseido-gentle-cleansing-cream-125ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.03,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v3.jpg",
+          "path": "images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.78,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v3-with-box.jpg",
+          "path": "images/0729238114906/shiseido-gentle-cleansing-cream-125ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183611385",
+      "slug": "skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v2",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.93,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v2.jpg",
+          "path": "images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.92,
+          "product_share_of_source": 0.33,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v2-with-box.jpg",
+          "path": "images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183611385",
+      "slug": "skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.93,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v3.jpg",
+          "path": "images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.91,
+          "product_share_of_source": 0.33,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v3-with-box.jpg",
+          "path": "images/5056183611385/skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183607845",
+      "slug": "skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v2",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.17,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v2.jpg",
+          "path": "images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v2.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 3.24,
+          "product_share_of_source": 0.78,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v2-with-box.jpg",
+          "path": "images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v2-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183607845",
+      "slug": "skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.16,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v3.jpg",
+          "path": "images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v3.jpg"
+        },
+        "box": {
+          "source_px": "500x500",
+          "method": "white-background cut-out, base kept",
+          "upscale": 3.17,
+          "product_share_of_source": 0.8,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v3-with-box.jpg",
+          "path": "images/5056183607845/skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
