@@ -12333,5 +12333,78 @@
   "reason": "Only the box photo is attached (correct product, clean) – main photo of the bottle alone is missing",
   "date": "23/12/2026",
   "title": "Armaf L'Homme Parfum Intense Eau de Parfum 100ml"
+ },
+ "3423473051855": {
+  "media": [
+   "76365347520852",
+   "76365347553620"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "23/12/2026",
+  "title": "Dolce & Gabbana The One For Men Eau de Parfum Intense 50ml"
+ },
+ "0085805555313": {
+  "media": [
+   "76365347586388"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached – main.jpg rejected: cropped – cap close-up only, bottle body cut off",
+  "date": "23/12/2026",
+  "title": "Elizabeth Arden Blue Grass Eau de Parfum 100ml"
+ },
+ "0085805100865": {
+  "media": [
+   "76365347914068",
+   "76365347946836"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "23/12/2026",
+  "title": "Elizabeth Arden Green Tea Lavender Eau de Toilette 100ml"
+ },
+ "0719346450607": {
+  "media": [
+   "76365347979604",
+   "76365348012372"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "23/12/2026",
+  "title": "Elizabeth Taylor Diamonds & Rubies Eau de Toilette 100ml"
+ },
+ "0641628401314": {
+  "media": [
+   "76365348241748"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "One good photo (main) – accepted for skincare",
+  "date": "23/12/2026",
+  "title": "Elemis Superfood Midnight Facial Sleeping Cream 50ml"
+ },
+ "0018084001950": {
+  "media": [
+   "76365348274516"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "One good photo (main) – accepted for haircare",
+  "date": "23/12/2026",
+  "title": "Aveda Sap Moss Weightless Hydration Conditioner 200ml"
+ },
+ "0018084001929": {
+  "media": [
+   "76365348340052"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "One good photo (main) – accepted for haircare",
+  "date": "23/12/2026",
+  "title": "Aveda Sap Moss Weightless Hydration Shampoo 200ml"
  }
 }
