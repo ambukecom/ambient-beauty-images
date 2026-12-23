@@ -4182,12 +4182,17 @@
  },
  "5060523017638": {
   "media": [
-   "75864396988756"
+   "75864396988756",
+   "76250671022420",
+   "76250671055188",
+   "76250671087956",
+   "76250671120724",
+   "76250671153492"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – new main.jpg (10/12) shows the bottle with its box again, not the bottle on its own",
-  "date": "10/12/2026",
+  "reason": "Only the box photo is attached – new main.jpg (10/12) shows the bottle with its box again, not the bottle on its own (owner gallery images added, robot photos unchanged)",
+  "date": "23/12/2026",
   "title": "Ted Baker Polly Eau de Toilette 100ml"
  },
  "6430021526694": {
@@ -9765,12 +9770,16 @@
  "3614274506433": {
   "media": [
    "76230480724308",
-   "76230480757076"
+   "76230480757076",
+   "76323654041940",
+   "76323654074708",
+   "76323654107476",
+   "76323654140244"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Rechecked 17/12: main + box uploaded – correct product, clean cut-out",
-  "date": "17/12/2026",
+  "reason": "Rechecked 17/12: main + box uploaded – correct product, clean cut-out (owner gallery images added, robot photos unchanged)",
+  "date": "23/12/2026",
   "title": "Biotherm Aquasource+ Vitamin Glow Gel 50ml"
  },
  "0716170214900": {
@@ -12314,5 +12323,15 @@
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the main photo is attached – no box photo in folder"
+ },
+ "6294015165036": {
+  "media": [
+   "75316381417812"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached (correct product, clean) – main photo of the bottle alone is missing",
+  "date": "23/12/2026",
+  "title": "Armaf L'Homme Parfum Intense Eau de Parfum 100ml"
  }
 }
