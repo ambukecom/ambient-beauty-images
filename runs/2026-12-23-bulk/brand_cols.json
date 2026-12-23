@@ -1,0 +1,167 @@
+{
+ "Embark": {
+  "vendor": "Embark",
+  "collection": "742150832468",
+  "created": true
+ },
+ "Ghost": {
+  "vendor": "Ghost",
+  "collection": "709273682260",
+  "created": false
+ },
+ "Guy Laroche": {
+  "vendor": "Guy Laroche",
+  "collection": "742150898004",
+  "created": true
+ },
+ "Hackett London": {
+  "vendor": "Hackett London",
+  "collection": "742150930772",
+  "created": true
+ },
+ "Halston": {
+  "vendor": "Halston",
+  "collection": "742150963540",
+  "created": true
+ },
+ "Korres": {
+  "vendor": "Korres",
+  "collection": "742150996308",
+  "created": true
+ },
+ "Kylie Minogue": {
+  "vendor": "Kylie Minogue",
+  "collection": "713684287828",
+  "created": false
+ },
+ "Le Falconé": {
+  "vendor": "Le Falconé",
+  "collection": "742151029076",
+  "created": true
+ },
+ "Mancera": {
+  "vendor": "Mancera",
+  "collection": "742151061844",
+  "created": true
+ },
+ "Ministry of Oud": {
+  "vendor": "Paris Corner",
+  "collection": "676467409236",
+  "created": false
+ },
+ "Montale": {
+  "vendor": "Montale",
+  "collection": "742151094612",
+  "created": true
+ },
+ "Mustang": {
+  "vendor": "Ford Mustang",
+  "collection": "713734259028",
+  "created": false
+ },
+ "Nautica": {
+  "vendor": "Nautica",
+  "collection": "711420117332",
+  "created": false
+ },
+ "Nylaa": {
+  "vendor": "Nylaa",
+  "collection": "742151127380",
+  "created": true
+ },
+ "Pierre Cardin": {
+  "vendor": "Pierre Cardin",
+  "collection": "742151160148",
+  "created": true
+ },
+ "Swiss Army Victorinox": {
+  "vendor": "Victorinox",
+  "collection": "742151192916",
+  "created": true
+ },
+ "Isntree": {
+  "vendor": "Isntree",
+  "collection": "742151225684",
+  "created": true
+ },
+ "Mediheal": {
+  "vendor": "Mediheal",
+  "collection": "742151258452",
+  "created": true
+ },
+ "Neutrogena": {
+  "vendor": "Neutrogena",
+  "collection": "742151291220",
+  "created": true
+ },
+ "Revox": {
+  "vendor": "Revox",
+  "collection": "742151323988",
+  "created": true
+ },
+ "Shiseido": {
+  "vendor": "Shiseido",
+  "collection": "716536873300",
+  "created": false
+ },
+ "Skin Proud": {
+  "vendor": "Skin Proud",
+  "collection": "742151356756",
+  "created": true
+ },
+ "Skin1004": {
+  "vendor": "SKIN1004",
+  "collection": "715920867668",
+  "created": false
+ },
+ "Color Wow": {
+  "vendor": "Color Wow",
+  "collection": "742151389524",
+  "created": true
+ },
+ "DCM (Diapason Cosmetics Milano)": {
+  "vendor": "DCM",
+  "collection": "742151422292",
+  "created": true
+ },
+ "Goldwell": {
+  "vendor": "Goldwell",
+  "collection": "742151455060",
+  "created": true
+ },
+ "Grow Gorgeous": {
+  "vendor": "Grow Gorgeous",
+  "collection": "742151487828",
+  "created": true
+ },
+ "Olaplex": {
+  "vendor": "Olaplex",
+  "collection": "742151520596",
+  "created": true
+ },
+ "Revlon": {
+  "vendor": "Revlon",
+  "collection": "742151553364",
+  "created": true
+ },
+ "Sol De Janeiro": {
+  "vendor": "Sol de Janeiro",
+  "collection": "737218396500",
+  "created": false
+ },
+ "VO5": {
+  "vendor": "VO5",
+  "collection": "742151586132",
+  "created": true
+ },
+ "Waterless": {
+  "vendor": "Waterless",
+  "collection": "742151618900",
+  "created": true
+ },
+ "Wella": {
+  "vendor": "Wella",
+  "collection": "742151651668",
+  "created": true
+ }
+}
