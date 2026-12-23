@@ -1,0 +1,895 @@
+{
+  "job_id": "2026-12-23-b1-photos",
+  "items": [
+    {
+      "barcode": "0018084875896",
+      "slug": "aveda-light-elements-texturizing-creme-75ml",
+      "images": {
+        "main": {
+          "source_px": "1141x1141",
+          "method": "white-background cut-out",
+          "upscale": 1.52,
+          "product_share_of_source": 0.79,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084875896/aveda-light-elements-texturizing-creme-75ml.jpg",
+          "path": "images/0018084875896/aveda-light-elements-texturizing-creme-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084875896"
+      ]
+    },
+    {
+      "barcode": "0641628501304",
+      "slug": "elemis-herbal-lavender-repair-mask-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 3.73,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628501304/elemis-herbal-lavender-repair-mask-75ml.jpg",
+          "path": "images/0641628501304/elemis-herbal-lavender-repair-mask-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0641628501304"
+      ]
+    },
+    {
+      "barcode": "3414202000565",
+      "slug": "davidoff-cool-water-eau-de-toilette-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414202000565/davidoff-cool-water-eau-de-toilette-75ml.jpg",
+          "path": "images/3414202000565/davidoff-cool-water-eau-de-toilette-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.47,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414202000565/davidoff-cool-water-eau-de-toilette-75ml-with-box.jpg",
+          "path": "images/3414202000565/davidoff-cool-water-eau-de-toilette-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5425039222073",
+      "slug": "cuba-authentic-tasty-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5425039222073/cuba-authentic-tasty-eau-de-parfum-100ml.jpg",
+          "path": "images/5425039222073/cuba-authentic-tasty-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5425039222073/cuba-authentic-tasty-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/5425039222073/cuba-authentic-tasty-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0874034013752",
+      "slug": "clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013752/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml.jpg",
+          "path": "images/0874034013752/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.28,
+          "product_share_of_source": 0.35,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013752/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0874034013752/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0874034013745",
+      "slug": "clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013745/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml.jpg",
+          "path": "images/0874034013745/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.84,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013745/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0874034013745/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616303459666",
+      "slug": "chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.83,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303459666/chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml.jpg",
+          "path": "images/3616303459666/chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616303459666"
+      ]
+    },
+    {
+      "barcode": "0018084062432",
+      "slug": "aveda-invati-ultra-advanced-thickening-foam-45ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084062432/aveda-invati-ultra-advanced-thickening-foam-45ml.jpg",
+          "path": "images/0018084062432/aveda-invati-ultra-advanced-thickening-foam-45ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084062432"
+      ]
+    },
+    {
+      "barcode": "0192333066935",
+      "slug": "clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.54,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0192333066935/clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml.jpg",
+          "path": "images/0192333066935/clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.18,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0192333066935/clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml-with-box.jpg",
+          "path": "images/0192333066935/clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061088173",
+      "slug": "carolina-herrera-212-sexy-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 1.53,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061088173/carolina-herrera-212-sexy-eau-de-parfum-100ml.jpg",
+          "path": "images/8411061088173/carolina-herrera-212-sexy-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1280x1280",
+          "method": "white-background cut-out",
+          "upscale": 1.38,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061088173/carolina-herrera-212-sexy-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/8411061088173/carolina-herrera-212-sexy-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0088300106752",
+      "slug": "calvin-klein-obsession-for-men-eau-de-toilette-200ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.57,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300106752/calvin-klein-obsession-for-men-eau-de-toilette-200ml.jpg",
+          "path": "images/0088300106752/calvin-klein-obsession-for-men-eau-de-toilette-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.83,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300106752/calvin-klein-obsession-for-men-eau-de-toilette-200ml-with-box.jpg",
+          "path": "images/0088300106752/calvin-klein-obsession-for-men-eau-de-toilette-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0783320419461",
+      "slug": "bvlgari-man-rain-essence-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "503x503",
+          "method": "white-background cut-out",
+          "upscale": 3.94,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320419461/bvlgari-man-rain-essence-eau-de-parfum-100ml.jpg",
+          "path": "images/0783320419461/bvlgari-man-rain-essence-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0783320419461"
+      ]
+    },
+    {
+      "barcode": "0783320411946",
+      "slug": "bvlgari-man-glacial-essence-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml.jpg",
+          "path": "images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.03,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614227748729",
+      "slug": "burberry-touch-for-men-eau-de-toilette-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.42,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227748729/burberry-touch-for-men-eau-de-toilette-50ml.jpg",
+          "path": "images/3614227748729/burberry-touch-for-men-eau-de-toilette-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.07,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614227748729/burberry-touch-for-men-eau-de-toilette-50ml-with-box.jpg",
+          "path": "images/3614227748729/burberry-touch-for-men-eau-de-toilette-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084033258",
+      "slug": "aveda-full-spectrum-permanent-pure-tone-hair-colour-light-b-b-light-blue-28g",
+      "images": {
+        "main": {
+          "source_px": "1328x1328",
+          "method": "white-background cut-out",
+          "upscale": 1.4,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084033258/aveda-full-spectrum-permanent-pure-tone-hair-colour-light-b-b-light-blue-28g.jpg",
+          "path": "images/0018084033258/aveda-full-spectrum-permanent-pure-tone-hair-colour-light-b-b-light-blue-28g.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084033258/aveda-full-spectrum-permanent-pure-tone-hair-colour-light-b-b-light-blue-28g-with-box.jpg",
+          "path": "images/0018084033258/aveda-full-spectrum-permanent-pure-tone-hair-colour-light-b-b-light-blue-28g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0192333120767",
+      "slug": "clinique-for-men-face-wash-oily-skin-formula-200ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.01,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0192333120767/clinique-for-men-face-wash-oily-skin-formula-200ml.jpg",
+          "path": "images/0192333120767/clinique-for-men-face-wash-oily-skin-formula-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0192333120767"
+      ]
+    },
+    {
+      "barcode": "0020714949563",
+      "slug": "clinique-id-active-cartridge-concentrate-for-fatigue-10ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.61,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714949563/clinique-id-active-cartridge-concentrate-for-fatigue-10ml.jpg",
+          "path": "images/0020714949563/clinique-id-active-cartridge-concentrate-for-fatigue-10ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.01,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714949563/clinique-id-active-cartridge-concentrate-for-fatigue-10ml-with-box.jpg",
+          "path": "images/0020714949563/clinique-id-active-cartridge-concentrate-for-fatigue-10ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5010612808562",
+      "slug": "brut-splash-on-lotion-200ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5010612808562/brut-splash-on-lotion-200ml.jpg",
+          "path": "images/5010612808562/brut-splash-on-lotion-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5010612808562"
+      ]
+    },
+    {
+      "barcode": "3014230021039",
+      "slug": "brut-original-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3014230021039/brut-original-eau-de-toilette-100ml.jpg",
+          "path": "images/3014230021039/brut-original-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.8,
+          "product_share_of_source": 0.81,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3014230021039/brut-original-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/3014230021039/brut-original-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460114332",
+      "slug": "boucheron-serpent-boheme-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114332/boucheron-serpent-boheme-eau-de-parfum-50ml.jpg",
+          "path": "images/3386460114332/boucheron-serpent-boheme-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114332/boucheron-serpent-boheme-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/3386460114332/boucheron-serpent-boheme-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460114349",
+      "slug": "boucheron-serpent-boheme-eau-de-parfum-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 6.58,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114349/boucheron-serpent-boheme-eau-de-parfum-30ml.jpg",
+          "path": "images/3386460114349/boucheron-serpent-boheme-eau-de-parfum-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.65,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114349/boucheron-serpent-boheme-eau-de-parfum-30ml-with-box.jpg",
+          "path": "images/3386460114349/boucheron-serpent-boheme-eau-de-parfum-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460066136",
+      "slug": "boucheron-quatre-pour-homme-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1096x1096",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066136/boucheron-quatre-pour-homme-eau-de-toilette-100ml.jpg",
+          "path": "images/3386460066136/boucheron-quatre-pour-homme-eau-de-toilette-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460066136"
+      ]
+    },
+    {
+      "barcode": "3386460129398",
+      "slug": "boucheron-quatre-iconic-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.6,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460129398/boucheron-quatre-iconic-eau-de-parfum-100ml.jpg",
+          "path": "images/3386460129398/boucheron-quatre-iconic-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460129398/boucheron-quatre-iconic-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3386460129398/boucheron-quatre-iconic-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084967232",
+      "slug": "aveda-control-paste-finishing-paste-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.25,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084967232/aveda-control-paste-finishing-paste-75ml.jpg",
+          "path": "images/0018084967232/aveda-control-paste-finishing-paste-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084967232"
+      ]
+    },
+    {
+      "barcode": "0192333013328",
+      "slug": "clinique-all-about-clean-all-in-one-cleansing-micellar-milk-makeup-remover-200ml-very-dry-to-dry-combination-skin",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.7,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0192333013328/clinique-all-about-clean-all-in-one-cleansing-micellar-milk-makeup-remover-200ml-very-dry-to-dry-combination-skin.jpg",
+          "path": "images/0192333013328/clinique-all-about-clean-all-in-one-cleansing-micellar-milk-makeup-remover-200ml-very-dry-to-dry-combination-skin.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0192333013328"
+      ]
+    },
+    {
+      "barcode": "3386460066075",
+      "slug": "boucheron-quatre-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.76,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066075/boucheron-quatre-eau-de-parfum-100ml.jpg",
+          "path": "images/3386460066075/boucheron-quatre-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.63,
+          "product_share_of_source": 0.32,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066075/boucheron-quatre-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3386460066075/boucheron-quatre-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460036405",
+      "slug": "boucheron-pour-homme-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460036405/boucheron-pour-homme-eau-de-toilette-100ml.jpg",
+          "path": "images/3386460036405/boucheron-pour-homme-eau-de-toilette-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460036405"
+      ]
+    },
+    {
+      "barcode": "3386460036429",
+      "slug": "boucheron-pour-homme-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.17,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460036429/boucheron-pour-homme-eau-de-parfum-100ml.jpg",
+          "path": "images/3386460036429/boucheron-pour-homme-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460036429"
+      ]
+    },
+    {
+      "barcode": "0850050062035",
+      "slug": "bharara-king-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850050062035/bharara-king-eau-de-parfum-100ml.jpg",
+          "path": "images/0850050062035/bharara-king-eau-de-parfum-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0850050062035"
+      ]
+    },
+    {
+      "barcode": "0850050062073",
+      "slug": "bharara-bleu-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850050062073/bharara-bleu-eau-de-parfum-100ml.jpg",
+          "path": "images/0850050062073/bharara-bleu-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850050062073/bharara-bleu-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850050062073/bharara-bleu-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3666057161537",
+      "slug": "clarins-tinted-oleo-serum-30ml-025",
+      "images": {
+        "main": {
+          "source_px": "650x650",
+          "method": "white-background cut-out",
+          "upscale": 3.35,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161537/clarins-tinted-oleo-serum-30ml-025.jpg",
+          "path": "images/3666057161537/clarins-tinted-oleo-serum-30ml-025.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161537/clarins-tinted-oleo-serum-30ml-025-with-box.jpg",
+          "path": "images/3666057161537/clarins-tinted-oleo-serum-30ml-025-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0850051296330",
+      "slug": "atralia-royal-oud-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "691x691",
+          "method": "white-background cut-out",
+          "upscale": 2.67,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296330/atralia-royal-oud-eau-de-parfum-100ml.jpg",
+          "path": "images/0850051296330/atralia-royal-oud-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.22,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296330/atralia-royal-oud-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/0850051296330/atralia-royal-oud-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548445730",
+      "slug": "aramis-intuition-intense-eau-de-parfum-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.15,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548445730/aramis-intuition-intense-eau-de-parfum-50ml.jpg",
+          "path": "images/0022548445730/aramis-intuition-intense-eau-de-parfum-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.0,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548445730/aramis-intuition-intense-eau-de-parfum-50ml-with-box.jpg",
+          "path": "images/0022548445730/aramis-intuition-intense-eau-de-parfum-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061582350",
+      "slug": "antonio-puig-quorum-silver-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1076x1076",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061582350/antonio-puig-quorum-silver-eau-de-toilette-100ml.jpg",
+          "path": "images/8411061582350/antonio-puig-quorum-silver-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061582350/antonio-puig-quorum-silver-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8411061582350/antonio-puig-quorum-silver-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8058045426714",
+      "slug": "angel-schlesser-intimate-white-flowers-eau-de-toilette-150ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 2.13,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426714/angel-schlesser-intimate-white-flowers-eau-de-toilette-150ml.jpg",
+          "path": "images/8058045426714/angel-schlesser-intimate-white-flowers-eau-de-toilette-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8058045426714"
+      ]
+    },
+    {
+      "barcode": "0018084851036",
+      "slug": "aveda-men-pure-formance-grooming-clay-75ml",
+      "images": {
+        "main": {
+          "source_px": "1750x1750",
+          "method": "white-background cut-out",
+          "upscale": 1.11,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084851036/aveda-men-pure-formance-grooming-clay-75ml.jpg",
+          "path": "images/0018084851036/aveda-men-pure-formance-grooming-clay-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084851036"
+      ]
+    },
+    {
+      "barcode": "8411061746196",
+      "slug": "carolina-herrera-ch-men-sport-eau-de-toilette-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.61,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061746196/carolina-herrera-ch-men-sport-eau-de-toilette-100ml.jpg",
+          "path": "images/8411061746196/carolina-herrera-ch-men-sport-eau-de-toilette-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.93,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061746196/carolina-herrera-ch-men-sport-eau-de-toilette-100ml-with-box.jpg",
+          "path": "images/8411061746196/carolina-herrera-ch-men-sport-eau-de-toilette-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "4011700911134",
+      "slug": "baldessarini-uomo-eau-de-toilette-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.32,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4011700911134/baldessarini-uomo-eau-de-toilette-50ml.jpg",
+          "path": "images/4011700911134/baldessarini-uomo-eau-de-toilette-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.65,
+          "product_share_of_source": 0.3,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4011700911134/baldessarini-uomo-eau-de-toilette-50ml-with-box.jpg",
+          "path": "images/4011700911134/baldessarini-uomo-eau-de-toilette-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0641628401789",
+      "slug": "elemis-dynamic-resurfacing-facial-wash-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628401789/elemis-dynamic-resurfacing-facial-wash-200ml.jpg",
+          "path": "images/0641628401789/elemis-dynamic-resurfacing-facial-wash-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.03,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628401789/elemis-dynamic-resurfacing-facial-wash-200ml-with-box.jpg",
+          "path": "images/0641628401789/elemis-dynamic-resurfacing-facial-wash-200ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "0018084004395",
+      "slug": "aveda-heat-relief-thermal-protector-conditioning-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.1,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084004395/aveda-heat-relief-thermal-protector-conditioning-mist-100ml.jpg",
+          "path": "images/0018084004395/aveda-heat-relief-thermal-protector-conditioning-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084004395"
+      ]
+    }
+  ]
+}
