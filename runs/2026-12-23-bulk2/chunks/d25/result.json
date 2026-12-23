@@ -1,0 +1,83 @@
+{
+ "created": [
+  {
+   "barcode": "0031655531908",
+   "title": "Nautica Voyage Eau de Toilette 100ml",
+   "product_id": "16163274555732",
+   "variant_id": "59117011534164",
+   "inventory_item_id": "60126297784660",
+   "status": "done",
+   "handle": "nautica-voyage-eau-de-toilette-100ml",
+   "prod_row": 2190
+  },
+  {
+   "barcode": "8052464896684",
+   "title": "Salvatore Ferragamo Fiamma Eau de Parfum 100ml Refill",
+   "product_id": "16163274654036",
+   "variant_id": "59117012287828",
+   "inventory_item_id": "60126298636628",
+   "status": "done",
+   "handle": "salvatore-ferragamo-fiamma-eau-de-parfum-100ml-refill",
+   "prod_row": 2191
+  },
+  {
+   "barcode": "0018084978252",
+   "title": "Aveda Color Viscosity Hair Colour Thickener 125ml",
+   "product_id": "16163274752340",
+   "variant_id": "59117012353364",
+   "inventory_item_id": "60126298702164",
+   "status": "needs-review",
+   "handle": "aveda-color-viscosity-hair-colour-thickener-125ml",
+   "prod_row": 2192
+  },
+  {
+   "barcode": "0018084059760",
+   "title": "Aveda Color Control Rich Shampoo 200ml",
+   "product_id": "16163276620116",
+   "variant_id": "59117036536148",
+   "inventory_item_id": "60126337696084",
+   "status": "done",
+   "handle": "aveda-color-control-rich-shampoo-200ml",
+   "prod_row": 2193
+  },
+  {
+   "barcode": "3474637069162",
+   "title": "L'Oréal Professionnel Serie Expert Curl Expression Intensive Moisturiser Mask 500ml",
+   "product_id": "16163276652884",
+   "variant_id": "59117036568916",
+   "inventory_item_id": "60126339301716",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-curl-expression-intensive-moisturiser-mask-500ml",
+   "prod_row": 2194
+  },
+  {
+   "barcode": "0022548445594",
+   "title": "Aramis Intuition Post-Shave Moisturiser 95ml",
+   "product_id": "16163276685652",
+   "variant_id": "59117036699988",
+   "inventory_item_id": "60126340350292",
+   "status": "done",
+   "handle": "aramis-intuition-post-shave-moisturiser-95ml",
+   "prod_row": 2195
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0018084978252",
+   "title": "Aveda Color Viscosity Hair Colour Thickener 125ml",
+   "reason": "Professional colour additive: only one retailer source (Galaxus EAN match); no brand page, INCI or mixing ratio found – listing kept general, check pack for usage/safety wording."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Supplier 'Aveda Plant Powered Protection Rich Shampoo 200ml' listed under its retail name 'Aveda Color Control Rich Shampoo 200ml' (EAN match Cosmeterie).",
+  "L'Oréal 3474637069162 = Curl Expression Intensive Moisturiser Mask (non-Rich) 500ml; Rich Mask 500ml (3474637069100) already exists – not a duplicate.",
+  "Fiamma refill: product-form Liquid, dispenser-type dropped."
+ ]
+}

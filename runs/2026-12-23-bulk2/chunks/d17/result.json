@@ -1,0 +1,97 @@
+{
+ "created": [
+  {
+   "barcode": "8057714450111",
+   "title": "Iceberg Eau de Iceberg Jasmine Eau de Toilette 100ml",
+   "product_id": "16163223994708",
+   "variant_id": "59116676546900",
+   "inventory_item_id": "60125960634708",
+   "status": "done",
+   "handle": "iceberg-eau-de-iceberg-jasmine-eau-de-toilette-100ml",
+   "prod_row": 2126
+  },
+  {
+   "barcode": "8002135146389",
+   "title": "Iceberg Effusion Man Eau de Toilette 75ml",
+   "product_id": "16163224093012",
+   "variant_id": "59116676612436",
+   "inventory_item_id": "60125960700244",
+   "status": "needs-review",
+   "handle": "iceberg-effusion-man-eau-de-toilette-75ml",
+   "prod_row": 2127
+  },
+  {
+   "barcode": "3605471700199",
+   "title": "Iceberg Effusion Woman Eau de Toilette 75ml",
+   "product_id": "16163224158548",
+   "variant_id": "59116677267796",
+   "inventory_item_id": "60125961355604",
+   "status": "done",
+   "handle": "iceberg-effusion-woman-eau-de-toilette-75ml",
+   "prod_row": 2128
+  },
+  {
+   "barcode": "8057714450777",
+   "title": "Iceberg Twice Gold Eau de Toilette 125ml",
+   "product_id": "16163224256852",
+   "variant_id": "59116677366100",
+   "inventory_item_id": "60125961453908",
+   "status": "needs-review",
+   "handle": "iceberg-twice-gold-eau-de-toilette-125ml",
+   "prod_row": 2129
+  },
+  {
+   "barcode": "8057714450265",
+   "title": "Iceberg Twice Pour Homme Eau de Toilette 125ml",
+   "product_id": "16163227992404",
+   "variant_id": "59116696731988",
+   "inventory_item_id": "60125980819796",
+   "status": "done",
+   "handle": "iceberg-twice-pour-homme-eau-de-toilette-125ml",
+   "prod_row": 2130
+  },
+  {
+   "barcode": "8057714450425",
+   "title": "Iceberg Twice Pour Homme Eau de Toilette 125ml Gift Set with Shower Gel",
+   "product_id": "16163228123476",
+   "variant_id": "59116696863060",
+   "inventory_item_id": "60125980950868",
+   "status": "done",
+   "handle": "iceberg-twice-pour-homme-eau-de-toilette-125ml-gift-set-with-shower-gel",
+   "prod_row": 2131
+  },
+  {
+   "barcode": "8057714450395",
+   "title": "Iceberg Twice Rosa Eau de Toilette 125ml Gift Set with Body Lotion",
+   "product_id": "16163228254548",
+   "variant_id": "59116696961364",
+   "inventory_item_id": "60125981049172",
+   "status": "done",
+   "handle": "iceberg-twice-rosa-eau-de-toilette-125ml-gift-set-with-body-lotion",
+   "prod_row": 2132
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8002135146389",
+   "title": "Iceberg Effusion Man Eau de Toilette 75ml",
+   "reason": "Barcode 8002135146389 not found online (edition not confirmed by EAN); fragrance family not confirmed by 2 sources."
+  },
+  {
+   "barcode": "8057714450777",
+   "title": "Iceberg Twice Gold Eau de Toilette 125ml",
+   "reason": "Gender: supplier says Women (kept), but EAN 8057714450777 is Notino UK's Twice Gold for MEN and all retailers sell it as men's – confirm gender (likely Men)."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No EU Safety Gate alerts seen for any item.",
+  "Eau de Iceberg Jasmine: perfumer credit (Nadège Le Garlantezec) is single-source (ScentAdvice)."
+ ]
+}

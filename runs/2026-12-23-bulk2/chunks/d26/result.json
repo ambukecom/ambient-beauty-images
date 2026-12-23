@@ -1,0 +1,13 @@
+{
+ "created": [
+  {"barcode": "3595471029232", "title": "Mercedes-Benz Amber Cinnamon Scented Candle 180g", "product_id": "16163266134356", "variant_id": "59116946653524", "inventory_item_id": "60126230872404", "status": "needs-review", "handle": "mercedes-benz-amber-cinnamon-scented-candle-180g", "prod_row": 2196},
+  {"barcode": "3595471029256", "title": "Mercedes-Benz Matcha Tea Scented Candle 180g", "product_id": "16163266167124", "variant_id": "59116946719060", "inventory_item_id": "60126230937940", "status": "needs-review", "handle": "mercedes-benz-matcha-tea-scented-candle-180g", "prod_row": 2197}
+ ],
+ "skipped": [],
+ "needs_review": [
+  {"barcode": "3595471029232", "title": "Mercedes-Benz Amber Cinnamon Scented Candle 180g", "reason": "EAN not found online; scent notes only from Mercedes-Benz brand site (candle + matching diffuser page), no independent second source. No Safety Gate alert found."},
+  {"barcode": "3595471029256", "title": "Mercedes-Benz Matcha Tea Scented Candle 180g", "reason": "EAN not found online; scent notes only from Mercedes-Benz brand site (candle + matching diffuser page), no independent second source. No Safety Gate alert found."}
+ ],
+ "additions": {"TAXON": {}, "MO": {}, "BRAND_COL": {}},
+ "errors": []
+}

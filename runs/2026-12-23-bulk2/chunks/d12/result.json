@@ -1,0 +1,129 @@
+{
+ "created": [
+  {
+   "barcode": "6294015129076",
+   "title": "Flavia The One Eau de Parfum 100ml",
+   "product_id": "16163224125780",
+   "variant_id": "59116677235028",
+   "inventory_item_id": "60125960733012",
+   "status": "done",
+   "handle": "flavia-the-one-eau-de-parfum-100ml",
+   "prod_row": 2091
+  },
+  {
+   "barcode": "6294015100174",
+   "title": "Flavia Zolo Eau de Parfum 100ml",
+   "product_id": "16163224191316",
+   "variant_id": "59116677300564",
+   "inventory_item_id": "60125961388372",
+   "status": "needs-review",
+   "handle": "flavia-zolo-eau-de-parfum-100ml",
+   "prod_row": 2092
+  },
+  {
+   "barcode": "3516641525323",
+   "title": "Franck Olivier In Pink Eau de Parfum 75ml",
+   "product_id": "16163224289620",
+   "variant_id": "59116677398868",
+   "inventory_item_id": "60125961486676",
+   "status": "done",
+   "handle": "franck-olivier-in-pink-eau-de-parfum-75ml",
+   "prod_row": 2093
+  },
+  {
+   "barcode": "3516640725328",
+   "title": "Franck Olivier Passion Extreme Eau de Parfum 75ml",
+   "product_id": "16163224355156",
+   "variant_id": "59116677464404",
+   "inventory_item_id": "60125961519444",
+   "status": "done",
+   "handle": "franck-olivier-passion-extreme-eau-de-parfum-75ml",
+   "prod_row": 2094
+  },
+  {
+   "barcode": "3700134412775",
+   "title": "Geparlys Atelier des Rêves L'Absolu Eau de Parfum 90ml",
+   "product_id": "16163224486228",
+   "variant_id": "59116678840660",
+   "inventory_item_id": "60125962928468",
+   "status": "needs-review",
+   "handle": "geparlys-atelier-des-reves-labsolu-eau-de-parfum-90ml",
+   "prod_row": 2095
+  },
+  {
+   "barcode": "3700134409829",
+   "title": "Geparlys Yes I Am The King Eau de Toilette 100ml",
+   "product_id": "16163228975444",
+   "variant_id": "59116697682260",
+   "inventory_item_id": "60125981770068",
+   "status": "needs-review",
+   "handle": "geparlys-yes-i-am-the-king-eau-de-toilette-100ml",
+   "prod_row": 2096
+  },
+  {
+   "barcode": "3700134412591",
+   "title": "Geparlys Yes I Am The King Evolution Eau de Parfum 100ml",
+   "product_id": "16163229040980",
+   "variant_id": "59116697715028",
+   "inventory_item_id": "60125981802836",
+   "status": "done",
+   "handle": "geparlys-yes-i-am-the-king-evolution-eau-de-parfum-100ml",
+   "prod_row": 2097
+  },
+  {
+   "barcode": "3700134412973",
+   "title": "Geparlys Yes I Am The King Nomade Eau de Parfum 100ml",
+   "product_id": "16163229106516",
+   "variant_id": "59116698960212",
+   "inventory_item_id": "60125983048020",
+   "status": "needs-review",
+   "handle": "geparlys-yes-i-am-the-king-nomade-eau-de-parfum-100ml",
+   "prod_row": 2098
+  },
+  {
+   "barcode": "3700134412164",
+   "title": "Geparlys Yes I Am The King Nuit d'Orient Eau de Parfum 100ml",
+   "product_id": "16163229139284",
+   "variant_id": "59116698992980",
+   "inventory_item_id": "60125983080788",
+   "status": "needs-review",
+   "handle": "geparlys-yes-i-am-the-king-nuit-dorient-eau-de-parfum-100ml",
+   "prod_row": 2099
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6294015100174",
+   "title": "Flavia Zolo Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: notes conflict"
+  },
+  {
+   "barcode": "3700134412775",
+   "title": "Geparlys Atelier des Rêves L'Absolu Eau de Parfum 90ml",
+   "reason": "NEEDS REVIEW: full notes not confirmed"
+  },
+  {
+   "barcode": "3700134409829",
+   "title": "Geparlys Yes I Am The King Eau de Toilette 100ml",
+   "reason": "NEEDS REVIEW: concentration conflict – supplier form says Eau de Parfum but the supplier/stockfile name says Eau de Toilette; FragranceX + Nahdi + makeup.uk sell it as EDT 100ml, so EDT used"
+  },
+  {
+   "barcode": "3700134412973",
+   "title": "Geparlys Yes I Am The King Nomade Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: notes not confirmed by 2 sources"
+  },
+  {
+   "barcode": "3700134412164",
+   "title": "Geparlys Yes I Am The King Nuit d'Orient Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: only top notes confirmed"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": "No EU Safety Gate / UK recall alert found for any of the 9 products (checked gov.uk Savers recall 2605-0070 and certifiedcosmetics lilial alert list). No duplicates found. No TAXON/MO/BRAND_COL additions needed."
+}

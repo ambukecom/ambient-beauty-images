@@ -1,0 +1,99 @@
+{
+ "created": [
+  {
+   "barcode": "7640171195193",
+   "title": "Lalique L'Amour Eau de Parfum 50ml Gift Set with Body Lotion",
+   "product_id": "16163277537620",
+   "variant_id": "59117049151828",
+   "inventory_item_id": "60126367744340",
+   "status": "done",
+   "handle": "lalique-lamour-eau-de-parfum-50ml-gift-set-with-body-lotion",
+   "prod_row": 2158
+  },
+  {
+   "barcode": "7640111503156",
+   "title": "Lalique Rêve d'Infini Eau de Parfum 100ml",
+   "product_id": "16163277603156",
+   "variant_id": "59117049315668",
+   "inventory_item_id": "60126368301396",
+   "status": "done",
+   "handle": "lalique-reve-dinfini-eau-de-parfum-100ml",
+   "prod_row": 2159
+  },
+  {
+   "barcode": "0810876037259",
+   "title": "Lamborghini Classico Eau de Toilette 75ml",
+   "product_id": "16163277635924",
+   "variant_id": "59117049413972",
+   "inventory_item_id": "60126368760148",
+   "status": "done",
+   "handle": "lamborghini-classico-eau-de-toilette-75ml",
+   "prod_row": 2160
+  },
+  {
+   "barcode": "0810876039574",
+   "title": "Lamborghini Forza Eau de Toilette 100ml",
+   "product_id": "16163277734228",
+   "variant_id": "59117050986836",
+   "inventory_item_id": "60126369153364",
+   "status": "needs-review",
+   "handle": "lamborghini-forza-eau-de-toilette-100ml",
+   "prod_row": 2161
+  },
+  {
+   "barcode": "0810876039598",
+   "title": "Lamborghini Tecno Audacia Eau de Toilette 100ml",
+   "product_id": "16163277799764",
+   "variant_id": "59117051380052",
+   "inventory_item_id": "60126371643732",
+   "status": "needs-review",
+   "handle": "lamborghini-tecno-audacia-eau-de-toilette-100ml",
+   "prod_row": 2162
+  },
+  {
+   "barcode": "0810876039970",
+   "title": "Lamborghini Tecno Oriente Eau de Toilette 100ml",
+   "product_id": "16163279110484",
+   "variant_id": "59117064814932",
+   "inventory_item_id": "60126392222036",
+   "status": "needs-review",
+   "handle": "lamborghini-tecno-oriente-eau-de-toilette-100ml",
+   "prod_row": 2163
+  },
+  {
+   "barcode": "0810876039581",
+   "title": "Lamborghini Tecno Passione Eau de Toilette 100ml",
+   "product_id": "16163279176020",
+   "variant_id": "59117064847700",
+   "inventory_item_id": "60126392254804",
+   "status": "done",
+   "handle": "lamborghini-tecno-passione-eau-de-toilette-100ml",
+   "prod_row": 2164
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0810876039574",
+   "title": "Lamborghini Forza Eau de Toilette 100ml",
+   "reason": "Identity: supplier 'Forza 100ml' listed as 2024 Tecno Forza (EAN sequence + 100ml size); 2008 Forza has different notes. EAN not found online – check box."
+  },
+  {
+   "barcode": "0810876039598",
+   "title": "Lamborghini Tecno Audacia Eau de Toilette 100ml",
+   "reason": "Notes unconfirmed (only Cosmetify gives a pyramid; Parfumo entry garbled) – pyramid omitted, general wording."
+  },
+  {
+   "barcode": "0810876039970",
+   "title": "Lamborghini Tecno Oriente Eau de Toilette 100ml",
+   "reason": "Notes unconfirmed (Cosmetify only; Parfumo 'Oriente' conflicts – 1997 women's) – pyramid omitted, general wording."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "safety_gate": "No Safety Gate/recall found for any item in this chunk. FYI: a Jan 2025 EU consumer alert (via infocons.ro, notified by Italy) concerns Tonino Lamborghini Acqua 75ml (BMHCA/lilial) – not in this chunk; store has an ACTIVE 'Lamborghini Acqua Eau de Toilette 75ml' (15414055797076) that may be worth checking."
+}

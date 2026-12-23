@@ -1,0 +1,136 @@
+{
+ "created": [
+  {
+   "barcode": "6290171001935",
+   "title": "Afnan Modest Deux Eau de Parfum 100ml",
+   "product_id": "16163152527700",
+   "variant_id": "59116318654804",
+   "inventory_item_id": "60125598777684",
+   "status": "needs-review",
+   "handle": "afnan-modest-deux-eau-de-parfum-100ml",
+   "prod_row": 1982
+  },
+  {
+   "barcode": "6290360618098",
+   "title": "Ahmed Al Maghribi Blush Noire Eau de Parfum 75ml",
+   "product_id": "16163152724308",
+   "variant_id": "59116318818644",
+   "inventory_item_id": "60125598941524",
+   "status": "done",
+   "handle": "ahmed-al-maghribi-blush-noire-eau-de-parfum-75ml",
+   "prod_row": 1983
+  },
+  {
+   "barcode": "6293708020263",
+   "title": "Ajmal Alcheme Eau de Parfum 90ml",
+   "product_id": "16163152920916",
+   "variant_id": "59116319834452",
+   "inventory_item_id": "60125599957332",
+   "status": "needs-review",
+   "handle": "ajmal-alcheme-eau-de-parfum-90ml",
+   "prod_row": 1984
+  },
+  {
+   "barcode": "6293708022199",
+   "title": "Ajmal Desert Aura Eau de Parfum 100ml",
+   "product_id": "16163153019220",
+   "variant_id": "59116319932756",
+   "inventory_item_id": "60125600055636",
+   "status": "done",
+   "handle": "ajmal-desert-aura-eau-de-parfum-100ml",
+   "prod_row": 1985
+  },
+  {
+   "barcode": "6293708022205",
+   "title": "Ajmal Desert Intense Eau de Parfum 100ml",
+   "product_id": "16163153150292",
+   "variant_id": "59116320063828",
+   "inventory_item_id": "60125600186708",
+   "status": "done",
+   "handle": "ajmal-desert-intense-eau-de-parfum-100ml",
+   "prod_row": 1986
+  },
+  {
+   "barcode": "6293708021307",
+   "title": "Ajmal Desert Sunrise Eau de Parfum 100ml",
+   "product_id": "16163166388564",
+   "variant_id": "59116364824916",
+   "inventory_item_id": "60125644947796",
+   "status": "done",
+   "handle": "ajmal-desert-sunrise-eau-de-parfum-100ml",
+   "prod_row": 1987
+  },
+  {
+   "barcode": "6293708021291",
+   "title": "Ajmal Desert Sunset Eau de Parfum 100ml",
+   "product_id": "16163166519636",
+   "variant_id": "59116364955988",
+   "inventory_item_id": "60125645078868",
+   "status": "done",
+   "handle": "ajmal-desert-sunset-eau-de-parfum-100ml",
+   "prod_row": 1988
+  },
+  {
+   "barcode": "6293708008926",
+   "title": "Ajmal Evoke Silver Edition Eau de Parfum 90ml",
+   "product_id": "16163166716244",
+   "variant_id": "59116365119828",
+   "inventory_item_id": "60125645242708",
+   "status": "done",
+   "handle": "ajmal-evoke-silver-edition-eau-de-parfum-90ml",
+   "prod_row": 1989
+  },
+  {
+   "barcode": "6293708019540",
+   "title": "Ajmal Exquisite Essence Eau de Parfum 100ml",
+   "product_id": "16163166912852",
+   "variant_id": "59116365349204",
+   "inventory_item_id": "60125645472084",
+   "status": "needs-review",
+   "handle": "ajmal-exquisite-essence-eau-de-parfum-100ml",
+   "prod_row": 1990
+  },
+  {
+   "barcode": "6293708019557",
+   "title": "Ajmal Noble Notes Eau de Parfum 100ml",
+   "product_id": "16163167043924",
+   "variant_id": "59116365480276",
+   "inventory_item_id": "60125645603156",
+   "status": "needs-review",
+   "handle": "ajmal-noble-notes-eau-de-parfum-100ml",
+   "prod_row": 1991
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6290171001935",
+   "title": "Afnan Modest Deux Eau de Parfum 100ml",
+   "reason": "Notes conflict across 4 sources; only Perfume.com + Splash agree on tiers used (strawberry, cherry / vanilla / patchouli, musk). Check box."
+  },
+  {
+   "barcode": "6293708020263",
+   "title": "Ajmal Alcheme Eau de Parfum 90ml",
+   "reason": "SIZE: supplier says 100ml but EAN match (Anabis) + Ajmal brand sites + FragranceNet say 90ml – listed as 90ml; also notes conflict with Anabis. Check bottle."
+  },
+  {
+   "barcode": "6293708019540",
+   "title": "Ajmal Exquisite Essence Eau de Parfum 100ml",
+   "reason": "Notes: Ferwer + Cosmetify agree (used) but EAN-matched Anabis gives a different pyramid. Check box."
+  },
+  {
+   "barcode": "6293708019557",
+   "title": "Ajmal Noble Notes Eau de Parfum 100ml",
+   "reason": "Notes: FWB + Cosmetify agree (used) but EAN-matched Anabis (and Parfumo) give different pyramids. Check box."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Website Stock A3772:B3774 briefly received an incomplete write (placeholder text in A3774) and was immediately overwritten with the correct A3772:B3781 values; verified by read-back."
+ ]
+}

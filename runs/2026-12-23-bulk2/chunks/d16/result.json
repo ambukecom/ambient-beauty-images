@@ -1,0 +1,78 @@
+{
+ "created": [
+  {
+   "barcode": "0085715261861",
+   "title": "Hollister Feelin' Good For Him Eau de Toilette 50ml Gift Set with Shower Gel",
+   "product_id": "16163214557524",
+   "variant_id": "59116640567636",
+   "inventory_item_id": "60125924655444",
+   "status": "done",
+   "handle": "hollister-feelin-good-for-him-eau-de-toilette-50ml-gift-set-with-shower-gel",
+   "prod_row": 2120
+  },
+  {
+   "barcode": "0085715268112",
+   "title": "Hollister Festival Nite For Her Eau de Parfum 100ml",
+   "product_id": "16163214721364",
+   "variant_id": "59116641222996",
+   "inventory_item_id": "60125925278036",
+   "status": "done",
+   "handle": "hollister-festival-nite-for-her-eau-de-parfum-100ml",
+   "prod_row": 2121
+  },
+  {
+   "barcode": "0085715268013",
+   "title": "Hollister Festival Vibes For Her Eau de Parfum 100ml",
+   "product_id": "16163215212884",
+   "variant_id": "59116641780052",
+   "inventory_item_id": "60125925835092",
+   "status": "needs-review",
+   "handle": "hollister-festival-vibes-for-her-eau-de-parfum-100ml",
+   "prod_row": 2122
+  },
+  {
+   "barcode": "0085715261014",
+   "title": "Hollister Wave For Her Eau de Parfum 100ml",
+   "product_id": "16163219702100",
+   "variant_id": "59116656394580",
+   "inventory_item_id": "60125940482388",
+   "status": "done",
+   "handle": "hollister-wave-for-her-eau-de-parfum-100ml",
+   "prod_row": 2123
+  },
+  {
+   "barcode": "0085715261779",
+   "title": "Hollister Wave For Him Eau de Toilette 50ml + 15ml Gift Set",
+   "product_id": "16163219767636",
+   "variant_id": "59116656460116",
+   "inventory_item_id": "60125940515156",
+   "status": "done",
+   "handle": "hollister-wave-for-him-eau-de-toilette-50ml-15ml-gift-set",
+   "prod_row": 2124
+  },
+  {
+   "barcode": "0737052189765",
+   "title": "Hugo Boss Boss Bottled Eau de Toilette 200ml",
+   "product_id": "16163219800404",
+   "variant_id": "59116656492884",
+   "inventory_item_id": "60125940580692",
+   "status": "done",
+   "handle": "hugo-boss-boss-bottled-eau-de-toilette-200ml",
+   "prod_row": 2125
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0085715268013",
+   "title": "Hollister Festival Vibes For Her Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW – ingredient warning: the Lookfantastic page (12611919) INCI list includes Butylphenyl Methylpropional (BMHCA/lilial), prohibited in cosmetics in the UK/EU since 2022. No Safety Gate / gov.uk recall naming Hollister found (Savers recall 2605-0070 and gov.je recalls checked), but please check the batch/packaging INCI of the supplier stock before activating."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

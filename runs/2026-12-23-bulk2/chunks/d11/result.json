@@ -1,0 +1,132 @@
+{
+ "created": [
+  {
+   "barcode": "0849017015504",
+   "title": "Ellen Tracy English Garden Pink Peony Eau de Parfum 100ml",
+   "product_id": "16163221799252",
+   "variant_id": "59116666093908",
+   "inventory_item_id": "60125950181716",
+   "status": "needs-review",
+   "handle": "ellen-tracy-english-garden-pink-peony-eau-de-parfum-100ml",
+   "prod_row": 2081
+  },
+  {
+   "barcode": "0849017015498",
+   "title": "Ellen Tracy English Garden Sweet Pea Eau de Parfum 100ml",
+   "product_id": "16163221930324",
+   "variant_id": "59116667142484",
+   "inventory_item_id": "60125951230292",
+   "status": "done",
+   "handle": "ellen-tracy-english-garden-sweet-pea-eau-de-parfum-100ml",
+   "prod_row": 2082
+  },
+  {
+   "barcode": "0849017014613",
+   "title": "Ellen Tracy Quilted Magnolia Eau de Parfum 100ml",
+   "product_id": "16163222028628",
+   "variant_id": "59116667240788",
+   "inventory_item_id": "60125951328596",
+   "status": "needs-review",
+   "handle": "ellen-tracy-quilted-magnolia-eau-de-parfum-100ml",
+   "prod_row": 2083
+  },
+  {
+   "barcode": "6294015151701",
+   "title": "Flavia Blackart Rouge Intense Eau de Parfum 100ml",
+   "product_id": "16163222094164",
+   "variant_id": "59116667306324",
+   "inventory_item_id": "60125951394132",
+   "status": "done",
+   "handle": "flavia-blackart-rouge-intense-eau-de-parfum-100ml",
+   "prod_row": 2084
+  },
+  {
+   "barcode": "6294015151725",
+   "title": "Flavia Cherry Lust Eau de Parfum 100ml",
+   "product_id": "16163222585684",
+   "variant_id": "59116668813652",
+   "inventory_item_id": "60125952901460",
+   "status": "done",
+   "handle": "flavia-cherry-lust-eau-de-parfum-100ml",
+   "prod_row": 2085
+  },
+  {
+   "barcode": "6294015157017",
+   "title": "Flavia Initial Eau de Parfum 100ml",
+   "product_id": "16163227631956",
+   "variant_id": "59116696273236",
+   "inventory_item_id": "60125980361044",
+   "status": "done",
+   "handle": "flavia-initial-eau-de-parfum-100ml",
+   "prod_row": 2086
+  },
+  {
+   "barcode": "6294015151749",
+   "title": "Flavia Koral Eau de Parfum 100ml",
+   "product_id": "16163227763028",
+   "variant_id": "59116696437076",
+   "inventory_item_id": "60125980524884",
+   "status": "done",
+   "handle": "flavia-koral-eau-de-parfum-100ml",
+   "prod_row": 2087
+  },
+  {
+   "barcode": "6294015129083",
+   "title": "Flavia Leather Noir Eau de Parfum 100ml",
+   "product_id": "16163227926868",
+   "variant_id": "59116696600916",
+   "inventory_item_id": "60125980688724",
+   "status": "done",
+   "handle": "flavia-leather-noir-eau-de-parfum-100ml",
+   "prod_row": 2088
+  },
+  {
+   "barcode": "6294015151763",
+   "title": "Flavia Peach Honey Eau de Parfum 100ml",
+   "product_id": "16163228025172",
+   "variant_id": "59116696699220",
+   "inventory_item_id": "60125980787028",
+   "status": "done",
+   "handle": "flavia-peach-honey-eau-de-parfum-100ml",
+   "prod_row": 2089
+  },
+  {
+   "barcode": "6294015151770",
+   "title": "Flavia Rose & Oud Eau de Parfum 90ml",
+   "product_id": "16163228090708",
+   "variant_id": "59116696797524",
+   "inventory_item_id": "60125980885332",
+   "status": "needs-review",
+   "handle": "flavia-rose-oud-eau-de-parfum-90ml",
+   "prod_row": 2090
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0849017015504",
+   "title": "Ellen Tracy English Garden Pink Peony Eau de Parfum 100ml",
+   "reason": "Fragrance pyramids differ between TJ Hughes and The Perfume Spot (EAN match); only agreed notes listed."
+  },
+  {
+   "barcode": "0849017014613",
+   "title": "Ellen Tracy Quilted Magnolia Eau de Parfum 100ml",
+   "reason": "EAN sold in US as \"Magnolia by Ellen Tracy\" (no Quilted); pyramids differ; only agreed notes listed. Check pack name."
+  },
+  {
+   "barcode": "6294015151770",
+   "title": "Flavia Rose & Oud Eau de Parfum 90ml",
+   "reason": "Two conflicting pyramids online; used Notino(EAN)+ScentVerdict+FragranceNet version which has no oud note; size 90ml vs 100ml on some sites."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No EU Safety Gate / UK OPSS alert found for any of the 10 EANs.",
+  "Koral and Leather Noir: supplier Unisex kept; some retailers market them for men (in notes)."
+ ]
+}

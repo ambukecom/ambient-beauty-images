@@ -1,0 +1,13 @@
+63 143 done Louis Cardin Original Oud Eau de Parfum 100ml
+66 146 needs-review Louis Cardin Oud Forever Eau de Parfum 80ml
+60 151 done Louis Cardin Pink Cloud Eau de Parfum 100ml
+58 147 done Louis Cardin Safar Eau de Parfum 100ml
+61 153 done Louis Cardin Sama Al Emarat Eau de Parfum 100ml
+67 154 done Louis Cardin Spicy Vetiver Eau de Parfum 100ml
+Louis Cardin Original Oud Eau de Parfum 100ml | 63 143
+Louis Cardin Oud Forever Eau de Parfum 80ml | 66 146
+Louis Cardin Pink Cloud Eau de Parfum 100ml | 60 151
+Louis Cardin Safar Eau de Parfum 100ml | 58 147
+Louis Cardin Sama Al Emarat Eau de Parfum 100ml | 61 153
+Louis Cardin Spicy Vetiver Eau de Parfum 100ml | 67 154
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

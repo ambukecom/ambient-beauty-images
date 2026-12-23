@@ -1,0 +1,83 @@
+{
+ "created": [
+  {
+   "barcode": "3014230021237",
+   "title": "Brut Original Aftershave Lotion 100ml",
+   "product_id": "16163131097428",
+   "variant_id": "59116264948052",
+   "inventory_item_id": "60125545070932",
+   "status": "done",
+   "handle": "brut-original-aftershave-lotion-100ml",
+   "prod_row": 2016
+  },
+  {
+   "barcode": "9362014005565",
+   "title": "Bujairami Honcho Eau de Parfum 100ml",
+   "product_id": "16163131294036",
+   "variant_id": "59116265144660",
+   "inventory_item_id": "60125545267540",
+   "status": "needs-review",
+   "handle": "bujairami-honcho-eau-de-parfum-100ml",
+   "prod_row": 2017
+  },
+  {
+   "barcode": "9362014000461",
+   "title": "Bujairami Madness Eau de Parfum 100ml",
+   "product_id": "16163131392340",
+   "variant_id": "59116265800020",
+   "inventory_item_id": "60125545922900",
+   "status": "needs-review",
+   "handle": "bujairami-madness-eau-de-parfum-100ml",
+   "prod_row": 2018
+  },
+  {
+   "barcode": "0783320411915",
+   "title": "Bvlgari Man In Black Eau de Parfum 100ml Gift Set with 15ml Eau de Parfum",
+   "product_id": "16163144106324",
+   "variant_id": "59116295389524",
+   "inventory_item_id": "60125575512404",
+   "status": "done",
+   "handle": "bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum",
+   "prod_row": 2019
+  },
+  {
+   "barcode": "8411061043868",
+   "title": "Carolina Herrera 212 Men Eau de Toilette 100ml",
+   "product_id": "16163144237396",
+   "variant_id": "59116295553364",
+   "inventory_item_id": "60125575676244",
+   "status": "done",
+   "handle": "carolina-herrera-212-men-eau-de-toilette-100ml",
+   "prod_row": 2020
+  },
+  {
+   "barcode": "5050456522798",
+   "title": "Cerruti 1881 Pour Homme Aftershave Lotion 100ml",
+   "product_id": "16163144401236",
+   "variant_id": "59116296274260",
+   "inventory_item_id": "60125576397140",
+   "status": "done",
+   "handle": "cerruti-1881-pour-homme-aftershave-lotion-100ml",
+   "prod_row": 2021
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "9362014005565",
+   "title": "Bujairami Honcho Eau de Parfum 100ml",
+   "reason": "Notes pyramid only on one source (Arabic Parfums); listing kept general; EAN not found online"
+  },
+  {
+   "barcode": "9362014000461",
+   "title": "Bujairami Madness Eau de Parfum 100ml",
+   "reason": "Notes only on one source (FilledWithBarakah); listing kept general; supplier gender Unisex but retailers say men; EAN not found online"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

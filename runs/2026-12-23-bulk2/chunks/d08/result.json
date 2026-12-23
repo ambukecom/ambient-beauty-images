@@ -1,0 +1,127 @@
+{
+ "created": [
+  {
+   "barcode": "5425017736028",
+   "title": "Cuba Chic Eau de Parfum 100ml",
+   "product_id": "16163155378516",
+   "variant_id": "59116326814036",
+   "inventory_item_id": "60125606936916",
+   "status": "needs-review",
+   "handle": "cuba-chic-eau-de-parfum-100ml",
+   "prod_row": 2051
+  },
+  {
+   "barcode": "5425039222998",
+   "title": "Cuba Touch Eau de Parfum 100ml",
+   "product_id": "16163155509588",
+   "variant_id": "59116327436628",
+   "inventory_item_id": "60125607559508",
+   "status": "done",
+   "handle": "cuba-touch-eau-de-parfum-100ml",
+   "prod_row": 2052
+  },
+  {
+   "barcode": "5425039222844",
+   "title": "Cuba Fierce Eau de Toilette 100ml",
+   "product_id": "16163155640660",
+   "variant_id": "59116327567700",
+   "inventory_item_id": "60125607690580",
+   "status": "done",
+   "handle": "cuba-fierce-eau-de-toilette-100ml",
+   "prod_row": 2053
+  },
+  {
+   "barcode": "3614273587716",
+   "title": "Diesel Only The Brave Eau de Toilette 125ml Gift Set with 35ml Eau de Toilette",
+   "product_id": "16163155804500",
+   "variant_id": "59116327698772",
+   "inventory_item_id": "60125607821652",
+   "status": "done",
+   "handle": "diesel-only-the-brave-eau-de-toilette-125ml-gift-set-with-35ml-eau-de-toilette",
+   "prod_row": 2054
+  },
+  {
+   "barcode": "0085715961198",
+   "title": "DKNY Be Delicious Fresh Blossom Eau de Parfum 100ml Gift Set with Body Mist and Pouch",
+   "product_id": "16163155902804",
+   "variant_id": "59116328681812",
+   "inventory_item_id": "60125608804692",
+   "status": "done",
+   "handle": "dkny-be-delicious-fresh-blossom-eau-de-parfum-100ml-gift-set-with-body-mist-and-pouch",
+   "prod_row": 2055
+  },
+  {
+   "barcode": "3423473005353",
+   "title": "Dolce & Gabbana Dolce Shine Eau de Parfum 75ml",
+   "product_id": "16163168158036",
+   "variant_id": "59116366659924",
+   "inventory_item_id": "60125646782804",
+   "status": "done",
+   "handle": "dolce-gabbana-dolce-shine-eau-de-parfum-75ml",
+   "prod_row": 2056
+  },
+  {
+   "barcode": "8057971183937",
+   "title": "Dolce & Gabbana K Eau de Parfum 200ml",
+   "product_id": "16163168387412",
+   "variant_id": "59116367085908",
+   "inventory_item_id": "60125646979412",
+   "status": "done",
+   "handle": "dolce-gabbana-k-eau-de-parfum-200ml",
+   "prod_row": 2057
+  },
+  {
+   "barcode": "8054754407235",
+   "title": "Dolce & Gabbana Light Blue Capri In Love Eau de Parfum 100ml",
+   "product_id": "16163168420180",
+   "variant_id": "59116367118676",
+   "inventory_item_id": "60125647241556",
+   "status": "done",
+   "handle": "dolce-gabbana-light-blue-capri-in-love-eau-de-parfum-100ml",
+   "prod_row": 2058
+  },
+  {
+   "barcode": "8057971183661",
+   "title": "Dolce & Gabbana Q Eau de Parfum 100ml",
+   "product_id": "16163168551252",
+   "variant_id": "59116367249748",
+   "inventory_item_id": "60125647372628",
+   "status": "done",
+   "handle": "dolce-gabbana-q-eau-de-parfum-100ml",
+   "prod_row": 2059
+  },
+  {
+   "barcode": "8057971185481",
+   "title": "Dolce & Gabbana Q Eau de Parfum 100ml Gift Set with 10ml Travel Spray",
+   "product_id": "16163168616788",
+   "variant_id": "59116369051988",
+   "inventory_item_id": "60125647405396",
+   "status": "needs-review",
+   "handle": "dolce-gabbana-q-eau-de-parfum-100ml-gift-set-with-10ml-travel-spray",
+   "prod_row": 2060
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5425017736028",
+   "title": "Cuba Chic Eau de Parfum 100ml",
+   "reason": "2023 EU safety warning (Ferwer) on Cuba Chic batches A5548/A6981/A7865 containing banned BMHCA/lilial – check batch code on stock before publishing."
+  },
+  {
+   "barcode": "8057971185481",
+   "title": "Dolce & Gabbana Q Eau de Parfum 100ml Gift Set with 10ml Travel Spray",
+   "reason": "Supplier gender Unisex kept, but D&G/retailers market Q as women's – confirm gender."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "All 10 created as DRAFT; no duplicates found (barcode + title checks). Parfumo Dolce Shine page returned nonsense note names – ignored.",
+  "EANs not confirmed online for Diesel OTB set, K 200ml, Capri In Love, Q EDP, Q set, Dolce Shine (alt EAN 8057971180042 confirmed) – facts from other sources."
+ ]
+}

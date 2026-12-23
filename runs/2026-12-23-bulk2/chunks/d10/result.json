@@ -1,0 +1,138 @@
+{
+ "created": [
+  {
+   "barcode": "8011003862740",
+   "title": "DSquared² Red Wood Eau de Toilette 100ml Gift Set with 150ml Body Lotion",
+   "product_id": "16163226616148",
+   "variant_id": "59116692898132",
+   "inventory_item_id": "60125976985940",
+   "status": "done",
+   "handle": "dsquared2-red-wood-eau-de-toilette-100ml-gift-set-with-150ml-body-lotion",
+   "prod_row": 2071
+  },
+  {
+   "barcode": "7640233340257",
+   "title": "Elie Saab Girl of Now Shine Eau de Parfum 90ml",
+   "product_id": "16163226714452",
+   "variant_id": "59116694339924",
+   "inventory_item_id": "60125977051476",
+   "status": "done",
+   "handle": "elie-saab-girl-of-now-shine-eau-de-parfum-90ml",
+   "prod_row": 2072
+  },
+  {
+   "barcode": "0085805254476",
+   "title": "Elizabeth Arden Green Tea Citron Freesia Eau de Toilette 100ml",
+   "product_id": "16163226812756",
+   "variant_id": "59116694405460",
+   "inventory_item_id": "60125978493268",
+   "status": "done",
+   "handle": "elizabeth-arden-green-tea-citron-freesia-eau-de-toilette-100ml",
+   "prod_row": 2073
+  },
+  {
+   "barcode": "0085805120900",
+   "title": "Elizabeth Arden Splendor Eau de Parfum 125ml",
+   "product_id": "16163226878292",
+   "variant_id": "59116694503764",
+   "inventory_item_id": "60125978591572",
+   "status": "done",
+   "handle": "elizabeth-arden-splendor-eau-de-parfum-125ml",
+   "prod_row": 2074
+  },
+  {
+   "barcode": "0719346125536",
+   "title": "Elizabeth Taylor Passion for Men Eau de Cologne 118ml",
+   "product_id": "16163226976596",
+   "variant_id": "59116694569300",
+   "inventory_item_id": "60125978657108",
+   "status": "done",
+   "handle": "elizabeth-taylor-passion-for-men-eau-de-cologne-118ml",
+   "prod_row": 2075
+  },
+  {
+   "barcode": "0849017016723",
+   "title": "Ellen Tracy Candy Apple Eau de Parfum 100ml",
+   "product_id": "16163231367508",
+   "variant_id": "59116713279828",
+   "inventory_item_id": "60125997367636",
+   "status": "needs-review",
+   "handle": "ellen-tracy-candy-apple-eau-de-parfum-100ml",
+   "prod_row": 2076
+  },
+  {
+   "barcode": "0849017015399",
+   "title": "Ellen Tracy Dream Florals Pink Daisy Eau de Parfum 100ml",
+   "product_id": "16163231400276",
+   "variant_id": "59116713312596",
+   "inventory_item_id": "60125997400404",
+   "status": "needs-review",
+   "handle": "ellen-tracy-dream-florals-pink-daisy-eau-de-parfum-100ml",
+   "prod_row": 2077
+  },
+  {
+   "barcode": "0849017015382",
+   "title": "Ellen Tracy Dream Florals Purple Rose Eau de Parfum 100ml",
+   "product_id": "16163231465812",
+   "variant_id": "59116713378132",
+   "inventory_item_id": "60125997465940",
+   "status": "needs-review",
+   "handle": "ellen-tracy-dream-florals-purple-rose-eau-de-parfum-100ml",
+   "prod_row": 2078
+  },
+  {
+   "barcode": "0849017015375",
+   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml",
+   "product_id": "16163231531348",
+   "variant_id": "59116713410900",
+   "inventory_item_id": "60125997498708",
+   "status": "needs-review",
+   "handle": "ellen-tracy-dream-florals-red-dahlia-eau-de-parfum-100ml",
+   "prod_row": 2079
+  },
+  {
+   "barcode": "0849017015405",
+   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+   "product_id": "16163231596884",
+   "variant_id": "59116714361172",
+   "inventory_item_id": "60125998448980",
+   "status": "needs-review",
+   "handle": "ellen-tracy-dream-florals-red-dahlia-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion",
+   "prod_row": 2080
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0849017016723",
+   "title": "Ellen Tracy Candy Apple Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015399",
+   "title": "Ellen Tracy Dream Florals Pink Daisy Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015382",
+   "title": "Ellen Tracy Dream Florals Purple Rose Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015375",
+   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015405",
+   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,87 @@
+{
+ "created": [
+  {
+   "barcode": "3700675120016",
+   "title": "Hayari Amour Elegant Eau de Parfum 100ml",
+   "product_id": "16163218686292",
+   "variant_id": "59116654461268",
+   "inventory_item_id": "60125938549076",
+   "status": "done",
+   "handle": "hayari-amour-elegant-eau-de-parfum-100ml",
+   "prod_row": 2113
+  },
+  {
+   "barcode": "3700675120023",
+   "title": "Hayari Fehom Eau de Parfum 100ml",
+   "product_id": "16163218784596",
+   "variant_id": "59116655313236",
+   "inventory_item_id": "60125938614612",
+   "status": "done",
+   "handle": "hayari-fehom-eau-de-parfum-100ml",
+   "prod_row": 2114
+  },
+  {
+   "barcode": "3700675100056",
+   "title": "Hayari Goldy Eau de Parfum 100ml",
+   "product_id": "16163218882900",
+   "variant_id": "59116655411540",
+   "inventory_item_id": "60125939499348",
+   "status": "done",
+   "handle": "hayari-goldy-eau-de-parfum-100ml",
+   "prod_row": 2115
+  },
+  {
+   "barcode": "3700675104146",
+   "title": "Hayari Le Paradis de l'Homme Eau de Parfum 100ml",
+   "product_id": "16163218981204",
+   "variant_id": "59116655509844",
+   "inventory_item_id": "60125939597652",
+   "status": "done",
+   "handle": "hayari-le-paradis-de-lhomme-eau-de-parfum-100ml",
+   "prod_row": 2116
+  },
+  {
+   "barcode": "3700675130008",
+   "title": "Hayari New Oud Eau de Parfum 100ml",
+   "product_id": "16163219079508",
+   "variant_id": "59116655608148",
+   "inventory_item_id": "60125939695956",
+   "status": "done",
+   "handle": "hayari-new-oud-eau-de-parfum-100ml",
+   "prod_row": 2117
+  },
+  {
+   "barcode": "3700675100001",
+   "title": "Hayari Only For Her Eau de Parfum 100ml",
+   "product_id": "16163221864788",
+   "variant_id": "59116667076948",
+   "inventory_item_id": "60125951164756",
+   "status": "done",
+   "handle": "hayari-only-for-her-eau-de-parfum-100ml",
+   "prod_row": 2118
+  },
+  {
+   "barcode": "3700675104078",
+   "title": "Hayari Only For Him Eau de Parfum 100ml",
+   "product_id": "16163222061396",
+   "variant_id": "59116667273556",
+   "inventory_item_id": "60125951361364",
+   "status": "done",
+   "handle": "hayari-only-for-him-eau-de-parfum-100ml",
+   "prod_row": 2119
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No EU Safety Gate / UK OPSS alert found for Hayari; none marked needs-review for safety.",
+  "Daily Plan J held the placeholder \"planned\"; replaced with \"drafted\" as the brief instructs.",
+  "Goldy and Le Paradis de l'Homme show only Heart/Base tiers (no top notes agreed by 2 sources)."
+ ]
+}

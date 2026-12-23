@@ -1,0 +1,83 @@
+{
+ "created": [
+  {
+   "barcode": "3355991001671",
+   "title": "Jacques Bogart Silver Scent Platinum Eau de Parfum 100ml",
+   "product_id": "16163273998676",
+   "variant_id": "59117007602004",
+   "inventory_item_id": "60126293852500",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-platinum-eau-de-parfum-100ml",
+   "prod_row": 2152
+  },
+  {
+   "barcode": "6294015119404",
+   "title": "Just Jack Italian Leather Eau de Parfum 100ml",
+   "product_id": "16163274031444",
+   "variant_id": "59117008290132",
+   "inventory_item_id": "60126294540628",
+   "status": "done",
+   "handle": "just-jack-italian-leather-eau-de-parfum-100ml",
+   "prod_row": 2153
+  },
+  {
+   "barcode": "6294015175875",
+   "title": "Just Jack Patchouli Eau de Parfum 100ml",
+   "product_id": "16163274195284",
+   "variant_id": "59117008355668",
+   "inventory_item_id": "60126294606164",
+   "status": "needs-review",
+   "handle": "just-jack-patchouli-eau-de-parfum-100ml",
+   "prod_row": 2154
+  },
+  {
+   "barcode": "6294015175882",
+   "title": "Just Jack Vetiver Eau de Parfum 100ml",
+   "product_id": "16163275997524",
+   "variant_id": "59117021102420",
+   "inventory_item_id": "60126310105428",
+   "status": "done",
+   "handle": "just-jack-vetiver-eau-de-parfum-100ml",
+   "prod_row": 2155
+  },
+  {
+   "barcode": "3386460130066",
+   "title": "Karl Lagerfeld Vienna Opera Eau de Toilette 100ml",
+   "product_id": "16163276030292",
+   "variant_id": "59117021921620",
+   "inventory_item_id": "60126310924628",
+   "status": "needs-review",
+   "handle": "karl-lagerfeld-vienna-opera-eau-de-toilette-100ml",
+   "prod_row": 2156
+  },
+  {
+   "barcode": "0737052413174",
+   "title": "Lacoste Eau de Lacoste L.12.12 Blanc Eau de Toilette 100ml",
+   "product_id": "16163276063060",
+   "variant_id": "59117022052692",
+   "inventory_item_id": "60126311645524",
+   "status": "done",
+   "handle": "lacoste-eau-de-lacoste-l1212-blanc-eau-de-toilette-100ml",
+   "prod_row": 2157
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6294015175875",
+   "title": "Just Jack Patchouli Eau de Parfum 100ml",
+   "reason": "Gender: supplier says Women (kept) but Rackhams/Cosmetify list it under men – confirm gender."
+  },
+  {
+   "barcode": "3386460130066",
+   "title": "Karl Lagerfeld Vienna Opera Eau de Toilette 100ml",
+   "reason": "Gender: supplier says Unisex (kept) but all sources (Notino, Parfumo, Fragrance Direct) sell it as a men's fragrance – confirm gender."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

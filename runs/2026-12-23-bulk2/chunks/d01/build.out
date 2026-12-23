@@ -1,0 +1,21 @@
+55 147 needs-review Ajmal Qadar Eau de Parfum 100ml
+57 150 done Ajmal Raindrops Eau de Parfum 50ml
+53 152 needs-review Ajmal Ruh Eau de Parfum 100ml
+60 146 done Alyssa Ashley Ambre Gris Eau de Parfum 100ml
+59 150 done Alyssa Ashley White Musk Eau de Parfum 100ml
+67 145 done Angel Schlesser Immense Peony Eau de Toilette 150ml
+64 148 needs-review Angel Schlesser Les Eaux d'un Instant Absolu Deep Leather Eau de Parfum 100ml
+65 153 done Angel Schlesser Les Eaux d'un Instant Joyful Nashi Bloom Eau de Toilette 150ml
+68 153 done Angel Schlesser Les Eaux d'un Instant Mediterranean Cypress Eau de Toilette 150ml
+65 154 done Angel Schlesser Pour Elle Sensuelle Eau de Parfum 100ml
+Ajmal Qadar Eau de Parfum 100ml | 55 147
+Ajmal Raindrops Eau de Parfum 50ml | 57 150
+Ajmal Ruh Eau de Parfum 100ml | 53 152
+Alyssa Ashley Ambre Gris Eau de Parfum 100ml | 60 146
+Alyssa Ashley White Musk Eau de Parfum 100ml | 59 150
+Angel Schlesser Immense Peony Eau de Toilette 150ml | 67 145
+Angel Schlesser Les Eaux d'un Instant Absolu Deep Leather Eau de Parfum 100ml | 64 148
+Angel Schlesser Les Eaux d'un Instant Joyful Nashi Bloom Eau de Toilette 150ml | 65 153
+Angel Schlesser Les Eaux d'un Instant Mediterranean Cypress Eau de Toilette 150ml | 68 153
+Angel Schlesser Pour Elle Sensuelle Eau de Parfum 100ml | 65 154
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

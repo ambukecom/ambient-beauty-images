@@ -1,0 +1,138 @@
+{
+ "created": [
+  {
+   "barcode": "0849017010615",
+   "title": "Izod Legacy Blue Eau de Toilette 100ml",
+   "product_id": "16163234840916",
+   "variant_id": "59116742574420",
+   "inventory_item_id": "60126026662228",
+   "status": "done",
+   "handle": "izod-legacy-blue-eau-de-toilette-100ml",
+   "prod_row": 2133
+  },
+  {
+   "barcode": "0849017013340",
+   "title": "Izod Legacy Blue Eau de Toilette 100ml Gift Set with Body Spray",
+   "product_id": "16163235004756",
+   "variant_id": "59116742738260",
+   "inventory_item_id": "60126026826068",
+   "status": "needs-review",
+   "handle": "izod-legacy-blue-eau-de-toilette-100ml-gift-set-with-body-spray",
+   "prod_row": 2134
+  },
+  {
+   "barcode": "0849017013609",
+   "title": "Izod Breeze Eau de Toilette 100ml",
+   "product_id": "16163235135828",
+   "variant_id": "59116742869332",
+   "inventory_item_id": "60126026957140",
+   "status": "needs-review",
+   "handle": "izod-breeze-eau-de-toilette-100ml",
+   "prod_row": 2135
+  },
+  {
+   "barcode": "0849017013838",
+   "title": "Izod Eau de Toilette Miniature Gift Set 4 x 15ml",
+   "product_id": "16163235234132",
+   "variant_id": "59116742967636",
+   "inventory_item_id": "60126027055444",
+   "status": "needs-review",
+   "handle": "izod-eau-de-toilette-miniature-gift-set-4-x-15ml",
+   "prod_row": 2136
+  },
+  {
+   "barcode": "0849017010592",
+   "title": "Izod Legacy Green Eau de Toilette 100ml",
+   "product_id": "16163235397972",
+   "variant_id": "59116744704340",
+   "inventory_item_id": "60126027186516",
+   "status": "needs-review",
+   "handle": "izod-legacy-green-eau-de-toilette-100ml",
+   "prod_row": 2137
+  },
+  {
+   "barcode": "0849017008254",
+   "title": "Izod Eau de Toilette 100ml",
+   "product_id": "16163240837460",
+   "variant_id": "59116770459988",
+   "inventory_item_id": "60126054547796",
+   "status": "done",
+   "handle": "izod-eau-de-toilette-100ml",
+   "prod_row": 2138
+  },
+  {
+   "barcode": "0849017008971",
+   "title": "Izod Eau de Toilette 125ml Gift Set with 15ml EDT and Body Spray",
+   "product_id": "16163240902996",
+   "variant_id": "59116771869012",
+   "inventory_item_id": "60126055956820",
+   "status": "needs-review",
+   "handle": "izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray",
+   "prod_row": 2139
+  },
+  {
+   "barcode": "0849017010622",
+   "title": "Izod Legacy Red Eau de Toilette 100ml",
+   "product_id": "16163241001300",
+   "variant_id": "59116771967316",
+   "inventory_item_id": "60126056055124",
+   "status": "needs-review",
+   "handle": "izod-legacy-red-eau-de-toilette-100ml",
+   "prod_row": 2140
+  },
+  {
+   "barcode": "0849017010608",
+   "title": "Izod Legacy White Eau de Toilette 100ml",
+   "product_id": "16163241066836",
+   "variant_id": "59116772032852",
+   "inventory_item_id": "60126056120660",
+   "status": "needs-review",
+   "handle": "izod-legacy-white-eau-de-toilette-100ml",
+   "prod_row": 2141
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0849017013340",
+   "title": "Izod Legacy Blue Eau de Toilette 100ml Gift Set with Body Spray",
+   "reason": "set barcode and exact contents not confirmed by a retailer"
+  },
+  {
+   "barcode": "0849017013609",
+   "title": "Izod Breeze Eau de Toilette 100ml",
+   "reason": "weak, conflicting note data"
+  },
+  {
+   "barcode": "0849017013838",
+   "title": "Izod Eau de Toilette Miniature Gift Set 4 x 15ml",
+   "reason": "confirm whether the 4th mini is Legacy Blue or the original Izod"
+  },
+  {
+   "barcode": "0849017010592",
+   "title": "Izod Legacy Green Eau de Toilette 100ml",
+   "reason": "retailer pyramids differ a lot"
+  },
+  {
+   "barcode": "0849017008971",
+   "title": "Izod Eau de Toilette 125ml Gift Set with 15ml EDT and Body Spray",
+   "reason": "confirm EDT size and which fragrance"
+  },
+  {
+   "barcode": "0849017010622",
+   "title": "Izod Legacy Red Eau de Toilette 100ml",
+   "reason": "retailer pyramids differ a lot"
+  },
+  {
+   "barcode": "0849017010608",
+   "title": "Izod Legacy White Eau de Toilette 100ml",
+   "reason": "EAN not confirmed and retailer pyramids differ"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

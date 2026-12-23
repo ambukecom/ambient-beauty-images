@@ -1,0 +1,91 @@
+{
+ "created": [
+  {
+   "barcode": "0719346701648",
+   "title": "Giorgio Beverly Hills G Eau de Parfum 90ml",
+   "product_id": "16163226190164",
+   "variant_id": "59116691915092",
+   "inventory_item_id": "60125976002900",
+   "status": "done",
+   "handle": "giorgio-beverly-hills-g-eau-de-parfum-90ml",
+   "prod_row": 2100
+  },
+  {
+   "barcode": "0716393009581",
+   "title": "Giorgio Beverly Hills Giorgio Yellow Eau de Toilette 90ml",
+   "product_id": "16163226288468",
+   "variant_id": "59116692570452",
+   "inventory_item_id": "60125976658260",
+   "status": "done",
+   "handle": "giorgio-beverly-hills-giorgio-yellow-eau-de-toilette-90ml",
+   "prod_row": 2101
+  },
+  {
+   "barcode": "0719346536349",
+   "title": "Giorgio Beverly Hills Red for Men Eau de Toilette 100ml",
+   "product_id": "16163226419540",
+   "variant_id": "59116692701524",
+   "inventory_item_id": "60125976789332",
+   "status": "done",
+   "handle": "giorgio-beverly-hills-red-for-men-eau-de-toilette-100ml",
+   "prod_row": 2102
+  },
+  {
+   "barcode": "0716393009659",
+   "title": "Giorgio Beverly Hills Red Eau de Toilette 90ml",
+   "product_id": "16163226517844",
+   "variant_id": "59116692799828",
+   "inventory_item_id": "60125976887636",
+   "status": "done",
+   "handle": "giorgio-beverly-hills-red-eau-de-toilette-90ml",
+   "prod_row": 2103
+  },
+  {
+   "barcode": "0085715321305",
+   "title": "Guess by Marciano for Men Eau de Toilette 100ml",
+   "product_id": "16163230679380",
+   "variant_id": "59116708888916",
+   "inventory_item_id": "60125992943956",
+   "status": "needs-review",
+   "handle": "guess-by-marciano-for-men-eau-de-toilette-100ml",
+   "prod_row": 2104
+  },
+  {
+   "barcode": "0085715005014",
+   "title": "Guess Seductive Homme Eau de Toilette 100ml",
+   "product_id": "16163230744916",
+   "variant_id": "59116708954452",
+   "inventory_item_id": "60125993042260",
+   "status": "done",
+   "handle": "guess-seductive-homme-eau-de-toilette-100ml",
+   "prod_row": 2105
+  },
+  {
+   "barcode": "0085715326973",
+   "title": "Guess Sexy Skin Solar Warmth Fragrance Mist 250ml",
+   "product_id": "16163230810452",
+   "variant_id": "59116708987220",
+   "inventory_item_id": "60125993075028",
+   "status": "done",
+   "handle": "guess-sexy-skin-solar-warmth-fragrance-mist-250ml",
+   "prod_row": 2106
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0085715321305",
+   "title": "Guess by Marciano for Men Eau de Toilette 100ml",
+   "reason": "InfoCons Romania 11/04/2025 reports an EU dangerous-product alert (banned BMHCA/lilial) for 'Guess by Marciano' eau de parfum; batch/ingredients of this men's EDT need checking before activation."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Body mist hb-3-2-8-1 rejects shopify age-group metafield: dropped for Solar Warmth (retried OK)."
+ ]
+}

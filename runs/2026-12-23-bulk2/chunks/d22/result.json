@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "6290360598901",
+   "title": "Lattafa Fire On Ice Eau de Parfum 110ml",
+   "product_id": "16163277013332",
+   "variant_id": "59117042073940",
+   "inventory_item_id": "60126353686868",
+   "status": "done",
+   "handle": "lattafa-fire-on-ice-eau-de-parfum-110ml",
+   "prod_row": 2165
+  },
+  {
+   "barcode": "6299800205256",
+   "title": "Louis Cardin Beautiful You Eau de Parfum 100ml",
+   "product_id": "16163277111636",
+   "variant_id": "59117042336084",
+   "inventory_item_id": "60126355095892",
+   "status": "needs-review",
+   "handle": "louis-cardin-beautiful-you-eau-de-parfum-100ml",
+   "prod_row": 2166
+  },
+  {
+   "barcode": "6299800202064",
+   "title": "Louis Cardin Compassion 2 Irresistible Eau de Parfum 90ml",
+   "product_id": "16163277144404",
+   "variant_id": "59117043876180",
+   "inventory_item_id": "60126357913940",
+   "status": "done",
+   "handle": "louis-cardin-compassion-2-irresistible-eau-de-parfum-90ml",
+   "prod_row": 2167
+  },
+  {
+   "barcode": "6299800203351",
+   "title": "Louis Cardin Emerald Exclusif Eau de Parfum 100ml",
+   "product_id": "16163277177172",
+   "variant_id": "59117043941716",
+   "inventory_item_id": "60126358110548",
+   "status": "done",
+   "handle": "louis-cardin-emerald-exclusif-eau-de-parfum-100ml",
+   "prod_row": 2168
+  },
+  {
+   "barcode": "6299800200794",
+   "title": "Louis Cardin Ferocious Rosse Eau de Parfum 100ml",
+   "product_id": "16163277242708",
+   "variant_id": "59117044203860",
+   "inventory_item_id": "60126358667604",
+   "status": "needs-review",
+   "handle": "louis-cardin-ferocious-rosse-eau-de-parfum-100ml",
+   "prod_row": 2169
+  },
+  {
+   "barcode": "9911100199918",
+   "title": "Louis Cardin Illusion Eau de Parfum 100ml",
+   "product_id": "16163279569236",
+   "variant_id": "59117071073620",
+   "inventory_item_id": "60126398775636",
+   "status": "done",
+   "handle": "louis-cardin-illusion-eau-de-parfum-100ml",
+   "prod_row": 2170
+  },
+  {
+   "barcode": "6299800200206",
+   "title": "Louis Cardin Kings of Fortune Eau de Parfum 100ml",
+   "product_id": "16163279602004",
+   "variant_id": "59117071171924",
+   "inventory_item_id": "60126398906708",
+   "status": "done",
+   "handle": "louis-cardin-kings-of-fortune-eau-de-parfum-100ml",
+   "prod_row": 2171
+  },
+  {
+   "barcode": "6299800203955",
+   "title": "Louis Cardin Le Vert Eau de Parfum 100ml",
+   "product_id": "16163279700308",
+   "variant_id": "59117072417108",
+   "inventory_item_id": "60126400217428",
+   "status": "done",
+   "handle": "louis-cardin-le-vert-eau-de-parfum-100ml",
+   "prod_row": 2172
+  },
+  {
+   "barcode": "6299800203221",
+   "title": "Louis Cardin Misa Magribi Eau de Parfum 100ml",
+   "product_id": "16163279765844",
+   "variant_id": "59117072482644",
+   "inventory_item_id": "60126400282964",
+   "status": "needs-review",
+   "handle": "louis-cardin-misa-magribi-eau-de-parfum-100ml",
+   "prod_row": 2173
+  },
+  {
+   "barcode": "6299800203702",
+   "title": "Louis Cardin Mogul Eau de Parfum 100ml",
+   "product_id": "16163279864148",
+   "variant_id": "59117072646484",
+   "inventory_item_id": "60126400381268",
+   "status": "done",
+   "handle": "louis-cardin-mogul-eau-de-parfum-100ml",
+   "prod_row": 2174
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6299800205256",
+   "title": "Louis Cardin Beautiful You Eau de Parfum 100ml",
+   "reason": "no top/heart/base pyramid found from any source"
+  },
+  {
+   "barcode": "6299800200794",
+   "title": "Louis Cardin Ferocious Rosse Eau de Parfum 100ml",
+   "reason": "full pyramid only on one source (Superdrug: bergamot, lemon, mandarin / jasmine, lily-of-the-valley, orris, rose / amber, cedarwood, musk)"
+  },
+  {
+   "barcode": "6299800203221",
+   "title": "Louis Cardin Misa Magribi Eau de Parfum 100ml",
+   "reason": "full pyramid only on one source (TJ Hughes: bergamot, cardamom / rose, orange blossom, aromatic accords / oud wood, amber, vanilla, musk; 2019; oriental woody)"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,78 @@
+{
+ "created": [
+  {
+   "barcode": "0810101502798",
+   "title": "Ariana Grande Cloud Pink Eau de Parfum 100ml",
+   "product_id": "gid://shopify/Product/16163122905428",
+   "variant_id": "gid://shopify/ProductVariant/59116235850068",
+   "inventory_item_id": "gid://shopify/InventoryItem/60125515972948",
+   "status": "DRAFT",
+   "handle": "ariana-grande-cloud-pink-eau-de-parfum-100ml",
+   "prod_row": 2010
+  },
+  {
+   "barcode": "6290360591575",
+   "title": "Asdaaf Sa'ud Eau de Parfum 100ml",
+   "product_id": "gid://shopify/Product/16163122970964",
+   "variant_id": "gid://shopify/ProductVariant/59116235915604",
+   "inventory_item_id": "gid://shopify/InventoryItem/60125516038484",
+   "status": "DRAFT",
+   "handle": "asdaaf-saud-eau-de-parfum-100ml",
+   "prod_row": 2011
+  },
+  {
+   "barcode": "3351500011469",
+   "title": "Azzaro Pour Homme Eau de Toilette 200ml",
+   "product_id": "gid://shopify/Product/16163123003732",
+   "variant_id": "gid://shopify/ProductVariant/59116235948372",
+   "inventory_item_id": "gid://shopify/InventoryItem/60125516071252",
+   "status": "DRAFT",
+   "handle": "azzaro-pour-homme-eau-de-toilette-200ml",
+   "prod_row": 2012
+  },
+  {
+   "barcode": "4011700902019",
+   "title": "Baldessarini Eau de Cologne Concentrée 75ml",
+   "product_id": "gid://shopify/Product/16163126903124",
+   "variant_id": "gid://shopify/ProductVariant/59116255773012",
+   "inventory_item_id": "gid://shopify/InventoryItem/60125535895892",
+   "status": "DRAFT",
+   "handle": "baldessarini-eau-de-cologne-concentree-75ml",
+   "prod_row": 2013
+  },
+  {
+   "barcode": "4011700911158",
+   "title": "Baldessarini Uomo Eau de Toilette 90ml",
+   "product_id": "gid://shopify/Product/16163127001428",
+   "variant_id": "gid://shopify/ProductVariant/59116256919892",
+   "inventory_item_id": "gid://shopify/InventoryItem/60125535961428",
+   "status": "DRAFT",
+   "handle": "baldessarini-uomo-eau-de-toilette-90ml",
+   "prod_row": 2014
+  },
+  {
+   "barcode": "3386460036757",
+   "title": "Boucheron Eau de Toilette 100ml",
+   "product_id": "gid://shopify/Product/16163127099732",
+   "variant_id": "gid://shopify/ProductVariant/59116257018196",
+   "inventory_item_id": "gid://shopify/InventoryItem/60125537141076",
+   "status": "DRAFT",
+   "handle": "boucheron-eau-de-toilette-100ml",
+   "prod_row": 2015
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6290360591575",
+   "title": "Asdaaf Sa'ud Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmed (3 retailers disagree); EAN not found online – general wording used"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

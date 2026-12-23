@@ -1,0 +1,119 @@
+{
+ "created": [
+  {
+   "barcode": "5056528409998",
+   "title": "Missguided Babe Dreams Eau de Parfum 80ml",
+   "product_id": "16163277832532",
+   "variant_id": "59117051511124",
+   "inventory_item_id": "60126371676500",
+   "status": "done",
+   "handle": "missguided-babe-dreams-eau-de-parfum-80ml",
+   "prod_row": 2181
+  },
+  {
+   "barcode": "5056528422591",
+   "title": "Missguided Babe Heat Eau de Parfum 80ml",
+   "product_id": "16163277865300",
+   "variant_id": "59117051543892",
+   "inventory_item_id": "60126372200788",
+   "status": "done",
+   "handle": "missguided-babe-heat-eau-de-parfum-80ml",
+   "prod_row": 2182
+  },
+  {
+   "barcode": "5055654036849",
+   "title": "Missguided Babe Night Eau de Parfum 80ml",
+   "product_id": "16163277930836",
+   "variant_id": "59117051707732",
+   "inventory_item_id": "60126372659540",
+   "status": "done",
+   "handle": "missguided-babe-night-eau-de-parfum-80ml",
+   "prod_row": 2183
+  },
+  {
+   "barcode": "5055654034920",
+   "title": "Missguided Babe Oud Eau de Parfum 80ml",
+   "product_id": "16163277963604",
+   "variant_id": "59117051806036",
+   "inventory_item_id": "60126373151060",
+   "status": "done",
+   "handle": "missguided-babe-oud-eau-de-parfum-80ml",
+   "prod_row": 2184
+  },
+  {
+   "barcode": "5056528422539",
+   "title": "Missguided Babe Power Eau de Parfum 80ml",
+   "product_id": "16163278029140",
+   "variant_id": "59117052002644",
+   "inventory_item_id": "60126374003028",
+   "status": "needs-review",
+   "handle": "missguided-babe-power-eau-de-parfum-80ml",
+   "prod_row": 2185
+  },
+  {
+   "barcode": "5055654042932",
+   "title": "Missguided Chill Babe Eau de Parfum 80ml",
+   "product_id": "16163279733076",
+   "variant_id": "59117072449876",
+   "inventory_item_id": "60126400250196",
+   "status": "done",
+   "handle": "missguided-chill-babe-eau-de-parfum-80ml",
+   "prod_row": 2186
+  },
+  {
+   "barcode": "5056528402876",
+   "title": "Missguided Real Babe Eau de Parfum 80ml",
+   "product_id": "16163279831380",
+   "variant_id": "59117072548180",
+   "inventory_item_id": "60126400348500",
+   "status": "done",
+   "handle": "missguided-real-babe-eau-de-parfum-80ml",
+   "prod_row": 2187
+  },
+  {
+   "barcode": "5055654098137",
+   "title": "Missguided Vibe Enhancer Body Mist 290ml",
+   "product_id": "16163279896916",
+   "variant_id": "59117072679252",
+   "inventory_item_id": "60126400512340",
+   "status": "needs-review",
+   "handle": "missguided-vibe-enhancer-body-mist-290ml",
+   "prod_row": 2188
+  },
+  {
+   "barcode": "5055654096713",
+   "title": "Missguided Weekend Plans Body Mist Gift Set 3 x 100ml",
+   "product_id": "16163279929684",
+   "variant_id": "59117072744788",
+   "inventory_item_id": "60126400708948",
+   "status": "needs-review",
+   "handle": "missguided-weekend-plans-body-mist-gift-set-3-x-100ml",
+   "prod_row": 2189
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5056528422539",
+   "title": "Missguided Babe Power Eau de Parfum 80ml",
+   "reason": "SAFETY: UK OPSS recall 2605-0070 (May 2026) covers Babe Power EDP 10ml (5055654037600, batch 95E2L) for banned BMHCA/lilial and/or HICC; our 80ml is a different barcode but the same fragrance – check the INCI/batch before activating."
+  },
+  {
+   "barcode": "5055654098137",
+   "title": "Missguided Vibe Enhancer Body Mist 290ml",
+   "reason": "Scent notes/family not found in any source; general description only; supplier EAN not found online."
+  },
+  {
+   "barcode": "5055654096713",
+   "title": "Missguided Weekend Plans Body Mist Gift Set 3 x 100ml",
+   "reason": "No online source for this set or EAN; contents/scents unconfirmed; general description only."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": "No lib additions. Body mist taxonomy hb-3-2-8-1 set at runtime from existing TAXON['body-mist'] (P[-1]['cat']); this category rejects the shopify.age-group metafield, so it was dropped for the 2 mists."
+ },
+ "errors": []
+}

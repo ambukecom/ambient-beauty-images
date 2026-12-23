@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "6293708021970",
+   "title": "Ajmal Qadar Eau de Parfum 100ml",
+   "product_id": "16163147120980",
+   "variant_id": "59116306858324",
+   "inventory_item_id": "60125586981204",
+   "status": "needs-review",
+   "handle": "ajmal-qadar-eau-de-parfum-100ml",
+   "prod_row": 1992
+  },
+  {
+   "barcode": "6293708001712",
+   "title": "Ajmal Raindrops Eau de Parfum 50ml",
+   "product_id": "16163147186516",
+   "variant_id": "59116306956628",
+   "inventory_item_id": "60125587046740",
+   "status": "done",
+   "handle": "ajmal-raindrops-eau-de-parfum-50ml",
+   "prod_row": 1993
+  },
+  {
+   "barcode": "6293708021994",
+   "title": "Ajmal Ruh Eau de Parfum 100ml",
+   "product_id": "16163147317588",
+   "variant_id": "59116307054932",
+   "inventory_item_id": "60125587177812",
+   "status": "needs-review",
+   "handle": "ajmal-ruh-eau-de-parfum-100ml",
+   "prod_row": 1994
+  },
+  {
+   "barcode": "0652685692102",
+   "title": "Alyssa Ashley Ambre Gris Eau de Parfum 100ml",
+   "product_id": "16163147383124",
+   "variant_id": "59116307153236",
+   "inventory_item_id": "60125587276116",
+   "status": "done",
+   "handle": "alyssa-ashley-ambre-gris-eau-de-parfum-100ml",
+   "prod_row": 1995
+  },
+  {
+   "barcode": "3495080331743",
+   "title": "Alyssa Ashley White Musk Eau de Parfum 100ml",
+   "product_id": "16163147448660",
+   "variant_id": "59116307218772",
+   "inventory_item_id": "60125587308884",
+   "status": "done",
+   "handle": "alyssa-ashley-white-musk-eau-de-parfum-100ml",
+   "prod_row": 1996
+  },
+  {
+   "barcode": "8058045426769",
+   "title": "Angel Schlesser Immense Peony Eau de Toilette 150ml",
+   "product_id": "16163159441748",
+   "variant_id": "59116340969812",
+   "inventory_item_id": "60125621092692",
+   "status": "done",
+   "handle": "angel-schlesser-immense-peony-eau-de-toilette-150ml",
+   "prod_row": 1997
+  },
+  {
+   "barcode": "8058045427032",
+   "title": "Angel Schlesser Les Eaux d'un Instant Absolu Deep Leather Eau de Parfum 100ml",
+   "product_id": "16163159572820",
+   "variant_id": "59116341068116",
+   "inventory_item_id": "60125621190996",
+   "status": "needs-review",
+   "handle": "angel-schlesser-les-eaux-dun-instant-absolu-deep-leather-eau-de-parfum-100ml",
+   "prod_row": 1998
+  },
+  {
+   "barcode": "8058045431053",
+   "title": "Angel Schlesser Les Eaux d'un Instant Joyful Nashi Bloom Eau de Toilette 150ml",
+   "product_id": "16163159769428",
+   "variant_id": "59116341854548",
+   "inventory_item_id": "60125621387604",
+   "status": "done",
+   "handle": "angel-schlesser-les-eaux-dun-instant-joyful-nashi-bloom-eau-de-toilette-150ml",
+   "prod_row": 1999
+  },
+  {
+   "barcode": "8058045431091",
+   "title": "Angel Schlesser Les Eaux d'un Instant Mediterranean Cypress Eau de Toilette 150ml",
+   "product_id": "16163159966036",
+   "variant_id": "59116342051156",
+   "inventory_item_id": "60125622174036",
+   "status": "done",
+   "handle": "angel-schlesser-les-eaux-dun-instant-mediterranean-cypress-eau-de-toilette-150ml",
+   "prod_row": 2000
+  },
+  {
+   "barcode": "8427395011961",
+   "title": "Angel Schlesser Pour Elle Sensuelle Eau de Parfum 100ml",
+   "product_id": "16163160097108",
+   "variant_id": "59116342149460",
+   "inventory_item_id": "60125622272340",
+   "status": "done",
+   "handle": "angel-schlesser-pour-elle-sensuelle-eau-de-parfum-100ml",
+   "prod_row": 2001
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6293708021970",
+   "title": "Ajmal Qadar Eau de Parfum 100ml",
+   "reason": "EAN 6293708021970 = Anabis (Ajmal Qadar EDP U 100ml) – but Anabis gives a different, spicy-woody pyramid (saffron, cardamom / patchouli, vetiver / amber, cedar, leather, musk). Notes used = majority of FragranceNet (517049, 3.4oz EDP), ScentVerdict, FilledWithBarakah (100ml EDP) and Cosmetify/Perfume Click description: bergamot, blackcurrant, mandarin/tangerine, pear, pistachio (FN+SV+Cosmetify) / iris, jasmine, rose (FN+SV+FWB), lily of the valley (SV+FWB) / caramel, cashmere wood (FN+SV+FWB), leather (FN+SV), musk (SV+FWB). EDP 100ml = Anabis + FWB + FN + Cosmetify. Supplier gender Women kept; Anabis, FragranceNet, ScentVerdict call it unisex (Cosmetify says men's). Doubt: EAN-matched Anabis pyramid conflicts – check box when photos arrive. Awaiting photos."
+  },
+  {
+   "barcode": "6293708021994",
+   "title": "Ajmal Ruh Eau de Parfum 100ml",
+   "reason": "EAN 6293708021994 = Anabis (Ajmal Ruh EDP U 100ml) – but Anabis gives a different pyramid (bergamot, rose / jasmine, geranium / sandalwood, amber, musk). Notes used = FragranceNet (517047, 3.4oz EDP) + ScentVerdict + Cosmetify/Perfume Click (amber/ambergris, tonka / labdanum, patchouli (FN+Cosmetify) / benzoin, vanilla, musk). Balsamic oriental = FragranceNet; amber-gourmand = ScentVerdict; woody oriental sweet = Cosmetify. Unisex = supplier + Anabis + FN + SV (Cosmetify category says men's). 'Ruh' = soul/spirit in Arabic (general language fact, not from a product source). Doubt: EAN-matched Anabis pyramid conflicts. Awaiting photos."
+  },
+  {
+   "barcode": "8058045427032",
+   "title": "Angel Schlesser Les Eaux d'un Instant Absolu Deep Leather Eau de Parfum 100ml",
+   "reason": "EAN 8058045427032 = French Fragrance (Absolu Deep Leather Unisex EDP 100ml). EDP 100ml = FF + Ferwer + Nahdi + Cosmetify. Notes disagree between sources: bergamot top = FF + Ferwer + Cosmetify; leather heart = FF + Ferwer; amber + sandalwood base = FF + Cosmetify. Other notes (saffron, jasmine, patchouli, musk / vanilla / grapefruit, cinnamon, geranium, tobacco, vetiver) only in one source each – left out; only agreed notes shown. Leather family = Ferwer + Nahdi + Cosmetify; spicy = FF + Cosmetify; woody = Cosmetify. Evening / autumn-winter = FF. Unisex = supplier + FF + Ferwer + Nahdi (Cosmetify lists men's). Absolu = EDP line (Ferwer collection + store's Absolu Sublime Rose EDP) – FAQ kept general. Doubt: pyramid only partly agreed. Awaiting photos."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

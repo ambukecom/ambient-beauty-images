@@ -1,0 +1,75 @@
+{
+ "created": [
+  {
+   "barcode": "6290362161530",
+   "title": "Gulf Orchid Angel Musk Eau de Parfum 60ml",
+   "product_id": "16163211641172",
+   "variant_id": "59116613108052",
+   "inventory_item_id": "60125897064788",
+   "status": "done",
+   "handle": "gulf-orchid-angel-musk-eau-de-parfum-60ml",
+   "prod_row": 2107
+  },
+  {
+   "barcode": "6290362162469",
+   "title": "Gulf Orchid Highness Eau de Parfum 105ml",
+   "product_id": "16163211673940",
+   "variant_id": "59116613140820",
+   "inventory_item_id": "60125897097556",
+   "status": "done",
+   "handle": "gulf-orchid-highness-eau-de-parfum-105ml",
+   "prod_row": 2108
+  },
+  {
+   "barcode": "6290362163282",
+   "title": "Gulf Orchid Mojito Obsession Eau de Parfum 100ml",
+   "product_id": "16163211706708",
+   "variant_id": "59116613173588",
+   "inventory_item_id": "60125897130324",
+   "status": "done",
+   "handle": "gulf-orchid-mojito-obsession-eau-de-parfum-100ml",
+   "prod_row": 2109
+  },
+  {
+   "barcode": "6290362162254",
+   "title": "Gulf Orchid Naseem Eau de Parfum 110ml",
+   "product_id": "16163214131540",
+   "variant_id": "59116638732628",
+   "inventory_item_id": "60125922820436",
+   "status": "done",
+   "handle": "gulf-orchid-naseem-eau-de-parfum-110ml",
+   "prod_row": 2110
+  },
+  {
+   "barcode": "6290362163299",
+   "title": "Gulf Orchid Old Fashioned Eau de Parfum 100ml",
+   "product_id": "16163214229844",
+   "variant_id": "59116638863700",
+   "inventory_item_id": "60125922951508",
+   "status": "done",
+   "handle": "gulf-orchid-old-fashioned-eau-de-parfum-100ml",
+   "prod_row": 2111
+  },
+  {
+   "barcode": "6290362162261",
+   "title": "Gulf Orchid Omsiah Eau de Parfum 110ml",
+   "product_id": "16163214262612",
+   "variant_id": "59116638896468",
+   "inventory_item_id": "60125922984276",
+   "status": "done",
+   "handle": "gulf-orchid-omsiah-eau-de-parfum-110ml",
+   "prod_row": 2112
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "FLOZ": {
+   "110": "3.7 fl oz"
+  }
+ },
+ "errors": []
+}

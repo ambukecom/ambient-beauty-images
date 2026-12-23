@@ -1,0 +1,119 @@
+{
+ "created": [
+  {
+   "barcode": "3355991005976",
+   "title": "Jacques Bogart One Man Show 24K Edition Eau de Parfum 100ml",
+   "product_id": "16163234578772",
+   "variant_id": "59116739952980",
+   "inventory_item_id": "60126024040788",
+   "status": "done",
+   "handle": "jacques-bogart-one-man-show-24k-edition-eau-de-parfum-100ml",
+   "prod_row": 2142
+  },
+  {
+   "barcode": "3355991000223",
+   "title": "Jacques Bogart One Man Show Eau de Toilette 100ml",
+   "product_id": "16163234709844",
+   "variant_id": "59116740051284",
+   "inventory_item_id": "60126024139092",
+   "status": "needs-review",
+   "handle": "jacques-bogart-one-man-show-eau-de-toilette-100ml",
+   "prod_row": 2143
+  },
+  {
+   "barcode": "3355991005297",
+   "title": "Jacques Bogart One Man Show Emerald Edition Eau de Toilette 100ml",
+   "product_id": "16163234808148",
+   "variant_id": "59116742508884",
+   "inventory_item_id": "60126024237396",
+   "status": "done",
+   "handle": "jacques-bogart-one-man-show-emerald-edition-eau-de-toilette-100ml",
+   "prod_row": 2144
+  },
+  {
+   "barcode": "3355991002074",
+   "title": "Jacques Bogart Pour Homme Eau de Toilette 100ml",
+   "product_id": "16163234906452",
+   "variant_id": "59116742639956",
+   "inventory_item_id": "60126026727764",
+   "status": "done",
+   "handle": "jacques-bogart-pour-homme-eau-de-toilette-100ml",
+   "prod_row": 2145
+  },
+  {
+   "barcode": "3355991006003",
+   "title": "Jacques Bogart Silver Scent Aqua Eau de Parfum 100ml",
+   "product_id": "16163235037524",
+   "variant_id": "59116742771028",
+   "inventory_item_id": "60126026858836",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-aqua-eau-de-parfum-100ml",
+   "prod_row": 2146
+  },
+  {
+   "barcode": "3355991002319",
+   "title": "Jacques Bogart Silver Scent Eau de Toilette 100ml",
+   "product_id": "16163242508628",
+   "variant_id": "59116780847444",
+   "inventory_item_id": "60126063788372",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-eau-de-toilette-100ml",
+   "prod_row": 2147
+  },
+  {
+   "barcode": "3355991005846",
+   "title": "Jacques Bogart Silver Scent Infinite Silver Eau de Toilette 100ml",
+   "product_id": "16163242574164",
+   "variant_id": "59116780912980",
+   "inventory_item_id": "60126065000788",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml",
+   "prod_row": 2148
+  },
+  {
+   "barcode": "3355991003019",
+   "title": "Jacques Bogart Silver Scent Intense Eau de Toilette 100ml",
+   "product_id": "16163242639700",
+   "variant_id": "59116780978516",
+   "inventory_item_id": "60126065066324",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-intense-eau-de-toilette-100ml",
+   "prod_row": 2149
+  },
+  {
+   "barcode": "3355991004672",
+   "title": "Jacques Bogart Silver Scent Intense Eau de Toilette 200ml",
+   "product_id": "16163242672468",
+   "variant_id": "59116781011284",
+   "inventory_item_id": "60126065099092",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-intense-eau-de-toilette-200ml",
+   "prod_row": 2150
+  },
+  {
+   "barcode": "3355991005259",
+   "title": "Jacques Bogart Silver Scent Midnight Eau de Toilette 100ml",
+   "product_id": "16163242803540",
+   "variant_id": "59116781207892",
+   "inventory_item_id": "60126065295700",
+   "status": "done",
+   "handle": "jacques-bogart-silver-scent-midnight-eau-de-toilette-100ml",
+   "prod_row": 2151
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3355991000223",
+   "title": "Jacques Bogart One Man Show Eau de Toilette 100ml",
+   "reason": "Supplier EAN 3355991000223 not found on any retailer page; Notino uses 3355991000230 (also in stockfile_barcodes) - check pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "safety_gate": "No EU Safety Gate / recall notice found for any item (retailer pages + web search checked)."
+}

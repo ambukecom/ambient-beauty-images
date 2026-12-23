@@ -1,0 +1,321 @@
+{
+ "needs_review": [
+  {
+   "barcode": "6290171001935",
+   "title": "Afnan Modest Deux Eau de Parfum 100ml",
+   "reason": "Notes conflict across 4 sources; only Perfume.com + Splash agree on tiers used (strawberry, cherry / vanilla / patchouli, musk). Check box."
+  },
+  {
+   "barcode": "6293708020263",
+   "title": "Ajmal Alcheme Eau de Parfum 90ml",
+   "reason": "SIZE: supplier says 100ml but EAN match (Anabis) + Ajmal brand sites + FragranceNet say 90ml – listed as 90ml; also notes conflict with Anabis. Check bottle."
+  },
+  {
+   "barcode": "6293708019540",
+   "title": "Ajmal Exquisite Essence Eau de Parfum 100ml",
+   "reason": "Notes: Ferwer + Cosmetify agree (used) but EAN-matched Anabis gives a different pyramid. Check box."
+  },
+  {
+   "barcode": "6293708019557",
+   "title": "Ajmal Noble Notes Eau de Parfum 100ml",
+   "reason": "Notes: FWB + Cosmetify agree (used) but EAN-matched Anabis (and Parfumo) give different pyramids. Check box."
+  },
+  {
+   "barcode": "6293708021970",
+   "title": "Ajmal Qadar Eau de Parfum 100ml",
+   "reason": "EAN 6293708021970 = Anabis (Ajmal Qadar EDP U 100ml) – but Anabis gives a different, spicy-woody pyramid (saffron, cardamom / patchouli, vetiver / amber, cedar, leather, musk). Notes used = majority of FragranceNet (517049, 3.4oz EDP), ScentVerdict, FilledWithBarakah (100ml EDP) and Cosmetify/Perfume Click description: bergamot, blackcurrant, mandarin/tangerine, pear, pistachio (FN+SV+Cosmetify) / iris, jasmine, rose (FN+SV+FWB), lily of the valley (SV+FWB) / caramel, cashmere wood (FN+SV+FWB), leather (FN+SV), musk (SV+FWB). EDP 100ml = Anabis + FWB + FN + Cosmetify. Supplier gender Women kept; Anabis, FragranceNet, ScentVerdict call it unisex (Cosmetify says men's). Doubt: EAN-matched Anabis pyramid conflicts – check box when photos arrive. Awaiting photos."
+  },
+  {
+   "barcode": "6293708021994",
+   "title": "Ajmal Ruh Eau de Parfum 100ml",
+   "reason": "EAN 6293708021994 = Anabis (Ajmal Ruh EDP U 100ml) – but Anabis gives a different pyramid (bergamot, rose / jasmine, geranium / sandalwood, amber, musk). Notes used = FragranceNet (517047, 3.4oz EDP) + ScentVerdict + Cosmetify/Perfume Click (amber/ambergris, tonka / labdanum, patchouli (FN+Cosmetify) / benzoin, vanilla, musk). Balsamic oriental = FragranceNet; amber-gourmand = ScentVerdict; woody oriental sweet = Cosmetify. Unisex = supplier + Anabis + FN + SV (Cosmetify category says men's). 'Ruh' = soul/spirit in Arabic (general language fact, not from a product source). Doubt: EAN-matched Anabis pyramid conflicts. Awaiting photos."
+  },
+  {
+   "barcode": "8058045427032",
+   "title": "Angel Schlesser Les Eaux d'un Instant Absolu Deep Leather Eau de Parfum 100ml",
+   "reason": "EAN 8058045427032 = French Fragrance (Absolu Deep Leather Unisex EDP 100ml). EDP 100ml = FF + Ferwer + Nahdi + Cosmetify. Notes disagree between sources: bergamot top = FF + Ferwer + Cosmetify; leather heart = FF + Ferwer; amber + sandalwood base = FF + Cosmetify. Other notes (saffron, jasmine, patchouli, musk / vanilla / grapefruit, cinnamon, geranium, tobacco, vetiver) only in one source each – left out; only agreed notes shown. Leather family = Ferwer + Nahdi + Cosmetify; spicy = FF + Cosmetify; woody = Cosmetify. Evening / autumn-winter = FF. Unisex = supplier + FF + Ferwer + Nahdi (Cosmetify lists men's). Absolu = EDP line (Ferwer collection + store's Absolu Sublime Rose EDP) – FAQ kept general. Doubt: pyramid only partly agreed. Awaiting photos."
+  },
+  {
+   "barcode": "6259582682010",
+   "title": "Ard Al Zaafaran Ahlam Al Khaleej Eau de Parfum 80ml",
+   "reason": "Retailer note pyramids disagree; only notes ≥2 sources agree on listed (saffron, rose, amber, musk) as Key Notes without tiers."
+  },
+  {
+   "barcode": "6290360591575",
+   "title": "Asdaaf Sa'ud Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmed (3 retailers disagree); EAN not found online – general wording used"
+  },
+  {
+   "barcode": "9362014005565",
+   "title": "Bujairami Honcho Eau de Parfum 100ml",
+   "reason": "Notes pyramid only on one source (Arabic Parfums); listing kept general; EAN not found online"
+  },
+  {
+   "barcode": "9362014000461",
+   "title": "Bujairami Madness Eau de Parfum 100ml",
+   "reason": "Notes only on one source (FilledWithBarakah); listing kept general; supplier gender Unisex but retailers say men; EAN not found online"
+  },
+  {
+   "barcode": "5425039223728",
+   "title": "Cuba Exclusive Eau de Toilette 100ml",
+   "reason": "Concentration conflict: supplier + ScentVerdict say EDT, Notino.fr/eCosmetics/Perfume.com say EDP (kept EDT, check box); eCosmetics/Perfume.com pyramids differ."
+  },
+  {
+   "barcode": "5425017736233",
+   "title": "Cuba Grey Eau de Toilette 100ml",
+   "reason": "Ferwer lists EU safety notice A12/01858/24 for Cuba Grey 100ml batch A8511 (BMHCA, Hungary recall 2023) – check stock batch code before going live."
+  },
+  {
+   "barcode": "5425017732488",
+   "title": "Cuba Jungle Snake Eau de Parfum 100ml",
+   "reason": "Ferwer lists 2023 EU alert for batch A9598 (BMHCA) – check stock batch code; note tiers vary across sources, only agreed notes kept."
+  },
+  {
+   "barcode": "5425017735861",
+   "title": "Cuba Prestige Legacy Eau de Toilette 90ml",
+   "reason": "Notes conflict across 5 retailers; only top tier (cardamom, pepper) confirmed by 2 sources; EAN not matched online."
+  },
+  {
+   "barcode": "5425039223650",
+   "title": "Cuba Prestige Mystic Oud Eau de Toilette 90ml",
+   "reason": "Notes conflict (perfume.com vs ferwer vs Parfumo); only base (amber, musk) confirmed in tier."
+  },
+  {
+   "barcode": "5425039220604",
+   "title": "Cuba Shadow Eau de Toilette 100ml",
+   "reason": "SAFETY: ferwer reports EU Safety Gate report A12/02123/23 – a batch of Cuba Shadow 100ml contained banned BMHCA (lilial); check batch/INCI on stock before publishing."
+  },
+  {
+   "barcode": "5425017733522",
+   "title": "Cuba Strass Tiger Eau de Parfum 100ml",
+   "reason": "SAFETY: ferwer reports Hungarian/EU action on batch 2001/23 (BMHCA/lilial); check batch/INCI before publishing. Heart tier unconfirmed (only top + base shown)."
+  },
+  {
+   "barcode": "5425039220581",
+   "title": "Cuba VIP Eau de Parfum 100ml",
+   "reason": "Notes conflict (4 retailers); only base (caramel, musk, sandalwood) confirmed. SAFETY: ferwer reports Safety Gate A12/01933/23 on batch A7328 (BMHCA/lilial); check batch/INCI."
+  },
+  {
+   "barcode": "5425017736028",
+   "title": "Cuba Chic Eau de Parfum 100ml",
+   "reason": "2023 EU safety warning (Ferwer) on Cuba Chic batches A5548/A6981/A7865 containing banned BMHCA/lilial – check batch code on stock before publishing."
+  },
+  {
+   "barcode": "8057971185481",
+   "title": "Dolce & Gabbana Q Eau de Parfum 100ml Gift Set with 10ml Travel Spray",
+   "reason": "Supplier gender Unisex kept, but D&G/retailers market Q as women's – confirm gender."
+  },
+  {
+   "barcode": "8011003900213",
+   "title": "DSquared² Icon Pour Femme Eau de Parfum 100ml Gift Set with Shower Gel and Body Lotion",
+   "reason": "NEEDS REVIEW: set contents (100ml EDP + 50ml shower gel + 50ml body lotion) confirmed by Cosmetify only (variant listing); Zalando NL Icon Pour Femme set shows fragrance + shower gel ingredient lists but no sizes. EAN 8011003900213 not found online; sibling 8011003900206 = Kaufland DE Icon Pour Homme EDP 100 + shower gel 100 + aftershave balm 100 set, consistent with a matching femme coffret"
+  },
+  {
+   "barcode": "0849017016723",
+   "title": "Ellen Tracy Candy Apple Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015399",
+   "title": "Ellen Tracy Dream Florals Pink Daisy Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015382",
+   "title": "Ellen Tracy Dream Florals Purple Rose Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015375",
+   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015405",
+   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+   "reason": "Notes pyramid not confirmable from 2 sources (only single or conflicting retailer descriptions); EAN not confirmed online except where noted. General wording used."
+  },
+  {
+   "barcode": "0849017015504",
+   "title": "Ellen Tracy English Garden Pink Peony Eau de Parfum 100ml",
+   "reason": "Fragrance pyramids differ between TJ Hughes and The Perfume Spot (EAN match); only agreed notes listed."
+  },
+  {
+   "barcode": "0849017014613",
+   "title": "Ellen Tracy Quilted Magnolia Eau de Parfum 100ml",
+   "reason": "EAN sold in US as \"Magnolia by Ellen Tracy\" (no Quilted); pyramids differ; only agreed notes listed. Check pack name."
+  },
+  {
+   "barcode": "6294015151770",
+   "title": "Flavia Rose & Oud Eau de Parfum 90ml",
+   "reason": "Two conflicting pyramids online; used Notino(EAN)+ScentVerdict+FragranceNet version which has no oud note; size 90ml vs 100ml on some sites."
+  },
+  {
+   "barcode": "6294015100174",
+   "title": "Flavia Zolo Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: notes conflict"
+  },
+  {
+   "barcode": "3700134412775",
+   "title": "Geparlys Atelier des Rêves L'Absolu Eau de Parfum 90ml",
+   "reason": "NEEDS REVIEW: full notes not confirmed"
+  },
+  {
+   "barcode": "3700134409829",
+   "title": "Geparlys Yes I Am The King Eau de Toilette 100ml",
+   "reason": "NEEDS REVIEW: concentration conflict – supplier form says Eau de Parfum but the supplier/stockfile name says Eau de Toilette; FragranceX + Nahdi + makeup.uk sell it as EDT 100ml, so EDT used"
+  },
+  {
+   "barcode": "3700134412973",
+   "title": "Geparlys Yes I Am The King Nomade Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: notes not confirmed by 2 sources"
+  },
+  {
+   "barcode": "3700134412164",
+   "title": "Geparlys Yes I Am The King Nuit d'Orient Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: only top notes confirmed"
+  },
+  {
+   "barcode": "0085715321305",
+   "title": "Guess by Marciano for Men Eau de Toilette 100ml",
+   "reason": "InfoCons Romania 11/04/2025 reports an EU dangerous-product alert (banned BMHCA/lilial) for 'Guess by Marciano' eau de parfum; batch/ingredients of this men's EDT need checking before activation."
+  },
+  {
+   "barcode": "0085715268013",
+   "title": "Hollister Festival Vibes For Her Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW – ingredient warning: the Lookfantastic page (12611919) INCI list includes Butylphenyl Methylpropional (BMHCA/lilial), prohibited in cosmetics in the UK/EU since 2022. No Safety Gate / gov.uk recall naming Hollister found (Savers recall 2605-0070 and gov.je recalls checked), but please check the batch/packaging INCI of the supplier stock before activating."
+  },
+  {
+   "barcode": "8002135146389",
+   "title": "Iceberg Effusion Man Eau de Toilette 75ml",
+   "reason": "Barcode 8002135146389 not found online (edition not confirmed by EAN); fragrance family not confirmed by 2 sources."
+  },
+  {
+   "barcode": "8057714450777",
+   "title": "Iceberg Twice Gold Eau de Toilette 125ml",
+   "reason": "Gender: supplier says Women (kept), but EAN 8057714450777 is Notino UK's Twice Gold for MEN and all retailers sell it as men's – confirm gender (likely Men)."
+  },
+  {
+   "barcode": "0849017013340",
+   "title": "Izod Legacy Blue Eau de Toilette 100ml Gift Set with Body Spray",
+   "reason": "set barcode and exact contents not confirmed by a retailer"
+  },
+  {
+   "barcode": "0849017013609",
+   "title": "Izod Breeze Eau de Toilette 100ml",
+   "reason": "weak, conflicting note data"
+  },
+  {
+   "barcode": "0849017013838",
+   "title": "Izod Eau de Toilette Miniature Gift Set 4 x 15ml",
+   "reason": "confirm whether the 4th mini is Legacy Blue or the original Izod"
+  },
+  {
+   "barcode": "0849017010592",
+   "title": "Izod Legacy Green Eau de Toilette 100ml",
+   "reason": "retailer pyramids differ a lot"
+  },
+  {
+   "barcode": "0849017008971",
+   "title": "Izod Eau de Toilette 125ml Gift Set with 15ml EDT and Body Spray",
+   "reason": "confirm EDT size and which fragrance"
+  },
+  {
+   "barcode": "0849017010622",
+   "title": "Izod Legacy Red Eau de Toilette 100ml",
+   "reason": "retailer pyramids differ a lot"
+  },
+  {
+   "barcode": "0849017010608",
+   "title": "Izod Legacy White Eau de Toilette 100ml",
+   "reason": "EAN not confirmed and retailer pyramids differ"
+  },
+  {
+   "barcode": "3355991000223",
+   "title": "Jacques Bogart One Man Show Eau de Toilette 100ml",
+   "reason": "Supplier EAN 3355991000223 not found on any retailer page; Notino uses 3355991000230 (also in stockfile_barcodes) - check pack."
+  },
+  {
+   "barcode": "6294015175875",
+   "title": "Just Jack Patchouli Eau de Parfum 100ml",
+   "reason": "Gender: supplier says Women (kept) but Rackhams/Cosmetify list it under men – confirm gender."
+  },
+  {
+   "barcode": "3386460130066",
+   "title": "Karl Lagerfeld Vienna Opera Eau de Toilette 100ml",
+   "reason": "Gender: supplier says Unisex (kept) but all sources (Notino, Parfumo, Fragrance Direct) sell it as a men's fragrance – confirm gender."
+  },
+  {
+   "barcode": "0810876039574",
+   "title": "Lamborghini Forza Eau de Toilette 100ml",
+   "reason": "Identity: supplier 'Forza 100ml' listed as 2024 Tecno Forza (EAN sequence + 100ml size); 2008 Forza has different notes. EAN not found online – check box."
+  },
+  {
+   "barcode": "0810876039598",
+   "title": "Lamborghini Tecno Audacia Eau de Toilette 100ml",
+   "reason": "Notes unconfirmed (only Cosmetify gives a pyramid; Parfumo entry garbled) – pyramid omitted, general wording."
+  },
+  {
+   "barcode": "0810876039970",
+   "title": "Lamborghini Tecno Oriente Eau de Toilette 100ml",
+   "reason": "Notes unconfirmed (Cosmetify only; Parfumo 'Oriente' conflicts – 1997 women's) – pyramid omitted, general wording."
+  },
+  {
+   "barcode": "6299800205256",
+   "title": "Louis Cardin Beautiful You Eau de Parfum 100ml",
+   "reason": "no top/heart/base pyramid found from any source"
+  },
+  {
+   "barcode": "6299800200794",
+   "title": "Louis Cardin Ferocious Rosse Eau de Parfum 100ml",
+   "reason": "full pyramid only on one source (Superdrug: bergamot, lemon, mandarin / jasmine, lily-of-the-valley, orris, rose / amber, cedarwood, musk)"
+  },
+  {
+   "barcode": "6299800203221",
+   "title": "Louis Cardin Misa Magribi Eau de Parfum 100ml",
+   "reason": "full pyramid only on one source (TJ Hughes: bergamot, cardamom / rose, orange blossom, aromatic accords / oud wood, amber, vanilla, musk; 2019; oriental woody)"
+  },
+  {
+   "barcode": "6299800202231",
+   "title": "Louis Cardin Oud Forever Eau de Parfum 80ml",
+   "reason": "Oud Forever notes confirmed (Anabis + Scentverdict) but not their top/heart/base tiers; shown as Key Notes. Rackhams gives a different pyramid."
+  },
+  {
+   "barcode": "5056528422539",
+   "title": "Missguided Babe Power Eau de Parfum 80ml",
+   "reason": "SAFETY: UK OPSS recall 2605-0070 (May 2026) covers Babe Power EDP 10ml (5055654037600, batch 95E2L) for banned BMHCA/lilial and/or HICC; our 80ml is a different barcode but the same fragrance – check the INCI/batch before activating."
+  },
+  {
+   "barcode": "5055654098137",
+   "title": "Missguided Vibe Enhancer Body Mist 290ml",
+   "reason": "Scent notes/family not found in any source; general description only; supplier EAN not found online."
+  },
+  {
+   "barcode": "5055654096713",
+   "title": "Missguided Weekend Plans Body Mist Gift Set 3 x 100ml",
+   "reason": "No online source for this set or EAN; contents/scents unconfirmed; general description only."
+  },
+  {
+   "barcode": "0018084978252",
+   "title": "Aveda Color Viscosity Hair Colour Thickener 125ml",
+   "reason": "Professional colour additive: only one retailer source (Galaxus EAN match); no brand page, INCI or mixing ratio found – listing kept general, check pack for usage/safety wording."
+  },
+  {
+   "barcode": "3595471029232",
+   "title": "Mercedes-Benz Amber Cinnamon Scented Candle 180g",
+   "reason": "EAN not found online; scent notes only from Mercedes-Benz brand site (candle + matching diffuser page), no independent second source. No Safety Gate alert found."
+  },
+  {
+   "barcode": "3595471029256",
+   "title": "Mercedes-Benz Matcha Tea Scented Candle 180g",
+   "reason": "EAN not found online; scent notes only from Mercedes-Benz brand site (candle + matching diffuser page), no independent second source. No Safety Gate alert found."
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6295199794814",
+   "name": "Ard Al Zaafaran Oud 24 Hours Majestic Gold Eau de Parfum 100ml",
+   "reason": "Duplicate: existing product 11754217701716 'Ard Al Zaafaran Oud 24 Hours Majestic Gold Eau de Parfum 100ml' (UNLISTED) – same product and size, different EAN (6423080624166 on Shopify) – likely a packaging/batch EAN; owner may want to add this EAN to the existing listing."
+  }
+ ]
+}

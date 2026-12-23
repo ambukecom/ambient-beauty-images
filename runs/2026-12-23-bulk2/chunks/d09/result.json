@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "8011003900213",
+   "title": "DSquared² Icon Pour Femme Eau de Parfum 100ml Gift Set with Shower Gel and Body Lotion",
+   "product_id": "16163147710804",
+   "variant_id": "59116307480916",
+   "inventory_item_id": "60125587603796",
+   "status": "needs-review",
+   "handle": "dsquared2-icon-pour-femme-eau-de-parfum-100ml-gift-set-with-shower-gel-and-body-lotion",
+   "prod_row": 2061
+  },
+  {
+   "barcode": "8011003845583",
+   "title": "DSquared² Wood For Her Eau de Toilette 100ml",
+   "product_id": "16163147874644",
+   "variant_id": "59116307644756",
+   "inventory_item_id": "60125587734868",
+   "status": "done",
+   "handle": "dsquared2-wood-for-her-eau-de-toilette-100ml",
+   "prod_row": 2062
+  },
+  {
+   "barcode": "8011003904679",
+   "title": "DSquared² Wood For Her Eau de Toilette 30ml Gift Set with Body Lotion",
+   "product_id": "16163148038484",
+   "variant_id": "59116307775828",
+   "inventory_item_id": "60125587865940",
+   "status": "done",
+   "handle": "dsquared2-wood-for-her-eau-de-toilette-30ml-gift-set-with-body-lotion",
+   "prod_row": 2063
+  },
+  {
+   "barcode": "8011003845705",
+   "title": "DSquared² Wood For Him Eau de Toilette 100ml",
+   "product_id": "16163148136788",
+   "variant_id": "59116307906900",
+   "inventory_item_id": "60125588029780",
+   "status": "done",
+   "handle": "dsquared2-wood-for-him-eau-de-toilette-100ml",
+   "prod_row": 2064
+  },
+  {
+   "barcode": "8011003864294",
+   "title": "DSquared² 2 Wood Eau de Toilette 100ml",
+   "product_id": "16163148267860",
+   "variant_id": "59116308037972",
+   "inventory_item_id": "60125588160852",
+   "status": "done",
+   "handle": "dsquared2-2-wood-eau-de-toilette-100ml",
+   "prod_row": 2065
+  },
+  {
+   "barcode": "8011003852741",
+   "title": "DSquared² Green Wood Eau de Toilette 100ml",
+   "product_id": "16163160392020",
+   "variant_id": "59116345622868",
+   "inventory_item_id": "60125625745748",
+   "status": "done",
+   "handle": "dsquared2-green-wood-eau-de-toilette-100ml",
+   "prod_row": 2066
+  },
+  {
+   "barcode": "8011003903436",
+   "title": "DSquared² Icon Pour Femme Eau de Parfum 100ml Gift Set with Travel Spray and Cosmetic Bag",
+   "product_id": "16163160621396",
+   "variant_id": "59116346409300",
+   "inventory_item_id": "60125626532180",
+   "status": "done",
+   "handle": "dsquared2-icon-pour-femme-eau-de-parfum-100ml-gift-set-with-travel-spray-and-cosmetic-bag",
+   "prod_row": 2067
+  },
+  {
+   "barcode": "8011003872855",
+   "title": "DSquared² Original Wood Eau de Parfum 100ml",
+   "product_id": "16163160686932",
+   "variant_id": "59116346736980",
+   "inventory_item_id": "60125626859860",
+   "status": "done",
+   "handle": "dsquared2-original-wood-eau-de-parfum-100ml",
+   "prod_row": 2068
+  },
+  {
+   "barcode": "8011003919406",
+   "title": "DSquared² Original Wood Eau de Parfum 100ml Gift Set with 30ml",
+   "product_id": "16163160916308",
+   "variant_id": "59116347031892",
+   "inventory_item_id": "60125627089236",
+   "status": "done",
+   "handle": "dsquared2-original-wood-eau-de-parfum-100ml-gift-set-with-30ml",
+   "prod_row": 2069
+  },
+  {
+   "barcode": "8011003852697",
+   "title": "DSquared² Red Wood Eau de Toilette 100ml",
+   "product_id": "16163161080148",
+   "variant_id": "59116348211540",
+   "inventory_item_id": "60125627351380",
+   "status": "done",
+   "handle": "dsquared2-red-wood-eau-de-toilette-100ml",
+   "prod_row": 2070
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8011003900213",
+   "title": "DSquared² Icon Pour Femme Eau de Parfum 100ml Gift Set with Shower Gel and Body Lotion",
+   "reason": "NEEDS REVIEW: set contents (100ml EDP + 50ml shower gel + 50ml body lotion) confirmed by Cosmetify only (variant listing); Zalando NL Icon Pour Femme set shows fragrance + shower gel ingredient lists but no sizes. EAN 8011003900213 not found online; sibling 8011003900206 = Kaufland DE Icon Pour Homme EDP 100 + shower gel 100 + aftershave balm 100 set, consistent with a matching femme coffret"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

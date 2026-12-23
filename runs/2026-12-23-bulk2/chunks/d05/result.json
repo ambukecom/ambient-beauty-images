@@ -1,0 +1,115 @@
+{
+ "created": [
+  {
+   "barcode": "3666057026164",
+   "title": "Clarins Eau Extraordinaire Treatment Fragrance 100ml",
+   "product_id": "16163132866900",
+   "variant_id": "59116269109588",
+   "inventory_item_id": "60125549232468",
+   "status": "done",
+   "handle": "clarins-eau-extraordinaire-treatment-fragrance-100ml",
+   "prod_row": 2022
+  },
+  {
+   "barcode": "3666057025907",
+   "title": "Clarins Eau Ressourçante Treatment Fragrance 100ml",
+   "product_id": "16163133161812",
+   "variant_id": "59116270649684",
+   "inventory_item_id": "60125550772564",
+   "status": "done",
+   "handle": "clarins-eau-ressourcante-treatment-fragrance-100ml",
+   "prod_row": 2023
+  },
+  {
+   "barcode": "5425039222820",
+   "title": "Cuba Authentic Citrus Eau de Toilette 100ml",
+   "product_id": "16163133194580",
+   "variant_id": "59116270682452",
+   "inventory_item_id": "60125550805332",
+   "status": "done",
+   "handle": "cuba-authentic-citrus-eau-de-toilette-100ml",
+   "prod_row": 2024
+  },
+  {
+   "barcode": "5425039222837",
+   "title": "Cuba Authentic Crystal Eau de Parfum 100ml",
+   "product_id": "16163133423956",
+   "variant_id": "59116270911828",
+   "inventory_item_id": "60125551034708",
+   "status": "done",
+   "handle": "cuba-authentic-crystal-eau-de-parfum-100ml",
+   "prod_row": 2025
+  },
+  {
+   "barcode": "5425039222028",
+   "title": "Cuba Authentic Dark Eau de Toilette 100ml",
+   "product_id": "16163133456724",
+   "variant_id": "59116270944596",
+   "inventory_item_id": "60125551067476",
+   "status": "done",
+   "handle": "cuba-authentic-dark-eau-de-toilette-100ml",
+   "prod_row": 2026
+  },
+  {
+   "barcode": "5425039222066",
+   "title": "Cuba Authentic Happy Eau de Parfum 100ml",
+   "product_id": "16163146596692",
+   "variant_id": "59116303679828",
+   "inventory_item_id": "60125583802708",
+   "status": "done",
+   "handle": "cuba-authentic-happy-eau-de-parfum-100ml",
+   "prod_row": 2027
+  },
+  {
+   "barcode": "5425039222059",
+   "title": "Cuba Authentic Mystic Eau de Parfum 100ml",
+   "product_id": "16163146760532",
+   "variant_id": "59116306497876",
+   "inventory_item_id": "60125583868244",
+   "status": "done",
+   "handle": "cuba-authentic-mystic-eau-de-parfum-100ml",
+   "prod_row": 2028
+  },
+  {
+   "barcode": "5425039222684",
+   "title": "Cuba Beauty Eau de Parfum 100ml",
+   "product_id": "16163146793300",
+   "variant_id": "59116306563412",
+   "inventory_item_id": "60125583933780",
+   "status": "done",
+   "handle": "cuba-beauty-eau-de-parfum-100ml",
+   "prod_row": 2029
+  },
+  {
+   "barcode": "5425017732402",
+   "title": "Cuba Black Eau de Toilette 100ml",
+   "product_id": "16163146924372",
+   "variant_id": "59116306694484",
+   "inventory_item_id": "60125586784596",
+   "status": "done",
+   "handle": "cuba-black-eau-de-toilette-100ml",
+   "prod_row": 2030
+  },
+  {
+   "barcode": "5425039222189",
+   "title": "Cuba Blossom Eau de Parfum 100ml",
+   "product_id": "16163146989908",
+   "variant_id": "59116306760020",
+   "inventory_item_id": "60125586882900",
+   "status": "done",
+   "handle": "cuba-blossom-eau-de-parfum-100ml",
+   "prod_row": 2031
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Clarins treatment fragrances use existing TAXON body-mist hb-3-2-8-1 (set via P[-1]['cat']); this category rejects shopify.age-group, so age-group metafield was dropped for those 2 products (retry succeeded)."
+ ]
+}

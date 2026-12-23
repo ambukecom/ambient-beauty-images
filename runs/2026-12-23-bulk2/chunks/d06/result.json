@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "5425039223728",
+   "title": "Cuba Exclusive Eau de Toilette 100ml",
+   "product_id": "16163140043092",
+   "variant_id": "59116285002068",
+   "inventory_item_id": "60125565124948",
+   "status": "needs-review",
+   "handle": "cuba-exclusive-eau-de-toilette-100ml",
+   "prod_row": 2032
+  },
+  {
+   "barcode": "5425017732389",
+   "title": "Cuba Gold Eau de Toilette 100ml",
+   "product_id": "16163140239700",
+   "variant_id": "59116285198676",
+   "inventory_item_id": "60125565321556",
+   "status": "done",
+   "handle": "cuba-gold-eau-de-toilette-100ml",
+   "prod_row": 2033
+  },
+  {
+   "barcode": "5425017736233",
+   "title": "Cuba Grey Eau de Toilette 100ml",
+   "product_id": "16163140436308",
+   "variant_id": "59116285362516",
+   "inventory_item_id": "60125565452628",
+   "status": "needs-review",
+   "handle": "cuba-grey-eau-de-toilette-100ml",
+   "prod_row": 2034
+  },
+  {
+   "barcode": "5425017732488",
+   "title": "Cuba Jungle Snake Eau de Parfum 100ml",
+   "product_id": "16163140567380",
+   "variant_id": "59116286312788",
+   "inventory_item_id": "60125566435668",
+   "status": "needs-review",
+   "handle": "cuba-jungle-snake-eau-de-parfum-100ml",
+   "prod_row": 2035
+  },
+  {
+   "barcode": "5425017732471",
+   "title": "Cuba Jungle Tiger Eau de Parfum 100ml",
+   "product_id": "16163140763988",
+   "variant_id": "59116286411092",
+   "inventory_item_id": "60125566533972",
+   "status": "done",
+   "handle": "cuba-jungle-tiger-eau-de-parfum-100ml",
+   "prod_row": 2036
+  },
+  {
+   "barcode": "5425017732464",
+   "title": "Cuba Jungle Zebra Eau de Parfum 100ml",
+   "product_id": "16163154264404",
+   "variant_id": "59116323766612",
+   "inventory_item_id": "60125603889492",
+   "status": "done",
+   "handle": "cuba-jungle-zebra-eau-de-parfum-100ml",
+   "prod_row": 2037
+  },
+  {
+   "barcode": "5425039223735",
+   "title": "Cuba Lion Eau de Parfum 100ml",
+   "product_id": "16163154395476",
+   "variant_id": "59116323897684",
+   "inventory_item_id": "60125604020564",
+   "status": "done",
+   "handle": "cuba-lion-eau-de-parfum-100ml",
+   "prod_row": 2038
+  },
+  {
+   "barcode": "5425039222165",
+   "title": "Cuba My Love Eau de Parfum 100ml",
+   "product_id": "16163154592084",
+   "variant_id": "59116325699924",
+   "inventory_item_id": "60125604184404",
+   "status": "done",
+   "handle": "cuba-my-love-eau-de-parfum-100ml",
+   "prod_row": 2039
+  },
+  {
+   "barcode": "5425017735748",
+   "title": "Cuba Prestige Black Eau de Toilette 90ml",
+   "product_id": "16163154723156",
+   "variant_id": "59116325830996",
+   "inventory_item_id": "60125605953876",
+   "status": "done",
+   "handle": "cuba-prestige-black-eau-de-toilette-90ml",
+   "prod_row": 2040
+  },
+  {
+   "barcode": "5425039223667",
+   "title": "Cuba Prestige Elixir Eau de Toilette 90ml",
+   "product_id": "16163154854228",
+   "variant_id": "59116325962068",
+   "inventory_item_id": "60125606084948",
+   "status": "done",
+   "handle": "cuba-prestige-elixir-eau-de-toilette-90ml",
+   "prod_row": 2041
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5425039223728",
+   "title": "Cuba Exclusive Eau de Toilette 100ml",
+   "reason": "Concentration conflict: supplier + ScentVerdict say EDT, Notino.fr/eCosmetics/Perfume.com say EDP (kept EDT, check box); eCosmetics/Perfume.com pyramids differ."
+  },
+  {
+   "barcode": "5425017736233",
+   "title": "Cuba Grey Eau de Toilette 100ml",
+   "reason": "Ferwer lists EU safety notice A12/01858/24 for Cuba Grey 100ml batch A8511 (BMHCA, Hungary recall 2023) – check stock batch code before going live."
+  },
+  {
+   "barcode": "5425017732488",
+   "title": "Cuba Jungle Snake Eau de Parfum 100ml",
+   "reason": "Ferwer lists 2023 EU alert for batch A9598 (BMHCA) – check stock batch code; note tiers vary across sources, only agreed notes kept."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

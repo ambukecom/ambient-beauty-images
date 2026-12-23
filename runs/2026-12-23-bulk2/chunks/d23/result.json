@@ -1,0 +1,78 @@
+{
+ "created": [
+  {
+   "barcode": "6299800201456",
+   "title": "Louis Cardin Original Oud Eau de Parfum 100ml",
+   "product_id": "16163272196436",
+   "variant_id": "59116999049556",
+   "inventory_item_id": "60126285005140",
+   "status": "done",
+   "handle": "louis-cardin-original-oud-eau-de-parfum-100ml",
+   "prod_row": 2175
+  },
+  {
+   "barcode": "6299800202231",
+   "title": "Louis Cardin Oud Forever Eau de Parfum 80ml",
+   "product_id": "16163272261972",
+   "variant_id": "59117000294740",
+   "inventory_item_id": "60126286250324",
+   "status": "needs-review",
+   "handle": "louis-cardin-oud-forever-eau-de-parfum-80ml",
+   "prod_row": 2176
+  },
+  {
+   "barcode": "6299800202576",
+   "title": "Louis Cardin Pink Cloud Eau de Parfum 100ml",
+   "product_id": "16163272327508",
+   "variant_id": "59117000425812",
+   "inventory_item_id": "60126286381396",
+   "status": "done",
+   "handle": "louis-cardin-pink-cloud-eau-de-parfum-100ml",
+   "prod_row": 2177
+  },
+  {
+   "barcode": "6299800203733",
+   "title": "Louis Cardin Safar Eau de Parfum 100ml",
+   "product_id": "16163274916180",
+   "variant_id": "59117013533012",
+   "inventory_item_id": "60126299914580",
+   "status": "done",
+   "handle": "louis-cardin-safar-eau-de-parfum-100ml",
+   "prod_row": 2178
+  },
+  {
+   "barcode": "6299800202620",
+   "title": "Louis Cardin Sama Al Emarat Eau de Parfum 100ml",
+   "product_id": "16163274981716",
+   "variant_id": "59117013598548",
+   "inventory_item_id": "60126300143956",
+   "status": "done",
+   "handle": "louis-cardin-sama-al-emarat-eau-de-parfum-100ml",
+   "prod_row": 2179
+  },
+  {
+   "barcode": "6299800205324",
+   "title": "Louis Cardin Spicy Vetiver Eau de Parfum 100ml",
+   "product_id": "16163275014484",
+   "variant_id": "59117013696852",
+   "inventory_item_id": "60126300275028",
+   "status": "done",
+   "handle": "louis-cardin-spicy-vetiver-eau-de-parfum-100ml",
+   "prod_row": 2180
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6299800202231",
+   "title": "Louis Cardin Oud Forever Eau de Parfum 80ml",
+   "reason": "Oud Forever notes confirmed (Anabis + Scentverdict) but not their top/heart/base tiers; shown as Key Notes. Rackhams gives a different pyramid."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

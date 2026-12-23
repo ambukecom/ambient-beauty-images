@@ -1,0 +1,94 @@
+{
+ "created": [
+  {
+   "barcode": "8058045426912",
+   "title": "Angel Schlesser Splendid Orange Blossom Eau de Toilette 100ml",
+   "product_id": "16163126608212",
+   "variant_id": "59116255019348",
+   "inventory_item_id": "60125535142228",
+   "status": "done",
+   "handle": "angel-schlesser-splendid-orange-blossom-eau-de-toilette-100ml",
+   "prod_row": 2002
+  },
+  {
+   "barcode": "8411061849330",
+   "title": "Antonio Banderas Diavolo for Men Eau de Toilette 100ml",
+   "product_id": "16163126673748",
+   "variant_id": "59116255052116",
+   "inventory_item_id": "60125535174996",
+   "status": "done",
+   "handle": "antonio-banderas-diavolo-for-men-eau-de-toilette-100ml",
+   "prod_row": 2003
+  },
+  {
+   "barcode": "6259582682010",
+   "title": "Ard Al Zaafaran Ahlam Al Khaleej Eau de Parfum 80ml",
+   "product_id": "16163126804820",
+   "variant_id": "59116255674708",
+   "inventory_item_id": "60125535797588",
+   "status": "needs-review",
+   "handle": "ard-al-zaafaran-ahlam-al-khaleej-eau-de-parfum-80ml",
+   "prod_row": 2004
+  },
+  {
+   "barcode": "6438585524750",
+   "title": "Ard Al Zaafaran Marina Deep & Dark Eau de Parfum 50ml",
+   "product_id": "16163126837588",
+   "variant_id": "59116255707476",
+   "inventory_item_id": "60125535830356",
+   "status": "done",
+   "handle": "ard-al-zaafaran-marina-deep-dark-eau-de-parfum-50ml",
+   "prod_row": 2005
+  },
+  {
+   "barcode": "6438585524767",
+   "title": "Ard Al Zaafaran Marina Eau de Parfum 50ml",
+   "product_id": "16163134538068",
+   "variant_id": "59116274254164",
+   "inventory_item_id": "60125554377044",
+   "status": "done",
+   "handle": "ard-al-zaafaran-marina-eau-de-parfum-50ml",
+   "prod_row": 2006
+  },
+  {
+   "barcode": "6295199793428",
+   "title": "Ard Al Zaafaran Mousuf Wardi Eau de Parfum 100ml",
+   "product_id": "16163134865748",
+   "variant_id": "59116274581844",
+   "inventory_item_id": "60125554704724",
+   "status": "done",
+   "handle": "ard-al-zaafaran-mousuf-wardi-eau-de-parfum-100ml",
+   "prod_row": 2007
+  },
+  {
+   "barcode": "6423080593851",
+   "title": "Ard Al Zaafaran Turab Al Dhahab Eau de Parfum 100ml",
+   "product_id": "16163135029588",
+   "variant_id": "59116275827028",
+   "inventory_item_id": "60125555949908",
+   "status": "done",
+   "handle": "ard-al-zaafaran-turab-al-dhahab-eau-de-parfum-100ml",
+   "prod_row": 2009
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6295199794814",
+   "name": "Ard Al Zaafaran Oud 24 Hours Majestic Gold Eau de Parfum 100ml",
+   "reason": "Duplicate: existing product 11754217701716 'Ard Al Zaafaran Oud 24 Hours Majestic Gold Eau de Parfum 100ml' (UNLISTED) – same product and size, different EAN (6423080624166 on Shopify) – likely a packaging/batch EAN; owner may want to add this EAN to the existing listing."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "6259582682010",
+   "title": "Ard Al Zaafaran Ahlam Al Khaleej Eau de Parfum 80ml",
+   "reason": "Retailer note pyramids disagree; only notes ≥2 sources agree on listed (saffron, rose, amber, musk) as Key Notes without tiers."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

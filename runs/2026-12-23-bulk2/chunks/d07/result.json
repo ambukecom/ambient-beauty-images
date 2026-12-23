@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "5425017735861",
+   "title": "Cuba Prestige Legacy Eau de Toilette 90ml",
+   "product_id": "16163147809108",
+   "variant_id": "59116307579220",
+   "inventory_item_id": "60125587702100",
+   "status": "needs-review",
+   "handle": "cuba-prestige-legacy-eau-de-toilette-90ml",
+   "prod_row": 2042
+  },
+  {
+   "barcode": "5425039223650",
+   "title": "Cuba Prestige Mystic Oud Eau de Toilette 90ml",
+   "product_id": "16163147940180",
+   "variant_id": "59116307710292",
+   "inventory_item_id": "60125587800404",
+   "status": "needs-review",
+   "handle": "cuba-prestige-mystic-oud-eau-de-toilette-90ml",
+   "prod_row": 2043
+  },
+  {
+   "barcode": "5425017734192",
+   "title": "Cuba Red Eau de Toilette 100ml",
+   "product_id": "16163148071252",
+   "variant_id": "59116307841364",
+   "inventory_item_id": "60125587964244",
+   "status": "done",
+   "handle": "cuba-red-eau-de-toilette-100ml",
+   "prod_row": 2044
+  },
+  {
+   "barcode": "5425039220604",
+   "title": "Cuba Shadow Eau de Toilette 100ml",
+   "product_id": "16163148202324",
+   "variant_id": "59116307972436",
+   "inventory_item_id": "60125588095316",
+   "status": "needs-review",
+   "handle": "cuba-shadow-eau-de-toilette-100ml",
+   "prod_row": 2045
+  },
+  {
+   "barcode": "5425039222141",
+   "title": "Cuba Silver Eau de Toilette 100ml",
+   "product_id": "16163148333396",
+   "variant_id": "59116308070740",
+   "inventory_item_id": "60125588193620",
+   "status": "done",
+   "handle": "cuba-silver-eau-de-toilette-100ml",
+   "prod_row": 2046
+  },
+  {
+   "barcode": "5425017733522",
+   "title": "Cuba Strass Tiger Eau de Parfum 100ml",
+   "product_id": "16163160818004",
+   "variant_id": "59116346868052",
+   "inventory_item_id": "60125626990932",
+   "status": "needs-review",
+   "handle": "cuba-strass-tiger-eau-de-parfum-100ml",
+   "prod_row": 2047
+  },
+  {
+   "barcode": "5425017736011",
+   "title": "Cuba Tattoo Eau de Parfum 100ml",
+   "product_id": "16163161047380",
+   "variant_id": "59116347195732",
+   "inventory_item_id": "60125627318612",
+   "status": "done",
+   "handle": "cuba-tattoo-eau-de-parfum-100ml",
+   "prod_row": 2048
+  },
+  {
+   "barcode": "5425039220628",
+   "title": "Cuba Victory Eau de Parfum 100ml",
+   "product_id": "16163161211220",
+   "variant_id": "59116348473684",
+   "inventory_item_id": "60125628596564",
+   "status": "done",
+   "handle": "cuba-victory-eau-de-parfum-100ml",
+   "prod_row": 2049
+  },
+  {
+   "barcode": "5425039220581",
+   "title": "Cuba VIP Eau de Parfum 100ml",
+   "product_id": "16163161342292",
+   "variant_id": "59116348703060",
+   "inventory_item_id": "60125628825940",
+   "status": "needs-review",
+   "handle": "cuba-vip-eau-de-parfum-100ml",
+   "prod_row": 2050
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5425017735861",
+   "title": "Cuba Prestige Legacy Eau de Toilette 90ml",
+   "reason": "Notes conflict across 5 retailers; only top tier (cardamom, pepper) confirmed by 2 sources; EAN not matched online."
+  },
+  {
+   "barcode": "5425039223650",
+   "title": "Cuba Prestige Mystic Oud Eau de Toilette 90ml",
+   "reason": "Notes conflict (perfume.com vs ferwer vs Parfumo); only base (amber, musk) confirmed in tier."
+  },
+  {
+   "barcode": "5425039220604",
+   "title": "Cuba Shadow Eau de Toilette 100ml",
+   "reason": "SAFETY: ferwer reports EU Safety Gate report A12/02123/23 – a batch of Cuba Shadow 100ml contained banned BMHCA (lilial); check batch/INCI on stock before publishing."
+  },
+  {
+   "barcode": "5425017733522",
+   "title": "Cuba Strass Tiger Eau de Parfum 100ml",
+   "reason": "SAFETY: ferwer reports Hungarian/EU action on batch 2001/23 (BMHCA/lilial); check batch/INCI before publishing. Heart tier unconfirmed (only top + base shown)."
+  },
+  {
+   "barcode": "5425039220581",
+   "title": "Cuba VIP Eau de Parfum 100ml",
+   "reason": "Notes conflict (4 retailers); only base (caramel, musk, sandalwood) confirmed. SAFETY: ferwer reports Safety Gate A12/01933/23 on batch A7328 (BMHCA/lilial); check batch/INCI."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}
