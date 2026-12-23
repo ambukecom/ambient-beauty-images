@@ -1,0 +1,790 @@
+[
+{
+"bc": "0018084875896",
+"fid": "15hx1pXcl6W1WNUDFccummHaDmXDvFTg4",
+"pid": "gid://shopify/Product/16158959894868",
+"handle": "aveda-light-elements-texturizing-creme-75ml",
+"title": "Aveda Light Elements Texturizing Crème 75ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": false,
+"row": 1401,
+"dprow": 1292,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "0641628501304",
+"fid": "1TWyqZ5yuIISnr2QRwsGjeVH8PKa0ZBgo",
+"pid": "gid://shopify/Product/16158959829332",
+"handle": "elemis-herbal-lavender-repair-mask-75ml",
+"title": "Elemis Herbal Lavender Repair Mask 75ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: cut-out broken – right edge of tube eaten away"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": false,
+"row": 1399,
+"dprow": 1290,
+"m": "rejected – main: cut-out broken – right edge of tube eaten away"
+},
+{
+"bc": "3414202000565",
+"fid": "1hH99RMtgt8VJL-2XOJa2K6u2-nRhfDMb",
+"pid": "gid://shopify/Product/16158959763796",
+"handle": "davidoff-cool-water-eau-de-toilette-75ml",
+"title": "Davidoff Cool Water Eau de Toilette 75ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1398,
+"dprow": 1289,
+"m": "attached"
+},
+{
+"bc": "5425039222073",
+"fid": "10EIEav9vWJPh-MeUheHjsed2SOsNeHBn",
+"pid": "gid://shopify/Product/16158958813524",
+"handle": "cuba-authentic-tasty-eau-de-parfum-100ml",
+"title": "Cuba Authentic Tasty Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1397,
+"dprow": 1288,
+"m": "attached"
+},
+{
+"bc": "0874034013752",
+"fid": "1ujGE3vaNJFF3-AfVfxV_B481zkCcUkcr",
+"pid": "gid://shopify/Product/16158958747988",
+"handle": "clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml",
+"title": "Clean Reserve H2Eau Nectarine Petal Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1395,
+"dprow": 1286,
+"m": "attached"
+},
+{
+"bc": "0874034013745",
+"fid": "11cZT8UiRBQw53U_WPoiuBEgVRd_Ny_gO",
+"pid": "gid://shopify/Product/16158958715220",
+"handle": "clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml",
+"title": "Clean Reserve H2Eau Musk Noir Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1394,
+"dprow": 1285,
+"m": "attached"
+},
+{
+"bc": "3616303459666",
+"fid": "1USXOZjWThV5Iuhgl5kNt_7z7NuhiBDfJ",
+"pid": "gid://shopify/Product/16158958649684",
+"handle": "chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml",
+"title": "Chloé Nomade Jasmin Naturel Eau de Parfum Intense 50ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": true,
+"row": 1393,
+"dprow": 1284,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "0018084062432",
+"fid": "1tupdMIbnoYYB6gKIRycjAlMWj0qfoZPR",
+"pid": "gid://shopify/Product/16157555818836",
+"handle": "aveda-invati-ultra-advanced-thickening-foam-45ml",
+"title": "Aveda Invati Ultra Advanced Thickening Foam 45ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": false,
+"row": 1392,
+"dprow": 1283,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "0192333066935",
+"fid": "1fAT2QUzwzuUVil-q3keBsTfevXSQ8AiT",
+"pid": "gid://shopify/Product/16157555523924",
+"handle": "clinique-moisture-surge-100h-auto-replenishing-hydrator-50ml",
+"title": "Clinique Moisture Surge 100H Auto-Replenishing Hydrator 50ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": false,
+"row": 1389,
+"dprow": 1280,
+"m": "attached"
+},
+{
+"bc": "8411061088173",
+"fid": "1sP2iohEoMNpza-s_WlTt7sL1BLDqIJM-",
+"pid": "gid://shopify/Product/16157549822292",
+"handle": "carolina-herrera-212-sexy-eau-de-parfum-100ml",
+"title": "Carolina Herrera 212 Sexy Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1387,
+"dprow": 1278,
+"m": "attached"
+},
+{
+"bc": "0088300106752",
+"fid": "1m-gRu-P7vEYNi97lMPIC4wXUT86HLxni",
+"pid": "gid://shopify/Product/16157549756756",
+"handle": "calvin-klein-obsession-for-men-eau-de-toilette-200ml",
+"title": "Calvin Klein Obsession for Men Eau de Toilette 200ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1386,
+"dprow": 1277,
+"m": "attached"
+},
+{
+"bc": "0783320419461",
+"fid": "1PePrXhmqLMlNI5zjmm0KoSVwbP__JxFz",
+"pid": "gid://shopify/Product/16157549625684",
+"handle": "bvlgari-man-rain-essence-eau-de-parfum-100ml",
+"title": "Bvlgari Man Rain Essence Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: cut-out broken – detached glass fragment under the bottle, base washed out"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": true,
+"row": 1385,
+"dprow": 1276,
+"m": "rejected – main: cut-out broken – detached glass fragment under the bottle, base washed out"
+},
+{
+"bc": "0783320411946",
+"fid": "1iuGC3Fy3diN8yfZLaCA9bu1CcK4M-t44",
+"pid": "gid://shopify/Product/16157549560148",
+"handle": "bvlgari-man-glacial-essence-eau-de-parfum-100ml",
+"title": "Bvlgari Man Glacial Essence Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [
+"box: ghost fragment of the bottle collar beside the bottle"
+],
+"nobox": false,
+"verdict": "fail",
+"needs_box": true,
+"row": 1384,
+"dprow": 1275,
+"m": "attached – main only; box rejected: ghost fragment of the bottle collar beside the bottle"
+},
+{
+"bc": "3614227748729",
+"fid": "1l8JjKFRgHwgeU40rjgF-Ijsm9W-v4Ft2",
+"pid": "gid://shopify/Product/16157549461844",
+"handle": "burberry-touch-for-men-eau-de-toilette-50ml",
+"title": "Burberry Touch for Men Eau de Toilette 50ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1383,
+"dprow": 1274,
+"m": "attached"
+},
+{
+"bc": "0018084033258",
+"fid": "1tznTJxOiSN6xPM3bZWVtOXD6bCTlB9LP",
+"pid": "gid://shopify/Product/16156699656532",
+"handle": "aveda-full-spectrum-permanent-pure-tone-hair-colour-light-b-b-light-blue-28g",
+"title": "Aveda Full Spectrum Permanent Pure Tone Hair Colour Light B/B (Light Blue) 28g",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": false,
+"row": 1382,
+"dprow": 1273,
+"m": "attached"
+},
+{
+"bc": "0192333120767",
+"fid": "1kw7S0i5tQ_l5aF2k5OWBpSJHxNxjcSZ1",
+"pid": "gid://shopify/Product/16156699590996",
+"handle": "clinique-for-men-face-wash-oily-skin-formula-200ml",
+"title": "Clinique for Men Face Wash Oily Skin Formula 200ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": false,
+"row": 1381,
+"dprow": 1271,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "0020714949563",
+"fid": "19OwaQSvUKuIw6_RbHvwz3terQtmTWFsO",
+"pid": "gid://shopify/Product/16156699525460",
+"handle": "clinique-id-active-cartridge-concentrate-for-fatigue-10ml",
+"title": "Clinique iD Active Cartridge Concentrate for Fatigue 10ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": false,
+"row": 1380,
+"dprow": 1270,
+"m": "attached"
+},
+{
+"bc": "5010612808562",
+"fid": "1yL8SZUsTZjOvXmbgrJfZqQId_zDGO79c",
+"pid": "gid://shopify/Product/16156699459924",
+"handle": "brut-splash-on-lotion-200ml",
+"title": "Brut Splash-On Lotion 200ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": true,
+"row": 1379,
+"dprow": 1269,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "3014230021039",
+"fid": "11Gp833R5PBuxHeE3gpBn664P-1gE8Gq6",
+"pid": "gid://shopify/Product/16156697166164",
+"handle": "brut-original-eau-de-toilette-100ml",
+"title": "Brut Original Eau de Toilette 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1378,
+"dprow": 1268,
+"m": "attached"
+},
+{
+"bc": "3386460114332",
+"fid": "1eQA8TCo6JPk7vHO9cdgbW7e54VTRWZkP",
+"pid": "gid://shopify/Product/16156697133396",
+"handle": "boucheron-serpent-boheme-eau-de-parfum-50ml",
+"title": "Boucheron Serpent Bohème Eau de Parfum 50ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1377,
+"dprow": 1267,
+"m": "attached"
+},
+{
+"bc": "3386460114349",
+"fid": "1pju__9XudzOqRocs-arpYYBckkB2UePc",
+"pid": "gid://shopify/Product/16156697100628",
+"handle": "boucheron-serpent-boheme-eau-de-parfum-30ml",
+"title": "Boucheron Serpent Bohème Eau de Parfum 30ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"box"
+],
+"reasons": [
+"main: cap only – bottle not shown"
+],
+"nobox": false,
+"verdict": "fail",
+"needs_box": true,
+"row": 1376,
+"dprow": 1266,
+"m": "attached – box only; main rejected: cap only – bottle not shown"
+},
+{
+"bc": "3386460066136",
+"fid": "1LvRFexMwgGKeWSS4abaAC7oq4ayzgWyK",
+"pid": "gid://shopify/Product/16156697067860",
+"handle": "boucheron-quatre-pour-homme-eau-de-toilette-100ml",
+"title": "Boucheron Quatre Pour Homme Eau de Toilette 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": true,
+"row": 1375,
+"dprow": 1265,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "3386460129398",
+"fid": "153z6HsFzgaaw22RVVeKCotz3y32IwIDG",
+"pid": "gid://shopify/Product/16156697035092",
+"handle": "boucheron-quatre-iconic-eau-de-parfum-100ml",
+"title": "Boucheron Quatre Iconic Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1374,
+"dprow": 1264,
+"m": "attached"
+},
+{
+"bc": "0018084967232",
+"fid": "1eXBwhkzND_70FekWe0f15ENXua1csQRm",
+"pid": "gid://shopify/Product/16155921678676",
+"handle": "aveda-control-paste-finishing-paste-75ml",
+"title": "Aveda Control Paste Finishing Paste 75ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: washed out – top of jar fades into background"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": false,
+"row": 1372,
+"dprow": 1262,
+"m": "rejected – main: washed out – top of jar fades into background"
+},
+{
+"bc": "0192333013328",
+"fid": "15An8qt7_VCELAcXTzMgA85bzmNClwYGh",
+"pid": "gid://shopify/Product/16155921580372",
+"handle": "clinique-all-about-clean-all-in-one-cleansing-micellar-milk-makeup-remover-200ml-very-dry-to-dry-combination-skin",
+"title": "Clinique All About Clean All-in-One Cleansing Micellar Milk + Makeup Remover 200ml – Very Dry to Dry Combination Skin",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: cropped – bottom of bottle and product name cut off"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": false,
+"row": 1370,
+"dprow": 1260,
+"m": "rejected – main: cropped – bottom of bottle and product name cut off"
+},
+{
+"bc": "3386460066075",
+"fid": "1XG2P3PXmdsjPd66RKudIBGDPzC_bKBXe",
+"pid": "gid://shopify/Product/16155921514836",
+"handle": "boucheron-quatre-eau-de-parfum-100ml",
+"title": "Boucheron Quatre Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"box"
+],
+"reasons": [
+"main: cap only – bottle not shown"
+],
+"nobox": false,
+"verdict": "fail",
+"needs_box": true,
+"row": 1369,
+"dprow": 1259,
+"m": "attached – box only; main rejected: cap only – bottle not shown"
+},
+{
+"bc": "3386460036405",
+"fid": "15Oh4ZYw5-oPTX6CkYY7ahiGYCxucNlCb",
+"pid": "gid://shopify/Product/16155919679828",
+"handle": "boucheron-pour-homme-eau-de-toilette-100ml",
+"title": "Boucheron Pour Homme Eau de Toilette 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: cropped – only cap and top of bottle"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": true,
+"row": 1368,
+"dprow": 1258,
+"m": "rejected – main: cropped – only cap and top of bottle"
+},
+{
+"bc": "3386460036429",
+"fid": "12UmT35gqX6-VwWXdhwe8XQWDo56pAl0c",
+"pid": "gid://shopify/Product/16155919614292",
+"handle": "boucheron-pour-homme-eau-de-parfum-100ml",
+"title": "Boucheron Pour Homme Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: cropped – only cap and top of bottle"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": true,
+"row": 1367,
+"dprow": 1257,
+"m": "rejected – main: cropped – only cap and top of bottle"
+},
+{
+"bc": "0850050062035",
+"fid": "1x1WWapz56ZOPYu03ONga1zg2BcPpr4GB",
+"pid": "gid://shopify/Product/16155919581524",
+"handle": "bharara-king-eau-de-parfum-100ml",
+"title": "Bharara King Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": true,
+"row": 1366,
+"dprow": 1256,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "0850050062073",
+"fid": "1K_lf2_F4mONgJhgwDgwH4Wamx5omjKoF",
+"pid": "gid://shopify/Product/16155919515988",
+"handle": "bharara-bleu-eau-de-parfum-100ml",
+"title": "Bharara Bleu Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1365,
+"dprow": 1255,
+"m": "attached"
+},
+{
+"bc": "3666057161537",
+"fid": "1KvPeyp-42JN8FXyLJvYM2kDQsmKlCVum",
+"pid": "gid://shopify/Product/16152677876052",
+"handle": "clarins-tinted-oleo-serum-30ml-025",
+"title": "Clarins Tinted Oleo-Serum 30ml – 02.5",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": false,
+"row": 1330,
+"dprow": 1220,
+"m": "attached"
+},
+{
+"bc": "0850051296330",
+"fid": "1HPwH47bo5wzpkPOSbJjRXX7VXZeGyIVz",
+"pid": "gid://shopify/Product/16152677122388",
+"handle": "atralia-royal-oud-eau-de-parfum-100ml",
+"title": "Atralia Royal Oud Eau de Parfum 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1325,
+"dprow": 1215,
+"m": "attached"
+},
+{
+"bc": "0022548445730",
+"fid": "1zJIP4Z7AqeoeE5pAqlPS5HBrZnJfDVXW",
+"pid": "gid://shopify/Product/16150416490836",
+"handle": "aramis-intuition-intense-eau-de-parfum-50ml",
+"title": "Aramis Intuition Intense Eau de Parfum 50ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1321,
+"dprow": 1211,
+"m": "attached"
+},
+{
+"bc": "8411061582350",
+"fid": "1-fF8ZRVHENKR2tSer5wXmiyBpw7-DNJv",
+"pid": "gid://shopify/Product/16150416130388",
+"handle": "antonio-puig-quorum-silver-eau-de-toilette-100ml",
+"title": "Antonio Puig Quorum Silver Eau de Toilette 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1318,
+"dprow": 1208,
+"m": "attached"
+},
+{
+"bc": "8058045426714",
+"fid": "1x_Zxd8fRvHg_kaD7-rx1GXMheIH9qRhx",
+"pid": "gid://shopify/Product/16150080880980",
+"handle": "angel-schlesser-intimate-white-flowers-eau-de-toilette-150ml",
+"title": "Angel Schlesser Intimate White Flowers Eau de Toilette 150ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [],
+"reasons": [
+"main: cropped – lower part of bottle cut off"
+],
+"nobox": true,
+"verdict": "fail",
+"needs_box": true,
+"row": 1312,
+"dprow": 1202,
+"m": "rejected – main: cropped – lower part of bottle cut off"
+},
+{
+"bc": "0018084851036",
+"fid": "1qE7YIaOnnkXzRfvDE4g_H7mwu1ie5XbJ",
+"pid": "gid://shopify/Product/16158959960404",
+"handle": "aveda-men-pure-formance-grooming-clay-75ml",
+"title": "Aveda Men Pure-Formance Grooming Clay 75ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": false,
+"row": 1402,
+"dprow": 1293,
+"m": "attached – main only; no box photo"
+},
+{
+"bc": "8411061746196",
+"fid": "18V498Ab7nUoMlq-8jKMN6sVRkhXdr1Ir",
+"pid": "gid://shopify/Product/16157555392852",
+"handle": "carolina-herrera-ch-men-sport-eau-de-toilette-100ml",
+"title": "Carolina Herrera CH Men Sport Eau de Toilette 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1388,
+"dprow": 1279,
+"m": "attached"
+},
+{
+"bc": "4011700911134",
+"fid": "16174wg6Sw3IgyOMaPeRbcPE--v_7Y-Ja",
+"pid": "gid://shopify/Product/16155919483220",
+"handle": "baldessarini-uomo-eau-de-toilette-50ml",
+"title": "Baldessarini Uomo Eau de Toilette 50ml",
+"status": "UNLISTED",
+"media": 0,
+"attached": [
+"main",
+"box"
+],
+"reasons": [],
+"nobox": false,
+"verdict": "ok",
+"needs_box": true,
+"row": 1364,
+"dprow": 1254,
+"m": "attached"
+},
+{
+"bc": "0641628401789",
+"fid": "1dJCqLHl7urtBN6qoKNwhUjRVbhQGQA0Y",
+"pid": "gid://shopify/Product/16157555556692",
+"handle": "elemis-dynamic-resurfacing-facial-wash-200ml",
+"title": "Elemis Dynamic Resurfacing Facial Wash 200ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [
+"box: cut-out broken – only thin line fragments left"
+],
+"nobox": false,
+"verdict": "one",
+"needs_box": false,
+"row": 1390,
+"dprow": 1281,
+"m": "attached – main only; box rejected: cut-out broken – only thin line fragments left"
+},
+{
+"bc": "0018084004395",
+"fid": "11-ZUDeRbjVy3OY-EbnmHQqA337PTC0ND",
+"pid": "gid://shopify/Product/16157555720532",
+"handle": "aveda-heat-relief-thermal-protector-conditioning-mist-100ml",
+"title": "Aveda Heat Relief Thermal Protector & Conditioning Mist 100ml",
+"status": "DRAFT",
+"media": 0,
+"attached": [
+"main"
+],
+"reasons": [],
+"nobox": true,
+"verdict": "one",
+"needs_box": false,
+"row": 1391,
+"dprow": 1282,
+"m": "attached – main only; no box photo"
+}
+]

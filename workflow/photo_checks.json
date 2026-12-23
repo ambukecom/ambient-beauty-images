@@ -1902,7 +1902,12 @@
  },
  "3616307081108": {
   "media": [
-   "75666824986964"
+   "75666824986964",
+   "76347789967700",
+   "76347790000468",
+   "76347790033236",
+   "76347790066004",
+   "76347790098772"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
@@ -1956,7 +1961,11 @@
  "3616303455378": {
   "media": [
    "75666825281876",
-   "75666825314644"
+   "75666825314644",
+   "76347047084372",
+   "76347047117140",
+   "76347047149908",
+   "76347047182676"
   ],
   "verdict": "ok",
   "issue": "",
@@ -11353,5 +11362,411 @@
   "reason": "Only the main photo is attached – main is correct and clean; no box photo on the product",
   "date": "22/12/2026",
   "title": "Street Origins Hawaii Ting Eau de Parfum 75ml"
+ },
+ "0018084875896": {
+  "media": [
+   "76348410954068"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Aveda Light Elements Texturizing Crème 75ml"
+ },
+ "0641628501304": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "main: cut-out broken – right edge of tube eaten away – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Elemis Herbal Lavender Repair Mask 75ml"
+ },
+ "3414202000565": {
+  "media": [
+   "76348410986836",
+   "76348411019604"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Davidoff Cool Water Eau de Toilette 75ml"
+ },
+ "5425039222073": {
+  "media": [
+   "76348411052372",
+   "76348411085140"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Cuba Authentic Tasty Eau de Parfum 100ml"
+ },
+ "0874034013752": {
+  "media": [
+   "76348411117908",
+   "76348411150676"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Clean Reserve H2Eau Nectarine Petal Eau de Parfum 100ml"
+ },
+ "0874034013745": {
+  "media": [
+   "76348411248980",
+   "76348411281748"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Clean Reserve H2Eau Musk Noir Eau de Parfum 100ml"
+ },
+ "3616303459666": {
+  "media": [
+   "76348411314516"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Chloé Nomade Jasmin Naturel Eau de Parfum Intense 50ml"
+ },
+ "0018084062432": {
+  "media": [
+   "76348411347284"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Aveda Invati Ultra Advanced Thickening Foam 45ml"
+ },
+ "0192333066935": {
+  "media": [
+   "76348411380052",
+   "76348411412820"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Clinique Moisture Surge 100H Auto-Replenishing Hydrator 50ml"
+ },
+ "8411061088173": {
+  "media": [
+   "76348411445588",
+   "76348411478356"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Carolina Herrera 212 Sexy Eau de Parfum 100ml"
+ },
+ "0088300106752": {
+  "media": [
+   "76348411511124",
+   "76348411543892"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Calvin Klein Obsession for Men Eau de Toilette 200ml"
+ },
+ "0783320419461": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "main: cut-out broken – detached glass fragment under the bottle, base washed out – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Bvlgari Man Rain Essence Eau de Parfum 100ml"
+ },
+ "0783320411946": {
+  "media": [
+   "76348411576660"
+  ],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "box: ghost fragment of the bottle collar beside the bottle – not uploaded",
+  "date": "23/12/2026",
+  "title": "Bvlgari Man Glacial Essence Eau de Parfum 100ml"
+ },
+ "3614227748729": {
+  "media": [
+   "76348411609428",
+   "76348411642196"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Burberry Touch for Men Eau de Toilette 50ml"
+ },
+ "0018084033258": {
+  "media": [
+   "76348411674964",
+   "76348411707732"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Aveda Full Spectrum Permanent Pure Tone Hair Colour Light B/B (Light Blue) 28g"
+ },
+ "0192333120767": {
+  "media": [
+   "76348411740500"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Clinique for Men Face Wash Oily Skin Formula 200ml"
+ },
+ "0020714949563": {
+  "media": [
+   "76348411773268",
+   "76348411806036"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Clinique iD Active Cartridge Concentrate for Fatigue 10ml"
+ },
+ "5010612808562": {
+  "media": [
+   "76348411838804"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Brut Splash-On Lotion 200ml"
+ },
+ "3014230021039": {
+  "media": [
+   "76348411871572",
+   "76348411904340"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Brut Original Eau de Toilette 100ml"
+ },
+ "3386460114332": {
+  "media": [
+   "76348411937108",
+   "76348411969876"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Boucheron Serpent Bohème Eau de Parfum 50ml"
+ },
+ "3386460114349": {
+  "media": [
+   "76348412002644"
+  ],
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "main: cap only – bottle not shown – not uploaded",
+  "date": "23/12/2026",
+  "title": "Boucheron Serpent Bohème Eau de Parfum 30ml"
+ },
+ "3386460066136": {
+  "media": [
+   "76348412035412"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Boucheron Quatre Pour Homme Eau de Toilette 100ml"
+ },
+ "3386460129398": {
+  "media": [
+   "76348412068180",
+   "76348412100948"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Boucheron Quatre Iconic Eau de Parfum 100ml"
+ },
+ "0018084967232": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "main: washed out – top of jar fades into background – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Aveda Control Paste Finishing Paste 75ml"
+ },
+ "0192333013328": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "main: cropped – bottom of bottle and product name cut off – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Clinique All About Clean All-in-One Cleansing Micellar Milk + Makeup Remover 200ml – Very Dry to Dry Combination Skin"
+ },
+ "3386460066075": {
+  "media": [
+   "76348412133716"
+  ],
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "main: cap only – bottle not shown – not uploaded",
+  "date": "23/12/2026",
+  "title": "Boucheron Quatre Eau de Parfum 100ml"
+ },
+ "3386460036405": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "main: cropped – only cap and top of bottle – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Boucheron Pour Homme Eau de Toilette 100ml"
+ },
+ "3386460036429": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "main: cropped – only cap and top of bottle – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Boucheron Pour Homme Eau de Parfum 100ml"
+ },
+ "0850050062035": {
+  "media": [
+   "76348412166484"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Bharara King Eau de Parfum 100ml"
+ },
+ "0850050062073": {
+  "media": [
+   "76348412199252",
+   "76348412232020"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Bharara Bleu Eau de Parfum 100ml"
+ },
+ "3666057161537": {
+  "media": [
+   "76348412264788",
+   "76348412297556"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Clarins Tinted Oleo-Serum 30ml – 02.5"
+ },
+ "0850051296330": {
+  "media": [
+   "76348412330324",
+   "76348412363092"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Atralia Royal Oud Eau de Parfum 100ml"
+ },
+ "0022548445730": {
+  "media": [
+   "76348412395860",
+   "76348412428628"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Aramis Intuition Intense Eau de Parfum 50ml"
+ },
+ "8411061582350": {
+  "media": [
+   "76348412461396",
+   "76348412494164"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Antonio Puig Quorum Silver Eau de Toilette 100ml"
+ },
+ "8058045426714": {
+  "media": [],
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "main: cropped – lower part of bottle cut off – not uploaded; no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Angel Schlesser Intimate White Flowers Eau de Toilette 150ml"
+ },
+ "0018084851036": {
+  "media": [
+   "76348412526932"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Aveda Men Pure-Formance Grooming Clay 75ml"
+ },
+ "8411061746196": {
+  "media": [
+   "76348412559700",
+   "76348412592468"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Carolina Herrera CH Men Sport Eau de Toilette 100ml"
+ },
+ "4011700911134": {
+  "media": [
+   "76348412625236",
+   "76348412658004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Main and box photos correct and clean",
+  "date": "23/12/2026",
+  "title": "Baldessarini Uomo Eau de Toilette 50ml"
+ },
+ "0641628401789": {
+  "media": [
+   "76348412756308"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "box: cut-out broken – only thin line fragments left – not uploaded",
+  "date": "23/12/2026",
+  "title": "Elemis Dynamic Resurfacing Facial Wash 200ml"
+ },
+ "0018084004395": {
+  "media": [
+   "76348412789076"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached – no box.jpg in folder",
+  "date": "23/12/2026",
+  "title": "Aveda Heat Relief Thermal Protector & Conditioning Mist 100ml"
  }
 }
