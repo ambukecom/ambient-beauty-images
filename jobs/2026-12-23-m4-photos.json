@@ -1,0 +1,422 @@
+{
+ "job_id": "2026-12-23-m4-photos",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "0018084945520",
+   "slug": "aveda-phomollient-styling-foam-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0018084945520",
+   "slug": "aveda-phomollient-styling-foam-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805255800",
+   "slug": "elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805255800",
+   "slug": "elizabeth-arden-fifth-avenue-eau-de-parfum-125ml-gift-set-with-body-lotion-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0719346373906",
+   "slug": "elizabeth-arden-true-love-eau-de-toilette-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0719346373906",
+   "slug": "elizabeth-arden-true-love-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085805546649",
+   "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805546649",
+   "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-30ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0018084998083",
+   "slug": "aveda-shampure-nurturing-conditioner-250ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0018084998083",
+   "slug": "aveda-shampure-nurturing-conditioner-250ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8906096161583",
+   "slug": "embark-my-journey-kashmir-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8906096161583",
+   "slug": "embark-my-journey-kashmir-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162933",
+   "slug": "gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362162933",
+   "slug": "gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291107019741",
+   "slug": "gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291107019741",
+   "slug": "gulf-orchid-sweet-heaven-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362164722",
+   "slug": "gulf-orchid-vanille-cream-eau-de-parfum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290362164722",
+   "slug": "gulf-orchid-vanille-cream-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179301658",
+   "slug": "yardley-freesia-bergamot-eau-de-toilette-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179301658",
+   "slug": "yardley-freesia-bergamot-eau-de-toilette-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179305335",
+   "slug": "yardley-gardenia-cassis-eau-de-toilette-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056179305335",
+   "slug": "yardley-gardenia-cassis-eau-de-toilette-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940637",
+   "slug": "isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940637",
+   "slug": "isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800942204",
+   "slug": "isntree-onion-newpair-ampoule-plus-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800942204",
+   "slug": "isntree-onion-newpair-ampoule-plus-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3600524122881",
+   "slug": "loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3600524122881",
+   "slug": "loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8800240573188",
+   "slug": "medicube-age-r-glutathione-glow-capsule-cream-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800240573188",
+   "slug": "medicube-age-r-glutathione-glow-capsule-cream-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800240576783",
+   "slug": "medicube-collagen-glow-bubble-serum-100ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800240576783",
+   "slug": "medicube-collagen-glow-bubble-serum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940460",
+   "slug": "isntree-onion-newpair-clear-pads-60-pieces-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940460",
+   "slug": "isntree-onion-newpair-clear-pads-60-pieces-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940675",
+   "slug": "isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940675",
+   "slug": "isntree-ultra-low-molecular-hyaluronic-acid-mask-10-pieces-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940644",
+   "slug": "isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809800940644",
+   "slug": "isntree-ultra-low-molecular-hyaluronic-acid-serum-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238141681",
+   "slug": "shiseido-refreshing-cleansing-water-180ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238141681",
+   "slug": "shiseido-refreshing-cleansing-water-180ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0730852143463",
+   "slug": "shiseido-protective-lip-conditioner-spf10-4g-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0730852143463",
+   "slug": "shiseido-protective-lip-conditioner-spf10-4g-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183609375",
+   "slug": "skin-proud-velvet-cloud-cleansing-foam-150ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "5056183609375",
+   "slug": "skin-proud-velvet-cloud-cleansing-foam-150ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238114906",
+   "slug": "shiseido-gentle-cleansing-cream-125ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0729238114906",
+   "slug": "shiseido-gentle-cleansing-cream-125ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183611385",
+   "slug": "skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183611385",
+   "slug": "skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183607845",
+   "slug": "skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v2",
+   "cutout": "ai",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "5056183607845",
+   "slug": "skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main",
+    "box"
+   ]
+  }
+ ]
+}
