@@ -1,0 +1,121 @@
+{
+ "created": [
+  {
+   "barcode": "8007376054714",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .821 Mushroom",
+   "product_id": "16162959032660",
+   "variant_id": "59115100111188",
+   "inventory_item_id": "60124369617236",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-821-mushroom",
+   "prod_row": 1866
+  },
+  {
+   "barcode": "7501073186217",
+   "title": "Revlon Revlonissimo Colorsmetique Pure Colors 60ml – 0.11 Grey",
+   "product_id": "16162959098196",
+   "variant_id": "59115100176724",
+   "inventory_item_id": "60124369682772",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-011-grey",
+   "prod_row": 1867
+  },
+  {
+   "barcode": "7501073186224",
+   "title": "Revlon Revlonissimo Colorsmetique Pure Colors 60ml – 0.12 Iridescent Grey",
+   "product_id": "16162959196500",
+   "variant_id": "59115100307796",
+   "inventory_item_id": "60124369813844",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-012-iridescent-grey",
+   "prod_row": 1868
+  },
+  {
+   "barcode": "7501073184855",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 10.1 Pale Ash Blonde",
+   "product_id": "16162959294804",
+   "variant_id": "59115100406100",
+   "inventory_item_id": "60124369912148",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-101-pale-ash-blonde",
+   "prod_row": 1869
+  },
+  {
+   "barcode": "7501073184176",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 10.2 Pale Iridescent Blonde",
+   "product_id": "16162959327572",
+   "variant_id": "59115100438868",
+   "inventory_item_id": "60124369944916",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-102-pale-iridescent-blonde",
+   "prod_row": 1870
+  },
+  {
+   "barcode": "7501015904817",
+   "title": "Revlon Revlonissimo Colorsmetique Intense Blondes 60ml – 1212MN Iridescent Grey",
+   "product_id": "16162963521876",
+   "variant_id": "59115129110868",
+   "inventory_item_id": "60124398616916",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-intense-blondes-60ml-1212mn-iridescent-grey",
+   "prod_row": 1871
+  },
+  {
+   "barcode": "7501073184411",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 33.20 Intense Dark Burgundy",
+   "product_id": "16162963554644",
+   "variant_id": "59115129143636",
+   "inventory_item_id": "60124398649684",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-3320-intense-dark-burgundy",
+   "prod_row": 1872
+  },
+  {
+   "barcode": "7501073185869",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 4.3 Medium Golden Brown",
+   "product_id": "16162963620180",
+   "variant_id": "59115129209172",
+   "inventory_item_id": "60124398715220",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-43-medium-golden-brown",
+   "prod_row": 1873
+  },
+  {
+   "barcode": "7501073184688",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 4.41 Medium Chestnut Ash Brown",
+   "product_id": "16162963652948",
+   "variant_id": "59115129241940",
+   "inventory_item_id": "60124398747988",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-441-medium-chestnut-ash-brown",
+   "prod_row": 1874
+  },
+  {
+   "barcode": "7501015911990",
+   "title": "Revlon Revlonissimo Colorsmetique Pure Colors 60ml – 400 Orange",
+   "product_id": "16162963718484",
+   "variant_id": "59115129307476",
+   "inventory_item_id": "60124398813524",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-400-orange",
+   "prod_row": 1875
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501015911990",
+   "title": "Revlon Revlonissimo Colorsmetique Pure Colors 60ml – 400 Orange",
+   "reason": "Supplier name gives only '400'; identified as Pure Colors 400 Orange from Revlon mixer chart + Solo – confirm on pack"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No additions needed; product-form Cream used for all (hair-color hb-3-10-2, no suitable-for-hair-type). 4.41 titled with Revlon chart name 'Medium Chestnut Ash Brown' (supplier: Deep Chestnut Medium Brown). 400 titled 'Pure Colors 400 Orange'. EANs (7501 Mexico prefix) not found online for any Colorsmetique item."
+ ]
+}

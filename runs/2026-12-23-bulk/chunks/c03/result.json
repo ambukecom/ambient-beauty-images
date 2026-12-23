@@ -1,0 +1,92 @@
+{
+ "created": [
+  {
+   "barcode": "0085715321510",
+   "title": "Guess 1981 Eau de Toilette 100ml",
+   "product_id": "16162833072468",
+   "variant_id": "59114527555924",
+   "inventory_item_id": "60123796930900",
+   "status": "done",
+   "handle": "guess-1981-eau-de-toilette-100ml",
+   "prod_row": 1457
+  },
+  {
+   "barcode": "0085715002358",
+   "title": "Guess Amore Venezia Eau de Toilette 100ml",
+   "product_id": "16162833105236",
+   "variant_id": "59114527588692",
+   "inventory_item_id": "60123796963668",
+   "status": "done",
+   "handle": "guess-amore-venezia-eau-de-toilette-100ml",
+   "prod_row": 1458
+  },
+  {
+   "barcode": "0085715333001",
+   "title": "Guess Bella Vita Eau de Parfum 100ml",
+   "product_id": "16162833138004",
+   "variant_id": "59114527621460",
+   "inventory_item_id": "60123796996436",
+   "status": "done",
+   "handle": "guess-bella-vita-eau-de-parfum-100ml",
+   "prod_row": 1459
+  },
+  {
+   "barcode": "0085715321237",
+   "title": "Guess Dare for Men Eau de Toilette 30ml",
+   "product_id": "16162833170772",
+   "variant_id": "59114527654228",
+   "inventory_item_id": "60123797029204",
+   "status": "done",
+   "handle": "guess-dare-for-men-eau-de-toilette-30ml",
+   "prod_row": 1460
+  },
+  {
+   "barcode": "0085715320117",
+   "title": "Guess Seductive Eau de Toilette 75ml",
+   "product_id": "16162833957204",
+   "variant_id": "59114562650452",
+   "inventory_item_id": "60123832025428",
+   "status": "done",
+   "handle": "guess-seductive-eau-de-toilette-75ml",
+   "prod_row": 1461
+  },
+  {
+   "barcode": "0085715324283",
+   "title": "Guess Seductive Blue Eau de Toilette 75ml",
+   "product_id": "16162833989972",
+   "variant_id": "59114562683220",
+   "inventory_item_id": "60123832058196",
+   "status": "done",
+   "handle": "guess-seductive-blue-eau-de-toilette-75ml",
+   "prod_row": 1462
+  },
+  {
+   "barcode": "0085715331502",
+   "title": "Guess Seductive Charm Eau de Toilette 75ml",
+   "product_id": "16162834022740",
+   "variant_id": "59114562715988",
+   "inventory_item_id": "60123832090964",
+   "status": "done",
+   "handle": "guess-seductive-charm-eau-de-toilette-75ml",
+   "prod_row": 1463
+  },
+  {
+   "barcode": "0085715002501",
+   "title": "Guess Uomo Intenso Eau de Parfum 100ml",
+   "product_id": "16162834088276",
+   "variant_id": "59114562781524",
+   "inventory_item_id": "60123832156500",
+   "status": "done",
+   "handle": "guess-uomo-intenso-eau-de-parfum-100ml",
+   "prod_row": 1464
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

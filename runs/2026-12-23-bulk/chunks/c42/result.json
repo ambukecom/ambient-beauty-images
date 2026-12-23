@@ -1,0 +1,124 @@
+{
+ "created": [
+  {
+   "barcode": "4021609028505",
+   "title": "Goldwell Dualsenses Rich Repair Restoring Shampoo 1000ml",
+   "product_id": "16162963980628",
+   "variant_id": "59115131666772",
+   "inventory_item_id": "60124401172820",
+   "status": "done",
+   "handle": "goldwell-dualsenses-rich-repair-restoring-shampoo-1000ml",
+   "prod_row": 1810
+  },
+  {
+   "barcode": "4021609061526",
+   "title": "Goldwell Dualsenses Ultra Volume Bodifying Conditioner 1000ml",
+   "product_id": "16162964013396",
+   "variant_id": "59115131699540",
+   "inventory_item_id": "60124401205588",
+   "status": "done",
+   "handle": "goldwell-dualsenses-ultra-volume-bodifying-conditioner-1000ml",
+   "prod_row": 1811
+  },
+  {
+   "barcode": "5060102606970",
+   "title": "Grow Gorgeous Hair Growth Serum Original 60ml",
+   "product_id": "16162964111700",
+   "variant_id": "59115133403476",
+   "inventory_item_id": "60124401271124",
+   "status": "done",
+   "handle": "grow-gorgeous-hair-growth-serum-original-60ml",
+   "prod_row": 1812
+  },
+  {
+   "barcode": "3474637292447",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Bi-Phase Oil 90ml",
+   "product_id": "16162964177236",
+   "variant_id": "59115133469012",
+   "inventory_item_id": "60124402975060",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-absolut-repair-molecular-bi-phase-oil-90ml",
+   "prod_row": 1813
+  },
+  {
+   "barcode": "3474637268985",
+   "title": "L'Oréal Professionnel Vitamino Color Spectrum Deep Conditioner 750ml",
+   "product_id": "16162964275540",
+   "variant_id": "59115133567316",
+   "inventory_item_id": "60124403073364",
+   "status": "needs-review",
+   "handle": "loreal-professionnel-vitamino-color-spectrum-deep-conditioner-750ml",
+   "prod_row": 1814
+  },
+  {
+   "barcode": "3474630698000",
+   "title": "L'Oréal Professionnel Hair Touch Up Root Concealer Spray 75ml – Black",
+   "product_id": "16162967781716",
+   "variant_id": "59115167088980",
+   "inventory_item_id": "60124436595028",
+   "status": "done",
+   "handle": "loreal-professionnel-hair-touch-up-root-concealer-spray-75ml-black",
+   "prod_row": 1815
+  },
+  {
+   "barcode": "3474637292423",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Bi-Phase Oil 30ml",
+   "product_id": "16162967847252",
+   "variant_id": "59115167154516",
+   "inventory_item_id": "60124436660564",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-absolut-repair-molecular-bi-phase-oil-30ml",
+   "prod_row": 1816
+  },
+  {
+   "barcode": "3474636975518",
+   "title": "L'Oréal Professionnel Serie Expert Vitamino Color Shampoo 300ml",
+   "product_id": "16162967880020",
+   "variant_id": "59115167187284",
+   "inventory_item_id": "60124436693332",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-vitamino-color-shampoo-300ml",
+   "prod_row": 1817
+  },
+  {
+   "barcode": "3474637069223",
+   "title": "L'Oréal Professionnel Serie Expert Curl Expression Intensive Moisturiser Rich Mask 250ml",
+   "product_id": "16162967945556",
+   "variant_id": "59115167252820",
+   "inventory_item_id": "60124436758868",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-curl-expression-intensive-moisturiser-rich-mask-250ml",
+   "prod_row": 1818
+  },
+  {
+   "barcode": "3474637069100",
+   "title": "L'Oréal Professionnel Serie Expert Curl Expression Intensive Moisturiser Rich Mask 500ml",
+   "product_id": "16162967978324",
+   "variant_id": "59115167285588",
+   "inventory_item_id": "60124436791636",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-curl-expression-intensive-moisturiser-rich-mask-500ml",
+   "prod_row": 1819
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3474637268985",
+   "title": "L'Oréal Professionnel Vitamino Color Spectrum Deep Conditioner 750ml",
+   "reason": "Supplier name 'Vitamino Color Conditioner 750ml' but EAN matches Vitamino Color Spectrum Deep Conditioner 750ml; confirm which formula is in stock"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012",
+    "Lotion": "652383027540"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": "Foam/Lotion MO labels set at runtime per tip but not used. Hair-colour hb-3-10-2 item: product-form Spray + color-pattern Black accepted; no suitable-for-hair-type. No duplicates found (Curl Expression 'Hair Mask for Curls & Coils 250ml' in store is the regular 2.5% glycerin mask, not the Rich Mask)."
+}

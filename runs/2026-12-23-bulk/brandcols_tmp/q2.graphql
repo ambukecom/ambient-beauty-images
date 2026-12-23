@@ -1,0 +1,34 @@
+{c0: collections(first:3, query:"title:'Embark'"){nodes{id title}} v0: products(first:2, query:"vendor:'Embark'"){nodes{vendor title}}
+c1: collections(first:3, query:"title:'Guy Laroche'"){nodes{id title}} v1: products(first:2, query:"vendor:'Guy Laroche'"){nodes{vendor title}}
+c2: collections(first:3, query:"title:'Hackett London'"){nodes{id title}} v2: products(first:2, query:"vendor:'Hackett London'"){nodes{vendor title}}
+c3: collections(first:3, query:"title:'Hackett'"){nodes{id title}} v3: products(first:2, query:"vendor:'Hackett'"){nodes{vendor title}}
+c4: collections(first:3, query:"title:'Halston'"){nodes{id title}} v4: products(first:2, query:"vendor:'Halston'"){nodes{vendor title}}
+c5: collections(first:3, query:"title:'Korres'"){nodes{id title}} v5: products(first:2, query:"vendor:'Korres'"){nodes{vendor title}}
+c6: collections(first:3, query:"title:'Le Falconé'"){nodes{id title}} v6: products(first:2, query:"vendor:'Le Falconé'"){nodes{vendor title}}
+c7: collections(first:3, query:"title:'Le Falcone'"){nodes{id title}} v7: products(first:2, query:"vendor:'Le Falcone'"){nodes{vendor title}}
+c8: collections(first:3, query:"title:'Mancera'"){nodes{id title}} v8: products(first:2, query:"vendor:'Mancera'"){nodes{vendor title}}
+c9: collections(first:3, query:"title:'Montale'"){nodes{id title}} v9: products(first:2, query:"vendor:'Montale'"){nodes{vendor title}}
+c10: collections(first:3, query:"title:'Nylaa'"){nodes{id title}} v10: products(first:2, query:"vendor:'Nylaa'"){nodes{vendor title}}
+c11: collections(first:3, query:"title:'Pierre Cardin'"){nodes{id title}} v11: products(first:2, query:"vendor:'Pierre Cardin'"){nodes{vendor title}}
+c12: collections(first:3, query:"title:'Victorinox'"){nodes{id title}} v12: products(first:2, query:"vendor:'Victorinox'"){nodes{vendor title}}
+c13: collections(first:3, query:"title:'Swiss Army'"){nodes{id title}} v13: products(first:2, query:"vendor:'Swiss Army'"){nodes{vendor title}}
+c14: collections(first:3, query:"title:'Swiss Army Victorinox'"){nodes{id title}} v14: products(first:2, query:"vendor:'Swiss Army Victorinox'"){nodes{vendor title}}
+c15: collections(first:3, query:"title:'Isntree'"){nodes{id title}} v15: products(first:2, query:"vendor:'Isntree'"){nodes{vendor title}}
+c16: collections(first:3, query:"title:'Mediheal'"){nodes{id title}} v16: products(first:2, query:"vendor:'Mediheal'"){nodes{vendor title}}
+c17: collections(first:3, query:"title:'Neutrogena'"){nodes{id title}} v17: products(first:2, query:"vendor:'Neutrogena'"){nodes{vendor title}}
+c18: collections(first:3, query:"title:'Revox'"){nodes{id title}} v18: products(first:2, query:"vendor:'Revox'"){nodes{vendor title}}
+c19: collections(first:3, query:"title:'Revox B77'"){nodes{id title}} v19: products(first:2, query:"vendor:'Revox B77'"){nodes{vendor title}}
+c20: collections(first:3, query:"title:'Skin Proud'"){nodes{id title}} v20: products(first:2, query:"vendor:'Skin Proud'"){nodes{vendor title}}
+c21: collections(first:3, query:"title:'Color Wow'"){nodes{id title}} v21: products(first:2, query:"vendor:'Color Wow'"){nodes{vendor title}}
+c22: collections(first:3, query:"title:'DCM'"){nodes{id title}} v22: products(first:2, query:"vendor:'DCM'"){nodes{vendor title}}
+c23: collections(first:3, query:"title:'Diapason Cosmetics Milano'"){nodes{id title}} v23: products(first:2, query:"vendor:'Diapason Cosmetics Milano'"){nodes{vendor title}}
+c24: collections(first:3, query:"title:'Goldwell'"){nodes{id title}} v24: products(first:2, query:"vendor:'Goldwell'"){nodes{vendor title}}
+c25: collections(first:3, query:"title:'Grow Gorgeous'"){nodes{id title}} v25: products(first:2, query:"vendor:'Grow Gorgeous'"){nodes{vendor title}}
+c26: collections(first:3, query:"title:'Olaplex'"){nodes{id title}} v26: products(first:2, query:"vendor:'Olaplex'"){nodes{vendor title}}
+c27: collections(first:3, query:"title:'Revlon'"){nodes{id title}} v27: products(first:2, query:"vendor:'Revlon'"){nodes{vendor title}}
+c28: collections(first:3, query:"title:'Revlon Professional'"){nodes{id title}} v28: products(first:2, query:"vendor:'Revlon Professional'"){nodes{vendor title}}
+c29: collections(first:3, query:"title:'VO5'"){nodes{id title}} v29: products(first:2, query:"vendor:'VO5'"){nodes{vendor title}}
+c30: collections(first:3, query:"title:'Waterless'"){nodes{id title}} v30: products(first:2, query:"vendor:'Waterless'"){nodes{vendor title}}
+c31: collections(first:3, query:"title:'Wella'"){nodes{id title}} v31: products(first:2, query:"vendor:'Wella'"){nodes{vendor title}}
+c32: collections(first:3, query:"title:'Wella Professionals'"){nodes{id title}} v32: products(first:2, query:"vendor:'Wella Professionals'"){nodes{vendor title}}
+c33: collections(first:3, query:"title:'Skin1004'"){nodes{id title}} v33: products(first:2, query:"vendor:'Skin1004'"){nodes{vendor title}}}

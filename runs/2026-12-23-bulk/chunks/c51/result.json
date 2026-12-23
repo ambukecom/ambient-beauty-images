@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "7501073184060",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.2 Light Iridescent Blonde",
+   "product_id": "16162990621012",
+   "variant_id": "59115420778836",
+   "inventory_item_id": "60124688482644",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-82-light-iridescent-blonde",
+   "prod_row": 1896
+  },
+  {
+   "barcode": "7501073184312",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.23 Light Pearly Beige Blonde",
+   "product_id": "16162990653780",
+   "variant_id": "59115420811604",
+   "inventory_item_id": "60124690317652",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-823-light-pearly-beige-blonde",
+   "prod_row": 1897
+  },
+  {
+   "barcode": "7501073184213",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.3 Light Golden Blonde",
+   "product_id": "16162990719316",
+   "variant_id": "59115420877140",
+   "inventory_item_id": "60124690383188",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-83-light-golden-blonde",
+   "prod_row": 1898
+  },
+  {
+   "barcode": "7501073184329",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.31 Light Beige Blonde",
+   "product_id": "16162990784852",
+   "variant_id": "59115420942676",
+   "inventory_item_id": "60124690448724",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-831-light-beige-blonde",
+   "prod_row": 1899
+  },
+  {
+   "barcode": "7501073184343",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.34 Light Coppery Gold Blonde",
+   "product_id": "16162990915924",
+   "variant_id": "59115421040980",
+   "inventory_item_id": "60124690547028",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-834-light-coppery-gold-blonde",
+   "prod_row": 1900
+  },
+  {
+   "barcode": "7501073180581",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.34 Light Hazel Blonde",
+   "product_id": "16162994454868",
+   "variant_id": "59115452694868",
+   "inventory_item_id": "60124720824660",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-834-light-hazel-blonde",
+   "prod_row": 1901
+  },
+  {
+   "barcode": "7501073183940",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.4 Light Copper Blonde",
+   "product_id": "16162994520404",
+   "variant_id": "59115452891476",
+   "inventory_item_id": "60124722495828",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-84-light-copper-blonde",
+   "prod_row": 1902
+  },
+  {
+   "barcode": "7501073184640",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8SN Light Blonde",
+   "product_id": "16162994618708",
+   "variant_id": "59115452989780",
+   "inventory_item_id": "60124722594132",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-8sn-light-blonde",
+   "prod_row": 1903
+  },
+  {
+   "barcode": "7501073184138",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9.01 Very Light Natural Ash Blonde",
+   "product_id": "16162994749780",
+   "variant_id": "59115453251924",
+   "inventory_item_id": "60124722856276",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-901-very-light-natural-ash-blonde",
+   "prod_row": 1904
+  },
+  {
+   "barcode": "7501073184152",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9.1 Very Light Ash Blonde",
+   "product_id": "16162994815316",
+   "variant_id": "59115453317460",
+   "inventory_item_id": "60124722921812",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-91-very-light-ash-blonde",
+   "prod_row": 1905
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073180581",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.34 Light Hazel Blonde",
+   "reason": "NEEDS REVIEW: same shade code 8.34 as 'Light Coppery Gold Blonde' (EAN 7501073184343) but different name and EAN – possibly a newer pack/formula version (7501073180xxx range); not a store duplicate (no product with either EAN)"
+  },
+  {
+   "barcode": "7501073184640",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8SN Light Blonde",
+   "reason": "NEEDS REVIEW: only one source found – Welzo (EAN 7501073184640 match: 'Colorsmetique 8 SN Light Blonde 60ml for women', even colour, conditioning complex, softer/shinier/manageable, longer-lasting, metal-contaminant protection)"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

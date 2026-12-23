@@ -1,0 +1,89 @@
+{
+ "created": [
+  {
+   "barcode": "0000030163478",
+   "title": "L'Oréal Professionnel Serie Expert Metal Detox Mask 500ml",
+   "product_id": "16162956968276",
+   "variant_id": "59115087724884",
+   "inventory_item_id": "60124357230932",
+   "status": "needs-review",
+   "handle": "loreal-professionnel-serie-expert-metal-detox-mask-500ml",
+   "prod_row": 1820
+  },
+  {
+   "barcode": "3474636974115",
+   "title": "L'Oréal Professionnel Serie Expert Silver Shampoo 300ml",
+   "product_id": "16162957099348",
+   "variant_id": "59115087855956",
+   "inventory_item_id": "60124357362004",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-silver-shampoo-300ml",
+   "prod_row": 1821
+  },
+  {
+   "barcode": "3474636975174",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Golden Mask 500ml",
+   "product_id": "16162957230420",
+   "variant_id": "59115087987028",
+   "inventory_item_id": "60124357493076",
+   "status": "done",
+   "handle": "loreal-professionnel-serie-expert-absolut-repair-golden-mask-500ml",
+   "prod_row": 1822
+  },
+  {
+   "barcode": "3474637217884",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Mask 250ml",
+   "product_id": "16162957361492",
+   "variant_id": "59115088609620",
+   "inventory_item_id": "60124358115668",
+   "status": "needs-review",
+   "handle": "loreal-professionnel-serie-expert-absolut-repair-molecular-mask-250ml",
+   "prod_row": 1825
+  },
+  {
+   "barcode": "3474637217914",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Mask 500ml",
+   "product_id": "16162957492564",
+   "variant_id": "59115088707924",
+   "inventory_item_id": "60124358213972",
+   "status": "needs-review",
+   "handle": "loreal-professionnel-serie-expert-absolut-repair-molecular-mask-500ml",
+   "prod_row": 1826
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "3474636974382",
+   "name": "L'Oréal Serie Expert Blondifier Gloss Shampoo 300ml",
+   "reason": "Duplicate: Shopify 11785249522004 'L'Oréal Professionnel Serie Expert Blondifier Gloss Shampoo 300ml' (UNLISTED, no barcode). Website Stock qty 0."
+  },
+  {
+   "barcode": "3474636976034",
+   "name": "L'Oréal Serie Expert Blondifier Hair Mask 250ml",
+   "reason": "Duplicate: Shopify 11783652868436 'L'Oréal Professionnel Serie Expert Blondifier Resurfacing + Illuminating Treatment Mask 250ml' (ACTIVE, no barcode) – same acai Blondifier mask 250ml (Galaxus EAN 3474636976034 = Blondifier mask 250ml). Website Stock qty 0."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "0000030163478",
+   "title": "L'Oréal Professionnel Serie Expert Metal Detox Mask 500ml",
+   "reason": "Supplier barcode is L'Oréal SKU 30163478 padded with zeros, not a retail EAN – check pack EAN."
+  },
+  {
+   "barcode": "3474637217884",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Mask 250ml",
+   "reason": "Supplier name says Leave-In Mask but EAN/250ml = rinse-off Molecular Mask (SalonCentric/Sally); Cocoon Center calls it leave-in – check pack wording."
+  },
+  {
+   "barcode": "3474637217914",
+   "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Mask 500ml",
+   "reason": "EAN not found online (500ml rinse-off Molecular Mask is 3474637217907 per e-trena + Coserty); supplier says Leave-In – check barcode and pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

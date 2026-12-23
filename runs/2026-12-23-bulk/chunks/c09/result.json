@@ -1,0 +1,103 @@
+{
+ "created": [
+  {
+   "barcode": "5203069117015",
+   "title": "Korres Avgoustos Eau de Toilette 50ml",
+   "product_id": "16162859221332",
+   "variant_id": "59114617045332",
+   "inventory_item_id": "60123886551380",
+   "status": "done",
+   "handle": "korres-avgoustos-eau-de-toilette-50ml",
+   "prod_row": 1508
+  },
+  {
+   "barcode": "5203069090639",
+   "title": "Korres Black Pepper Eau de Toilette 50ml",
+   "product_id": "16162859254100",
+   "variant_id": "59114617078100",
+   "inventory_item_id": "60123886584148",
+   "status": "needs-review",
+   "handle": "korres-black-pepper-eau-de-toilette-50ml",
+   "prod_row": 1509
+  },
+  {
+   "barcode": "5203069090592",
+   "title": "Korres Black Sugar Eau de Toilette 50ml",
+   "product_id": "16162859417940",
+   "variant_id": "59114617241940",
+   "inventory_item_id": "60123886747988",
+   "status": "done",
+   "handle": "korres-black-sugar-eau-de-toilette-50ml",
+   "prod_row": 1510
+  },
+  {
+   "barcode": "5203069090660",
+   "title": "Korres Blue Sage Eau de Toilette 50ml",
+   "product_id": "16162859516244",
+   "variant_id": "59114617373012",
+   "inventory_item_id": "60123886879060",
+   "status": "done",
+   "handle": "korres-blue-sage-eau-de-toilette-50ml",
+   "prod_row": 1511
+  },
+  {
+   "barcode": "5203069123146",
+   "title": "Korres Lefko Eau de Toilette 50ml",
+   "product_id": "16162862956884",
+   "variant_id": "59114621337940",
+   "inventory_item_id": "60123890843988",
+   "status": "done",
+   "handle": "korres-lefko-eau-de-toilette-50ml",
+   "prod_row": 1512
+  },
+  {
+   "barcode": "5203069127021",
+   "title": "Korres Mountain Pepper Eau de Toilette 100ml",
+   "product_id": "16162863055188",
+   "variant_id": "59114621436244",
+   "inventory_item_id": "60123890942292",
+   "status": "done",
+   "handle": "korres-mountain-pepper-eau-de-toilette-100ml",
+   "prod_row": 1513
+  },
+  {
+   "barcode": "5203069120350",
+   "title": "Korres Sikinos Eau de Toilette 50ml",
+   "product_id": "16162863087956",
+   "variant_id": "59114621469012",
+   "inventory_item_id": "60123890975060",
+   "status": "done",
+   "handle": "korres-sikinos-eau-de-toilette-50ml",
+   "prod_row": 1514
+  },
+  {
+   "barcode": "5203069090653",
+   "title": "Korres Vetiver Root Eau de Toilette 50ml",
+   "product_id": "16162863219028",
+   "variant_id": "59114621665620",
+   "inventory_item_id": "60123891171668",
+   "status": "done",
+   "handle": "korres-vetiver-root-eau-de-toilette-50ml",
+   "prod_row": 1515
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5203069090639",
+   "title": "Korres Black Pepper Eau de Toilette 50ml",
+   "reason": "EAN not confirmed online; Notino current images show 5203069124310 for this EDT (possibly newer packaging) – check bottle/box barcode"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "remarks": [
+  "Store automation added tag new-arrival to all 8 (not set by build).",
+  "Daily Plan J held \"planned\" before; overwritten with drafted as per brief.",
+  "EANs not found anywhere online for Avgoustos, Black Pepper, Blue Sage, Lefko, Mountain Pepper 100ml; identity taken from supplier name."
+ ]
+}

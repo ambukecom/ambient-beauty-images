@@ -1,0 +1,85 @@
+{
+ "created": [
+  {
+   "barcode": "0729238141681",
+   "title": "Shiseido Refreshing Cleansing Water 180ml",
+   "product_id": "16162913943892",
+   "variant_id": "59114744709460",
+   "inventory_item_id": "60124014215508",
+   "status": "done",
+   "handle": "shiseido-refreshing-cleansing-water-180ml",
+   "prod_row": 1715
+  },
+  {
+   "barcode": "0730852143449",
+   "title": "Shiseido Instant Eye and Lip Makeup Remover 125ml",
+   "product_id": "16162913976660",
+   "variant_id": "59114744742228",
+   "inventory_item_id": "60124014248276",
+   "status": "done",
+   "handle": "shiseido-instant-eye-and-lip-makeup-remover-125ml",
+   "prod_row": 1716
+  },
+  {
+   "barcode": "0729238145313",
+   "title": "Shiseido Treatment Softener 150ml",
+   "product_id": "16162914042196",
+   "variant_id": "59114744807764",
+   "inventory_item_id": "60124014313812",
+   "status": "done",
+   "handle": "shiseido-treatment-softener-150ml",
+   "prod_row": 1717
+  },
+  {
+   "barcode": "0729238149380",
+   "title": "Shiseido Vital Perfection Uplifting and Firming Day Emulsion SPF30 75ml",
+   "product_id": "16162915221844",
+   "variant_id": "59114746052948",
+   "inventory_item_id": "60124015558996",
+   "status": "done",
+   "handle": "shiseido-vital-perfection-uplifting-and-firming-day-emulsion-spf30-75ml",
+   "prod_row": 1718
+  },
+  {
+   "barcode": "0729238139589",
+   "title": "Shiseido WASO Clear Mega-Hydrating Cream 50ml",
+   "product_id": "16162915254612",
+   "variant_id": "59114746085716",
+   "inventory_item_id": "60124015591764",
+   "status": "done",
+   "handle": "shiseido-waso-clear-mega-hydrating-cream-50ml",
+   "prod_row": 1719
+  },
+  {
+   "barcode": "0729238149366",
+   "title": "Shiseido WASO Purifying Peel Off Mask 100ml",
+   "product_id": "16162917941588",
+   "variant_id": "59114749624660",
+   "inventory_item_id": "60124019130708",
+   "status": "done",
+   "handle": "shiseido-waso-purifying-peel-off-mask-100ml",
+   "prod_row": 1720
+  },
+  {
+   "barcode": "0729238149335",
+   "title": "Shiseido White Lucent Overnight Cream and Mask 75ml",
+   "product_id": "16162918072660",
+   "variant_id": "59114749755732",
+   "inventory_item_id": "60124019261780",
+   "status": "done",
+   "handle": "shiseido-white-lucent-overnight-cream-and-mask-75ml",
+   "prod_row": 1721
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Treatment Softener (face-toner hb-3-2-9-17-2): shopify age-group metafield rejected (owner subtype) – dropped, rest set."
+ ]
+}

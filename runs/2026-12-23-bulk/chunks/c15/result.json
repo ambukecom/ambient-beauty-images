@@ -1,0 +1,72 @@
+{
+ "created": [
+  {
+   "barcode": "3760260450232",
+   "title": "Montale Oudmazing Eau de Parfum 50ml",
+   "product_id": "16162882650452",
+   "variant_id": "59114650370388",
+   "inventory_item_id": "60123919876436",
+   "status": "done",
+   "handle": "montale-oudmazing-eau-de-parfum-50ml",
+   "prod_row": 1564
+  },
+  {
+   "barcode": "3760260457118",
+   "title": "Montale Pure Love Eau de Parfum 100ml",
+   "product_id": "16162882683220",
+   "variant_id": "59114650403156",
+   "inventory_item_id": "60123919909204",
+   "status": "done",
+   "handle": "montale-pure-love-eau-de-parfum-100ml",
+   "prod_row": 1565
+  },
+  {
+   "barcode": "3760260457125",
+   "title": "Montale Pure Love Eau de Parfum 50ml",
+   "product_id": "16162882715988",
+   "variant_id": "59114650435924",
+   "inventory_item_id": "60123919941972",
+   "status": "done",
+   "handle": "montale-pure-love-eau-de-parfum-50ml",
+   "prod_row": 1566
+  },
+  {
+   "barcode": "3760260452076",
+   "title": "Montale Starry Nights Eau de Parfum 50ml",
+   "product_id": "16162884452692",
+   "variant_id": "59114653286740",
+   "inventory_item_id": "60123922792788",
+   "status": "done",
+   "handle": "montale-starry-nights-eau-de-parfum-50ml",
+   "prod_row": 1567
+  },
+  {
+   "barcode": "3760260453554",
+   "title": "Montale Vanille Absolu Eau de Parfum 50ml",
+   "product_id": "16162884518228",
+   "variant_id": "59114653352276",
+   "inventory_item_id": "60123922858324",
+   "status": "done",
+   "handle": "montale-vanille-absolu-eau-de-parfum-50ml",
+   "prod_row": 1568
+  },
+  {
+   "barcode": "8011003064106",
+   "title": "Moschino Uomo Eau de Toilette 125ml",
+   "product_id": "16162884550996",
+   "variant_id": "59114653385044",
+   "inventory_item_id": "60123922891092",
+   "status": "done",
+   "handle": "moschino-uomo-eau-de-toilette-125ml",
+   "prod_row": 1569
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

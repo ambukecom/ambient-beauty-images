@@ -1,0 +1,21 @@
+67 149 done Skin Proud Bright Boost 2% Vitamin C Serum 25ml
+66 150 done Skin Proud Bright Eye Pomegranate Eye Gel Cream 15ml
+68 145 needs-review Skin Proud Clear Off Makeup Remover Pads
+64 144 done Skin Proud Detox Tonic Exfoliating Tonic 145ml
+66 150 done Skin Proud Everything Balm Multi-Use Skin Balm 20g
+67 153 done Skin Proud Face Melt Gentle Hydrating Cleansing Balm 70g
+69 155 done Skin Proud Frozen Over Gel-To-Ice Hydrator 50ml
+68 144 done Skin Proud Fruit Smoothie Gentle Enzyme Exfoliator 150ml
+65 153 done Skin Proud Glow Dust Exfoliating Powder Cleanser 40g
+62 148 done Skin Proud Icicle Cooling Eye Serum Stick 9g
+Skin Proud Bright Boost 2% Vitamin C Serum 25ml | 67 149
+Skin Proud Bright Eye Pomegranate Eye Gel Cream 15ml | 66 150
+Skin Proud Clear Off Makeup Remover Pads | 68 145
+Skin Proud Detox Tonic Exfoliating Tonic 145ml | 64 144
+Skin Proud Everything Balm Multi-Use Skin Balm 20g | 66 150
+Skin Proud Face Melt Gentle Hydrating Cleansing Balm 70g | 67 153
+Skin Proud Frozen Over Gel-To-Ice Hydrator 50ml | 69 155
+Skin Proud Fruit Smoothie Gentle Enzyme Exfoliator 150ml | 68 144
+Skin Proud Glow Dust Exfoliating Powder Cleanser 40g | 65 153
+Skin Proud Icicle Cooling Eye Serum Stick 9g | 62 148
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

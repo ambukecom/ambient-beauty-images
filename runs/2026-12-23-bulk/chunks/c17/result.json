@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "3614228834032",
+   "title": "Nautica Voyage Eau de Toilette 200ml",
+   "product_id": "16162886615380",
+   "variant_id": "59114657055060",
+   "inventory_item_id": "60123926561108",
+   "status": "done",
+   "handle": "nautica-voyage-eau-de-toilette-200ml",
+   "prod_row": 1576
+  },
+  {
+   "barcode": "6290360832401",
+   "title": "Nylaa Dark Angel Eau de Parfum 100ml",
+   "product_id": "16162886680916",
+   "variant_id": "59114657120596",
+   "inventory_item_id": "60123926626644",
+   "status": "done",
+   "handle": "nylaa-dark-angel-eau-de-parfum-100ml",
+   "prod_row": 1577
+  },
+  {
+   "barcode": "6290360832449",
+   "title": "Nylaa Hiya Al Wafa Eau de Parfum 100ml",
+   "product_id": "16162886746452",
+   "variant_id": "59114657186132",
+   "inventory_item_id": "60123926692180",
+   "status": "done",
+   "handle": "nylaa-hiya-al-wafa-eau-de-parfum-100ml",
+   "prod_row": 1578
+  },
+  {
+   "barcode": "6290360830292",
+   "title": "Nylaa Hubb Al Zahab Eau de Parfum 100ml",
+   "product_id": "16162886779220",
+   "variant_id": "59114657218900",
+   "inventory_item_id": "60123926724948",
+   "status": "done",
+   "handle": "nylaa-hubb-al-zahab-eau-de-parfum-100ml",
+   "prod_row": 1579
+  },
+  {
+   "barcode": "6290360832425",
+   "title": "Nylaa Lamsat Al Tabac Eau de Parfum 100ml",
+   "product_id": "16162886844756",
+   "variant_id": "59114657284436",
+   "inventory_item_id": "60123926790484",
+   "status": "done",
+   "handle": "nylaa-lamsat-al-tabac-eau-de-parfum-100ml",
+   "prod_row": 1580
+  },
+  {
+   "barcode": "6290360832456",
+   "title": "Nylaa Musk Al Thaifi Eau de Parfum 100ml",
+   "product_id": "16162890056020",
+   "variant_id": "59114663838036",
+   "inventory_item_id": "60123933344084",
+   "status": "done",
+   "handle": "nylaa-musk-al-thaifi-eau-de-parfum-100ml",
+   "prod_row": 1581
+  },
+  {
+   "barcode": "6290360832487",
+   "title": "Nylaa Nectar of Eternity Eau de Parfum 100ml",
+   "product_id": "16162890154324",
+   "variant_id": "59114663936340",
+   "inventory_item_id": "60123933409620",
+   "status": "done",
+   "handle": "nylaa-nectar-of-eternity-eau-de-parfum-100ml",
+   "prod_row": 1582
+  },
+  {
+   "barcode": "6290360832395",
+   "title": "Nylaa Oud Al Farah Eau de Parfum 100ml",
+   "product_id": "16162890219860",
+   "variant_id": "59114666754388",
+   "inventory_item_id": "60123936260436",
+   "status": "done",
+   "handle": "nylaa-oud-al-farah-eau-de-parfum-100ml",
+   "prod_row": 1583
+  },
+  {
+   "barcode": "6290360832418",
+   "title": "Nylaa Oud Al Hanaan Eau de Parfum 100ml",
+   "product_id": "16162890252628",
+   "variant_id": "59114666787156",
+   "inventory_item_id": "60123936293204",
+   "status": "done",
+   "handle": "nylaa-oud-al-hanaan-eau-de-parfum-100ml",
+   "prod_row": 1584
+  },
+  {
+   "barcode": "6290360830308",
+   "title": "Nylaa Oud Al Qadima Eau de Parfum 100ml",
+   "product_id": "16162890285396",
+   "variant_id": "59114666819924",
+   "inventory_item_id": "60123936325972",
+   "status": "done",
+   "handle": "nylaa-oud-al-qadima-eau-de-parfum-100ml",
+   "prod_row": 1585
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J1471:J1480 held the pre-filled placeholder 'planned' and was replaced with 'drafted' as the brief says; K/L were empty.",
+  "Hiya Al Wafa: supplier gender Women kept, but UK retailers list it as unisex (see worksheet note).",
+  "Hubb Al Zahad (supplier spelling) listed under its correct name, Hubb Al Zahab (EAN match).",
+  "Oud Al Qadima: the EAN appears only as a Debenhams SKU; the notes match across 2 sources."
+ ]
+}

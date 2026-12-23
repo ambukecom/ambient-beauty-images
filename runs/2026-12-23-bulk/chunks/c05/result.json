@@ -1,0 +1,96 @@
+{
+ "created": [
+  {
+   "barcode": "6290362164975",
+   "title": "Gulf Orchid Royal Rose Eau de Parfum 100ml",
+   "product_id": "16162860269908",
+   "variant_id": "59114618159444",
+   "inventory_item_id": "60123887665492",
+   "status": "done",
+   "handle": "gulf-orchid-royal-rose-eau-de-parfum-100ml",
+   "prod_row": 1475
+  },
+  {
+   "barcode": "6290362162933",
+   "title": "Gulf Orchid Sweet Cherry Kiss Eau de Parfum 100ml",
+   "product_id": "16162860400980",
+   "variant_id": "59114618257748",
+   "inventory_item_id": "60123887763796",
+   "status": "done",
+   "handle": "gulf-orchid-sweet-cherry-kiss-eau-de-parfum-100ml",
+   "prod_row": 1476
+  },
+  {
+   "barcode": "6291107019741",
+   "title": "Gulf Orchid Sweet Heaven Eau de Parfum 100ml",
+   "product_id": "16162860466516",
+   "variant_id": "59114618356052",
+   "inventory_item_id": "60123887862100",
+   "status": "done",
+   "handle": "gulf-orchid-sweet-heaven-eau-de-parfum-100ml",
+   "prod_row": 1477
+  },
+  {
+   "barcode": "6290362164722",
+   "title": "Gulf Orchid Vanille Cream Eau de Parfum 100ml",
+   "product_id": "16162860564820",
+   "variant_id": "59114618454356",
+   "inventory_item_id": "60123887960404",
+   "status": "done",
+   "handle": "gulf-orchid-vanille-cream-eau-de-parfum-100ml",
+   "prod_row": 1478
+  },
+  {
+   "barcode": "3614274309072",
+   "title": "Guy Laroche Drakkar Bleu Eau de Parfum 100ml",
+   "product_id": "16162860630356",
+   "variant_id": "59114618519892",
+   "inventory_item_id": "60123888025940",
+   "status": "done",
+   "handle": "guy-laroche-drakkar-bleu-eau-de-parfum-100ml",
+   "prod_row": 1479
+  },
+  {
+   "barcode": "3360372009436",
+   "title": "Guy Laroche Drakkar Noir Eau de Toilette 100ml",
+   "product_id": "16162862596436",
+   "variant_id": "59114620977492",
+   "inventory_item_id": "60123890483540",
+   "status": "done",
+   "handle": "guy-laroche-drakkar-noir-eau-de-toilette-100ml",
+   "prod_row": 1480
+  },
+  {
+   "barcode": "3360372017332",
+   "title": "Guy Laroche Drakkar Noir Eau de Toilette 200ml",
+   "product_id": "16162862661972",
+   "variant_id": "59114621010260",
+   "inventory_item_id": "60123890516308",
+   "status": "done",
+   "handle": "guy-laroche-drakkar-noir-eau-de-toilette-200ml",
+   "prod_row": 1481
+  },
+  {
+   "barcode": "3360372009641",
+   "title": "Guy Laroche Fidji Eau de Toilette 100ml",
+   "product_id": "16162862727508",
+   "variant_id": "59114621108564",
+   "inventory_item_id": "60123890614612",
+   "status": "done",
+   "handle": "guy-laroche-fidji-eau-de-toilette-100ml",
+   "prod_row": 1482
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J cells held 'planned' (pre-filled run marker) and were set to 'drafted' as the brief specifies.",
+  "Gulf Orchid EANs not found online; prefixes match existing Gulf Orchid store barcodes (noted in each Products note)."
+ ]
+}

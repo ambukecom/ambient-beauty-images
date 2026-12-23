@@ -1,0 +1,127 @@
+{
+ "created": [
+  {
+   "barcode": "0018084025376",
+   "title": "Aveda Full Spectrum Pure Tone Hair Colour 80g 2NN",
+   "product_id": "16162835923284",
+   "variant_id": "59114568941908",
+   "inventory_item_id": "60123838447956",
+   "status": "needs-review",
+   "handle": "aveda-full-spectrum-pure-tone-hair-colour-80g-2nn",
+   "prod_row": 1770
+  },
+  {
+   "barcode": "0018084998083",
+   "title": "Aveda Shampure Nurturing Conditioner 250ml",
+   "product_id": "16162835956052",
+   "variant_id": "59114568974676",
+   "inventory_item_id": "60123838480724",
+   "status": "done",
+   "handle": "aveda-shampure-nurturing-conditioner-250ml",
+   "prod_row": 1771
+  },
+  {
+   "barcode": "0018084998045",
+   "title": "Aveda Shampure Nurturing Shampoo 250ml",
+   "product_id": "16162835988820",
+   "variant_id": "59114569007444",
+   "inventory_item_id": "60123838513492",
+   "status": "done",
+   "handle": "aveda-shampure-nurturing-shampoo-250ml",
+   "prod_row": 1772
+  },
+  {
+   "barcode": "0018084037447",
+   "title": "Aveda Smooth Infusion Anti-Frizz Conditioner 40ml",
+   "product_id": "16162836021588",
+   "variant_id": "59114569040212",
+   "inventory_item_id": "60123838546260",
+   "status": "done",
+   "handle": "aveda-smooth-infusion-anti-frizz-conditioner-40ml",
+   "prod_row": 1773
+  },
+  {
+   "barcode": "0018084037416",
+   "title": "Aveda Smooth Infusion Anti-Frizz Shampoo 200ml",
+   "product_id": "16162836087124",
+   "variant_id": "59114569105748",
+   "inventory_item_id": "60123838579028",
+   "status": "done",
+   "handle": "aveda-smooth-infusion-anti-frizz-shampoo-200ml",
+   "prod_row": 1774
+  },
+  {
+   "barcode": "0018084037409",
+   "title": "Aveda Smooth Infusion Anti-Frizz Shampoo 50ml",
+   "product_id": "16162837365076",
+   "variant_id": "59114572120404",
+   "inventory_item_id": "60123841626452",
+   "status": "done",
+   "handle": "aveda-smooth-infusion-anti-frizz-shampoo-50ml",
+   "prod_row": 1775
+  },
+  {
+   "barcode": "0018084037454",
+   "title": "Aveda Smooth Infusion Anti-Frizz Conditioner 200ml",
+   "product_id": "16162837397844",
+   "variant_id": "59114572153172",
+   "inventory_item_id": "60123841659220",
+   "status": "done",
+   "handle": "aveda-smooth-infusion-anti-frizz-conditioner-200ml",
+   "prod_row": 1776
+  },
+  {
+   "barcode": "0018084037539",
+   "title": "Aveda Smooth Infusion Perfect Blow Dry 200ml",
+   "product_id": "16162837430612",
+   "variant_id": "59114572218708",
+   "inventory_item_id": "60123841724756",
+   "status": "done",
+   "handle": "aveda-smooth-infusion-perfect-blow-dry-200ml",
+   "prod_row": 1777
+  },
+  {
+   "barcode": "0018084039427",
+   "title": "Aveda Smooth Infusion Perfectly Sleek Heat Styling Cream 150ml",
+   "product_id": "16162837463380",
+   "variant_id": "59114572251476",
+   "inventory_item_id": "60123841757524",
+   "status": "done",
+   "handle": "aveda-smooth-infusion-perfectly-sleek-heat-styling-cream-150ml",
+   "prod_row": 1778
+  },
+  {
+   "barcode": "0018084854204",
+   "title": "Aveda Smooth Infusion Style-Prep Smoother 100ml",
+   "product_id": "16162837496148",
+   "variant_id": "59114572284244",
+   "inventory_item_id": "60123841790292",
+   "status": "needs-review",
+   "handle": "aveda-smooth-infusion-style-prep-smoother-100ml",
+   "prod_row": 1779
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0018084025376",
+   "title": "Aveda Full Spectrum Pure Tone Hair Colour 80g 2NN",
+   "reason": "NEEDS REVIEW: professional salon colour – no brand-stated mixing ratio/processing time found (left out; only 'mix with Aveda Color Catalyst as directed by stylist' = Target listing for Full Spectrum 3N); allergy alert test advice kept general (brand wording not found)"
+  },
+  {
+   "barcode": "0018084854204",
+   "title": "Aveda Smooth Infusion Style-Prep Smoother 100ml",
+   "reason": "NEEDS REVIEW: supplier EAN 0018084854204 not found online; current Style-Prep Smoother 100ml EAN is 18084037492 (Harvey Nichols + Next UK AF2892)."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J for rows 1332/1333 previously said 'in progress – bulk run 23/12' (items flagged b4) and J1663-1670 said 'planned'; overwritten with 'drafted' as the brief's designated cells. Duplicate check re-run immediately before productSet – none found.",
+  "Shampure Nurturing Shampoo kept supplier gender Women (matching conditioner is Unisex)."
+ ]
+}

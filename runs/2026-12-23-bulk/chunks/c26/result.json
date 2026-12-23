@@ -1,0 +1,120 @@
+{
+ "created": [
+  {
+   "barcode": "8800289479458",
+   "title": "Medicube Kojic Acid Turmeric Vita Jelly Mist Serum 100ml",
+   "product_id": "16162891235668",
+   "variant_id": "59114667835732",
+   "inventory_item_id": "60123937341780",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-vita-jelly-mist-serum-100ml",
+   "prod_row": 1656
+  },
+  {
+   "barcode": "8800289467554",
+   "title": "Medicube Kojic Acid Turmeric Gel to Foam Cleanser 500ml",
+   "product_id": "16162891301204",
+   "variant_id": "59114667901268",
+   "inventory_item_id": "60123937407316",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-gel-to-foam-cleanser-500ml",
+   "prod_row": 1657
+  },
+  {
+   "barcode": "8800289467608",
+   "title": "Medicube Kojic Acid Turmeric Niacinamide Serum 30ml",
+   "product_id": "16162891333972",
+   "variant_id": "59114667934036",
+   "inventory_item_id": "60123937440084",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-niacinamide-serum-30ml",
+   "prod_row": 1658
+  },
+  {
+   "barcode": "8800289469367",
+   "title": "Medicube Kojic Acid Turmeric Pad 70 Pads",
+   "product_id": "16162891399508",
+   "variant_id": "59114667999572",
+   "inventory_item_id": "60123937505620",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-pad-70-pads",
+   "prod_row": 1659
+  },
+  {
+   "barcode": "8800366240490",
+   "title": "Medicube Kojic Acid Turmeric Peel Shot 80ml",
+   "product_id": "16162891432276",
+   "variant_id": "59114668032340",
+   "inventory_item_id": "60123937538388",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-peel-shot-80ml",
+   "prod_row": 1660
+  },
+  {
+   "barcode": "8800289474958",
+   "title": "Medicube Kojic Acid Turmeric Toning Cleanser 120g",
+   "product_id": "16162894414164",
+   "variant_id": "59114672914772",
+   "inventory_item_id": "60123942420820",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-toning-cleanser-120g",
+   "prod_row": 1661
+  },
+  {
+   "barcode": "8800289461125",
+   "title": "Medicube Kojic Acid Turmeric Vita Capsule Cleansing Foam 120g",
+   "product_id": "16162894512468",
+   "variant_id": "59114673013076",
+   "inventory_item_id": "60123942486356",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-vita-capsule-cleansing-foam-120g",
+   "prod_row": 1662
+  },
+  {
+   "barcode": "8800289479588",
+   "title": "Medicube Kojic Acid Turmeric Vita Capsule Cream 53g",
+   "product_id": "16162894578004",
+   "variant_id": "59114673078612",
+   "inventory_item_id": "60123942551892",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-vita-capsule-cream-53g",
+   "prod_row": 1663
+  },
+  {
+   "barcode": "8800289479656",
+   "title": "Medicube Kojic Acid Turmeric Vita Eye Gel Serum 30ml",
+   "product_id": "16162894610772",
+   "variant_id": "59114673111380",
+   "inventory_item_id": "60123942617428",
+   "status": "done",
+   "handle": "medicube-kojic-acid-turmeric-vita-eye-gel-serum-30ml",
+   "prod_row": 1664
+  },
+  {
+   "barcode": "8809981334928",
+   "title": "Medicube One Day Exosome Shot Pore Ampoule 2000 30ml",
+   "product_id": "16162894709076",
+   "variant_id": "59114673209684",
+   "inventory_item_id": "60123942715732",
+   "status": "done",
+   "handle": "medicube-one-day-exosome-shot-pore-ampoule-2000-30ml",
+   "prod_row": 1665
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "flags": [
+  "Supplier EAN not matched on any retailer page for 8800289467608 (Niacinamide Serum; Dodoskin uses 8800289477416) and 8800366240490 (Peel Shot; Dodoskin uses 8800289461217) - noted 'please check barcode on pack' in notes, status kept done.",
+  "Pads 70: no ml size confirmed, size left blank."
+ ]
+}

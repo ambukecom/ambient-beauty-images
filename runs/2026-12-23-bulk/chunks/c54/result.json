@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "7501073184183",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5.3 Light Golden Brown",
+   "product_id": "16162990752084",
+   "variant_id": "59115420909908",
+   "inventory_item_id": "60124690415956",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-53-light-golden-brown",
+   "prod_row": 1926
+  },
+  {
+   "barcode": "7501073184671",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5.5 Light Mahogany Brown",
+   "product_id": "16162990850388",
+   "variant_id": "59115421008212",
+   "inventory_item_id": "60124690514260",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-55-light-mahogany-brown",
+   "prod_row": 1927
+  },
+  {
+   "barcode": "7501073184619",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5SN Light Brown",
+   "product_id": "16162990948692",
+   "variant_id": "59115422450004",
+   "inventory_item_id": "60124690579796",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-5sn-light-brown",
+   "prod_row": 1928
+  },
+  {
+   "barcode": "7501073184763",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.41 Dark Chestnut Blonde",
+   "product_id": "16162991014228",
+   "variant_id": "59115422515540",
+   "inventory_item_id": "60124692021588",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-641-dark-chestnut-blonde",
+   "prod_row": 1929
+  },
+  {
+   "barcode": "7501073184275",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.34 Dark Coppery Gold Blonde",
+   "product_id": "16162991046996",
+   "variant_id": "59115422548308",
+   "inventory_item_id": "60124692054356",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-634-dark-coppery-gold-blonde",
+   "prod_row": 1930
+  },
+  {
+   "barcode": "7501073183957",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.46 Dark Red Copper Blonde",
+   "product_id": "16162994585940",
+   "variant_id": "59115452957012",
+   "inventory_item_id": "60124722561364",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-646-dark-red-copper-blonde",
+   "prod_row": 1931
+  },
+  {
+   "barcode": "7501073184480",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.65 Dark Red Mahogany Blonde",
+   "product_id": "16162994651476",
+   "variant_id": "59115453022548",
+   "inventory_item_id": "60124722626900",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-665-dark-red-mahogany-blonde",
+   "prod_row": 1932
+  },
+  {
+   "barcode": "7501015912003",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.7MN Dark Blonde",
+   "product_id": "16162994782548",
+   "variant_id": "59115453284692",
+   "inventory_item_id": "60124722889044",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-67mn-dark-blonde",
+   "prod_row": 1933
+  },
+  {
+   "barcode": "7501073184626",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6SN Dark Blonde",
+   "product_id": "16162994913620",
+   "variant_id": "59115455152468",
+   "inventory_item_id": "60124722987348",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-6sn-dark-blonde",
+   "prod_row": 1934
+  },
+  {
+   "barcode": "7501073184794",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.24 Coppery Pearl Blonde",
+   "product_id": "16162994946388",
+   "variant_id": "59115455185236",
+   "inventory_item_id": "60124724789588",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-724-coppery-pearl-blonde",
+   "prod_row": 1935
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184619",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5SN Light Brown",
+   "reason": "NEEDS REVIEW: '5SN Super Naturals Light Brown' found only on Solo Salon Supplies IE shade list (plus supplier name '5SN Light Brown'); no second retailer/brand listing or EAN match found"
+  },
+  {
+   "barcode": "7501015912003",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.7MN Dark Blonde",
+   "reason": "NEEDS REVIEW: shade 6.7 MN confirmed by EAN match on Welzo (GTIN 7501015912003, '6.7 MN 60ml') + revlonprofessional.com naturals PDF (6.7 MN with 4.7 MN, 8.7 MN, 1200 MN); 'MN = Maximum Neutralisation' only on Solo shade list ('6.7 Maximum Neutralisation')"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

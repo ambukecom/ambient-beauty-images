@@ -1,0 +1,108 @@
+{
+ "created": [
+  {
+   "barcode": "8436581947281",
+   "title": "Hackett London Bespoke Eau de Parfum 100ml",
+   "product_id": "16162860138836",
+   "variant_id": "59114618028372",
+   "inventory_item_id": "60123887534420",
+   "status": "done",
+   "handle": "hackett-london-bespoke-eau-de-parfum-100ml",
+   "prod_row": 1483
+  },
+  {
+   "barcode": "8436581947229",
+   "title": "Hackett London Essential Eau de Parfum 100ml",
+   "product_id": "16162860204372",
+   "variant_id": "59114618093908",
+   "inventory_item_id": "60123887599956",
+   "status": "done",
+   "handle": "hackett-london-essential-eau-de-parfum-100ml",
+   "prod_row": 1484
+  },
+  {
+   "barcode": "8436611104912",
+   "title": "Hackett London Nightwalk Eau de Parfum 100ml",
+   "product_id": "16162860237140",
+   "variant_id": "59114618126676",
+   "inventory_item_id": "60123887632724",
+   "status": "done",
+   "handle": "hackett-london-nightwalk-eau-de-parfum-100ml",
+   "prod_row": 1485
+  },
+  {
+   "barcode": "0719346020480",
+   "title": "Halston Classic Eau de Cologne 100ml",
+   "product_id": "16162860335444",
+   "variant_id": "59114618224980",
+   "inventory_item_id": "60123887731028",
+   "status": "done",
+   "handle": "halston-classic-eau-de-cologne-100ml",
+   "prod_row": 1486
+  },
+  {
+   "barcode": "3616306096202",
+   "title": "Hugo Boss Boss Bottled Beyond Eau de Parfum 100ml",
+   "product_id": "16162860433748",
+   "variant_id": "59114618323284",
+   "inventory_item_id": "60123887829332",
+   "status": "done",
+   "handle": "hugo-boss-boss-bottled-beyond-eau-de-parfum-100ml",
+   "prod_row": 1487
+  },
+  {
+   "barcode": "3616305821089",
+   "title": "Hugo Boss Boss Bottled Bold Citrus Eau de Parfum 100ml",
+   "product_id": "16162863284564",
+   "variant_id": "59114621731156",
+   "inventory_item_id": "60123891237204",
+   "status": "done",
+   "handle": "hugo-boss-boss-bottled-bold-citrus-eau-de-parfum-100ml",
+   "prod_row": 1488
+  },
+  {
+   "barcode": "3614229828542",
+   "title": "Hugo Boss Boss Bottled Eau de Parfum 200ml",
+   "product_id": "16162863350100",
+   "variant_id": "59114621796692",
+   "inventory_item_id": "60123891302740",
+   "status": "done",
+   "handle": "hugo-boss-boss-bottled-eau-de-parfum-200ml",
+   "prod_row": 1489
+  },
+  {
+   "barcode": "0737052352060",
+   "title": "Hugo Boss Boss Bottled Night Eau de Toilette 100ml",
+   "product_id": "16162863382868",
+   "variant_id": "59114621829460",
+   "inventory_item_id": "60123891335508",
+   "status": "done",
+   "handle": "hugo-boss-boss-bottled-night-eau-de-toilette-100ml",
+   "prod_row": 1490
+  },
+  {
+   "barcode": "3616304247644",
+   "title": "Hugo Boss Boss The Scent Magnetic For Him Eau de Parfum 100ml",
+   "product_id": "16162863448404",
+   "variant_id": "59114621894996",
+   "inventory_item_id": "60123891401044",
+   "status": "done",
+   "handle": "hugo-boss-boss-the-scent-magnetic-for-him-eau-de-parfum-100ml",
+   "prod_row": 1491
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "0074170477191",
+   "name": "Hugo Boss Hugo Eau de Toilette 125ml",
+   "reason": "Duplicate: Hugo Boss Hugo Man Eau de Toilette 125ml already in Shopify (ACTIVE, product 15377184489812, barcode 3614229823806 – same product/size, other EAN). Website Stock set to 0."
+  }
+ ],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

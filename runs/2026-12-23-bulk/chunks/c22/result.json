@@ -1,0 +1,72 @@
+{
+ "created": [
+  {
+   "barcode": "5060322952314",
+   "title": "Yardley Lily of the Valley Eau de Toilette 125ml",
+   "product_id": "16162832417108",
+   "variant_id": "59114525163860",
+   "inventory_item_id": "60123794538836",
+   "status": "done",
+   "handle": "yardley-lily-of-the-valley-eau-de-toilette-125ml",
+   "prod_row": 1620
+  },
+  {
+   "barcode": "0085805211554",
+   "title": "Elizabeth Arden Advanced Light Ceramide Capsules Strengthening & Refining Serum 30 Capsules",
+   "product_id": "16162832449876",
+   "variant_id": "59114525229396",
+   "inventory_item_id": "60123794604372",
+   "status": "done",
+   "handle": "elizabeth-arden-advanced-light-ceramide-capsules-strengthening-refining-serum-30-capsules",
+   "prod_row": 1621
+  },
+  {
+   "barcode": "0085805546649",
+   "title": "Elizabeth Arden Eight Hour Cream Skin Protectant 30ml",
+   "product_id": "16162832482644",
+   "variant_id": "59114525262164",
+   "inventory_item_id": "60123794637140",
+   "status": "done",
+   "handle": "elizabeth-arden-eight-hour-cream-skin-protectant-30ml",
+   "prod_row": 1622
+  },
+  {
+   "barcode": "0085805525262",
+   "title": "Elizabeth Arden Retinol + HPR Ceramide Capsules Rapid Skin Renewing Serum 30 Capsules",
+   "product_id": "16162833269076",
+   "variant_id": "59114528145748",
+   "inventory_item_id": "60123797520724",
+   "status": "done",
+   "handle": "elizabeth-arden-retinol-hpr-ceramide-capsules-rapid-skin-renewing-serum-30-capsules",
+   "prod_row": 1623
+  },
+  {
+   "barcode": "0085805376994",
+   "title": "Elizabeth Arden Visible Brightening Clearly Radiant Bounce Cream 50ml",
+   "product_id": "16162833301844",
+   "variant_id": "59114528178516",
+   "inventory_item_id": "60123797553492",
+   "status": "done",
+   "handle": "elizabeth-arden-visible-brightening-clearly-radiant-bounce-cream-50ml",
+   "prod_row": 1624
+  },
+  {
+   "barcode": "0085805445942",
+   "title": "Elizabeth Arden Visible Difference Refining Moisture Cream 75ml",
+   "product_id": "16162833334612",
+   "variant_id": "59114528211284",
+   "inventory_item_id": "60123797586260",
+   "status": "done",
+   "handle": "elizabeth-arden-visible-difference-refining-moisture-cream-75ml",
+   "prod_row": 1625
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

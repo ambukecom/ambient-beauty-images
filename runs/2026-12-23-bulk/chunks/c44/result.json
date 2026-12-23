@@ -1,0 +1,113 @@
+{
+ "created": [
+  {
+   "barcode": "7640171196381",
+   "title": "Lalique Soleil Hair Mist 50ml",
+   "product_id": "16162961654100",
+   "variant_id": "59115117674836",
+   "inventory_item_id": "60124387180884",
+   "status": "done",
+   "handle": "lalique-soleil-hair-mist-50ml",
+   "prod_row": 1827
+  },
+  {
+   "barcode": "5030805010671",
+   "title": "Molton Brown Purifying Shampoo with Indian Cress 300ml",
+   "product_id": "16162961719636",
+   "variant_id": "59115117838676",
+   "inventory_item_id": "60124387344724",
+   "status": "done",
+   "handle": "molton-brown-purifying-shampoo-with-indian-cress-300ml",
+   "prod_row": 1828
+  },
+  {
+   "barcode": "5060334516511",
+   "title": "Molton Brown Volumising Conditioner with Kumudu Gift Set 3 x 30ml",
+   "product_id": "16162961752404",
+   "variant_id": "59115117871444",
+   "inventory_item_id": "60124387377492",
+   "status": "done",
+   "handle": "molton-brown-volumising-conditioner-with-kumudu-gift-set-3-x-30ml",
+   "prod_row": 1829
+  },
+  {
+   "barcode": "0850018802215",
+   "title": "Olaplex No.0 Intensive Bond Building Hair Treatment 155ml",
+   "product_id": "16162961817940",
+   "variant_id": "59115117936980",
+   "inventory_item_id": "60124387443028",
+   "status": "done",
+   "handle": "olaplex-no0-intensive-bond-building-hair-treatment-155ml",
+   "prod_row": 1830
+  },
+  {
+   "barcode": "0810177860273",
+   "title": "Olaplex No.3 Plus Complete Repair Treatment 100ml",
+   "product_id": "16162961916244",
+   "variant_id": "59115119804756",
+   "inventory_item_id": "60124387508564",
+   "status": "done",
+   "handle": "olaplex-no3-plus-complete-repair-treatment-100ml",
+   "prod_row": 1831
+  },
+  {
+   "barcode": "0850056933575",
+   "title": "Olaplex No.4 Fine Bond Maintenance Shampoo 250ml",
+   "product_id": "16162964865364",
+   "variant_id": "59115139236180",
+   "inventory_item_id": "60124408742228",
+   "status": "done",
+   "handle": "olaplex-no4-fine-bond-maintenance-shampoo-250ml",
+   "prod_row": 1832
+  },
+  {
+   "barcode": "0850018802567",
+   "title": "Olaplex No.4D Clean Volume Detox Dry Shampoo 250ml",
+   "product_id": "16162964963668",
+   "variant_id": "59115141103956",
+   "inventory_item_id": "60124408807764",
+   "status": "done",
+   "handle": "olaplex-no4d-clean-volume-detox-dry-shampoo-250ml",
+   "prod_row": 1833
+  },
+  {
+   "barcode": "0850018802659",
+   "title": "Olaplex No.5 Bond Maintenance Conditioner 250ml",
+   "product_id": "16162964996436",
+   "variant_id": "59115141136724",
+   "inventory_item_id": "60124410642772",
+   "status": "done",
+   "handle": "olaplex-no5-bond-maintenance-conditioner-250ml",
+   "prod_row": 1834
+  },
+  {
+   "barcode": "0850056933889",
+   "title": "Olaplex Weightless Nourishing Mask 200ml",
+   "product_id": "16162965061972",
+   "variant_id": "59115141202260",
+   "inventory_item_id": "60124410708308",
+   "status": "done",
+   "handle": "olaplex-weightless-nourishing-mask-200ml",
+   "prod_row": 1835
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012",
+    "Lotion": "652383027540"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Lalique Soleil Hair Mist kept as Haircare (supplier category) with taxonomy hb-3-2-8-6 (hair perfume); metafields age-group/product-form/dispenser/fragrance accepted.",
+  "Dry shampoo uses shampoo taxonomy hb-3-10-13-3 (as chunk c58).",
+  "MO Foam/Lotion set at runtime per coordinator tip but not used by any item.",
+  "Barcodes not found on retailer pages for 6 Olaplex/Molton Brown items; identities clear from names (noted per row)."
+ ]
+}

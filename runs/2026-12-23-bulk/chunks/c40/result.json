@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "5060150185168",
+   "title": "Color Wow Dream Cocktail Kale-Infused Leave-In Treatment 200ml",
+   "product_id": "16162958770516",
+   "variant_id": "59115096703316",
+   "inventory_item_id": "60124366209364",
+   "status": "done",
+   "handle": "color-wow-dream-cocktail-kale-infused-leave-in-treatment-200ml",
+   "prod_row": 1790
+  },
+  {
+   "barcode": "5060150185489",
+   "title": "Color Wow Dream Filter Pre-Shampoo Mineral Remover 200ml",
+   "product_id": "16162958868820",
+   "variant_id": "59115099947348",
+   "inventory_item_id": "60124366274900",
+   "status": "done",
+   "handle": "color-wow-dream-filter-pre-shampoo-mineral-remover-200ml",
+   "prod_row": 1791
+  },
+  {
+   "barcode": "5060150185083",
+   "title": "Color Wow Extra Mist-ical Shine Spray 150ml",
+   "product_id": "16162958901588",
+   "variant_id": "59115099980116",
+   "inventory_item_id": "60124366340436",
+   "status": "needs-review",
+   "handle": "color-wow-extra-mist-ical-shine-spray-150ml",
+   "prod_row": 1792
+  },
+  {
+   "barcode": "5060150185243",
+   "title": "Color Wow Get In Shape 2-in-1 Working Hairspray 150ml",
+   "product_id": "16162959065428",
+   "variant_id": "59115100143956",
+   "inventory_item_id": "60124369650004",
+   "status": "done",
+   "handle": "color-wow-get-in-shape-2-in-1-working-hairspray-150ml",
+   "prod_row": 1793
+  },
+  {
+   "barcode": "5060150185915",
+   "title": "Color Wow Insta-Wow Advanced Dry Shampoo 200ml",
+   "product_id": "16162959163732",
+   "variant_id": "59115100275028",
+   "inventory_item_id": "60124369748308",
+   "status": "done",
+   "handle": "color-wow-insta-wow-advanced-dry-shampoo-200ml",
+   "prod_row": 1794
+  },
+  {
+   "barcode": "5060150185731",
+   "title": "Color Wow Money Mist Leave-In Conditioner 150ml",
+   "product_id": "16162963161428",
+   "variant_id": "59115128717652",
+   "inventory_item_id": "60124398223700",
+   "status": "done",
+   "handle": "color-wow-money-mist-leave-in-conditioner-150ml",
+   "prod_row": 1795
+  },
+  {
+   "barcode": "5060150185250",
+   "title": "Color Wow Raise the Root Thicken & Lift Spray 150ml",
+   "product_id": "16162963194196",
+   "variant_id": "59115128783188",
+   "inventory_item_id": "60124398289236",
+   "status": "done",
+   "handle": "color-wow-raise-the-root-thicken-lift-spray-150ml",
+   "prod_row": 1796
+  },
+  {
+   "barcode": "5060150185700",
+   "title": "Color Wow Curl Wow Snag-Free Pre-Shampoo Detangler 295ml",
+   "product_id": "16162963259732",
+   "variant_id": "59115128848724",
+   "inventory_item_id": "60124398354772",
+   "status": "done",
+   "handle": "color-wow-curl-wow-snag-free-pre-shampoo-detangler-295ml",
+   "prod_row": 1797
+  },
+  {
+   "barcode": "5060150185236",
+   "title": "Color Wow Speed Dry Blow-Dry Spray 150ml",
+   "product_id": "16162963292500",
+   "variant_id": "59115128881492",
+   "inventory_item_id": "60124398387540",
+   "status": "done",
+   "handle": "color-wow-speed-dry-blow-dry-spray-150ml",
+   "prod_row": 1798
+  },
+  {
+   "barcode": "5060150185830",
+   "title": "Color Wow Texas Hold 'Em Big Hold Hairspray 290ml",
+   "product_id": "16162963390804",
+   "variant_id": "59115128979796",
+   "inventory_item_id": "60124398485844",
+   "status": "needs-review",
+   "handle": "color-wow-texas-hold-em-big-hold-hairspray-290ml",
+   "prod_row": 1799
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5060150185083",
+   "title": "Color Wow Extra Mist-ical Shine Spray 150ml",
+   "reason": "size: UK retailers (Cult Beauty, Selfridges, Lookfantastic, M&S) now list 162ml; 150ml seen only on Nahdi (UAE) search result – supplier 150ml kept; check pack"
+  },
+  {
+   "barcode": "5060150185830",
+   "title": "Color Wow Texas Hold 'Em Big Hold Hairspray 290ml",
+   "reason": "size: Color Wow US site lists one size (8.8 oz; image file says 291ml) and Myer/Stefan/Price Attack (AU) sell 291ml; UK retailers (Lookfantastic, M&S, Harrods) sell 234ml. Supplier 290ml kept – check the can (could be the 291ml can)"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,122 @@
+{
+ "created": [
+  {
+   "barcode": "7501015904862",
+   "title": "Revlon Revlonissimo Colorsmetique Satinescent 60ml – .102 Smoky Silver",
+   "product_id": "16163003793748",
+   "variant_id": "59115525112148",
+   "inventory_item_id": "60124794716500",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-satinescent-60ml-102-smoky-silver",
+   "prod_row": 1946
+  },
+  {
+   "barcode": "7501073184435",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 4.65 Medium Mahogany Red Brown",
+   "product_id": "16163003859284",
+   "variant_id": "59115525308756",
+   "inventory_item_id": "60124794913108",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-465-medium-mahogany-red-brown",
+   "prod_row": 1947
+  },
+  {
+   "barcode": "7501073183933",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.4 Dark Copper Blonde",
+   "product_id": "16163003957588",
+   "variant_id": "59115526816084",
+   "inventory_item_id": "60124794978644",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-64-dark-copper-blonde",
+   "prod_row": 1948
+  },
+  {
+   "barcode": "7501073180482",
+   "title": "Revlon Revlonissimo Cromatics 60ml – C50 Purple Red",
+   "product_id": "16163004580180",
+   "variant_id": "59115527831892",
+   "inventory_item_id": "60124796944724",
+   "status": "done",
+   "handle": "revlon-revlonissimo-cromatics-60ml-c50-purple-red",
+   "prod_row": 1949
+  },
+  {
+   "barcode": "7501073180499",
+   "title": "Revlon Revlonissimo Cromatics 60ml – C60 Fire Red",
+   "product_id": "16163004842324",
+   "variant_id": "59115530846548",
+   "inventory_item_id": "60124800450900",
+   "status": "done",
+   "handle": "revlon-revlonissimo-cromatics-60ml-c60-fire-red",
+   "prod_row": 1950
+  },
+  {
+   "barcode": "8432225129891",
+   "title": "Revlon Uniq One All in One Coconut Hair Treatment 150ml",
+   "product_id": "16163009331540",
+   "variant_id": "59115565187412",
+   "inventory_item_id": "60124834857300",
+   "status": "done",
+   "handle": "revlon-uniq-one-all-in-one-coconut-hair-treatment-150ml",
+   "prod_row": 1951
+  },
+  {
+   "barcode": "8432225129853",
+   "title": "Revlon Uniq One All in One Green Tea Hair Treatment 150ml",
+   "product_id": "16163009364308",
+   "variant_id": "59115565220180",
+   "inventory_item_id": "60124834890068",
+   "status": "done",
+   "handle": "revlon-uniq-one-all-in-one-green-tea-hair-treatment-150ml",
+   "prod_row": 1952
+  },
+  {
+   "barcode": "8432225129778",
+   "title": "Revlon Uniq One All in One Hair Treatment 150ml",
+   "product_id": "16163009429844",
+   "variant_id": "59115565285716",
+   "inventory_item_id": "60124834955604",
+   "status": "done",
+   "handle": "revlon-uniq-one-all-in-one-hair-treatment-150ml",
+   "prod_row": 1953
+  },
+  {
+   "barcode": "8432225129877",
+   "title": "Revlon Uniq One All in One Lotus Flower Hair Treatment 150ml",
+   "product_id": "16163009462612",
+   "variant_id": "59115565318484",
+   "inventory_item_id": "60124834988372",
+   "status": "done",
+   "handle": "revlon-uniq-one-all-in-one-lotus-flower-hair-treatment-150ml",
+   "prod_row": 1954
+  },
+  {
+   "barcode": "8432225129839",
+   "title": "Revlon Uniq One All in One Shampoo 100ml",
+   "product_id": "16163009560916",
+   "variant_id": "59115566170452",
+   "inventory_item_id": "60124835840340",
+   "status": "done",
+   "handle": "revlon-uniq-one-all-in-one-shampoo-100ml",
+   "prod_row": 1955
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Lotion": "652383027540",
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {},
+  "notes": [
+   "Lotion/Foam MO set at runtime as instructed but not used.",
+   "dispenser-type rejected by hb-3-10-14 (Hair Treatments) – dropped; product-form Spray accepted for Uniq One leave-ins.",
+   "Sheet form column for the 4 Uniq One leave-ins written as 'Hair Treatment' (supplier had 'Hair Mask' for Coconut/Original) – they are leave-in sprays."
+  ]
+ },
+ "errors": []
+}

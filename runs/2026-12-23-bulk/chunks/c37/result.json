@@ -1,0 +1,107 @@
+{
+ "created": [
+  {
+   "barcode": "8809576261714",
+   "title": "SKIN1004 Madagascar Centella Tea-Trica BHA Foam 125ml",
+   "product_id": "16162950512980",
+   "variant_id": "59115047289172",
+   "inventory_item_id": "60124316795220",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-tea-trica-bha-foam-125ml",
+   "prod_row": 1762
+  },
+  {
+   "barcode": "8809913831136",
+   "title": "SKIN1004 Madagascar Centella Tea-Trica Purifying Toner 210ml",
+   "product_id": "16162950545748",
+   "variant_id": "59115049615700",
+   "inventory_item_id": "60124319121748",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-tea-trica-purifying-toner-210ml",
+   "prod_row": 1763
+  },
+  {
+   "barcode": "8809576261165",
+   "title": "SKIN1004 Madagascar Centella Tone Brightening Boosting Toner 210ml",
+   "product_id": "16162950611284",
+   "variant_id": "59115049681236",
+   "inventory_item_id": "60124319187284",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-tone-brightening-boosting-toner-210ml",
+   "prod_row": 1764
+  },
+  {
+   "barcode": "8809576261417",
+   "title": "SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 30ml",
+   "product_id": "16162950807892",
+   "variant_id": "59115049877844",
+   "inventory_item_id": "60124319383892",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-30ml",
+   "prod_row": 1765
+  },
+  {
+   "barcode": "8809913831228",
+   "title": "SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 100ml",
+   "product_id": "16162953625940",
+   "variant_id": "59115070652756",
+   "inventory_item_id": "60124340158804",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-100ml",
+   "prod_row": 1766
+  },
+  {
+   "barcode": "8809913833826",
+   "title": "SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 50ml",
+   "product_id": "16162953724244",
+   "variant_id": "59115070751060",
+   "inventory_item_id": "60124340257108",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-tone-brightening-capsule-ampoule-50ml",
+   "prod_row": 1767
+  },
+  {
+   "barcode": "8809913833116",
+   "title": "SKIN1004 Madagascar Centella Tone Brightening Glow Mask 25ml",
+   "product_id": "16162953789780",
+   "variant_id": "59115070783828",
+   "inventory_item_id": "60124340289876",
+   "status": "needs-review",
+   "handle": "skin1004-madagascar-centella-tone-brightening-glow-mask-25ml",
+   "prod_row": 1768
+  },
+  {
+   "barcode": "8809913833079",
+   "title": "SKIN1004 Madagascar Centella Watergel Sheet Ampoule Mask 25ml",
+   "product_id": "16162953920852",
+   "variant_id": "59115073667412",
+   "inventory_item_id": "60124340420948",
+   "status": "needs-review",
+   "handle": "skin1004-madagascar-centella-watergel-sheet-ampoule-mask-25ml",
+   "prod_row": 1769
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8809913833116",
+   "title": "SKIN1004 Madagascar Centella Tone Brightening Glow Mask 25ml",
+   "reason": "NEEDS REVIEW: supplier EAN 8809913833116 not found online; Qogita lists this mask (25ml) under GTIN 8809913830931 – possibly an older/newer pack code, please check the pack. Pack count not stated by supplier: listed as a single 25ml sheet (supplier cost £1.54 suggests single; single-mask retail elsewhere ~£2.50–3.50 – please check price 12.99 vs pack)."
+  },
+  {
+   "barcode": "8809913833079",
+   "title": "SKIN1004 Madagascar Centella Watergel Sheet Ampoule Mask 25ml",
+   "reason": "NEEDS REVIEW: EAN 8809913833079 not found on any indexed retailer page (searched) – identity confirmed by name/size match only. Pack count not stated by supplier: listed as a single 25ml sheet (supplier cost £1.54 suggests single; Sephora UK sells one for £2.50 – please check price 12.99 vs pack)."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

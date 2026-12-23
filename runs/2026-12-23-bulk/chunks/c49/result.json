@@ -1,0 +1,125 @@
+{
+ "created": [
+  {
+   "barcode": "7501073184695",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5.12 Light Pearly Brown",
+   "product_id": "16162994028884",
+   "variant_id": "59115449483604",
+   "inventory_item_id": "60124719087956",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-512-light-pearly-brown",
+   "prod_row": 1876
+  },
+  {
+   "barcode": "7501073184718",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5.24 Light Coppery Pearl Brown",
+   "product_id": "16162994061652",
+   "variant_id": "59115449516372",
+   "inventory_item_id": "60124719120724",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-524-light-coppery-pearl-brown",
+   "prod_row": 1877
+  },
+  {
+   "barcode": "7501073185890",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5.4 Light Copper Brown",
+   "product_id": "16162994159956",
+   "variant_id": "59115450499412",
+   "inventory_item_id": "60124719186260",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-54-light-copper-brown",
+   "prod_row": 1878
+  },
+  {
+   "barcode": "7501073184466",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 5.65 Light Mahogany Red Brown",
+   "product_id": "16162994192724",
+   "variant_id": "59115450532180",
+   "inventory_item_id": "60124720136532",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-565-light-mahogany-red-brown",
+   "prod_row": 1879
+  },
+  {
+   "barcode": "7501073184442",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 55.20 Intense Light Burgundy",
+   "product_id": "16162994258260",
+   "variant_id": "59115450761556",
+   "inventory_item_id": "60124720365908",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-5520-intense-light-burgundy",
+   "prod_row": 1880
+  },
+  {
+   "barcode": "7501073184732",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.12 Dark Pearly Blonde",
+   "product_id": "16162998092116",
+   "variant_id": "59115483922772",
+   "inventory_item_id": "60124753527124",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-612-dark-pearly-blonde",
+   "prod_row": 1881
+  },
+  {
+   "barcode": "7501073184190",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 6.3 Dark Golden Blonde",
+   "product_id": "16162998157652",
+   "variant_id": "59115483988308",
+   "inventory_item_id": "60124753592660",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-63-dark-golden-blonde",
+   "prod_row": 1882
+  },
+  {
+   "barcode": "7501073180536",
+   "title": "Revlon Revlonissimo Colorsmetique High Coverage 60ml – 6.42 Dark Pearly Chestnut Blonde",
+   "product_id": "16162998255956",
+   "variant_id": "59115484086612",
+   "inventory_item_id": "60124753690964",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-high-coverage-60ml-642-dark-pearly-chestnut-blonde",
+   "prod_row": 1883
+  },
+  {
+   "barcode": "7501073184022",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 66.40 Intense Copper",
+   "product_id": "16162998288724",
+   "variant_id": "59115484119380",
+   "inventory_item_id": "60124753723732",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-6640-intense-copper",
+   "prod_row": 1884
+  },
+  {
+   "barcode": "7501073184770",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.12 Pearly Beige Blonde",
+   "product_id": "16162998354260",
+   "variant_id": "59115484184916",
+   "inventory_item_id": "60124753789268",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-712-pearly-beige-blonde",
+   "prod_row": 1885
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184442",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 55.20 Intense Light Burgundy",
+   "reason": "55.20 shade confirmed only by Solo Salon Supplies IE + supplier name; brand burgundies page lacks it – confirm shade/tone on pack."
+  },
+  {
+   "barcode": "7501073180536",
+   "title": "Revlon Revlonissimo Colorsmetique High Coverage 60ml – 6.42 Dark Pearly Chestnut Blonde",
+   "reason": "Sources list 6.42 only as a High Coverage shade (Solo + brand chart 642 HC 'Dark Copper Iridescent Blonde'); supplier name lacks 'High Coverage' – listed as High Coverage with HC timings, confirm on pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [
+  "First productSet batch (items 1-5) returned Bad Gateway; verified nothing was created (handle + barcode lookup) and retried successfully."
+ ]
+}

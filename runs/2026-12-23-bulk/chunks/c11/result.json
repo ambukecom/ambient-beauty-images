@@ -1,0 +1,112 @@
+{
+ "created": [
+  {
+   "barcode": "6294019014880",
+   "title": "Le Falconé Khulood Extrait de Parfum 85ml",
+   "product_id": "16162857222484",
+   "variant_id": "59114613834068",
+   "inventory_item_id": "60123883340116",
+   "status": "done",
+   "handle": "le-falcone-khulood-extrait-de-parfum-85ml",
+   "prod_row": 1526
+  },
+  {
+   "barcode": "6294019026883",
+   "title": "Le Falconé Mirsaal Valentine Eau de Parfum 100ml",
+   "product_id": "16162857353556",
+   "variant_id": "59114613965140",
+   "inventory_item_id": "60123883471188",
+   "status": "done",
+   "handle": "le-falcone-mirsaal-valentine-eau-de-parfum-100ml",
+   "prod_row": 1527
+  },
+  {
+   "barcode": "6294019026135",
+   "title": "Le Falconé Muharib Alpha Extrait de Parfum 85ml",
+   "product_id": "16162857451860",
+   "variant_id": "59114614063444",
+   "inventory_item_id": "60123883569492",
+   "status": "done",
+   "handle": "le-falcone-muharib-alpha-extrait-de-parfum-85ml",
+   "prod_row": 1528
+  },
+  {
+   "barcode": "6294019017515",
+   "title": "Le Falconé Muharib Extrait de Parfum 85ml",
+   "product_id": "16162857615700",
+   "variant_id": "59114614227284",
+   "inventory_item_id": "60123883733332",
+   "status": "done",
+   "handle": "le-falcone-muharib-extrait-de-parfum-85ml",
+   "prod_row": 1529
+  },
+  {
+   "barcode": "6294019033447",
+   "title": "Le Falconé Muharib Hero Extrait de Parfum 85ml",
+   "product_id": "16162857648468",
+   "variant_id": "59114614260052",
+   "inventory_item_id": "60123883766100",
+   "status": "done",
+   "handle": "le-falcone-muharib-hero-extrait-de-parfum-85ml",
+   "prod_row": 1530
+  },
+  {
+   "barcode": "6294019015030",
+   "title": "Le Falconé Qannas Eau de Parfum 90ml",
+   "product_id": "16162861023572",
+   "variant_id": "59114618913108",
+   "inventory_item_id": "60123888419156",
+   "status": "done",
+   "handle": "le-falcone-qannas-eau-de-parfum-90ml",
+   "prod_row": 1531
+  },
+  {
+   "barcode": "6294019026852",
+   "title": "Le Falconé Risala Autograph Eau de Parfum 100ml",
+   "product_id": "16162861056340",
+   "variant_id": "59114618945876",
+   "inventory_item_id": "60123888451924",
+   "status": "done",
+   "handle": "le-falcone-risala-autograph-eau-de-parfum-100ml",
+   "prod_row": 1532
+  },
+  {
+   "barcode": "6294019026876",
+   "title": "Le Falconé Risala For You Eau de Parfum 100ml",
+   "product_id": "16162861121876",
+   "variant_id": "59114619011412",
+   "inventory_item_id": "60123888517460",
+   "status": "done",
+   "handle": "le-falcone-risala-for-you-eau-de-parfum-100ml",
+   "prod_row": 1533
+  },
+  {
+   "barcode": "6294019015023",
+   "title": "Le Falconé Shouq Eau de Parfum 90ml",
+   "product_id": "16162861154644",
+   "variant_id": "59114619044180",
+   "inventory_item_id": "60123888550228",
+   "status": "done",
+   "handle": "le-falcone-shouq-eau-de-parfum-90ml",
+   "prod_row": 1534
+  },
+  {
+   "barcode": "6294019027316",
+   "title": "Le Falconé Symphony Harmony Eau de Parfum 100ml",
+   "product_id": "16162861220180",
+   "variant_id": "59114619076948",
+   "inventory_item_id": "60123888582996",
+   "status": "done",
+   "handle": "le-falcone-symphony-harmony-eau-de-parfum-100ml",
+   "prod_row": 1535
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

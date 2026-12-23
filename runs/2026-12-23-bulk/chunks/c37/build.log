@@ -1,0 +1,17 @@
+65 155 done SKIN1004 Madagascar Centella Tea-Trica BHA Foam 125ml
+68 141 done SKIN1004 Madagascar Centella Tea-Trica Purifying Toner 210ml
+66 152 done SKIN1004 Madagascar Centella Tone Brightening Boosting Toner 210ml
+66 149 done SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 30ml
+67 147 done SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 100ml
+66 147 done SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 50ml
+67 144 needs-review SKIN1004 Madagascar Centella Tone Brightening Glow Mask 25ml
+61 148 needs-review SKIN1004 Madagascar Centella Watergel Sheet Ampoule Mask 25ml
+SKIN1004 Madagascar Centella Tea-Trica BHA Foam 125ml | 65 155
+SKIN1004 Madagascar Centella Tea-Trica Purifying Toner 210ml | 68 141
+SKIN1004 Madagascar Centella Tone Brightening Boosting Toner 210ml | 66 152
+SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 30ml | 66 149
+SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 100ml | 67 147
+SKIN1004 Madagascar Centella Tone Brightening Capsule Ampoule 50ml | 66 147
+SKIN1004 Madagascar Centella Tone Brightening Glow Mask 25ml | 67 144
+SKIN1004 Madagascar Centella Watergel Sheet Ampoule Mask 25ml | 61 148
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

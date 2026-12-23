@@ -1,0 +1,124 @@
+{
+ "created": [
+  {
+   "barcode": "6294019027323",
+   "title": "Le Falconé Symphony Melody Eau de Parfum 100ml",
+   "product_id": "16162856599892",
+   "variant_id": "59114613211476",
+   "inventory_item_id": "60123882717524",
+   "status": "done",
+   "handle": "le-falcone-symphony-melody-eau-de-parfum-100ml",
+   "prod_row": 1536
+  },
+  {
+   "barcode": "6294019030798",
+   "title": "Le Falconé Juman Exclusive Eau de Parfum 100ml",
+   "product_id": "16162856632660",
+   "variant_id": "59114613244244",
+   "inventory_item_id": "60123882750292",
+   "status": "done",
+   "handle": "le-falcone-juman-exclusive-eau-de-parfum-100ml",
+   "prod_row": 1537
+  },
+  {
+   "barcode": "6299800201463",
+   "title": "Louis Cardin Credible Oud Eau de Parfum 100ml",
+   "product_id": "16162856698196",
+   "variant_id": "59114613309780",
+   "inventory_item_id": "60123882815828",
+   "status": "done",
+   "handle": "louis-cardin-credible-oud-eau-de-parfum-100ml",
+   "prod_row": 1538
+  },
+  {
+   "barcode": "9911100200010",
+   "title": "Louis Cardin Sacred Eau de Parfum 100ml",
+   "product_id": "16162856763732",
+   "variant_id": "59114613375316",
+   "inventory_item_id": "60123882881364",
+   "status": "needs-review",
+   "handle": "louis-cardin-sacred-eau-de-parfum-100ml",
+   "prod_row": 1539
+  },
+  {
+   "barcode": "6290362341147",
+   "title": "Maison Alhambra Luxe Chic Eau de Parfum 100ml",
+   "product_id": "16162859385172",
+   "variant_id": "59114617209172",
+   "inventory_item_id": "60123886715220",
+   "status": "done",
+   "handle": "maison-alhambra-luxe-chic-eau-de-parfum-100ml",
+   "prod_row": 1541
+  },
+  {
+   "barcode": "6290362341109",
+   "title": "Maison Alhambra Luxe Emerald Eau de Parfum 100ml",
+   "product_id": "16162859483476",
+   "variant_id": "59114617340244",
+   "inventory_item_id": "60123886846292",
+   "status": "needs-review",
+   "handle": "maison-alhambra-luxe-emerald-eau-de-parfum-100ml",
+   "prod_row": 1542
+  },
+  {
+   "barcode": "6290362340584",
+   "title": "Maison Alhambra Victorioso Heroic Eau de Parfum 100ml",
+   "product_id": "16162859581780",
+   "variant_id": "59114617438548",
+   "inventory_item_id": "60123886944596",
+   "status": "needs-review",
+   "handle": "maison-alhambra-victorioso-heroic-eau-de-parfum-100ml",
+   "prod_row": 1544
+  },
+  {
+   "barcode": "6290362340607",
+   "title": "Maison Alhambra Victorioso Legacy Eau de Parfum 100ml",
+   "product_id": "16162859680084",
+   "variant_id": "59114617536852",
+   "inventory_item_id": "60123887042900",
+   "status": "needs-review",
+   "handle": "maison-alhambra-victorioso-legacy-eau-de-parfum-100ml",
+   "prod_row": 1545
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6291107459264",
+   "name": "Maison Alhambra Kismet for Women Eau de Parfum 100ml",
+   "reason": "duplicate – already exists as DRAFT product 15706893779284 (same title/size, no barcode, price 0.00)"
+  },
+  {
+   "barcode": "6291108735756",
+   "name": "Maison Alhambra Smoky Touch Eau de Parfum 80ml",
+   "reason": "duplicate – already exists as UNLISTED product 12132929864020 (same title/size, barcode 6290362343240)"
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "9911100200010",
+   "title": "Louis Cardin Sacred Eau de Parfum 100ml",
+   "reason": "No top/heart/base pyramid confirmed; only vanilla, sandalwood, musk agreed (shown as Key Notes); Glow Empire conflicts"
+  },
+  {
+   "barcode": "6290362341109",
+   "title": "Maison Alhambra Luxe Emerald Eau de Parfum 100ml",
+   "reason": "Top/heart notes conflict between sources; only base (amber, vanilla, musk) shown"
+  },
+  {
+   "barcode": "6290362340584",
+   "title": "Maison Alhambra Victorioso Heroic Eau de Parfum 100ml",
+   "reason": "Pyramid from Notino + arabicparfums disagrees with EAN-matched Anabis, TJ Hughes and Parfumo"
+  },
+  {
+   "barcode": "6290362340607",
+   "title": "Maison Alhambra Victorioso Legacy Eau de Parfum 100ml",
+   "reason": "No notes confirmed (all sources differ); Fragrance Notes section omitted, description general"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

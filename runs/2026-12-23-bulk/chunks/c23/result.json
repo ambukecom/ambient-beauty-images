@@ -1,0 +1,112 @@
+{
+ "created": [
+  {
+   "barcode": "8809236798093",
+   "title": "Isntree Aloe Soothing Gel Moisture 150ml",
+   "product_id": "16162835562836",
+   "variant_id": "59114567139668",
+   "inventory_item_id": "60123836645716",
+   "status": "done",
+   "handle": "isntree-aloe-soothing-gel-moisture-150ml",
+   "prod_row": 1626
+  },
+  {
+   "barcode": "8809187049350",
+   "title": "Isntree C-Niacin Toning Ampoule 50ml",
+   "product_id": "16162835595604",
+   "variant_id": "59114567172436",
+   "inventory_item_id": "60123836678484",
+   "status": "done",
+   "handle": "isntree-c-niacin-toning-ampoule-50ml",
+   "prod_row": 1627
+  },
+  {
+   "barcode": "8809800940156",
+   "title": "Isntree Chestnut BHA 0.9% Clear Toner 200ml",
+   "product_id": "16162835661140",
+   "variant_id": "59114567434580",
+   "inventory_item_id": "60123836711252",
+   "status": "done",
+   "handle": "isntree-chestnut-bha-09-clear-toner-200ml",
+   "prod_row": 1628
+  },
+  {
+   "barcode": "8809738592236",
+   "title": "Isntree Green Tea Fresh Cleanser 120ml",
+   "product_id": "16162835693908",
+   "variant_id": "59114567467348",
+   "inventory_item_id": "60123836973396",
+   "status": "done",
+   "handle": "isntree-green-tea-fresh-cleanser-120ml",
+   "prod_row": 1629
+  },
+  {
+   "barcode": "8809541190254",
+   "title": "Isntree Green Tea Fresh Emulsion 120ml",
+   "product_id": "16162835726676",
+   "variant_id": "59114567500116",
+   "inventory_item_id": "60123837006164",
+   "status": "done",
+   "handle": "isntree-green-tea-fresh-emulsion-120ml",
+   "prod_row": 1630
+  },
+  {
+   "barcode": "8809738322154",
+   "title": "Isntree Green Tea Fresh Serum 50ml",
+   "product_id": "16162836742484",
+   "variant_id": "59114569859412",
+   "inventory_item_id": "60123839365460",
+   "status": "done",
+   "handle": "isntree-green-tea-fresh-serum-50ml",
+   "prod_row": 1631
+  },
+  {
+   "barcode": "8809541190421",
+   "title": "Isntree Green Tea Fresh Toner 200ml",
+   "product_id": "16162836808020",
+   "variant_id": "59114569957716",
+   "inventory_item_id": "60123839463764",
+   "status": "done",
+   "handle": "isntree-green-tea-fresh-toner-200ml",
+   "prod_row": 1632
+  },
+  {
+   "barcode": "8809686389391",
+   "title": "Isntree Hyaluronic Acid Low pH Cleansing Foam 150ml",
+   "product_id": "16162836840788",
+   "variant_id": "59114569990484",
+   "inventory_item_id": "60123839496532",
+   "status": "done",
+   "handle": "isntree-hyaluronic-acid-low-ph-cleansing-foam-150ml",
+   "prod_row": 1633
+  },
+  {
+   "barcode": "8809686383559",
+   "title": "Isntree Hyaluronic Acid Moist Cream 100ml",
+   "product_id": "16162836873556",
+   "variant_id": "59114570023252",
+   "inventory_item_id": "60123839529300",
+   "status": "done",
+   "handle": "isntree-hyaluronic-acid-moist-cream-100ml",
+   "prod_row": 1634
+  },
+  {
+   "barcode": "8809540517533",
+   "title": "Isntree Hyaluronic Acid Toner 200ml",
+   "product_id": "16162836906324",
+   "variant_id": "59114570056020",
+   "inventory_item_id": "60123839562068",
+   "status": "done",
+   "handle": "isntree-hyaluronic-acid-toner-200ml",
+   "prod_row": 1635
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "8809800940637",
+   "title": "Isntree Ultra-Low Molecular Hyaluronic Acid Toner 300ml",
+   "product_id": "16162892808532",
+   "variant_id": "59114670260564",
+   "inventory_item_id": "60123939766612",
+   "status": "done",
+   "handle": "isntree-ultra-low-molecular-hyaluronic-acid-toner-300ml",
+   "prod_row": 1646
+  },
+  {
+   "barcode": "3600524122881",
+   "title": "L'Oréal Paris Bright Reveal Dark Spot Exfoliant Peel 25ml",
+   "product_id": "16162892906836",
+   "variant_id": "59114670326100",
+   "inventory_item_id": "60123939832148",
+   "status": "done",
+   "handle": "loreal-paris-bright-reveal-dark-spot-exfoliant-peel-25ml",
+   "prod_row": 1647
+  },
+  {
+   "barcode": "8800240573188",
+   "title": "Medicube Age-R Glutathione Glow Capsule Cream 50ml",
+   "product_id": "16162893005140",
+   "variant_id": "59114670424404",
+   "inventory_item_id": "60123939930452",
+   "status": "done",
+   "handle": "medicube-age-r-glutathione-glow-capsule-cream-50ml",
+   "prod_row": 1648
+  },
+  {
+   "barcode": "8800256114382",
+   "title": "Medicube Age-R Glutathione Glow Toner 140ml",
+   "product_id": "16162893070676",
+   "variant_id": "59114670489940",
+   "inventory_item_id": "60123939995988",
+   "status": "done",
+   "handle": "medicube-age-r-glutathione-glow-toner-140ml",
+   "prod_row": 1649
+  },
+  {
+   "barcode": "8800240576783",
+   "title": "Medicube Collagen Glow Bubble Serum 100ml",
+   "product_id": "16162893103444",
+   "variant_id": "59114670522708",
+   "inventory_item_id": "60123940028756",
+   "status": "needs-review",
+   "handle": "medicube-collagen-glow-bubble-serum-100ml",
+   "prod_row": 1650
+  },
+  {
+   "barcode": "8800289478161",
+   "title": "Medicube Collagen Milk Toning Wrapping Mask 75ml",
+   "product_id": "16162895528276",
+   "variant_id": "59114674520404",
+   "inventory_item_id": "60123944026452",
+   "status": "done",
+   "handle": "medicube-collagen-milk-toning-wrapping-mask-75ml",
+   "prod_row": 1651
+  },
+  {
+   "barcode": "8800256107421",
+   "title": "Medicube Collagen Night Wrapping Mask 75ml",
+   "product_id": "16162895561044",
+   "variant_id": "59114674553172",
+   "inventory_item_id": "60123944059220",
+   "status": "done",
+   "handle": "medicube-collagen-night-wrapping-mask-75ml",
+   "prod_row": 1652
+  },
+  {
+   "barcode": "8800289479977",
+   "title": "Medicube Deep Vita C Capsule Serum 30ml",
+   "product_id": "16162895593812",
+   "variant_id": "59114674585940",
+   "inventory_item_id": "60123944091988",
+   "status": "done",
+   "handle": "medicube-deep-vita-c-capsule-serum-30ml",
+   "prod_row": 1653
+  },
+  {
+   "barcode": "8800256119011",
+   "title": "Medicube Deep Vita C Capsule Cream 55g",
+   "product_id": "16162895659348",
+   "variant_id": "59114674651476",
+   "inventory_item_id": "60123944157524",
+   "status": "done",
+   "handle": "medicube-deep-vita-c-capsule-cream-55g",
+   "prod_row": 1654
+  },
+  {
+   "barcode": "8800256115174",
+   "title": "Medicube Age-R Glutathione Glow Serum 30g",
+   "product_id": "16162895692116",
+   "variant_id": "59114674684244",
+   "inventory_item_id": "60123944190292",
+   "status": "done",
+   "handle": "medicube-age-r-glutathione-glow-serum-30g",
+   "prod_row": 1655
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8800240576783",
+   "title": "Medicube Collagen Glow Bubble Serum 100ml",
+   "reason": "Supplier EAN 8800240576783 not found online; Dodoskin lists this serum under 8809883886624 – check barcode on pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

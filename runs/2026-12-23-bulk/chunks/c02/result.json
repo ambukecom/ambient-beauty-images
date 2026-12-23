@@ -1,0 +1,103 @@
+{
+ "created": [
+  {
+   "barcode": "0085715674050",
+   "title": "FCUK 3 Her Body Spray 250ml",
+   "product_id": "16162834121044",
+   "variant_id": "59114562814292",
+   "inventory_item_id": "60123832189268",
+   "status": "needs-review",
+   "handle": "fcuk-3-her-body-spray-250ml",
+   "prod_row": 1449
+  },
+  {
+   "barcode": "5050456006076",
+   "title": "Ghost The Fragrance Eau de Toilette 30ml Gift Set with Scented Candle",
+   "product_id": "16162834153812",
+   "variant_id": "59114562847060",
+   "inventory_item_id": "60123832222036",
+   "status": "done",
+   "handle": "ghost-the-fragrance-eau-de-toilette-30ml-gift-set-with-scented-candle",
+   "prod_row": 1450
+  },
+  {
+   "barcode": "3274872451148",
+   "title": "Givenchy Dahlia Divin Eau de Parfum 100ml",
+   "product_id": "16162834186580",
+   "variant_id": "59114562879828",
+   "inventory_item_id": "60123832254804",
+   "status": "done",
+   "handle": "givenchy-dahlia-divin-eau-de-parfum-100ml",
+   "prod_row": 1451
+  },
+  {
+   "barcode": "3274872367388",
+   "title": "Givenchy Eau de Givenchy Eau de Toilette 100ml",
+   "product_id": "16162834219348",
+   "variant_id": "59114562912596",
+   "inventory_item_id": "60123832287572",
+   "status": "done",
+   "handle": "givenchy-eau-de-givenchy-eau-de-toilette-100ml",
+   "prod_row": 1452
+  },
+  {
+   "barcode": "3274872444126",
+   "title": "Givenchy Gentleman Eau de Toilette 100ml",
+   "product_id": "16162834252116",
+   "variant_id": "59114562945364",
+   "inventory_item_id": "60123832320340",
+   "status": "done",
+   "handle": "givenchy-gentleman-eau-de-toilette-100ml",
+   "prod_row": 1453
+  },
+  {
+   "barcode": "3274872423008",
+   "title": "Givenchy Gentleman Eau de Toilette Intense 100ml",
+   "product_id": "16162834645332",
+   "variant_id": "59114566091092",
+   "inventory_item_id": "60123835597140",
+   "status": "done",
+   "handle": "givenchy-gentleman-eau-de-toilette-intense-100ml",
+   "prod_row": 1454
+  },
+  {
+   "barcode": "3274872428690",
+   "title": "Givenchy III Eau de Toilette 100ml",
+   "product_id": "16162834678100",
+   "variant_id": "59114566123860",
+   "inventory_item_id": "60123835629908",
+   "status": "done",
+   "handle": "givenchy-iii-eau-de-toilette-100ml",
+   "prod_row": 1455
+  },
+  {
+   "barcode": "3274872432918",
+   "title": "Givenchy Ysatis Eau de Toilette 100ml",
+   "product_id": "16162834776404",
+   "variant_id": "59114566222164",
+   "inventory_item_id": "60123835695444",
+   "status": "done",
+   "handle": "givenchy-ysatis-eau-de-toilette-100ml",
+   "prod_row": 1456
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0085715674050",
+   "title": "FCUK 3 Her Body Spray 250ml",
+   "reason": "FCUK 3 'Her' version and body spray vs body mist not confirmed; EAN not found online; notes not confirmed for body spray (general wording used)."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {
+   "FCUK": "709115740500 (French Connection; lib value 669685678420 no longer exists)"
+  }
+ },
+ "errors": [],
+ "notes": [
+  "FCUK body spray set to body-mist taxonomy hb-3-2-8-1; age-group metafield rejected for that category and dropped."
+ ]
+}

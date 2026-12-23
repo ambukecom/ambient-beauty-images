@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "8007376007833",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 4.65 Medium Red Mahogany Brown",
+   "product_id": "16162953822548",
+   "variant_id": "59115070816596",
+   "inventory_item_id": "60124340322644",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-465-medium-red-mahogany-brown",
+   "prod_row": 1856
+  },
+  {
+   "barcode": "8007376008090",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 5.41 Light Chestnut Ash Brown",
+   "product_id": "16162953953620",
+   "variant_id": "59115073700180",
+   "inventory_item_id": "60124340453716",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-541-light-chestnut-ash-brown",
+   "prod_row": 1857
+  },
+  {
+   "barcode": "8007376008205",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 66.40 C5 Intense Copper",
+   "product_id": "16162954019156",
+   "variant_id": "59115073798484",
+   "inventory_item_id": "60124343304532",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-6640-c5-intense-copper",
+   "prod_row": 1858
+  },
+  {
+   "barcode": "8007376008243",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 66.66 C5 Intense Purple Red",
+   "product_id": "16162954084692",
+   "variant_id": "59115073864020",
+   "inventory_item_id": "60124343370068",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-6666-c5-intense-purple-red",
+   "prod_row": 1859
+  },
+  {
+   "barcode": "8007376007482",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 9 Very Light Blonde",
+   "product_id": "16162954117460",
+   "variant_id": "59115073929556",
+   "inventory_item_id": "60124343435604",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-9-very-light-blonde",
+   "prod_row": 1860
+  },
+  {
+   "barcode": "8007376050525",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .01 Anti-Orange",
+   "product_id": "16162960081236",
+   "variant_id": "59115103617364",
+   "inventory_item_id": "60124373123412",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-01-anti-orange",
+   "prod_row": 1861
+  },
+  {
+   "barcode": "8007376050532",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .02 Anti-Yellow",
+   "product_id": "16162960146772",
+   "variant_id": "59115105255764",
+   "inventory_item_id": "60124373156180",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-02-anti-yellow",
+   "prod_row": 1862
+  },
+  {
+   "barcode": "8007376050600",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .052 Raspberry Pink",
+   "product_id": "16162960212308",
+   "variant_id": "59115105321300",
+   "inventory_item_id": "60124374827348",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-052-raspberry-pink",
+   "prod_row": 1863
+  },
+  {
+   "barcode": "8007376050556",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .1 Anti-Red",
+   "product_id": "16162960245076",
+   "variant_id": "59115105354068",
+   "inventory_item_id": "60124374860116",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-1-anti-red",
+   "prod_row": 1864
+  },
+  {
+   "barcode": "8007376050563",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .11 Silver Ash",
+   "product_id": "16162960343380",
+   "variant_id": "59115105452372",
+   "inventory_item_id": "60124374958420",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-11-silver-ash",
+   "prod_row": 1865
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8007376007833",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 4.65 Medium Red Mahogany Brown",
+   "reason": "shade 4.65 Medium Red Mahogany Brown not found on any brand/retailer shade list online (name from supplier only; level/reflect wording follows standard Revlon numbering – check pack)."
+  },
+  {
+   "barcode": "8007376008205",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 66.40 C5 Intense Copper",
+   "reason": "shade 66.40 C5 Intense Copper not found on any brand/retailer shade list online (name from supplier only; depth/reflect wording follows standard Revlon numbering – check pack)."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

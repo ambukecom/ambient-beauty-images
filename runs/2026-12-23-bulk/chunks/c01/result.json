@@ -1,0 +1,88 @@
+{
+ "created": [
+  {
+   "barcode": "8906096161996",
+   "title": "Embark My Passion For Her Eau de Parfum 100ml",
+   "product_id": "16162831827284",
+   "variant_id": "59114522902868",
+   "inventory_item_id": "60123792277844",
+   "status": "done",
+   "handle": "embark-my-passion-for-her-eau-de-parfum-100ml",
+   "prod_row": 1443
+  },
+  {
+   "barcode": "8906096160241",
+   "title": "Embark My Passion For Him Eau de Parfum 100ml",
+   "product_id": "16162831860052",
+   "variant_id": "59114522935636",
+   "inventory_item_id": "60123792310612",
+   "status": "needs-review",
+   "handle": "embark-my-passion-for-him-eau-de-parfum-100ml",
+   "prod_row": 1444
+  },
+  {
+   "barcode": "8906096162009",
+   "title": "Embark My Story For Her Eau de Parfum 100ml",
+   "product_id": "16162831925588",
+   "variant_id": "59114523066708",
+   "inventory_item_id": "60123792441684",
+   "status": "done",
+   "handle": "embark-my-story-for-her-eau-de-parfum-100ml",
+   "prod_row": 1445
+  },
+  {
+   "barcode": "8906096161453",
+   "title": "Embark My Time For Him Eau de Parfum 100ml",
+   "product_id": "16162832253268",
+   "variant_id": "59114524049748",
+   "inventory_item_id": "60123793424724",
+   "status": "needs-review",
+   "handle": "embark-my-time-for-him-eau-de-parfum-100ml",
+   "prod_row": 1446
+  },
+  {
+   "barcode": "8906096162375",
+   "title": "Embark Wood Oud Eau de Parfum 50ml",
+   "product_id": "16162832318804",
+   "variant_id": "59114524115284",
+   "inventory_item_id": "60123793490260",
+   "status": "needs-review",
+   "handle": "embark-wood-oud-eau-de-parfum-50ml",
+   "prod_row": 1447
+  },
+  {
+   "barcode": "0887167824812",
+   "title": "Estée Lauder Bronze Goddess Eau de Parfum 50ml",
+   "product_id": "16162832351572",
+   "variant_id": "59114524148052",
+   "inventory_item_id": "60123793523028",
+   "status": "done",
+   "handle": "estee-lauder-bronze-goddess-eau-de-parfum-50ml",
+   "prod_row": 1448
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8906096160241",
+   "title": "Embark My Passion For Him Eau de Parfum 100ml",
+   "reason": "no individual notes found on any source (brand product page not found; Tira/Flipkart/Red Label give none)"
+  },
+  {
+   "barcode": "8906096161453",
+   "title": "Embark My Time For Him Eau de Parfum 100ml",
+   "reason": "no individual notes found (brand product page not found; Tira Beauty, Red Label Outlet, The Beauty Store give none)"
+  },
+  {
+   "barcode": "8906096162375",
+   "title": "Embark Wood Oud Eau de Parfum 50ml",
+   "reason": "full pyramid only on Glow Empire UK (EAN 8906096162375 match; pink pepper, saffron / cedarwood, vetiver / oud, amber)"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

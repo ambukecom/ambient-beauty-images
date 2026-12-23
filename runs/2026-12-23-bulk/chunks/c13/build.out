@@ -1,0 +1,17 @@
+65 149 done Maison Alhambra Your Touch Oud Eau de Parfum 100ml
+63 152 done Mancera Black Intensitive Aoud Eau de Parfum 120ml
+63 149 done Mancera Cosmic Pepper Eau de Parfum 120ml
+62 145 done Mancera Gold Incense Eau de Parfum 120ml
+59 151 needs-review Mercedes-Benz Amber Cinnamon Diffuser 200ml
+64 152 done Mercedes-Benz Leather Woods Diffuser 200ml
+66 151 done Mercedes-Benz Fig Tree Diffuser 200ml
+65 152 needs-review Mercedes-Benz Matcha Tea Diffuser 200ml
+Maison Alhambra Your Touch Oud Eau de Parfum 100ml | 65 149
+Mancera Black Intensitive Aoud Eau de Parfum 120ml | 63 152
+Mancera Cosmic Pepper Eau de Parfum 120ml | 63 149
+Mancera Gold Incense Eau de Parfum 120ml | 62 145
+Mercedes-Benz Amber Cinnamon Diffuser 200ml | 59 151
+Mercedes-Benz Leather Woods Diffuser 200ml | 64 152
+Mercedes-Benz Fig Tree Diffuser 200ml | 66 151
+Mercedes-Benz Matcha Tea Diffuser 200ml | 65 152
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

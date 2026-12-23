@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "8809576260724",
+   "title": "SKIN1004 Madagascar Centella Hyalu-Cica Sleeping Pack 100ml",
+   "product_id": "16162919612756",
+   "variant_id": "59114752803156",
+   "inventory_item_id": "60124022309204",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-hyalu-cica-sleeping-pack-100ml",
+   "prod_row": 1752
+  },
+  {
+   "barcode": "8809576261110",
+   "title": "SKIN1004 Madagascar Centella Light Cleansing Oil 200ml",
+   "product_id": "16162919711060",
+   "variant_id": "59114752966996",
+   "inventory_item_id": "60124022473044",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-light-cleansing-oil-200ml",
+   "prod_row": 1753
+  },
+  {
+   "barcode": "8809576261226",
+   "title": "SKIN1004 Madagascar Centella Light Cleansing Oil 30ml",
+   "product_id": "16162919776596",
+   "variant_id": "59114753032532",
+   "inventory_item_id": "60124022538580",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-light-cleansing-oil-30ml",
+   "prod_row": 1754
+  },
+  {
+   "barcode": "8809913833130",
+   "title": "SKIN1004 Madagascar Centella Poremizing Clarifying Mask 23ml",
+   "product_id": "16162919874900",
+   "variant_id": "59114753163604",
+   "inventory_item_id": "60124022669652",
+   "status": "needs-review",
+   "handle": "skin1004-madagascar-centella-poremizing-clarifying-mask-23ml",
+   "prod_row": 1755
+  },
+  {
+   "barcode": "8809576261462",
+   "title": "SKIN1004 Madagascar Centella Poremizing Fresh Ampoule 100ml",
+   "product_id": "16162919940436",
+   "variant_id": "59114753327444",
+   "inventory_item_id": "60124022833492",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-poremizing-fresh-ampoule-100ml",
+   "prod_row": 1756
+  },
+  {
+   "barcode": "8809576261875",
+   "title": "SKIN1004 Madagascar Centella Poremizing Fresh Ampoule 30ml",
+   "product_id": "16162923675988",
+   "variant_id": "59114759455060",
+   "inventory_item_id": "60124028961108",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-poremizing-fresh-ampoule-30ml",
+   "prod_row": 1757
+  },
+  {
+   "barcode": "8809913830115",
+   "title": "SKIN1004 Madagascar Centella Poremizing Fresh Ampoule 50ml",
+   "product_id": "16162923708756",
+   "variant_id": "59114759487828",
+   "inventory_item_id": "60124028993876",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-poremizing-fresh-ampoule-50ml",
+   "prod_row": 1758
+  },
+  {
+   "barcode": "8809576261646",
+   "title": "SKIN1004 Madagascar Centella Poremizing Light Gel Cream 75ml",
+   "product_id": "16162923774292",
+   "variant_id": "59114759553364",
+   "inventory_item_id": "60124029059412",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-poremizing-light-gel-cream-75ml",
+   "prod_row": 1759
+  },
+  {
+   "barcode": "8809913830085",
+   "title": "SKIN1004 Madagascar Centella Poremizing Quick Clay Stick Mask 27g",
+   "product_id": "16162923807060",
+   "variant_id": "59114759586132",
+   "inventory_item_id": "60124029092180",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-poremizing-quick-clay-stick-mask-27g",
+   "prod_row": 1760
+  },
+  {
+   "barcode": "8809913831297",
+   "title": "SKIN1004 Madagascar Centella Probio-Cica Enrich Cream 50ml",
+   "product_id": "16162923872596",
+   "variant_id": "59114759651668",
+   "inventory_item_id": "60124029157716",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-probio-cica-enrich-cream-50ml",
+   "prod_row": 1761
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8809913833130",
+   "title": "SKIN1004 Madagascar Centella Poremizing Clarifying Mask 23ml",
+   "reason": "Supplier EAN not found online; confirm pack is a single 23ml sheet (not 5-pack) given £12.99 price; one source (Sukoshi) calls it cream-type, Dodoskin + Ulta say sheet mask."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": "None added. product-form left blank for sheet mask and clay stick (no Sheet/Stick/Oil metaobject exists); cleansing oil + ampoules use Liquid, sleeping pack + gel cream Gel, Probio cream Cream."
+ },
+ "errors": [],
+ "other_notes": [
+  "Clay stick listed as 27g (supplier said 27ml; Beauty Bay/Lookfantastic/Sephora UK/Ulta all 27g/0.95oz); sheet unit column = g.",
+  "Daily Plan K1653 briefly had the wrong product id (typo) and was corrected to 16162923807060 immediately."
+ ]
+}

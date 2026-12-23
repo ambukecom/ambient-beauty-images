@@ -1,0 +1,124 @@
+{
+ "created": [
+  {
+   "barcode": "6290362164449",
+   "title": "Gulf Orchid Alqasr Dahab Eau de Parfum 100ml",
+   "product_id": "16162833793364",
+   "variant_id": "59114562486612",
+   "inventory_item_id": "60123831861588",
+   "status": "done",
+   "handle": "gulf-orchid-alqasr-dahab-eau-de-parfum-100ml",
+   "prod_row": 1465
+  },
+  {
+   "barcode": "6290362162339",
+   "title": "Gulf Orchid Arabian Nights Eau de Parfum 100ml",
+   "product_id": "16162833826132",
+   "variant_id": "59114562519380",
+   "inventory_item_id": "60123831894356",
+   "status": "done",
+   "handle": "gulf-orchid-arabian-nights-eau-de-parfum-100ml",
+   "prod_row": 1466
+  },
+  {
+   "barcode": "6290362162247",
+   "title": "Gulf Orchid Awham Eau de Parfum 110ml",
+   "product_id": "16162833858900",
+   "variant_id": "59114562552148",
+   "inventory_item_id": "60123831927124",
+   "status": "done",
+   "handle": "gulf-orchid-awham-eau-de-parfum-110ml",
+   "prod_row": 1467
+  },
+  {
+   "barcode": "6290362164708",
+   "title": "Gulf Orchid Caramelt Eau de Parfum 100ml",
+   "product_id": "16162833891668",
+   "variant_id": "59114562584916",
+   "inventory_item_id": "60123831959892",
+   "status": "needs-review",
+   "handle": "gulf-orchid-caramelt-eau-de-parfum-100ml",
+   "prod_row": 1469
+  },
+  {
+   "barcode": "6290362162667",
+   "title": "Gulf Orchid Dark Chocolate Eau de Parfum 100ml",
+   "product_id": "16162833924436",
+   "variant_id": "59114562617684",
+   "inventory_item_id": "60123831992660",
+   "status": "done",
+   "handle": "gulf-orchid-dark-chocolate-eau-de-parfum-100ml",
+   "prod_row": 1470
+  },
+  {
+   "barcode": "6290362162636",
+   "title": "Gulf Orchid Exotic Oud Eau de Parfum 100ml",
+   "product_id": "16162834710868",
+   "variant_id": "59114566156628",
+   "inventory_item_id": "60123835662676",
+   "status": "done",
+   "handle": "gulf-orchid-exotic-oud-eau-de-parfum-100ml",
+   "prod_row": 1471
+  },
+  {
+   "barcode": "6290362164562",
+   "title": "Gulf Orchid Heavenly Lychee Eau de Parfum 30ml",
+   "product_id": "16162834809172",
+   "variant_id": "59114566353236",
+   "inventory_item_id": "60123835859284",
+   "status": "needs-review",
+   "handle": "gulf-orchid-heavenly-lychee-eau-de-parfum-30ml",
+   "prod_row": 1472
+  },
+  {
+   "barcode": "6290362160618",
+   "title": "Gulf Orchid Hikma Eau de Parfum 110ml",
+   "product_id": "16162834874708",
+   "variant_id": "59114566418772",
+   "inventory_item_id": "60123835924820",
+   "status": "done",
+   "handle": "gulf-orchid-hikma-eau-de-parfum-110ml",
+   "prod_row": 1473
+  },
+  {
+   "barcode": "6290362164593",
+   "title": "Gulf Orchid Maze Eau de Parfum 100ml",
+   "product_id": "16162834940244",
+   "variant_id": "59114566484308",
+   "inventory_item_id": "60123835990356",
+   "status": "needs-review",
+   "handle": "gulf-orchid-maze-eau-de-parfum-100ml",
+   "prod_row": 1474
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6290362163374",
+   "name": "Gulf Orchid Banana Split Eau de Parfum 100ml",
+   "reason": "Duplicate: existing Shopify DRAFT 'Gulf Orchid Banana Split Eau de Parfum 100ml' (gid://shopify/Product/15706972029268, created 2026-08-22, no barcode, price 0.00). Website Stock row 3252+3 set to qty 0; Daily Plan J1363 = skipped."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "6290362164708",
+   "title": "Gulf Orchid Caramelt Eau de Parfum 100ml",
+   "reason": "Notes not confirmed by 2 sources (only Just My Look gives a pyramid; Cosmetify contradicts); no online EAN match – description kept general."
+  },
+  {
+   "barcode": "6290362164562",
+   "title": "Gulf Orchid Heavenly Lychee Eau de Parfum 30ml",
+   "reason": "30ml size not confirmed online (only 100ml found); no online EAN match – check bottle when photographed. Notes confirmed (ScentVerdict + Ferwer)."
+  },
+  {
+   "barcode": "6290362164593",
+   "title": "Gulf Orchid Maze Eau de Parfum 100ml",
+   "reason": "Notes not confirmed by 2 sources (only Notino gives a pyramid; Parfumo entry corrupted); no online EAN match – description kept general."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

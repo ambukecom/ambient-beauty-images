@@ -1,0 +1,92 @@
+{
+ "created": [
+  {
+   "barcode": "3614273764933",
+   "title": "Mugler Angel Elixir Eau de Parfum 50ml Refillable",
+   "product_id": "16162886287700",
+   "variant_id": "59114656727380",
+   "inventory_item_id": "60123926233428",
+   "status": "done",
+   "handle": "mugler-angel-elixir-eau-de-parfum-50ml-refillable",
+   "prod_row": 1570
+  },
+  {
+   "barcode": "0849017007776",
+   "title": "Ford Mustang Red, White and Blue Eau de Toilette Gift Set 3 x 30ml",
+   "product_id": "16162886320468",
+   "variant_id": "59114656760148",
+   "inventory_item_id": "60123926266196",
+   "status": "needs-review",
+   "handle": "ford-mustang-red-white-and-blue-eau-de-toilette-gift-set-3-x-30ml",
+   "prod_row": 1571
+  },
+  {
+   "barcode": "0849017016037",
+   "title": "Ford Mustang Black and White Eau de Toilette Gift Set 2 x 50ml",
+   "product_id": "16162886386004",
+   "variant_id": "59114656825684",
+   "inventory_item_id": "60123926331732",
+   "status": "needs-review",
+   "handle": "ford-mustang-black-and-white-eau-de-toilette-gift-set-2-x-50ml",
+   "prod_row": 1572
+  },
+  {
+   "barcode": "0849017015436",
+   "title": "Ford Mustang GT Eau de Toilette 100ml Gift Set with 150ml Hair & Body Wash",
+   "product_id": "16162889204052",
+   "variant_id": "59114662035796",
+   "inventory_item_id": "60123931541844",
+   "status": "needs-review",
+   "handle": "ford-mustang-gt-eau-de-toilette-100ml-gift-set-with-150ml-hair-body-wash",
+   "prod_row": 1573
+  },
+  {
+   "barcode": "3423222108380",
+   "title": "Narciso Rodriguez All of Me Eau de Parfum 50ml Gift Set with 50ml Body Lotion",
+   "product_id": "16162889335124",
+   "variant_id": "59114662166868",
+   "inventory_item_id": "60123931672916",
+   "status": "done",
+   "handle": "narciso-rodriguez-all-of-me-eau-de-parfum-50ml-gift-set-with-50ml-body-lotion",
+   "prod_row": 1574
+  },
+  {
+   "barcode": "3423222147082",
+   "title": "Narciso Rodriguez Narciso Poudrée Eau de Parfum 50ml Gift Set with 10ml Travel Spray",
+   "product_id": "16162889400660",
+   "variant_id": "59114662232404",
+   "inventory_item_id": "60123931738452",
+   "status": "done",
+   "handle": "narciso-rodriguez-narciso-poudree-eau-de-parfum-50ml-gift-set-with-10ml-travel-spray",
+   "prod_row": 1575
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0849017007776",
+   "title": "Ford Mustang Red, White and Blue Eau de Toilette Gift Set 3 x 30ml",
+   "reason": "Notes for Red/White/Blue not confirmed by 2 sources (TJ Hughes, Cosmetify, Superdrug disagree) – general wording, no notes list; EAN not found online"
+  },
+  {
+   "barcode": "0849017016037",
+   "title": "Ford Mustang Black and White Eau de Toilette Gift Set 2 x 50ml",
+   "reason": "Full pyramids only from TJ Hughes; Superdrug gives profiles only – general wording, no notes list; EAN not found online"
+  },
+  {
+   "barcode": "0849017015436",
+   "title": "Ford Mustang GT Eau de Toilette 100ml Gift Set with 150ml Hair & Body Wash",
+   "reason": "GT notes conflict (Superdrug leather/amber vs TJ Hughes cedar/sandalwood/musk) – general wording, no notes list; EAN not found online; wash scent assumed GT"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "observations": [
+  "BRAND_COL[\"Mugler\"]=715128209748 in lib.py does not exist (collection query returns null); productUpdate gave no error. The Mugler draft is in collection 636871213396 \"Thierry Mugler\" (handle mugler) – lib.py BRAND_COL Mugler should probably be 636871213396 (not changed: lib.py is off-limits).",
+  "Existing ACTIVE product 15492955472212 (Angel Elixir 100ml Refillable) lists notes (cotton candy, coconut, honey...) that do not match Mugler UK pyramid (pink pepper / ylang-ylang, orange blossom, jasmine / vanilla, Amber Xtreme, sandalwood) – not edited."
+ ]
+}

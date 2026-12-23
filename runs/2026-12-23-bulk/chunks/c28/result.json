@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "8800289462726",
+   "title": "Medicube PDRN Pink Peptide Serum Ultra Light 110ml",
+   "product_id": "16162918564180",
+   "variant_id": "59114750869844",
+   "inventory_item_id": "60124020375892",
+   "status": "done",
+   "handle": "medicube-pdrn-pink-peptide-serum-ultra-light-110ml",
+   "prod_row": 1676
+  },
+  {
+   "barcode": "8809517419709",
+   "title": "Medicube Red Acne Succinic Acid Peel 40g",
+   "product_id": "16162918662484",
+   "variant_id": "59114751033684",
+   "inventory_item_id": "60124020539732",
+   "status": "done",
+   "handle": "medicube-red-acne-succinic-acid-peel-40g",
+   "prod_row": 1677
+  },
+  {
+   "barcode": "8809883882251",
+   "title": "Medicube Red Cream 2.0 Plus 100ml",
+   "product_id": "16162918793556",
+   "variant_id": "59114751230292",
+   "inventory_item_id": "60124020736340",
+   "status": "done",
+   "handle": "medicube-red-cream-20-plus-100ml",
+   "prod_row": 1678
+  },
+  {
+   "barcode": "8809921779109",
+   "title": "Medicube Red Erasing Cream 2.0 100ml",
+   "product_id": "16162918859092",
+   "variant_id": "59114751295828",
+   "inventory_item_id": "60124020801876",
+   "status": "done",
+   "handle": "medicube-red-erasing-cream-20-100ml",
+   "prod_row": 1679
+  },
+  {
+   "barcode": "8809517411352",
+   "title": "Medicube Red Foam Cleanser 230ml",
+   "product_id": "16162918990164",
+   "variant_id": "59114751492436",
+   "inventory_item_id": "60124020998484",
+   "status": "done",
+   "handle": "medicube-red-foam-cleanser-230ml",
+   "prod_row": 1680
+  },
+  {
+   "barcode": "8809883882275",
+   "title": "Medicube Red Toner 2.0 Plus 200ml",
+   "product_id": "16162922365268",
+   "variant_id": "59114758046036",
+   "inventory_item_id": "60124027552084",
+   "status": "done",
+   "handle": "medicube-red-toner-20-plus-200ml",
+   "prod_row": 1681
+  },
+  {
+   "barcode": "8800256114351",
+   "title": "Medicube Triple Collagen Serum 4.0 55ml",
+   "product_id": "16162922430804",
+   "variant_id": "59114758144340",
+   "inventory_item_id": "60124027650388",
+   "status": "needs-review",
+   "handle": "medicube-triple-collagen-serum-40-55ml",
+   "prod_row": 1682
+  },
+  {
+   "barcode": "8800256114320",
+   "title": "Medicube Triple Collagen Toner 4.0 140ml",
+   "product_id": "16162922463572",
+   "variant_id": "59114758177108",
+   "inventory_item_id": "60124027683156",
+   "status": "done",
+   "handle": "medicube-triple-collagen-toner-40-140ml",
+   "prod_row": 1683
+  },
+  {
+   "barcode": "8800289461842",
+   "title": "Medicube Zero Pore Clearing Capsule Cleansing Foam 120g",
+   "product_id": "16162922561876",
+   "variant_id": "59114758275412",
+   "inventory_item_id": "60124027781460",
+   "status": "done",
+   "handle": "medicube-zero-pore-clearing-capsule-cleansing-foam-120g",
+   "prod_row": 1684
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "8800256119226",
+   "name": "Medicube Zero Pore Cleansing Foam 120g",
+   "reason": "Identity unclear: no Medicube product called 'Zero Pore Cleansing Foam' found; EAN only matches (truncated '80025611922') Very.co.uk's Zero Pore SA Clear Capsule Cleansing Foam 120g, i.e. probably the same product as 8800289461842 drafted in Products row 1684. Products/Drafts Stock rows 1685 and Website Stock row 3472 left empty; Daily Plan J1578 = skipped."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "8800256114351",
+   "title": "Medicube Triple Collagen Serum 4.0 55ml",
+   "reason": "Supplier EAN 8800256114351 not found online; Superdrug lists 8800289470462 for Triple Collagen Serum 4.0 55ml – check pack barcode"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

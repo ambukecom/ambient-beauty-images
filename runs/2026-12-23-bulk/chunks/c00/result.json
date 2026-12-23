@@ -1,0 +1,144 @@
+{
+ "created": [
+  {
+   "barcode": "6290360615875",
+   "title": "Ahmed Al Maghribi Rose Noir Eau de Parfum 75ml",
+   "product_id": "16162835071316",
+   "variant_id": "59114566615380",
+   "inventory_item_id": "60123836121428",
+   "status": "needs-review",
+   "handle": "ahmed-al-maghribi-rose-noir-eau-de-parfum-75ml",
+   "prod_row": 1433
+  },
+  {
+   "barcode": "0849017016327",
+   "title": "Ellen Tracy Classic Florals Eau de Parfum Gift Set 4 x 15ml",
+   "product_id": "16162835169620",
+   "variant_id": "59114566713684",
+   "inventory_item_id": "60123836219732",
+   "status": "needs-review",
+   "handle": "ellen-tracy-classic-florals-eau-de-parfum-gift-set-4-x-15ml",
+   "prod_row": 1435
+  },
+  {
+   "barcode": "8906096162320",
+   "title": "Embark Floral Oud Eau de Parfum 100ml",
+   "product_id": "16162835267924",
+   "variant_id": "59114566811988",
+   "inventory_item_id": "60123836318036",
+   "status": "needs-review",
+   "handle": "embark-floral-oud-eau-de-parfum-100ml",
+   "prod_row": 1436
+  },
+  {
+   "barcode": "8906096162344",
+   "title": "Embark Marine Oud Eau de Parfum 100ml",
+   "product_id": "16162835333460",
+   "variant_id": "59114566877524",
+   "inventory_item_id": "60123836383572",
+   "status": "needs-review",
+   "handle": "embark-marine-oud-eau-de-parfum-100ml",
+   "prod_row": 1437
+  },
+  {
+   "barcode": "8906096161644",
+   "title": "Embark My Dream Intense For Her Eau de Parfum 100ml",
+   "product_id": "16162835398996",
+   "variant_id": "59114566910292",
+   "inventory_item_id": "60123836449108",
+   "status": "needs-review",
+   "handle": "embark-my-dream-intense-for-her-eau-de-parfum-100ml",
+   "prod_row": 1438
+  },
+  {
+   "barcode": "8906096162023",
+   "title": "Embark My Freedom For Him Eau de Parfum 100ml",
+   "product_id": "16162836119892",
+   "variant_id": "59114569138516",
+   "inventory_item_id": "60123838644564",
+   "status": "needs-review",
+   "handle": "embark-my-freedom-for-him-eau-de-parfum-100ml",
+   "prod_row": 1439
+  },
+  {
+   "barcode": "8906096161583",
+   "title": "Embark My Journey Kashmir Eau de Parfum 100ml",
+   "product_id": "16162836152660",
+   "variant_id": "59114569171284",
+   "inventory_item_id": "60123838677332",
+   "status": "done",
+   "handle": "embark-my-journey-kashmir-eau-de-parfum-100ml",
+   "prod_row": 1440
+  },
+  {
+   "barcode": "8906096160999",
+   "title": "Embark My Journey Kerala Eau de Parfum 100ml",
+   "product_id": "16162836185428",
+   "variant_id": "59114569204052",
+   "inventory_item_id": "60123838710100",
+   "status": "done",
+   "handle": "embark-my-journey-kerala-eau-de-parfum-100ml",
+   "prod_row": 1441
+  },
+  {
+   "barcode": "8906096160982",
+   "title": "Embark My Journey Rajasthan Eau de Parfum 100ml",
+   "product_id": "16162836218196",
+   "variant_id": "59114569236820",
+   "inventory_item_id": "60123838742868",
+   "status": "done",
+   "handle": "embark-my-journey-rajasthan-eau-de-parfum-100ml",
+   "prod_row": 1442
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6295199810378",
+   "name": "Armaf Luna Eau de Parfum 100ml",
+   "reason": "duplicate: existing DRAFT 'Armaf Pride Luna Eau de Parfum 100ml' (gid://shopify/Product/15706941653332) is the same product (bjutip lists EAN 6295199810378 as 'Armaf Pride Luna EDP 100ml'; identical notes on armaf.com/Notino). Existing draft has no barcode and price 0.00 – owner may want to complete it with this barcode/price 31.99/qty 1. Website Stock row 3221 set to 0."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "6290360615875",
+   "title": "Ahmed Al Maghribi Rose Noir Eau de Parfum 75ml",
+   "reason": "NEEDS REVIEW – possible overlap: store already has ACTIVE 'Ahmed Al Maghribi Rose Noir Extrait de Parfum 75ml' (id 12341152416084, barcode 6290360614649) with the same notes"
+  },
+  {
+   "barcode": "0849017016327",
+   "title": "Ellen Tracy Classic Florals Eau de Parfum Gift Set 4 x 15ml",
+   "reason": "NEEDS REVIEW: individual notes for Bloom, Dashing, Luminous and Sparkling could not be confirmed from 2 sources – described generally, no notes section"
+  },
+  {
+   "barcode": "8906096162320",
+   "title": "Embark Floral Oud Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no full note pyramid found in 2 sources – described generally, no notes section"
+  },
+  {
+   "barcode": "8906096162344",
+   "title": "Embark Marine Oud Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: note pyramids conflict – Welzo: saffron, lemon / rose / oud, leather; Glow Empire: sea breeze, bergamot / marine accord, aromatic herbs / oud, amber, moss"
+  },
+  {
+   "barcode": "8906096161644",
+   "title": "Embark My Dream Intense For Her Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no note pyramid found anywhere – described generally, no notes section"
+  },
+  {
+   "barcode": "8906096162023",
+   "title": "Embark My Freedom For Him Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no note pyramid found – described generally from scent tags, no notes section"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J cells for rows 1324-1329 and 1334-1337 were pre-filled by the coordinator ('in progress – bulk run 23/12' / 'planned'); overwritten with drafted/skipped as the brief instructs. K/L were empty.",
+  "Kerela -> Kerala spelling corrected in Shopify title (brand spelling); stockfile name kept.",
+  "Rose Noir EDP may overlap with existing ACTIVE Rose Noir Extrait 75ml (12341152416084, barcode 6290360614649) – see note."
+ ]
+}

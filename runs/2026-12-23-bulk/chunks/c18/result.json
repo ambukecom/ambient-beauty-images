@@ -1,0 +1,78 @@
+{
+ "created": [
+  {
+   "barcode": "6290360832432",
+   "title": "Nylaa Uhura Eau de Parfum 100ml",
+   "product_id": "16162887237972",
+   "variant_id": "59114657677652",
+   "inventory_item_id": "60123927183700",
+   "status": "done",
+   "handle": "nylaa-uhura-eau-de-parfum-100ml",
+   "prod_row": 1586
+  },
+  {
+   "barcode": "3349666007983",
+   "title": "Paco Rabanne 1 Million Aftershave Lotion 100ml",
+   "product_id": "16162887303508",
+   "variant_id": "59114657743188",
+   "inventory_item_id": "60123927249236",
+   "status": "done",
+   "handle": "paco-rabanne-1-million-aftershave-lotion-100ml",
+   "prod_row": 1587
+  },
+  {
+   "barcode": "3349668562671",
+   "title": "Paco Rabanne 1 Million Lucky Eau de Toilette 100ml",
+   "product_id": "16162887369044",
+   "variant_id": "59114657775956",
+   "inventory_item_id": "60123927282004",
+   "status": "done",
+   "handle": "paco-rabanne-1-million-lucky-eau-de-toilette-100ml",
+   "prod_row": 1588
+  },
+  {
+   "barcode": "3349668617050",
+   "title": "Paco Rabanne 1 Million Royal Parfum 100ml",
+   "product_id": "16162889761108",
+   "variant_id": "59114663084372",
+   "inventory_item_id": "60123932590420",
+   "status": "done",
+   "handle": "paco-rabanne-1-million-royal-parfum-100ml",
+   "prod_row": 1589
+  },
+  {
+   "barcode": "3349668022304",
+   "title": "Paco Rabanne Pour Homme Aftershave Lotion 100ml",
+   "product_id": "16162889859412",
+   "variant_id": "59114663117140",
+   "inventory_item_id": "60123932623188",
+   "status": "needs-review",
+   "handle": "paco-rabanne-pour-homme-aftershave-lotion-100ml",
+   "prod_row": 1590
+  },
+  {
+   "barcode": "3349668021246",
+   "title": "Paco Rabanne Pour Homme Eau de Toilette 200ml",
+   "product_id": "16162889892180",
+   "variant_id": "59114663706964",
+   "inventory_item_id": "60123933213012",
+   "status": "done",
+   "handle": "paco-rabanne-pour-homme-eau-de-toilette-200ml",
+   "prod_row": 1591
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3349668022304",
+   "title": "Paco Rabanne Pour Homme Aftershave Lotion 100ml",
+   "reason": "NEEDS REVIEW: EAN 3349668022304 not found on any retailer page or search result (Rabanne/Puig 3349668 prefix fits)"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

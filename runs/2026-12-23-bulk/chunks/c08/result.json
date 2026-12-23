@@ -1,0 +1,95 @@
+{
+ "created": [
+  {
+   "barcode": "3386460103688",
+   "title": "Jimmy Choo Floral Eau de Toilette 90ml",
+   "product_id": "16162858402132",
+   "variant_id": "59114616226132",
+   "inventory_item_id": "60123885732180",
+   "status": "done",
+   "handle": "jimmy-choo-floral-eau-de-toilette-90ml",
+   "prod_row": 1500
+  },
+  {
+   "barcode": "3386460082174",
+   "title": "Jimmy Choo Man Ice Eau de Toilette 100ml",
+   "product_id": "16162858467668",
+   "variant_id": "59114616291668",
+   "inventory_item_id": "60123885797716",
+   "status": "done",
+   "handle": "jimmy-choo-man-ice-eau-de-toilette-100ml",
+   "prod_row": 1501
+  },
+  {
+   "barcode": "3386460078887",
+   "title": "Jimmy Choo Man Intense Eau de Toilette 50ml",
+   "product_id": "16162858500436",
+   "variant_id": "59114616324436",
+   "inventory_item_id": "60123885830484",
+   "status": "done",
+   "handle": "jimmy-choo-man-intense-eau-de-toilette-50ml",
+   "prod_row": 1502
+  },
+  {
+   "barcode": "3386460136341",
+   "title": "Kate Spade Chérie Eau de Parfum 60ml",
+   "product_id": "16162858565972",
+   "variant_id": "59114616389972",
+   "inventory_item_id": "60123885896020",
+   "status": "done",
+   "handle": "kate-spade-cherie-eau-de-parfum-60ml",
+   "prod_row": 1503
+  },
+  {
+   "barcode": "3386460145053",
+   "title": "Kate Spade Bloom Eau de Toilette 60ml",
+   "product_id": "16162858598740",
+   "variant_id": "59114616422740",
+   "inventory_item_id": "60123885928788",
+   "status": "done",
+   "handle": "kate-spade-bloom-eau-de-toilette-60ml",
+   "prod_row": 1504
+  },
+  {
+   "barcode": "3274872480728",
+   "title": "Kenzo Flower Ikebana Indigo Eau de Parfum 75ml",
+   "product_id": "16162861482324",
+   "variant_id": "59114619404628",
+   "inventory_item_id": "60123888910676",
+   "status": "done",
+   "handle": "kenzo-flower-ikebana-indigo-eau-de-parfum-75ml",
+   "prod_row": 1505
+  },
+  {
+   "barcode": "3274872423336",
+   "title": "Kenzo Homme Eau de Toilette 110ml",
+   "product_id": "16162861547860",
+   "variant_id": "59114619470164",
+   "inventory_item_id": "60123888976212",
+   "status": "done",
+   "handle": "kenzo-homme-eau-de-toilette-110ml",
+   "prod_row": 1506
+  },
+  {
+   "barcode": "3274872438071",
+   "title": "Kenzo Homme Marine Eau de Toilette 60ml",
+   "product_id": "16162861613396",
+   "variant_id": "59114619502932",
+   "inventory_item_id": "60123889008980",
+   "status": "done",
+   "handle": "kenzo-homme-marine-eau-de-toilette-60ml",
+   "prod_row": 1507
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Drafts Stock rows 1506-1507 H (supplier stock) and J (supplier price) were first written with wrong values and corrected within the run to 44/35.88 and 41/25.05 (read back OK)."
+ ]
+}

@@ -1,0 +1,112 @@
+{
+ "created": [
+  {
+   "barcode": "6297001571057",
+   "title": "Rayhaan Crimson Eau de Parfum 100ml",
+   "product_id": "16162889105748",
+   "variant_id": "59114661937492",
+   "inventory_item_id": "60123931443540",
+   "status": "done",
+   "handle": "rayhaan-crimson-eau-de-parfum-100ml",
+   "prod_row": 1600
+  },
+  {
+   "barcode": "3386460153867",
+   "title": "Rochas Audace Eau de Parfum 90ml",
+   "product_id": "16162889171284",
+   "variant_id": "59114662003028",
+   "inventory_item_id": "60123931509076",
+   "status": "done",
+   "handle": "rochas-audace-eau-de-parfum-90ml",
+   "prod_row": 1601
+  },
+  {
+   "barcode": "8032529110542",
+   "title": "Salvatore Ferragamo Incanto Eau de Parfum 100ml",
+   "product_id": "16162889236820",
+   "variant_id": "59114662068564",
+   "inventory_item_id": "60123931574612",
+   "status": "done",
+   "handle": "salvatore-ferragamo-incanto-eau-de-parfum-100ml",
+   "prod_row": 1602
+  },
+  {
+   "barcode": "8034097959554",
+   "title": "Salvatore Ferragamo Incanto Pour Homme Blue Eau de Toilette 100ml",
+   "product_id": "16162889302356",
+   "variant_id": "59114662134100",
+   "inventory_item_id": "60123931640148",
+   "status": "done",
+   "handle": "salvatore-ferragamo-incanto-pour-homme-blue-eau-de-toilette-100ml",
+   "prod_row": 1603
+  },
+  {
+   "barcode": "7611160127662",
+   "title": "Victorinox First Snow Eau de Toilette 100ml",
+   "product_id": "16162889367892",
+   "variant_id": "59114662199636",
+   "inventory_item_id": "60123931705684",
+   "status": "done",
+   "handle": "victorinox-first-snow-eau-de-toilette-100ml",
+   "prod_row": 1604
+  },
+  {
+   "barcode": "7630042401324",
+   "title": "Victorinox Forget Me Not Eau de Toilette 100ml",
+   "product_id": "16162892382548",
+   "variant_id": "59114669801812",
+   "inventory_item_id": "60123939307860",
+   "status": "done",
+   "handle": "victorinox-forget-me-not-eau-de-toilette-100ml",
+   "prod_row": 1605
+  },
+  {
+   "barcode": "7611160236654",
+   "title": "Victorinox Swiss Army For Her Apricot Rose Eau de Toilette 100ml",
+   "product_id": "16162892448084",
+   "variant_id": "59114669867348",
+   "inventory_item_id": "60123939373396",
+   "status": "done",
+   "handle": "victorinox-swiss-army-for-her-apricot-rose-eau-de-toilette-100ml",
+   "prod_row": 1606
+  },
+  {
+   "barcode": "7611160236647",
+   "title": "Victorinox Swiss Army For Her Ginger Lily Eau de Toilette 100ml",
+   "product_id": "16162892480852",
+   "variant_id": "59114669900116",
+   "inventory_item_id": "60123939406164",
+   "status": "done",
+   "handle": "victorinox-swiss-army-for-her-ginger-lily-eau-de-toilette-100ml",
+   "prod_row": 1607
+  },
+  {
+   "barcode": "7611160127655",
+   "title": "Victorinox Morning Dew Eau de Toilette 100ml",
+   "product_id": "16162892546388",
+   "variant_id": "59114669965652",
+   "inventory_item_id": "60123939471700",
+   "status": "done",
+   "handle": "victorinox-morning-dew-eau-de-toilette-100ml",
+   "prod_row": 1608
+  },
+  {
+   "barcode": "7611160245779",
+   "title": "Victorinox Quartz Eau de Toilette 100ml",
+   "product_id": "16162892579156",
+   "variant_id": "59114669998420",
+   "inventory_item_id": "60123939504468",
+   "status": "done",
+   "handle": "victorinox-quartz-eau-de-toilette-100ml",
+   "prod_row": 1609
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

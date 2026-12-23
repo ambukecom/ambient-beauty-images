@@ -1,0 +1,131 @@
+{
+ "created": [
+  {
+   "barcode": "7501073184299",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.32 Medium Golden Pearl Blonde",
+   "product_id": "gid://shopify/Product/16162993504596",
+   "variant_id": "gid://shopify/ProductVariant/59115446403412",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124716007764",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-732-medium-golden-pearl-blonde",
+   "prod_row": 1936
+  },
+  {
+   "barcode": "7501073183971",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.43 Medium Golden Copper Blonde",
+   "product_id": "gid://shopify/Product/16162993570132",
+   "variant_id": "gid://shopify/ProductVariant/59115446468948",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124716073300",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-743-medium-golden-copper-blonde",
+   "prod_row": 1937
+  },
+  {
+   "barcode": "7501073183988",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.44 Medium Intense Copper Blonde",
+   "product_id": "gid://shopify/Product/16162993602900",
+   "variant_id": "gid://shopify/ProductVariant/59115446501716",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124716106068",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-744-medium-intense-copper-blonde",
+   "prod_row": 1938
+  },
+  {
+   "barcode": "7501073183995",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.45 Medium Mahogany Copper Blonde",
+   "product_id": "gid://shopify/Product/16162993733972",
+   "variant_id": "gid://shopify/ProductVariant/59115447779668",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124716204372",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-745-medium-mahogany-copper-blonde",
+   "prod_row": 1939
+  },
+  {
+   "barcode": "7501073184633",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7SN Medium Blonde",
+   "product_id": "gid://shopify/Product/16162993766740",
+   "variant_id": "gid://shopify/ProductVariant/59115447812436",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124717416788",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-7sn-medium-blonde",
+   "prod_row": 1940
+  },
+  {
+   "barcode": "7501073184589",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8 Light Blonde",
+   "product_id": "gid://shopify/Product/16162997928276",
+   "variant_id": "gid://shopify/ProductVariant/59115483201876",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124752675156",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-8-light-blonde",
+   "prod_row": 1941
+  },
+  {
+   "barcode": "7501073184336",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.32 Light Golden Pearl Blonde",
+   "product_id": "gid://shopify/Product/16162997961044",
+   "variant_id": "gid://shopify/ProductVariant/59115483234644",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124752838996",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-832-light-golden-pearl-blonde",
+   "prod_row": 1942
+  },
+  {
+   "barcode": "7501015912010",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.7MN Light Blonde",
+   "product_id": "gid://shopify/Product/16162998059348",
+   "variant_id": "gid://shopify/ProductVariant/59115483857236",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124752871764",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-87mn-light-blonde",
+   "prod_row": 1943
+  },
+  {
+   "barcode": "7501073184657",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9SN Very Light Blonde",
+   "product_id": "gid://shopify/Product/16162998124884",
+   "variant_id": "gid://shopify/ProductVariant/59115483955540",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124753559892",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-9sn-very-light-blonde",
+   "prod_row": 1944
+  },
+  {
+   "barcode": "7501073184367",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – Very Light Beige Blonde",
+   "product_id": "gid://shopify/Product/16162998190420",
+   "variant_id": "gid://shopify/ProductVariant/59115484021076",
+   "inventory_item_id": "gid://shopify/InventoryItem/60124753625428",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-very-light-beige-blonde",
+   "prod_row": 1945
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184633",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7SN Medium Blonde",
+   "reason": "7SN / 'SN' suffix not found in Revlon chart or any retailer; listing kept general – confirm on pack"
+  },
+  {
+   "barcode": "7501073184657",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9SN Very Light Blonde",
+   "reason": "9SN only on Red Label Outlet UK; not in Revlon Naturals chart; 'SN' meaning unknown – confirm on pack"
+  },
+  {
+   "barcode": "7501073184367",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – Very Light Beige Blonde",
+   "reason": "No shade number in supplier name, EAN not found online (possibly 9.23) – identify code from photos and retitle"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No additions needed; product-form Cream, hair-color hb-3-10-2 (no suitable-for-hair-type). EANs confirmed online: 7.43 (eBay), 8.32 (Superdrug), 8.7MN (Welzo). Daily Plan J ('planned') overwritten with 'drafted' per brief."
+ ]
+}

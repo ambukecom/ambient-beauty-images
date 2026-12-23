@@ -1,0 +1,122 @@
+{
+ "created": [
+  {
+   "barcode": "5056183601973",
+   "title": "Skin Proud Smooth Talk 2% Hyaluronic Acid Serum 25ml",
+   "product_id": "16162917777748",
+   "variant_id": "59114749428052",
+   "inventory_item_id": "60124018934100",
+   "status": "done",
+   "handle": "skin-proud-smooth-talk-2-hyaluronic-acid-serum-25ml",
+   "prod_row": 1742
+  },
+  {
+   "barcode": "5056183609351",
+   "title": "Skin Proud Sorbet Skin Jelly Moisturiser 50ml",
+   "product_id": "16162917843284",
+   "variant_id": "59114749493588",
+   "inventory_item_id": "60124018999636",
+   "status": "done",
+   "handle": "skin-proud-sorbet-skin-jelly-moisturiser-50ml",
+   "prod_row": 1743
+  },
+  {
+   "barcode": "5056183609283",
+   "title": "Skin Proud Unplug Pore Detox Clay Stick Mask 35g",
+   "product_id": "16162917908820",
+   "variant_id": "59114749591892",
+   "inventory_item_id": "60124019097940",
+   "status": "needs-review",
+   "handle": "skin-proud-unplug-pore-detox-clay-stick-mask-35g",
+   "prod_row": 1744
+  },
+  {
+   "barcode": "5056183609375",
+   "title": "Skin Proud Velvet Cloud Cleansing Foam 150ml",
+   "product_id": "16162917974356",
+   "variant_id": "59114749657428",
+   "inventory_item_id": "60124019163476",
+   "status": "done",
+   "handle": "skin-proud-velvet-cloud-cleansing-foam-150ml",
+   "prod_row": 1745
+  },
+  {
+   "barcode": "5056183607319",
+   "title": "Skin Proud Wonder Clay Cream Cleanser 75ml",
+   "product_id": "16162918105428",
+   "variant_id": "59114749788500",
+   "inventory_item_id": "60124019294548",
+   "status": "done",
+   "handle": "skin-proud-wonder-clay-cream-cleanser-75ml",
+   "prod_row": 1746
+  },
+  {
+   "barcode": "8809913831235",
+   "title": "SKIN1004 Madagascar Centella Poremizing Deep Cleansing Foam 125ml",
+   "product_id": "16162922529108",
+   "variant_id": "59114758242644",
+   "inventory_item_id": "60124027748692",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-poremizing-deep-cleansing-foam-125ml",
+   "prod_row": 1747
+  },
+  {
+   "barcode": "8809576260663",
+   "title": "SKIN1004 Madagascar Centella Ampoule 100ml",
+   "product_id": "16162922594644",
+   "variant_id": "59114758308180",
+   "inventory_item_id": "60124027814228",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-ampoule-100ml",
+   "prod_row": 1748
+  },
+  {
+   "barcode": "8809576260618",
+   "title": "SKIN1004 Madagascar Centella Ampoule 30ml",
+   "product_id": "16162922692948",
+   "variant_id": "59114758406484",
+   "inventory_item_id": "60124027912532",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-ampoule-30ml",
+   "prod_row": 1749
+  },
+  {
+   "barcode": "8809913830528",
+   "title": "SKIN1004 Madagascar Centella Ampoule 55ml",
+   "product_id": "16162922758484",
+   "variant_id": "59114758472020",
+   "inventory_item_id": "60124027978068",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-ampoule-55ml",
+   "prod_row": 1750
+  },
+  {
+   "barcode": "8809576261219",
+   "title": "SKIN1004 Madagascar Centella Ampoule Foam 20ml",
+   "product_id": "16162922824020",
+   "variant_id": "59114758537556",
+   "inventory_item_id": "60124028043604",
+   "status": "done",
+   "handle": "skin1004-madagascar-centella-ampoule-foam-20ml",
+   "prod_row": 1751
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5056183609283",
+   "title": "Skin Proud Unplug Pore Detox Clay Stick Mask 35g",
+   "reason": "Retailer copy names charcoal/AHAs but Beauty Bay INCI has neither; charcoal/AHA left out – check pack ingredients. Superdrug shows two EANs for this mask."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,112 @@
+{
+ "created": [
+  {
+   "barcode": "0810023671664",
+   "title": "Kylie Minogue Darling Eau de Parfum 75ml",
+   "product_id": "16162857877844",
+   "variant_id": "59114615701844",
+   "inventory_item_id": "60123885207892",
+   "status": "done",
+   "handle": "kylie-minogue-darling-eau-de-parfum-75ml",
+   "prod_row": 1516
+  },
+  {
+   "barcode": "3386460149976",
+   "title": "Lacoste Original Eau de Parfum 60ml",
+   "product_id": "16162857910612",
+   "variant_id": "59114615734612",
+   "inventory_item_id": "60123885240660",
+   "status": "done",
+   "handle": "lacoste-original-eau-de-parfum-60ml",
+   "prod_row": 1517
+  },
+  {
+   "barcode": "3386460149327",
+   "title": "Lacoste Red Eau de Toilette 75ml",
+   "product_id": "16162857976148",
+   "variant_id": "59114615800148",
+   "inventory_item_id": "60123885306196",
+   "status": "done",
+   "handle": "lacoste-red-eau-de-toilette-75ml",
+   "prod_row": 1518
+  },
+  {
+   "barcode": "0810876038126",
+   "title": "Lamborghini Millennials Dinamico Eau de Toilette 125ml",
+   "product_id": "16162858008916",
+   "variant_id": "59114615832916",
+   "inventory_item_id": "60123885338964",
+   "status": "done",
+   "handle": "lamborghini-millennials-dinamico-eau-de-toilette-125ml",
+   "prod_row": 1519
+  },
+  {
+   "barcode": "6290362346548",
+   "title": "Lattafa Asad Elixir Eau de Parfum 100ml",
+   "product_id": "16162858074452",
+   "variant_id": "59114615898452",
+   "inventory_item_id": "60123885404500",
+   "status": "done",
+   "handle": "lattafa-asad-elixir-eau-de-parfum-100ml",
+   "prod_row": 1520
+  },
+  {
+   "barcode": "6294019017539",
+   "title": "Le Falconé Bonita Hot Pink Eau de Parfum 100ml",
+   "product_id": "16162861646164",
+   "variant_id": "59114619568468",
+   "inventory_item_id": "60123889074516",
+   "status": "done",
+   "handle": "le-falcone-bonita-hot-pink-eau-de-parfum-100ml",
+   "prod_row": 1521
+  },
+  {
+   "barcode": "6294019010639",
+   "title": "Le Falconé Bonita La Rose Eau de Parfum 100ml",
+   "product_id": "16162861711700",
+   "variant_id": "59114619634004",
+   "inventory_item_id": "60123889140052",
+   "status": "done",
+   "handle": "le-falcone-bonita-la-rose-eau-de-parfum-100ml",
+   "prod_row": 1522
+  },
+  {
+   "barcode": "6291107920207",
+   "title": "Le Falconé Bonita Pour Femme Eau de Parfum 100ml",
+   "product_id": "16162861777236",
+   "variant_id": "59114619699540",
+   "inventory_item_id": "60123889205588",
+   "status": "done",
+   "handle": "le-falcone-bonita-pour-femme-eau-de-parfum-100ml",
+   "prod_row": 1523
+  },
+  {
+   "barcode": "6294019015146",
+   "title": "Le Falconé Jasper Eau de Parfum 100ml",
+   "product_id": "16162861842772",
+   "variant_id": "59114619765076",
+   "inventory_item_id": "60123889271124",
+   "status": "done",
+   "handle": "le-falcone-jasper-eau-de-parfum-100ml",
+   "prod_row": 1524
+  },
+  {
+   "barcode": "6294019030781",
+   "title": "Le Falconé Juman Precious Eau de Parfum 100ml",
+   "product_id": "16162861908308",
+   "variant_id": "59114619830612",
+   "inventory_item_id": "60123889336660",
+   "status": "done",
+   "handle": "le-falcone-juman-precious-eau-de-parfum-100ml",
+   "prod_row": 1525
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

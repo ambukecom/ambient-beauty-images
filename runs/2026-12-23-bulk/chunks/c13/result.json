@@ -1,0 +1,109 @@
+{
+ "created": [
+  {
+   "barcode": "6290362341000",
+   "title": "Maison Alhambra Your Touch Oud Eau de Parfum 100ml",
+   "product_id": "16162860499284",
+   "variant_id": "59114618388820",
+   "inventory_item_id": "60123887894868",
+   "status": "done",
+   "handle": "maison-alhambra-your-touch-oud-eau-de-parfum-100ml",
+   "prod_row": 1546
+  },
+  {
+   "barcode": "3760265190362",
+   "title": "Mancera Black Intensitive Aoud Eau de Parfum 120ml",
+   "product_id": "16162860597588",
+   "variant_id": "59114618487124",
+   "inventory_item_id": "60123887993172",
+   "status": "done",
+   "handle": "mancera-black-intensitive-aoud-eau-de-parfum-120ml",
+   "prod_row": 1547
+  },
+  {
+   "barcode": "3760265194452",
+   "title": "Mancera Cosmic Pepper Eau de Parfum 120ml",
+   "product_id": "16162860695892",
+   "variant_id": "59114618552660",
+   "inventory_item_id": "60123888058708",
+   "status": "done",
+   "handle": "mancera-cosmic-pepper-eau-de-parfum-120ml",
+   "prod_row": 1548
+  },
+  {
+   "barcode": "3760265192113",
+   "title": "Mancera Gold Incense Eau de Parfum 120ml",
+   "product_id": "16162860761428",
+   "variant_id": "59114618618196",
+   "inventory_item_id": "60123888124244",
+   "status": "done",
+   "handle": "mancera-gold-incense-eau-de-parfum-120ml",
+   "prod_row": 1549
+  },
+  {
+   "barcode": "3595471029249",
+   "title": "Mercedes-Benz Amber Cinnamon Diffuser 200ml",
+   "product_id": "16162863645012",
+   "variant_id": "59114622124372",
+   "inventory_item_id": "60123891630420",
+   "status": "needs-review",
+   "handle": "mercedes-benz-amber-cinnamon-diffuser-200ml",
+   "prod_row": 1550
+  },
+  {
+   "barcode": "3595471024473",
+   "title": "Mercedes-Benz Leather Woods Diffuser 200ml",
+   "product_id": "16162863710548",
+   "variant_id": "59114622189908",
+   "inventory_item_id": "60123891695956",
+   "status": "done",
+   "handle": "mercedes-benz-leather-woods-diffuser-200ml",
+   "prod_row": 1551
+  },
+  {
+   "barcode": "3595471024619",
+   "title": "Mercedes-Benz Fig Tree Diffuser 200ml",
+   "product_id": "16162863743316",
+   "variant_id": "59114622222676",
+   "inventory_item_id": "60123891728724",
+   "status": "done",
+   "handle": "mercedes-benz-fig-tree-diffuser-200ml",
+   "prod_row": 1552
+  },
+  {
+   "barcode": "3595471029263",
+   "title": "Mercedes-Benz Matcha Tea Diffuser 200ml",
+   "product_id": "16162863808852",
+   "variant_id": "59114622288212",
+   "inventory_item_id": "60123891794260",
+   "status": "needs-review",
+   "handle": "mercedes-benz-matcha-tea-diffuser-200ml",
+   "prod_row": 1553
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3595471029249",
+   "title": "Mercedes-Benz Amber Cinnamon Diffuser 200ml",
+   "reason": "Only one source (brand site) found; description kept general"
+  },
+  {
+   "barcode": "3595471029263",
+   "title": "Mercedes-Benz Matcha Tea Diffuser 200ml",
+   "reason": "Only one source (brand site) found; description kept general"
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "reed-diffuser": "hg-3-40-7"
+  },
+  "GPC": {
+   "home-fragrance": 592
+  },
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": "Reed diffusers (hg-3-40-7) accept no shopify target-gender or fragrance metafields (owner subtype error) – only Google Shopping metafields set."
+ },
+ "errors": []
+}

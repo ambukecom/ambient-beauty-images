@@ -1,0 +1,88 @@
+{
+ "created": [
+  {
+   "barcode": "3423470486018",
+   "title": "Issey Miyake L'Eau d'Issey Pour Homme Intense Eau de Toilette 125ml",
+   "product_id": "16162857320788",
+   "variant_id": "59114613932372",
+   "inventory_item_id": "60123883438420",
+   "status": "done",
+   "handle": "issey-miyake-leau-dissey-pour-homme-intense-eau-de-toilette-125ml",
+   "prod_row": 1493
+  },
+  {
+   "barcode": "3423474841554",
+   "title": "Issey Miyake L'Eau d'Issey Pure Eau de Toilette 90ml",
+   "product_id": "16162857386324",
+   "variant_id": "59114613997908",
+   "inventory_item_id": "60123883503956",
+   "status": "done",
+   "handle": "issey-miyake-leau-dissey-pure-eau-de-toilette-90ml",
+   "prod_row": 1494
+  },
+  {
+   "barcode": "6294015182620",
+   "title": "Jenny Glow Brise Eau de Parfum 80ml",
+   "product_id": "16162857484628",
+   "variant_id": "59114614096212",
+   "inventory_item_id": "60123883602260",
+   "status": "done",
+   "handle": "jenny-glow-brise-eau-de-parfum-80ml",
+   "prod_row": 1495
+  },
+  {
+   "barcode": "6294015193589",
+   "title": "Jenny Glow Chic Crystal Ball Eau de Parfum 100ml",
+   "product_id": "16162858762580",
+   "variant_id": "59114616553812",
+   "inventory_item_id": "60123886059860",
+   "status": "needs-review",
+   "handle": "jenny-glow-chic-crystal-ball-eau-de-parfum-100ml",
+   "prod_row": 1496
+  },
+  {
+   "barcode": "6294015118964",
+   "title": "Jenny Glow Oak & Berries Eau de Parfum 30ml",
+   "product_id": "16162858795348",
+   "variant_id": "59114616619348",
+   "inventory_item_id": "60123886125396",
+   "status": "done",
+   "handle": "jenny-glow-oak-berries-eau-de-parfum-30ml",
+   "prod_row": 1497
+  },
+  {
+   "barcode": "6294015183016",
+   "title": "Jenny Glow The Ten Enchantments Eau de Parfum 100ml",
+   "product_id": "16162860925268",
+   "variant_id": "59114618814804",
+   "inventory_item_id": "60123888320852",
+   "status": "done",
+   "handle": "jenny-glow-the-ten-enchantments-eau-de-parfum-100ml",
+   "prod_row": 1498
+  },
+  {
+   "barcode": "6294015136968",
+   "title": "Jenny Glow U4A Eau de Parfum 80ml",
+   "product_id": "16162860990804",
+   "variant_id": "59114618847572",
+   "inventory_item_id": "60123888353620",
+   "status": "done",
+   "handle": "jenny-glow-u4a-eau-de-parfum-80ml",
+   "prod_row": 1499
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6294015193589",
+   "title": "Jenny Glow Chic Crystal Ball Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: fragrance notes and family could not be confirmed from 2 sources"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

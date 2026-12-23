@@ -1,0 +1,106 @@
+{
+ "created": [
+  {
+   "barcode": "4064666211879",
+   "title": "Wella Performance Hair Spray 500ml",
+   "product_id": "16163002417492",
+   "variant_id": "59115512660308",
+   "inventory_item_id": "60124782264660",
+   "status": "done",
+   "handle": "wella-performance-hair-spray-500ml",
+   "prod_row": 1972
+  },
+  {
+   "barcode": "4064666042541",
+   "title": "Wella Professionals EIMI Mistify Me Light Hairspray 75ml",
+   "product_id": "16163002450260",
+   "variant_id": "59115512693076",
+   "inventory_item_id": "60124782297428",
+   "status": "needs-review",
+   "handle": "wella-professionals-eimi-mistify-me-light-hairspray-75ml",
+   "prod_row": 1973
+  },
+  {
+   "barcode": "4064666339047",
+   "title": "Wella Professionals Color Recharge Cool Blonde Shampoo 300ml",
+   "product_id": "16163002515796",
+   "variant_id": "59115512758612",
+   "inventory_item_id": "60124782362964",
+   "status": "done",
+   "handle": "wella-professionals-color-recharge-cool-blonde-shampoo-300ml",
+   "prod_row": 1974
+  },
+  {
+   "barcode": "8005610577173",
+   "title": "Wella Professionals Oil Reflections Light Luminous Reflective Oil 30ml",
+   "product_id": "16163002581332",
+   "variant_id": "59115513938260",
+   "inventory_item_id": "60124782395732",
+   "status": "done",
+   "handle": "wella-professionals-oil-reflections-light-luminous-reflective-oil-30ml",
+   "prod_row": 1975
+  },
+  {
+   "barcode": "4064666219578",
+   "title": "Wella Professionals Oil Reflections Luminous Smoothening Oil 30ml",
+   "product_id": "16163002679636",
+   "variant_id": "59115514036564",
+   "inventory_item_id": "60124783640916",
+   "status": "done",
+   "handle": "wella-professionals-oil-reflections-luminous-smoothening-oil-30ml",
+   "prod_row": 1976
+  },
+  {
+   "barcode": "4064666336152",
+   "title": "Wella Professionals Ultimate Repair Conditioner 200ml",
+   "product_id": "16163006021972",
+   "variant_id": "59115540185428",
+   "inventory_item_id": "60124809789780",
+   "status": "done",
+   "handle": "wella-professionals-ultimate-repair-conditioner-200ml",
+   "prod_row": 1977
+  },
+  {
+   "barcode": "4068359081183",
+   "title": "Wella Professionals Ultimate Repair Protective Leave-In Treatment 95ml",
+   "product_id": "16163006120276",
+   "variant_id": "59115540283732",
+   "inventory_item_id": "60124809888084",
+   "status": "done",
+   "handle": "wella-professionals-ultimate-repair-protective-leave-in-treatment-95ml",
+   "prod_row": 1978
+  },
+  {
+   "barcode": "4064666939780",
+   "title": "Wella Professionals Ultimate Repair Night Serum 30ml",
+   "product_id": "16163006218580",
+   "variant_id": "59115541070164",
+   "inventory_item_id": "60124810674516",
+   "status": "done",
+   "handle": "wella-professionals-ultimate-repair-night-serum-30ml",
+   "prod_row": 1979
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "4064666042541",
+   "title": "Wella Professionals EIMI Mistify Me Light Hairspray 75ml",
+   "reason": "Supplier EAN not found online; Wella IE professional store lists Mistify Me Light 75ml as 3614226769268 - check barcode on pack"
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "hair-oil": "hb-3-10-14-2",
+   "hair-serum": "hb-3-10-14-3"
+  },
+  "MO": {
+   "product-form": {
+    "Lotion": "652383027540",
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

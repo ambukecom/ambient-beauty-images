@@ -1,0 +1,86 @@
+{
+ "created": [
+  {
+   "barcode": "8719134208641",
+   "title": "Rituals Hydrating Hair Care Gift Set – Shampoo 70ml, Conditioner 70ml & Dry Shampoo 50ml",
+   "product_id": "16162989080916",
+   "variant_id": "59115407540564",
+   "inventory_item_id": "60124677046612",
+   "status": "done",
+   "handle": "rituals-hydrating-hair-care-gift-set-shampoo-70ml-conditioner-70ml-dry-shampoo-50ml",
+   "prod_row": 1956
+  },
+  {
+   "barcode": "4550516475961",
+   "title": "Shiseido Fino Premium Touch Shampoo 550ml",
+   "product_id": "16162989113684",
+   "variant_id": "59115407573332",
+   "inventory_item_id": "60124677079380",
+   "status": "done",
+   "handle": "shiseido-fino-premium-touch-shampoo-550ml",
+   "prod_row": 1957
+  },
+  {
+   "barcode": "0810912032057",
+   "title": "Sol de Janeiro Brazilian Glossy Nourishing Hair Oil 58ml",
+   "product_id": "16162989179220",
+   "variant_id": "59115407638868",
+   "inventory_item_id": "60124677144916",
+   "status": "done",
+   "handle": "sol-de-janeiro-brazilian-glossy-nourishing-hair-oil-58ml",
+   "prod_row": 1958
+  },
+  {
+   "barcode": "0810912032071",
+   "title": "Sol de Janeiro Brazilian Joia Milky Leave-In Conditioner 210ml",
+   "product_id": "16162991800660",
+   "variant_id": "59115430871380",
+   "inventory_item_id": "60124700442964",
+   "status": "done",
+   "handle": "sol-de-janeiro-brazilian-joia-milky-leave-in-conditioner-210ml",
+   "prod_row": 1959
+  },
+  {
+   "barcode": "5012254064351",
+   "title": "VO5 Heat Protect Styling Spray 200ml",
+   "product_id": "16162991898964",
+   "variant_id": "59115431887188",
+   "inventory_item_id": "60124700672340",
+   "status": "done",
+   "handle": "vo5-heat-protect-styling-spray-200ml",
+   "prod_row": 1960
+  },
+  {
+   "barcode": "5060480280694",
+   "title": "Waterless Zerreau Towel Off Textured Hair Shampoo Foam 180ml",
+   "product_id": "16162991931732",
+   "variant_id": "59115431919956",
+   "inventory_item_id": "60124701524308",
+   "status": "needs-review",
+   "handle": "waterless-zerreau-towel-off-textured-hair-shampoo-foam-180ml",
+   "prod_row": 1961
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5060480280694",
+   "title": "Waterless Zerreau Towel Off Textured Hair Shampoo Foam 180ml",
+   "reason": "Pack brand is Zerreau but vendor kept as supplied 'Waterless' – confirm vendor; no INCI found for this variant (sulphate-free/scent claims left out)."
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "hair-care-kit": "hb-3-10-1",
+   "hair-oil": "hb-3-10-14-2"
+  },
+  "MO": {
+   "product-form": {
+    "Lotion": "652383027540",
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

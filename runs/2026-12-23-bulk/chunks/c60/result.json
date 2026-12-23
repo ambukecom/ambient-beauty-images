@@ -1,0 +1,7 @@
+{"created":[
+ {"barcode":"6297000442013","title":"Yardley Almond & Aloe Vera Hair Cream 150g","product_id":"16162985640276","variant_id":"59115361042772","inventory_item_id":"60124630548820","status":"done","handle":"yardley-almond-aloe-vera-hair-cream-150g","prod_row":1980},
+ {"barcode":"5017101009356","title":"Yardley English Lavender Brilliantine 80g","product_id":"16162985836884","variant_id":"59115361304916","inventory_item_id":"60124630810964","status":"needs-review","handle":"yardley-english-lavender-brilliantine-80g","prod_row":1981}],
+ "skipped":[],
+ "needs_review":[{"barcode":"5017101009356","title":"Yardley English Lavender Brilliantine 80g","reason":"Supplier gender Women kept, but Yardley UK site lists it under For Men and The Razor Company calls it men's grooming - check gender. Petrolatum base from Superdrug INCI only."}],
+ "additions":{"TAXON":{},"MO":{},"BRAND_COL":{}},
+ "errors":[]}

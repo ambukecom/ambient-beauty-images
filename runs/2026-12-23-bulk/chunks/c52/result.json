@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "7501073184077",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9.2 Very Light Iridescent Blonde",
+   "product_id": "16162992324948",
+   "variant_id": "59115435229524",
+   "inventory_item_id": "60124704833876",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-92-very-light-iridescent-blonde",
+   "prod_row": 1906
+  },
+  {
+   "barcode": "7501073184220",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9.3 Very Light Golden Blonde",
+   "product_id": "16162992423252",
+   "variant_id": "59115435786580",
+   "inventory_item_id": "60124705390932",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-93-very-light-golden-blonde",
+   "prod_row": 1907
+  },
+  {
+   "barcode": "7501073184350",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9.23 Very Light Pearly Beige Blonde",
+   "product_id": "16162992488788",
+   "variant_id": "59115437261140",
+   "inventory_item_id": "60124705423700",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-923-very-light-pearly-beige-blonde",
+   "prod_row": 1908
+  },
+  {
+   "barcode": "7501015915813",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.21 Light Iridescent Ash Blonde",
+   "product_id": "16162992554324",
+   "variant_id": "59115437326676",
+   "inventory_item_id": "60124706931028",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-821-light-iridescent-ash-blonde",
+   "prod_row": 1909
+  },
+  {
+   "barcode": "8007376007857",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 5.24 Light Iridescent Copper Brown",
+   "product_id": "16162992587092",
+   "variant_id": "59115437359444",
+   "inventory_item_id": "60124706963796",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-524-light-iridescent-copper-brown",
+   "prod_row": 1910
+  },
+  {
+   "barcode": "8007376055094",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .31 Sand",
+   "product_id": "16162996093268",
+   "variant_id": "59115467571540",
+   "inventory_item_id": "60124737143124",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-31-sand",
+   "prod_row": 1911
+  },
+  {
+   "barcode": "8007376050549",
+   "title": "Revlon Revlonissimo Color Excel Gloss Energizer 4 Vol 1.2% Developer 900ml",
+   "product_id": "16162996191572",
+   "variant_id": "59115467669844",
+   "inventory_item_id": "60124737241428",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-energizer-4-vol-12-developer-900ml",
+   "prod_row": 1912
+  },
+  {
+   "barcode": "8007376054721",
+   "title": "Revlon Revlonissimo Color Excel Gloss Energizer 4 Vol 1.2% Developer 70ml",
+   "product_id": "16162996224340",
+   "variant_id": "59115467735380",
+   "inventory_item_id": "60124737339732",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-energizer-4-vol-12-developer-70ml",
+   "prod_row": 1913
+  },
+  {
+   "barcode": "8007376007932",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 5.34 Light Golden Copper Brown",
+   "product_id": "16162996322644",
+   "variant_id": "59115467833684",
+   "inventory_item_id": "60124737438036",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-534-light-golden-copper-brown",
+   "prod_row": 1914
+  },
+  {
+   "barcode": "8007376008106",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 55.60 Intense Dark Red",
+   "product_id": "16162996420948",
+   "variant_id": "59115468620116",
+   "inventory_item_id": "60124737503572",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-5560-intense-dark-red",
+   "prod_row": 1915
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184350",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 9.23 Very Light Pearly Beige Blonde",
+   "reason": "Supplier name has no shade number; identified as 9.23 from Red Label Outlet UK + Galaxus AT – confirm code on pack when photos arrive."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

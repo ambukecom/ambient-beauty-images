@@ -1,0 +1,116 @@
+{
+ "created": [
+  {
+   "barcode": "8053830982000",
+   "title": "DCM Perfect No Yellow Mousse 250ml",
+   "product_id": "16162956837204",
+   "variant_id": "59115087561044",
+   "inventory_item_id": "60124357067092",
+   "status": "done",
+   "handle": "dcm-perfect-no-yellow-mousse-250ml",
+   "prod_row": 1800
+  },
+  {
+   "barcode": "3274872452336",
+   "title": "Givenchy L'Interdit Hair Mist 35ml",
+   "product_id": "16162956902740",
+   "variant_id": "59115087626580",
+   "inventory_item_id": "60124357132628",
+   "status": "done",
+   "handle": "givenchy-linterdit-hair-mist-35ml",
+   "prod_row": 1801
+  },
+  {
+   "barcode": "4021609028574",
+   "title": "Goldwell Dualsenses Blondes & Highlights Anti-Yellow Shampoo 1000ml",
+   "product_id": "16162957001044",
+   "variant_id": "59115087757652",
+   "inventory_item_id": "60124357263700",
+   "status": "done",
+   "handle": "goldwell-dualsenses-blondes-highlights-anti-yellow-shampoo-1000ml",
+   "prod_row": 1802
+  },
+  {
+   "barcode": "4021609062288",
+   "title": "Goldwell Dualsenses Bond Pro Fortifying Conditioner 1000ml",
+   "product_id": "16162957066580",
+   "variant_id": "59115087823188",
+   "inventory_item_id": "60124357329236",
+   "status": "done",
+   "handle": "goldwell-dualsenses-bond-pro-fortifying-conditioner-1000ml",
+   "prod_row": 1803
+  },
+  {
+   "barcode": "4021609061045",
+   "title": "Goldwell Dualsenses Color Brilliance Conditioner 1000ml",
+   "product_id": "16162957132116",
+   "variant_id": "59115087888724",
+   "inventory_item_id": "60124357394772",
+   "status": "done",
+   "handle": "goldwell-dualsenses-color-brilliance-conditioner-1000ml",
+   "prod_row": 1804
+  },
+  {
+   "barcode": "4021609028635",
+   "title": "Goldwell Dualsenses Color Brilliance Shampoo 1000ml",
+   "product_id": "16162961981780",
+   "variant_id": "59115119870292",
+   "inventory_item_id": "60124389376340",
+   "status": "done",
+   "handle": "goldwell-dualsenses-color-brilliance-shampoo-1000ml",
+   "prod_row": 1805
+  },
+  {
+   "barcode": "4021609028437",
+   "title": "Goldwell Dualsenses Color Extra Rich Brilliance Shampoo 1000ml",
+   "product_id": "16162962047316",
+   "variant_id": "59115119935828",
+   "inventory_item_id": "60124389441876",
+   "status": "done",
+   "handle": "goldwell-dualsenses-color-extra-rich-brilliance-shampoo-1000ml",
+   "prod_row": 1806
+  },
+  {
+   "barcode": "4021609062226",
+   "title": "Goldwell Dualsenses Curls & Waves Hydrating Conditioner 1000ml",
+   "product_id": "16162962112852",
+   "variant_id": "59115120755028",
+   "inventory_item_id": "60124389474644",
+   "status": "done",
+   "handle": "goldwell-dualsenses-curls-waves-hydrating-conditioner-1000ml",
+   "prod_row": 1807
+  },
+  {
+   "barcode": "4021609028901",
+   "title": "Goldwell Dualsenses Just Smooth Taming Shampoo 1000ml",
+   "product_id": "16162962178388",
+   "variant_id": "59115120820564",
+   "inventory_item_id": "60124390326612",
+   "status": "done",
+   "handle": "goldwell-dualsenses-just-smooth-taming-shampoo-1000ml",
+   "prod_row": 1808
+  },
+  {
+   "barcode": "4021609061434",
+   "title": "Goldwell Dualsenses Rich Repair Restoring Conditioner 1000ml",
+   "product_id": "16162962211156",
+   "variant_id": "59115120853332",
+   "inventory_item_id": "60124390359380",
+   "status": "done",
+   "handle": "goldwell-dualsenses-rich-repair-restoring-conditioner-1000ml",
+   "prod_row": 1809
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

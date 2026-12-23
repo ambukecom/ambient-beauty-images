@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "3386460132237",
+   "title": "Mont Blanc Legend Red Eau de Parfum 100ml Gift Set with 100ml Shower Gel and 7.5ml Eau de Parfum",
+   "product_id": "16162862235988",
+   "variant_id": "59114620617044",
+   "inventory_item_id": "60123890123092",
+   "status": "done",
+   "handle": "mont-blanc-legend-red-eau-de-parfum-100ml-gift-set-with-100ml-shower-gel-and-75ml-eau-de-parfum",
+   "prod_row": 1555
+  },
+  {
+   "barcode": "3386460143295",
+   "title": "Mont Blanc Vetiver Glacier Eau de Parfum 125ml",
+   "product_id": "16162862301524",
+   "variant_id": "59114620682580",
+   "inventory_item_id": "60123890188628",
+   "status": "done",
+   "handle": "mont-blanc-vetiver-glacier-eau-de-parfum-125ml",
+   "prod_row": 1556
+  },
+  {
+   "barcode": "3760260450812",
+   "title": "Montale Aoud Lime Eau de Parfum 100ml",
+   "product_id": "16162862334292",
+   "variant_id": "59114620715348",
+   "inventory_item_id": "60123890221396",
+   "status": "done",
+   "handle": "montale-aoud-lime-eau-de-parfum-100ml",
+   "prod_row": 1557
+  },
+  {
+   "barcode": "3760260451642",
+   "title": "Montale Chocolate Greedy Eau de Parfum 100ml",
+   "product_id": "16162862399828",
+   "variant_id": "59114620780884",
+   "inventory_item_id": "60123890286932",
+   "status": "done",
+   "handle": "montale-chocolate-greedy-eau-de-parfum-100ml",
+   "prod_row": 1558
+  },
+  {
+   "barcode": "3760260453820",
+   "title": "Montale Intense Pepper Eau de Parfum 100ml",
+   "product_id": "16162862432596",
+   "variant_id": "59114620813652",
+   "inventory_item_id": "60123890319700",
+   "status": "done",
+   "handle": "montale-intense-pepper-eau-de-parfum-100ml",
+   "prod_row": 1559
+  },
+  {
+   "barcode": "3760260452564",
+   "title": "Montale Intense Tiare Eau de Parfum 50ml",
+   "product_id": "16162864791892",
+   "variant_id": "59114623369556",
+   "inventory_item_id": "60123892875604",
+   "status": "done",
+   "handle": "montale-intense-tiare-eau-de-parfum-50ml",
+   "prod_row": 1560
+  },
+  {
+   "barcode": "3760260452755",
+   "title": "Montale Musk to Musk Eau de Parfum 100ml",
+   "product_id": "16162864824660",
+   "variant_id": "59114623402324",
+   "inventory_item_id": "60123892908372",
+   "status": "needs-review",
+   "handle": "montale-musk-to-musk-eau-de-parfum-100ml",
+   "prod_row": 1561
+  },
+  {
+   "barcode": "3760260456876",
+   "title": "Montale Oud Dream Eau de Parfum 50ml",
+   "product_id": "16162864890196",
+   "variant_id": "59114623467860",
+   "inventory_item_id": "60123892973908",
+   "status": "done",
+   "handle": "montale-oud-dream-eau-de-parfum-50ml",
+   "prod_row": 1562
+  },
+  {
+   "barcode": "3760260457903",
+   "title": "Montale Oud Tobacco Eau de Parfum 50ml",
+   "product_id": "16162864922964",
+   "variant_id": "59114623500628",
+   "inventory_item_id": "60123893006676",
+   "status": "done",
+   "handle": "montale-oud-tobacco-eau-de-parfum-50ml",
+   "prod_row": 1563
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6294651987252",
+   "name": "Ministry of Oud Oud Indonesian Extrait de Parfum 100ml",
+   "reason": "Duplicate: store already has 'Ministry of Oud Oud Indonesian Extrait de Parfum 100ml by Fragrance World' (product 12000291619156, UNLISTED, barcode 6290360374970). Same scent/size; supplier EAN 6294651987252 (anabis.com) is the Paris Corner code. Website Stock set to 0. Note: Paris Corner's own site sells Ministry of Oud – existing listing's vendor 'Fragrance World' may be wrong (not edited)."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "3760260452755",
+   "title": "Montale Musk to Musk Eau de Parfum 100ml",
+   "reason": "Sources give conflicting note pyramids; only base white musk + amber (2 sources) shown – check pyramid on the box."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Shopify auto-adds a 'new-arrival' tag (store automation) – fragrances now show 4 tags; not added by this worker.",
+  "EANs not confirmed online for Legend Red set, Aoud Lime, Chocolate Greedy, Intense Pepper, Musk to Musk, Oud Dream, Oud Tobacco (identified by name)."
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "created": [
+  {
+   "barcode": "8007376008328",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 7.31 Medium Golden Ash Blonde",
+   "product_id": "16162996027732",
+   "variant_id": "59115464950100",
+   "inventory_item_id": "60124734554452",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-731-medium-golden-ash-blonde",
+   "prod_row": 1916
+  },
+  {
+   "barcode": "8007376008465",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 77.60 C5 Intense Light Red",
+   "product_id": "16162996060500",
+   "variant_id": "59115467538772",
+   "inventory_item_id": "60124737175892",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-7760-c5-intense-light-red",
+   "prod_row": 1917
+  },
+  {
+   "barcode": "8007376050570",
+   "title": "Revlon Revlonissimo Color Excel Gloss 70ml – .22 Intense Iridescent",
+   "product_id": "16162996158804",
+   "variant_id": "59115467637076",
+   "inventory_item_id": "60124737274196",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-gloss-70ml-22-intense-iridescent",
+   "prod_row": 1918
+  },
+  {
+   "barcode": "7501073186668",
+   "title": "Revlon Revlonissimo Colorsmetique High Coverage 60ml – 4.25 Medium Iridescent Mahogany Brown",
+   "product_id": "16162996257108",
+   "variant_id": "59115467768148",
+   "inventory_item_id": "60124737372500",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-high-coverage-60ml-425-medium-iridescent-mahogany-brown",
+   "prod_row": 1919
+  },
+  {
+   "barcode": "7501073184602",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 10 Lightest Blonde",
+   "product_id": "16162996355412",
+   "variant_id": "59115467866452",
+   "inventory_item_id": "60124737470804",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-10-lightest-blonde",
+   "prod_row": 1920
+  },
+  {
+   "barcode": "7501073184237",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 10.23 Pale Pearly Beige Blonde",
+   "product_id": "16162999828820",
+   "variant_id": "59115491459412",
+   "inventory_item_id": "60124761063764",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-1023-pale-pearly-beige-blonde",
+   "prod_row": 1921
+  },
+  {
+   "barcode": "7501073184244",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 10.31 Pale Beige Blonde",
+   "product_id": "16162999861588",
+   "variant_id": "59115491524948",
+   "inventory_item_id": "60124761129300",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-1031-pale-beige-blonde",
+   "prod_row": 1922
+  },
+  {
+   "barcode": "7501015914472",
+   "title": "Revlon Revlonissimo Colorsmetique Pure Colors 60ml – 0.22 Iridescent",
+   "product_id": "16162999927124",
+   "variant_id": "59115491590484",
+   "inventory_item_id": "60124761194836",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-022-iridescent",
+   "prod_row": 1923
+  },
+  {
+   "barcode": "7501073184534",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 3 Dark Brown",
+   "product_id": "16162999992660",
+   "variant_id": "59115491656020",
+   "inventory_item_id": "60124761260372",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-3-dark-brown",
+   "prod_row": 1924
+  },
+  {
+   "barcode": "7501073184664",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 4.5 Medium Mahogany Brown",
+   "product_id": "16163000090964",
+   "variant_id": "59115492704596",
+   "inventory_item_id": "60124762308948",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-45-medium-mahogany-brown",
+   "prod_row": 1925
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184602",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 10 Lightest Blonde",
+   "reason": "Stockfile lists a second barcode 7501073186651 that may be the High Coverage 10 version – confirm the pack is standard (not High Coverage) when photos arrive"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No additions needed: hair-color hb-3-10-2 with product-form Cream only (no suitable-for-hair-type). Titles use Revlon chart names where they differ from supplier: 4.25 'Medium Iridescent Mahogany Brown' (supplier 'Medium Chocolate Brown'), '22 Iridescent' titled 'Pure Colors 0.22 Iridescent' (mixer 022 per brand mixers page). 10.23 kept supplier name (Glamot: Lightest Iridescent Golden Blonde). EANs of 7501-prefix items not found online."
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "5056183602901",
+   "title": "Skin Proud Jelly Bright Moisture Boosting Essence 150ml",
+   "product_id": "16162917318996",
+   "variant_id": "59114748870996",
+   "inventory_item_id": "60124018377044",
+   "status": "DRAFT",
+   "handle": "skin-proud-jelly-bright-moisture-boosting-essence-150ml",
+   "prod_row": 1732
+  },
+  {
+   "barcode": "5056183607487",
+   "title": "Skin Proud Proud Pods 100% Squalane Skin Capsules 30 x 0.3ml",
+   "product_id": "16162917351764",
+   "variant_id": "59114748936532",
+   "inventory_item_id": "60124018442580",
+   "status": "DRAFT",
+   "handle": "skin-proud-proud-pods-100-squalane-skin-capsules-30-x-03ml",
+   "prod_row": 1733
+  },
+  {
+   "barcode": "5056183601966",
+   "title": "Skin Proud Recharge Overnight 0.5% Retinol Serum 25ml",
+   "product_id": "16162917417300",
+   "variant_id": "59114749002068",
+   "inventory_item_id": "60124018508116",
+   "status": "DRAFT",
+   "handle": "skin-proud-recharge-overnight-05-retinol-serum-25ml",
+   "prod_row": 1734
+  },
+  {
+   "barcode": "5056183602857",
+   "title": "Skin Proud Refresher Hydrating Face Mist 90ml",
+   "product_id": "16162917482836",
+   "variant_id": "59114749067604",
+   "inventory_item_id": "60124018573652",
+   "status": "DRAFT",
+   "handle": "skin-proud-refresher-hydrating-face-mist-90ml",
+   "prod_row": 1735
+  },
+  {
+   "barcode": "5056183607951",
+   "title": "Skin Proud Rise and Defend Face Wash 100ml",
+   "product_id": "16162917581140",
+   "variant_id": "59114749165908",
+   "inventory_item_id": "60124018671956",
+   "status": "DRAFT",
+   "handle": "skin-proud-rise-and-defend-face-wash-100ml",
+   "prod_row": 1736
+  },
+  {
+   "barcode": "5056183611361",
+   "title": "Skin Proud Secure The Barrier Booster Serum 25ml",
+   "product_id": "16162922987860",
+   "variant_id": "59114758701396",
+   "inventory_item_id": "60124028207444",
+   "status": "DRAFT",
+   "handle": "skin-proud-secure-the-barrier-booster-serum-25ml",
+   "prod_row": 1737
+  },
+  {
+   "barcode": "5056183610760",
+   "title": "Skin Proud Secure The Barrier Boosting Eye Cream 15ml",
+   "product_id": "16162923053396",
+   "variant_id": "59114758766932",
+   "inventory_item_id": "60124028272980",
+   "status": "DRAFT",
+   "handle": "skin-proud-secure-the-barrier-boosting-eye-cream-15ml",
+   "prod_row": 1738
+  },
+  {
+   "barcode": "5056183611385",
+   "title": "Skin Proud Secure The Barrier Skin Barrier Booster Cream 50ml",
+   "product_id": "16162923086164",
+   "variant_id": "59114758799700",
+   "inventory_item_id": "60124028305748",
+   "status": "DRAFT",
+   "handle": "skin-proud-secure-the-barrier-skin-barrier-booster-cream-50ml",
+   "prod_row": 1739
+  },
+  {
+   "barcode": "5056183607845",
+   "title": "Skin Proud Serious Shade Lightweight Hydrating SPF50+ Skin Serum 40ml",
+   "product_id": "16162923151700",
+   "variant_id": "59114758865236",
+   "inventory_item_id": "60124028371284",
+   "status": "DRAFT",
+   "handle": "skin-proud-serious-shade-lightweight-hydrating-spf50-skin-serum-40ml",
+   "prod_row": 1740
+  },
+  {
+   "barcode": "5056183604479",
+   "title": "Skin Proud Sleep Defence Calming Kombucha Overnight Mask 75ml",
+   "product_id": "16162923184468",
+   "variant_id": "59114758898004",
+   "inventory_item_id": "60124028404052",
+   "status": "DRAFT",
+   "handle": "skin-proud-sleep-defence-calming-kombucha-overnight-mask-75ml",
+   "prod_row": 1741
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {
+   "sunscreen": "hb-3-2-9-15"
+  },
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Sunscreen (hb-3-2-9-15) does not accept shopify.target-gender metafield: metafields set without it for 5056183607845.",
+  "face-toner taxonomy used for the essence and the face mist; no product-form metafield set for those two and for the overnight mask."
+ ]
+}

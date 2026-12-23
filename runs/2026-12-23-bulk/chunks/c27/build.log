@@ -1,0 +1,21 @@
+65 140 done Medicube PDRN Collagen Glow Jelly Serum 30ml
+66 143 done Medicube PDRN Hydrating Gel Cleanser 200ml
+61 142 done Medicube PDRN Lip Sleeping Mask 10g
+69 147 done Medicube PDRN Pink Caffeine Night Wrapping Mask 75ml
+66 146 done Medicube PDRN Pink Collagen Exosome Shot Serum 7500 30ml
+67 143 done Medicube PDRN Pink Collagen Glow Jelly Mist Serum 100ml
+70 145 needs-review Medicube PDRN Pink Glutathione Capsule Cleansing Foam 120g
+66 150 done Medicube PDRN Pink Niacinamide Milky Toner 150ml
+65 147 done Medicube PDRN Pink Niacinamide Whip Cleanser 120g
+66 142 done Medicube PDRN Pink Peptide Eye Cream 30ml
+Medicube PDRN Collagen Glow Jelly Serum 30ml | 65 140
+Medicube PDRN Hydrating Gel Cleanser 200ml | 66 143
+Medicube PDRN Lip Sleeping Mask 10g | 61 142
+Medicube PDRN Pink Caffeine Night Wrapping Mask 75ml | 69 147
+Medicube PDRN Pink Collagen Exosome Shot Serum 7500 30ml | 66 146
+Medicube PDRN Pink Collagen Glow Jelly Mist Serum 100ml | 67 143
+Medicube PDRN Pink Glutathione Capsule Cleansing Foam 120g | 70 145
+Medicube PDRN Pink Niacinamide Milky Toner 150ml | 66 150
+Medicube PDRN Pink Niacinamide Whip Cleanser 120g | 65 147
+Medicube PDRN Pink Peptide Eye Cream 30ml | 66 142
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

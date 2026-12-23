@@ -1,0 +1,78 @@
+{
+ "created": [
+  {
+   "barcode": "0603531175065",
+   "title": "Pierre Cardin Eau de Cologne 80ml",
+   "product_id": "16162882978132",
+   "variant_id": "59114650730836",
+   "inventory_item_id": "60123920236884",
+   "status": "done",
+   "handle": "pierre-cardin-eau-de-cologne-80ml",
+   "prod_row": 1595
+  },
+  {
+   "barcode": "0679602581103",
+   "title": "Police Hot Pink Eau de Toilette 100ml",
+   "product_id": "16162883010900",
+   "variant_id": "59114650763604",
+   "inventory_item_id": "60123920269652",
+   "status": "done",
+   "handle": "police-hot-pink-eau-de-toilette-100ml",
+   "prod_row": 1596
+  },
+  {
+   "barcode": "0679602501101",
+   "title": "Police Miss Bouquet Eau de Toilette 100ml",
+   "product_id": "16162884190548",
+   "variant_id": "59114653024596",
+   "inventory_item_id": "60123922530644",
+   "status": "done",
+   "handle": "police-miss-bouquet-eau-de-toilette-100ml",
+   "prod_row": 1597
+  },
+  {
+   "barcode": "0679602461108",
+   "title": "Police Passion Woman Eau de Toilette 100ml",
+   "product_id": "16162884256084",
+   "variant_id": "59114653057364",
+   "inventory_item_id": "60123922563412",
+   "status": "done",
+   "handle": "police-passion-woman-eau-de-toilette-100ml",
+   "prod_row": 1598
+  },
+  {
+   "barcode": "0679602181105",
+   "title": "Police To Be Sweet Girl Eau de Parfum 75ml",
+   "product_id": "16162884321620",
+   "variant_id": "59114653155668",
+   "inventory_item_id": "60123922661716",
+   "status": "done",
+   "handle": "police-to-be-sweet-girl-eau-de-parfum-75ml",
+   "prod_row": 1599
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "6297785214522",
+   "name": "Paris Corner December Ambar Eau de Parfum 100ml",
+   "reason": "duplicate – December Ambar exists as draft 15706971046228 'Paris Corner December Ambar Eau de Parfum 85ml' (no barcode, price 0.00); Notino UK, FragranceNet, Bjutip all list it only as 85ml, so supplier '100ml' is the same product"
+  },
+  {
+   "barcode": "6298141924505",
+   "name": "Paris Corner Juicy Melange Eau de Parfum 100ml",
+   "reason": "duplicate – ACTIVE 11940997464404 'Emir Juicy Melagne Eau de Parfum 100ml by Paris Corner' (no barcode on listing; title misspelt 'Melagne')"
+  },
+  {
+   "barcode": "6291419205566",
+   "name": "Paris Corner Khair Pistachio Eau de Parfum 100ml",
+   "reason": "duplicate – ACTIVE 11925558067540 'Paris Corner Khair Pistachio Eau de Parfum 100ml' (no barcode on listing)"
+  }
+ ],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

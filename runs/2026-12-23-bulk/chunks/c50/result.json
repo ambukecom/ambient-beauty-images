@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "7501073184169",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.2 Medium Iridescent Blonde",
+   "product_id": "16162999173460",
+   "variant_id": "59115487691092",
+   "inventory_item_id": "60124757295444",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-72-medium-iridescent-blonde",
+   "prod_row": 1886
+  },
+  {
+   "barcode": "7501073184206",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.3 Medium Golden Blonde",
+   "product_id": "16162999238996",
+   "variant_id": "59115487756628",
+   "inventory_item_id": "60124757360980",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-73-medium-golden-blonde",
+   "prod_row": 1887
+  },
+  {
+   "barcode": "7501073185906",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.4 Medium Copper Blonde",
+   "product_id": "16162999337300",
+   "variant_id": "59115488411988",
+   "inventory_item_id": "60124758016340",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-74-medium-copper-blonde",
+   "prod_row": 1888
+  },
+  {
+   "barcode": "7501073184800",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.41 Hazel Blonde",
+   "product_id": "16162999402836",
+   "variant_id": "59115488510292",
+   "inventory_item_id": "60124758114644",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-741-hazel-blonde",
+   "prod_row": 1889
+  },
+  {
+   "barcode": "7501015911976",
+   "title": "Revlon Revlonissimo Colorsmetique Pure Colors 60ml – 700 Green",
+   "product_id": "16162999501140",
+   "variant_id": "59115488575828",
+   "inventory_item_id": "60124758180180",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-700-green",
+   "prod_row": 1890
+  },
+  {
+   "barcode": "7501073183964",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 77.40 Intense Light Copper",
+   "product_id": "16163003138388",
+   "variant_id": "59115519344980",
+   "inventory_item_id": "60124788949332",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-7740-intense-light-copper",
+   "prod_row": 1891
+  },
+  {
+   "barcode": "7501073184121",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.01 Light Natural Ash Blonde",
+   "product_id": "16163003203924",
+   "variant_id": "59115519410516",
+   "inventory_item_id": "60124789014868",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-801-light-natural-ash-blonde",
+   "prod_row": 1892
+  },
+  {
+   "barcode": "7501073184008",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.04 Light Natural Copper Blonde",
+   "product_id": "16163003269460",
+   "variant_id": "59115519476052",
+   "inventory_item_id": "60124789080404",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-804-light-natural-copper-blonde",
+   "prod_row": 1893
+  },
+  {
+   "barcode": "7501073184145",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.1 Light Ash Blonde",
+   "product_id": "16163003302228",
+   "variant_id": "59115519508820",
+   "inventory_item_id": "60124789113172",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-81-light-ash-blonde",
+   "prod_row": 1894
+  },
+  {
+   "barcode": "7501073186989",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 8.13 Light Frosty Beige Blonde",
+   "product_id": "16163003367764",
+   "variant_id": "59115519574356",
+   "inventory_item_id": "60124789178708",
+   "status": "done",
+   "handle": "revlon-revlonissimo-colorsmetique-60ml-813-light-frosty-beige-blonde",
+   "prod_row": 1895
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184800",
+   "title": "Revlon Revlonissimo Colorsmetique 60ml – 7.41 Hazel Blonde",
+   "reason": "NEEDS REVIEW: brand brunettes chart lists 7.41 only as 'HC 7.41 Medium Chestnut Ash Blonde' (High Coverage) and Shop-Apotheke AT lists 'High Coverage 7.41 Natural Chestnut Blonde'"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

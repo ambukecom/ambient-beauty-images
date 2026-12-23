@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "8719134152593",
+   "title": "Rituals The Ritual of Karma Sun Protection Face Cream SPF30 50ml",
+   "product_id": "16162916237652",
+   "variant_id": "59114747822420",
+   "inventory_item_id": "60124017328468",
+   "status": "needs-review",
+   "handle": "rituals-the-ritual-of-karma-sun-protection-face-cream-spf30-50ml",
+   "prod_row": 1705
+  },
+  {
+   "barcode": "0729238155947",
+   "title": "Shiseido Complete Cleansing Microfoam 180ml",
+   "product_id": "16162916303188",
+   "variant_id": "59114747887956",
+   "inventory_item_id": "60124017394004",
+   "status": "done",
+   "handle": "shiseido-complete-cleansing-microfoam-180ml",
+   "prod_row": 1706
+  },
+  {
+   "barcode": "0729238145283",
+   "title": "Shiseido Deep Cleansing Foam 125ml",
+   "product_id": "16162916335956",
+   "variant_id": "59114747920724",
+   "inventory_item_id": "60124017426772",
+   "status": "done",
+   "handle": "shiseido-deep-cleansing-foam-125ml",
+   "prod_row": 1707
+  },
+  {
+   "barcode": "0729238182875",
+   "title": "Shiseido Essential Energy Hydrating Day Cream SPF20 50ml",
+   "product_id": "16162916401492",
+   "variant_id": "59114747986260",
+   "inventory_item_id": "60124017492308",
+   "status": "done",
+   "handle": "shiseido-essential-energy-hydrating-day-cream-spf20-50ml",
+   "prod_row": 1708
+  },
+  {
+   "barcode": "0730852143463",
+   "title": "Shiseido Protective Lip Conditioner SPF10 4g",
+   "product_id": "16162916434260",
+   "variant_id": "59114748019028",
+   "inventory_item_id": "60124017525076",
+   "status": "done",
+   "handle": "shiseido-protective-lip-conditioner-spf10-4g",
+   "prod_row": 1709
+  },
+  {
+   "barcode": "0729238196476",
+   "title": "Shiseido Eudermine Activating Essence 145ml",
+   "product_id": "16162920825172",
+   "variant_id": "59114755260756",
+   "inventory_item_id": "60124024766804",
+   "status": "done",
+   "handle": "shiseido-eudermine-activating-essence-145ml",
+   "prod_row": 1710
+  },
+  {
+   "barcode": "0729238145306",
+   "title": "Shiseido Extra Rich Cleansing Milk 125ml",
+   "product_id": "16162920956244",
+   "variant_id": "59114755653972",
+   "inventory_item_id": "60124025160020",
+   "status": "done",
+   "handle": "shiseido-extra-rich-cleansing-milk-125ml",
+   "prod_row": 1711
+  },
+  {
+   "barcode": "0729238114906",
+   "title": "Shiseido Gentle Cleansing Cream 125ml",
+   "product_id": "16162920989012",
+   "variant_id": "59114755686740",
+   "inventory_item_id": "60124025192788",
+   "status": "done",
+   "handle": "shiseido-gentle-cleansing-cream-125ml",
+   "prod_row": 1712
+  },
+  {
+   "barcode": "0729238208506",
+   "title": "Shiseido Men Hydrating Lotion 150ml",
+   "product_id": "16162921087316",
+   "variant_id": "59114756047188",
+   "inventory_item_id": "60124025553236",
+   "status": "done",
+   "handle": "shiseido-men-hydrating-lotion-150ml",
+   "prod_row": 1713
+  },
+  {
+   "barcode": "0729238184084",
+   "title": "Shiseido Men Total Revitalizer Cream 50ml",
+   "product_id": "16162921120084",
+   "variant_id": "59114756079956",
+   "inventory_item_id": "60124025586004",
+   "status": "done",
+   "handle": "shiseido-men-total-revitalizer-cream-50ml",
+   "prod_row": 1714
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8719134152593",
+   "title": "Rituals The Ritual of Karma Sun Protection Face Cream SPF30 50ml",
+   "reason": "supplier EAN 8719134152593 not found on any retailer page (search returned no product match) and Rituals no longer uses the word 'Invisible'"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Foam": "186960413012",
+    "Lotion": "652383027540"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

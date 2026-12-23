@@ -1,0 +1,106 @@
+{
+ "created": [
+  {
+   "barcode": "5060565101357",
+   "title": "Revox B77 Just Hyaluronic Acid 5% Hydrating Fluid 30ml",
+   "product_id": "16162914861396",
+   "variant_id": "59114745692500",
+   "inventory_item_id": "60124015198548",
+   "status": "done",
+   "handle": "revox-b77-just-hyaluronic-acid-5-hydrating-fluid-30ml",
+   "prod_row": 1696
+  },
+  {
+   "barcode": "5060565103887",
+   "title": "Revox B77 Just Mandelic Acid 10% + HA Mild Exfoliator 30ml",
+   "product_id": "16162914959700",
+   "variant_id": "59114745790804",
+   "inventory_item_id": "60124015296852",
+   "status": "done",
+   "handle": "revox-b77-just-mandelic-acid-10-ha-mild-exfoliator-30ml",
+   "prod_row": 1697
+  },
+  {
+   "barcode": "5060565101364",
+   "title": "Revox B77 Just Niacinamide 10% Daily Moisturiser 30ml",
+   "product_id": "16162914992468",
+   "variant_id": "59114745823572",
+   "inventory_item_id": "60124015329620",
+   "status": "done",
+   "handle": "revox-b77-just-niacinamide-10-daily-moisturiser-30ml",
+   "prod_row": 1698
+  },
+  {
+   "barcode": "5060565101371",
+   "title": "Revox B77 Just Peptides 10% Multi-Cocktail Serum 30ml",
+   "product_id": "16162915058004",
+   "variant_id": "59114745889108",
+   "inventory_item_id": "60124015395156",
+   "status": "done",
+   "handle": "revox-b77-just-peptides-10-multi-cocktail-serum-30ml",
+   "prod_row": 1699
+  },
+  {
+   "barcode": "5060565105928",
+   "title": "Revox B77 Just Retinol Rejuvenating Toner 250ml",
+   "product_id": "16162915090772",
+   "variant_id": "59114745921876",
+   "inventory_item_id": "60124015427924",
+   "status": "done",
+   "handle": "revox-b77-just-retinol-rejuvenating-toner-250ml",
+   "prod_row": 1700
+  },
+  {
+   "barcode": "5060565103429",
+   "title": "Revox B77 Just Rose Water Avocado Oil Eye Care Fluid 30ml",
+   "product_id": "16162918596948",
+   "variant_id": "59114750902612",
+   "inventory_item_id": "60124020408660",
+   "status": "done",
+   "handle": "revox-b77-just-rose-water-avocado-oil-eye-care-fluid-30ml",
+   "prod_row": 1701
+  },
+  {
+   "barcode": "5060565101395",
+   "title": "Revox B77 Just Salicylic Acid 2% Peeling Solution 30ml",
+   "product_id": "16162918695252",
+   "variant_id": "59114751066452",
+   "inventory_item_id": "60124020572500",
+   "status": "done",
+   "handle": "revox-b77-just-salicylic-acid-2-peeling-solution-30ml",
+   "prod_row": 1702
+  },
+  {
+   "barcode": "5060565103818",
+   "title": "Revox B77 Just Squalane Cleanser Facial Impurities & Makeup Remover 30ml",
+   "product_id": "16162918826324",
+   "variant_id": "59114751263060",
+   "inventory_item_id": "60124020769108",
+   "status": "done",
+   "handle": "revox-b77-just-squalane-cleanser-facial-impurities-makeup-remover-30ml",
+   "prod_row": 1703
+  },
+  {
+   "barcode": "5060565106949",
+   "title": "Revox B77 Just Antioxidant Serum SPF30+ 30ml",
+   "product_id": "16162918891860",
+   "variant_id": "59114751328596",
+   "inventory_item_id": "60124020834644",
+   "status": "done",
+   "handle": "revox-b77-just-antioxidant-serum-spf30-30ml",
+   "prod_row": 1704
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "product-form": {
+    "Lotion": "652383027540"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

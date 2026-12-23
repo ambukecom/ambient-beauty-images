@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "0018084862520",
+   "title": "Aveda Sun Care Protective Hair Veil 100ml",
+   "product_id": "16162959524180",
+   "variant_id": "59115101487444",
+   "inventory_item_id": "60124370993492",
+   "status": "done",
+   "handle": "aveda-sun-care-protective-hair-veil-100ml",
+   "prod_row": 1780
+  },
+  {
+   "barcode": "0018084981047",
+   "title": "Aveda Texture Tonic 125ml",
+   "product_id": "16162959622484",
+   "variant_id": "59115102175572",
+   "inventory_item_id": "60124371681620",
+   "status": "done",
+   "handle": "aveda-texture-tonic-125ml",
+   "prod_row": 1781
+  },
+  {
+   "barcode": "0018084813027",
+   "title": "Aveda Witch Hazel Light Hold Hair Spray 250ml",
+   "product_id": "16162959720788",
+   "variant_id": "59115102404948",
+   "inventory_item_id": "60124371910996",
+   "status": "done",
+   "handle": "aveda-witch-hazel-light-hold-hair-spray-250ml",
+   "prod_row": 1782
+  },
+  {
+   "barcode": "3616306700765",
+   "title": "Calvin Klein CK Silky Coconut Hair & Body Perfume Mist 236ml",
+   "product_id": "16162959786324",
+   "variant_id": "59115102470484",
+   "inventory_item_id": "60124371976532",
+   "status": "done",
+   "handle": "calvin-klein-ck-silky-coconut-hair-body-perfume-mist-236ml",
+   "prod_row": 1783
+  },
+  {
+   "barcode": "8411061980538",
+   "title": "Carolina Herrera Bad Boy Hair Clay 50ml",
+   "product_id": "16162959884628",
+   "variant_id": "59115102536020",
+   "inventory_item_id": "60124372042068",
+   "status": "needs-review",
+   "handle": "carolina-herrera-bad-boy-hair-clay-50ml",
+   "prod_row": 1784
+  },
+  {
+   "barcode": "5060150185151",
+   "title": "Color Wow Dream Cocktail Carb-Infused Leave-In Treatment 200ml",
+   "product_id": "16162964144468",
+   "variant_id": "59115133436244",
+   "inventory_item_id": "60124402942292",
+   "status": "done",
+   "handle": "color-wow-dream-cocktail-carb-infused-leave-in-treatment-200ml",
+   "prod_row": 1785
+  },
+  {
+   "barcode": "5060150185144",
+   "title": "Color Wow Dream Cocktail Coconut-Infused Leave-In Treatment 200ml",
+   "product_id": "16162964242772",
+   "variant_id": "59115133534548",
+   "inventory_item_id": "60124403040596",
+   "status": "done",
+   "handle": "color-wow-dream-cocktail-coconut-infused-leave-in-treatment-200ml",
+   "prod_row": 1786
+  },
+  {
+   "barcode": "5060150185106",
+   "title": "Color Wow Color Security Shampoo 250ml",
+   "product_id": "16162964308308",
+   "variant_id": "59115133600084",
+   "inventory_item_id": "60124403106132",
+   "status": "done",
+   "handle": "color-wow-color-security-shampoo-250ml",
+   "prod_row": 1787
+  },
+  {
+   "barcode": "5060150185304",
+   "title": "Color Wow Dream Coat for Curly Hair 200ml",
+   "product_id": "16162964406612",
+   "variant_id": "59115133862228",
+   "inventory_item_id": "60124403368276",
+   "status": "done",
+   "handle": "color-wow-dream-coat-for-curly-hair-200ml",
+   "prod_row": 1788
+  },
+  {
+   "barcode": "5060150185274",
+   "title": "Color Wow Dream Coat Supernatural Spray 200ml",
+   "product_id": "16162964439380",
+   "variant_id": "59115133894996",
+   "inventory_item_id": "60124403401044",
+   "status": "done",
+   "handle": "color-wow-dream-coat-supernatural-spray-200ml",
+   "prod_row": 1789
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8411061980538",
+   "title": "Carolina Herrera Bad Boy Hair Clay 50ml",
+   "reason": "Only one source (Cosmetify UK) for product details; EAN not found online; no ingredients/scent confirmed."
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "hair-treatment": "hb-3-10-14",
+   "hair-spray": "hb-3-10-10-6",
+   "hair-wax": "hb-3-10-10-4",
+   "hair-perfume": "hb-3-2-8-6",
+   "note": "all already in lib.py; re-set at runtime only"
+  },
+  "MO": {
+   "product-form": {
+    "Lotion": "652383027540"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,132 @@
+{
+ "created": [
+  {
+   "barcode": "8432225113920",
+   "title": "Revlon ProYou The Twister Curl Moisturizing Shampoo 350ml",
+   "product_id": "16162962800980",
+   "variant_id": "59115127832916",
+   "inventory_item_id": "60124397338964",
+   "status": "done",
+   "handle": "revlon-proyou-the-twister-curl-moisturizing-shampoo-350ml",
+   "prod_row": 1846
+  },
+  {
+   "barcode": "8007376073906",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 200ml – 1002 Pale Platinum",
+   "product_id": "16162962833748",
+   "variant_id": "59115127865684",
+   "inventory_item_id": "60124397371732",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-200ml-1002-pale-platinum",
+   "prod_row": 1847
+  },
+  {
+   "barcode": "8007376075085",
+   "title": "Revlon Nutri Nourishing Colour Mask 200ml – 000 Crystal Clear",
+   "product_id": "16162962932052",
+   "variant_id": "59115127963988",
+   "inventory_item_id": "60124397470036",
+   "status": "done",
+   "handle": "revlon-nutri-nourishing-colour-mask-200ml-000-crystal-clear",
+   "prod_row": 1848
+  },
+  {
+   "barcode": "8432225146690",
+   "title": "Revlon Orofluido Argan Oil Elixir 85ml",
+   "product_id": "16162962997588",
+   "variant_id": "59115128586580",
+   "inventory_item_id": "60124398092628",
+   "status": "done",
+   "handle": "revlon-orofluido-argan-oil-elixir-85ml",
+   "prod_row": 1849
+  },
+  {
+   "barcode": "8432225137506",
+   "title": "Revlon Uniq One All in One Curls Treatment 230ml",
+   "product_id": "16162963063124",
+   "variant_id": "59115128652116",
+   "inventory_item_id": "60124398158164",
+   "status": "done",
+   "handle": "revlon-uniq-one-all-in-one-curls-treatment-230ml",
+   "prod_row": 1850
+  },
+  {
+   "barcode": "8432225113937",
+   "title": "Revlon ProYou The Twister Curl Moisturizing Shampoo 1000ml",
+   "product_id": "16162966634836",
+   "variant_id": "59115160142164",
+   "inventory_item_id": "60124429648212",
+   "status": "done",
+   "handle": "revlon-proyou-the-twister-curl-moisturizing-shampoo-1000ml",
+   "prod_row": 1851
+  },
+  {
+   "barcode": "8432225115023",
+   "title": "Revlon ProYou The Twister Waves Beach Style Activator 250ml",
+   "product_id": "16162966700372",
+   "variant_id": "59115160207700",
+   "inventory_item_id": "60124429713748",
+   "status": "done",
+   "handle": "revlon-proyou-the-twister-waves-beach-style-activator-250ml",
+   "prod_row": 1852
+  },
+  {
+   "barcode": "8432225146843",
+   "title": "Revlon Re/Start Colour Gift Set – Protective Micellar Shampoo 250ml & Balayage Care Cream 150ml",
+   "product_id": "16162966733140",
+   "variant_id": "59115160240468",
+   "inventory_item_id": "60124429746516",
+   "status": "done",
+   "handle": "revlon-re-start-colour-gift-set-protective-micellar-shampoo-250ml-balayage-care-cream-150ml",
+   "prod_row": 1853
+  },
+  {
+   "barcode": "7501073184756",
+   "title": "Revlon Revlonissimo Color & Care Creme Gel Color 60ml – 6.24",
+   "product_id": "16162966798676",
+   "variant_id": "59115160306004",
+   "inventory_item_id": "60124429812052",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-color-care-creme-gel-color-60ml-624",
+   "prod_row": 1854
+  },
+  {
+   "barcode": "8007376008762",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 1 Black",
+   "product_id": "16162966896980",
+   "variant_id": "59115161813332",
+   "inventory_item_id": "60124431319380",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-1-black",
+   "prod_row": 1855
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "7501073184756",
+   "title": "Revlon Revlonissimo Color & Care Creme Gel Color 60ml – 6.24",
+   "reason": "Only one source (Cosmetify) confirms product/shade; no mixing ratio, developer, processing time, reflect name or claims found; EAN not found online. Listing kept general, usage refers to pack instructions."
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "hair-oil": "hb-3-10-14-2",
+   "hair-kit": "hb-3-10-1"
+  },
+  "MO": {
+   "product-form": {
+    "Lotion": "652383027540",
+    "Foam": "186960413012"
+   }
+  },
+  "BRAND_COL": {},
+  "notes": [
+   "hair-oil hb-3-10-14-2 (Hair Care > Hair Treatments > Hair Oils) used for Orofluido; hair-kit hb-3-10-1 (Hair Care Kits) used for Re/Start gift set; both looked up via taxonomy search.",
+   "No 'Oil' product-form metaobject exists – Orofluido uses Liquid. Uniq One Curls: product-form omitted. Gift set: no product-form.",
+   "Lotion/Foam MO set at runtime as instructed but not used.",
+   "suitable-for-hair-type not used anywhere (hb-3-10-2 rejects it)."
+  ]
+ },
+ "errors": []
+}

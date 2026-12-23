@@ -1,0 +1,118 @@
+{
+ "created": [
+  {
+   "barcode": "8011003890989",
+   "title": "Versace Eau Fraîche Extrême Eau de Parfum 100ml",
+   "product_id": "16162887958868",
+   "variant_id": "59114660299092",
+   "inventory_item_id": "60123929805140",
+   "status": "needs-review",
+   "handle": "versace-eau-fraiche-extreme-eau-de-parfum-100ml",
+   "prod_row": 1610
+  },
+  {
+   "barcode": "8018365140103",
+   "title": "Versace L'Homme Eau de Toilette 100ml",
+   "product_id": "16162888057172",
+   "variant_id": "59114660462932",
+   "inventory_item_id": "60123929968980",
+   "status": "done",
+   "handle": "versace-lhomme-eau-de-toilette-100ml",
+   "prod_row": 1611
+  },
+  {
+   "barcode": "5056179301542",
+   "title": "Yardley Bluebell & Sweet Pea Eau de Toilette 125ml",
+   "product_id": "16162888089940",
+   "variant_id": "59114660692308",
+   "inventory_item_id": "60123930198356",
+   "status": "done",
+   "handle": "yardley-bluebell-sweet-pea-eau-de-toilette-125ml",
+   "prod_row": 1612
+  },
+  {
+   "barcode": "5056179306325",
+   "title": "Yardley English Daffodil Eau de Toilette 125ml",
+   "product_id": "16162888188244",
+   "variant_id": "59114660987220",
+   "inventory_item_id": "60123930460500",
+   "status": "done",
+   "handle": "yardley-english-daffodil-eau-de-toilette-125ml",
+   "prod_row": 1613
+  },
+  {
+   "barcode": "5056179305441",
+   "title": "Yardley English Jasmine Eau de Toilette 125ml",
+   "product_id": "16162888221012",
+   "variant_id": "59114661019988",
+   "inventory_item_id": "60123930526036",
+   "status": "done",
+   "handle": "yardley-english-jasmine-eau-de-toilette-125ml",
+   "prod_row": 1614
+  },
+  {
+   "barcode": "5060322952208",
+   "title": "Yardley English Lavender Eau de Toilette 125ml",
+   "product_id": "16162890842452",
+   "variant_id": "59114667442516",
+   "inventory_item_id": "60123936948564",
+   "status": "done",
+   "handle": "yardley-english-lavender-eau-de-toilette-125ml",
+   "prod_row": 1615
+  },
+  {
+   "barcode": "5056179301658",
+   "title": "Yardley Freesia & Bergamot Eau de Toilette 125ml",
+   "product_id": "16162890940756",
+   "variant_id": "59114667540820",
+   "inventory_item_id": "60123937046868",
+   "status": "done",
+   "handle": "yardley-freesia-bergamot-eau-de-toilette-125ml",
+   "prod_row": 1616
+  },
+  {
+   "barcode": "5056179305335",
+   "title": "Yardley Gardenia & Cassis Eau de Toilette 125ml",
+   "product_id": "16162891039060",
+   "variant_id": "59114667639124",
+   "inventory_item_id": "60123937145172",
+   "status": "done",
+   "handle": "yardley-gardenia-cassis-eau-de-toilette-125ml",
+   "prod_row": 1617
+  },
+  {
+   "barcode": "6297000442839",
+   "title": "Yardley Gentleman Grandiose Eau de Parfum 100ml",
+   "product_id": "16162891104596",
+   "variant_id": "59114667704660",
+   "inventory_item_id": "60123937210708",
+   "status": "done",
+   "handle": "yardley-gentleman-grandiose-eau-de-parfum-100ml",
+   "prod_row": 1618
+  },
+  {
+   "barcode": "5056179305274",
+   "title": "Yardley Lilac & Pear Eau de Toilette 125ml",
+   "product_id": "16162891137364",
+   "variant_id": "59114667737428",
+   "inventory_item_id": "60123937243476",
+   "status": "done",
+   "handle": "yardley-lilac-pear-eau-de-toilette-125ml",
+   "prod_row": 1619
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8011003890989",
+   "title": "Versace Eau Fraîche Extrême Eau de Parfum 100ml",
+   "reason": "Supplier gender Unisex kept, but all retailers sell it as men's and existing 50ml draft/unlisted product 15486449647956 is tagged Men – check gender."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

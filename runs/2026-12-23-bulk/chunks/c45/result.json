@@ -1,0 +1,121 @@
+{
+ "created": [
+  {
+   "barcode": "8007376007574",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 6.3 Dark Golden Blonde",
+   "product_id": "16162836513108",
+   "variant_id": "59114569630036",
+   "inventory_item_id": "60123839136084",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-63-dark-golden-blonde",
+   "prod_row": 1836
+  },
+  {
+   "barcode": "8007376006270",
+   "title": "Revlon Revlonissimo Color Excel Playful Tones Creme Gel Color 70ml – 500 Pink",
+   "product_id": "16162836545876",
+   "variant_id": "59114569662804",
+   "inventory_item_id": "60123839168852",
+   "status": "needs-review",
+   "handle": "revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink",
+   "prod_row": 1837
+  },
+  {
+   "barcode": "8007376008007",
+   "title": "Revlon Revlonissimo Color Excel Tone on Tone 70ml – 5.40 Intense Light Copper Brown",
+   "product_id": "16162836611412",
+   "variant_id": "59114569728340",
+   "inventory_item_id": "60123839234388",
+   "status": "done",
+   "handle": "revlon-revlonissimo-color-excel-tone-on-tone-70ml-540-intense-light-copper-brown",
+   "prod_row": 1838
+  },
+  {
+   "barcode": "8432225126753",
+   "title": "Revlon Magnet Blondes Ultimate 7 Lightening Powder 45g",
+   "product_id": "16162836644180",
+   "variant_id": "59114569761108",
+   "inventory_item_id": "60123839267156",
+   "status": "done",
+   "handle": "revlon-magnet-blondes-ultimate-7-lightening-powder-45g",
+   "prod_row": 1839
+  },
+  {
+   "barcode": "8007376047075",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 100ml – 300 Yellow",
+   "product_id": "16162836676948",
+   "variant_id": "59114569793876",
+   "inventory_item_id": "60123839299924",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-100ml-300-yellow",
+   "prod_row": 1840
+  },
+  {
+   "barcode": "8007376047167",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 100ml – 054 Coral",
+   "product_id": "16162837922132",
+   "variant_id": "59114574643540",
+   "inventory_item_id": "60123844149588",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-100ml-054-coral",
+   "prod_row": 1841
+  },
+  {
+   "barcode": "8007376047174",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 100ml – 097 Turquoise",
+   "product_id": "16162837954900",
+   "variant_id": "59114574676308",
+   "inventory_item_id": "60123844182356",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-100ml-097-turquoise",
+   "prod_row": 1842
+  },
+  {
+   "barcode": "8007376047198",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 100ml – Blush",
+   "product_id": "16162837987668",
+   "variant_id": "59114574709076",
+   "inventory_item_id": "60123844215124",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-100ml-blush",
+   "prod_row": 1843
+  },
+  {
+   "barcode": "8007376047181",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 100ml – Shadow",
+   "product_id": "16162838020436",
+   "variant_id": "59114574741844",
+   "inventory_item_id": "60123844247892",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-100ml-shadow",
+   "prod_row": 1844
+  },
+  {
+   "barcode": "8007376058767",
+   "title": "Revlon Nutri Color Filters 3 in 1 Cream 240ml – 1011 Intense Silver",
+   "product_id": "16162838053204",
+   "variant_id": "59114574774612",
+   "inventory_item_id": "60123844280660",
+   "status": "done",
+   "handle": "revlon-nutri-color-filters-3-in-1-cream-240ml-1011-intense-silver",
+   "prod_row": 1845
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8007376006270",
+   "title": "Revlon Revlonissimo Color Excel Playful Tones Creme Gel Color 70ml – 500 Pink",
+   "reason": "NEEDS REVIEW: Playful Tones-specific mixing ratio, developer and processing time not confirmed online – How to Use refers to pack instructions; 500 Pink shade description general only."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": [
+   "shopify suitable-for-hair-type metafield rejected on hair-color category hb-3-10-2 (Owner subtype) – dropped for the 6 Nutri Color items; no 'Powder' product-form metaobject – product-form omitted for Magnet Blondes powder. No TAXON/MO/BRAND_COL additions needed."
+  ]
+ },
+ "errors": []
+}
