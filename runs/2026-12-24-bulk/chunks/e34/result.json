@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "3423222106140",
+   "title": "Zadig & Voltaire This Is Really Her! Eau de Parfum Intense 50ml",
+   "product_id": "16165710856532",
+   "variant_id": "59130509590868",
+   "inventory_item_id": "60139969708372",
+   "status": "needs-review",
+   "handle": "zadig-voltaire-this-is-really-her-eau-de-parfum-intense-50ml",
+   "prod_row": 2493
+  },
+  {
+   "barcode": "3423222106706",
+   "title": "Zadig & Voltaire This Is Really Him! Eau de Toilette Intense 100ml",
+   "product_id": "16165710889300",
+   "variant_id": "59130509623636",
+   "inventory_item_id": "60139969741140",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-really-him-eau-de-toilette-intense-100ml",
+   "prod_row": 2494
+  },
+  {
+   "barcode": "6290171075097",
+   "title": "Zimaya Abadi Opulent Eau de Parfum 100ml",
+   "product_id": "16165710922068",
+   "variant_id": "59130509656404",
+   "inventory_item_id": "60139969773908",
+   "status": "done",
+   "handle": "zimaya-abadi-opulent-eau-de-parfum-100ml",
+   "prod_row": 2495
+  },
+  {
+   "barcode": "3282771000985",
+   "title": "Avène Cicalfate+ Remodeling Scar Gel 40ml",
+   "product_id": "16165710954836",
+   "variant_id": "59130509689172",
+   "inventory_item_id": "60139969806676",
+   "status": "done",
+   "handle": "avene-cicalfate-remodeling-scar-gel-40ml",
+   "prod_row": 2496
+  },
+  {
+   "barcode": "3282770146394",
+   "title": "Avène Cleanance Aqua-Gel 50ml",
+   "product_id": "16165710987604",
+   "variant_id": "59130509721940",
+   "inventory_item_id": "60139969839444",
+   "status": "done",
+   "handle": "avene-cleanance-aqua-gel-50ml",
+   "prod_row": 2497
+  },
+  {
+   "barcode": "3282770139204",
+   "title": "Avène Cleanance Cleansing Gel 200ml",
+   "product_id": "16165711610196",
+   "variant_id": "59130510344532",
+   "inventory_item_id": "60139970462036",
+   "status": "done",
+   "handle": "avene-cleanance-cleansing-gel-200ml",
+   "prod_row": 2498
+  },
+  {
+   "barcode": "3282770153200",
+   "title": "Avène Hyaluron Activ B3 Multi-Intensive Night Cream 40ml",
+   "product_id": "16165711642964",
+   "variant_id": "59130510377300",
+   "inventory_item_id": "60139970494804",
+   "status": "done",
+   "handle": "avene-hyaluron-activ-b3-multi-intensive-night-cream-40ml",
+   "prod_row": 2499
+  },
+  {
+   "barcode": "3282770203493",
+   "title": "Avène Hydrance Aqua-Gel Moisturiser 50ml",
+   "product_id": "16165711675732",
+   "variant_id": "59130510410068",
+   "inventory_item_id": "60139970527572",
+   "status": "done",
+   "handle": "avene-hydrance-aqua-gel-moisturiser-50ml",
+   "prod_row": 2500
+  },
+  {
+   "barcode": "3282779003131",
+   "title": "Avène Thermal Spring Water Spray 300ml",
+   "product_id": "16165711708500",
+   "variant_id": "59130510442836",
+   "inventory_item_id": "60139970560340",
+   "status": "done",
+   "handle": "avene-thermal-spring-water-spray-300ml",
+   "prod_row": 2501
+  },
+  {
+   "barcode": "3282770138801",
+   "title": "Avène Tolérance Control Soothing Skin Recovery Cream 40ml",
+   "product_id": "16165711741268",
+   "variant_id": "59130510475604",
+   "inventory_item_id": "60139970593108",
+   "status": "done",
+   "handle": "avene-tolerance-control-soothing-skin-recovery-cream-40ml",
+   "prod_row": 2502
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3423222106140",
+   "title": "Zadig & Voltaire This Is Really Her! Eau de Parfum Intense 50ml",
+   "reason": "Base notes conflict between retailer note lists (labdanum, patchouli, sandalwood: TPS + Sephora) and brand description text / Woolworths (honey, patchouli, vanilla) – honey/vanilla used; EAN not found online."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "FLOZ (runtime, build.py only)": {
+   "40": "1.35 fl oz",
+   "300": "10.1 fl oz"
+  }
+ },
+ "errors": [],
+ "observations": [
+  "Z&V titles use the retail names 'Eau de Parfum Intense' / 'Eau de Toilette Intense' (supplier says EDP/EDT); Form column kept as supplier form.",
+  "Existing TAXON keys reused: body-lotion hb-3-2-9-10 for the scar gel, face-toner hb-3-2-9-17-2 for Thermal Spring Water, face-cleanser, face-moisturizer.",
+  "Age-group left off scar gel, cleansing gel, Thermal Water and Tolérance Control (sources say they suit children/teens/babies).",
+  "Web fetch hourly limit was hit once mid-research; resumed after reset."
+ ]
+}

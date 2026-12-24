@@ -1,0 +1,125 @@
+{
+ "created": [
+  {
+   "barcode": "8809732914423",
+   "title": "Mixsoon Hyaluronic Acid Toner Pad 80 Pads",
+   "product_id": "16165729108308",
+   "variant_id": "59130753384788",
+   "inventory_item_id": "60140213502292",
+   "status": "done",
+   "handle": "mixsoon-hyaluronic-acid-toner-pad-80-pads",
+   "prod_row": 2549
+  },
+  {
+   "barcode": "8809732910890",
+   "title": "Mixsoon Master Serum 60ml",
+   "product_id": "16165729173844",
+   "variant_id": "59130753515860",
+   "inventory_item_id": "60140213633364",
+   "status": "done",
+   "handle": "mixsoon-master-serum-60ml",
+   "prod_row": 2550
+  },
+  {
+   "barcode": "8809732915413",
+   "title": "Mixsoon PDRN Collagen Cream 50ml",
+   "product_id": "16165729206612",
+   "variant_id": "59130753548628",
+   "inventory_item_id": "60140213666132",
+   "status": "done",
+   "handle": "mixsoon-pdrn-collagen-cream-50ml",
+   "prod_row": 2551
+  },
+  {
+   "barcode": "8809732915390",
+   "title": "Mixsoon PDRN Collagen Eye Serum 20ml",
+   "product_id": "16165729272148",
+   "variant_id": "59130753679700",
+   "inventory_item_id": "60140213797204",
+   "status": "done",
+   "handle": "mixsoon-pdrn-collagen-eye-serum-20ml",
+   "prod_row": 2552
+  },
+  {
+   "barcode": "8809732915383",
+   "title": "Mixsoon PDRN Collagen Gel Cleanser 100ml",
+   "product_id": "16165729304916",
+   "variant_id": "59130753712468",
+   "inventory_item_id": "60140213829972",
+   "status": "done",
+   "handle": "mixsoon-pdrn-collagen-gel-cleanser-100ml",
+   "prod_row": 2553
+  },
+  {
+   "barcode": "8809732915406",
+   "title": "Mixsoon PDRN Collagen Serum 30ml",
+   "product_id": "16165731008852",
+   "variant_id": "59130761576788",
+   "inventory_item_id": "60140221694292",
+   "status": "done",
+   "handle": "mixsoon-pdrn-collagen-serum-30ml",
+   "prod_row": 2554
+  },
+  {
+   "barcode": "8809732916311",
+   "title": "Mixsoon PDRN Collagen Tinted Moisturiser 50ml – 10 Ease",
+   "product_id": "16165731041620",
+   "variant_id": "59130761609556",
+   "inventory_item_id": "60140221727060",
+   "status": "done",
+   "handle": "mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease",
+   "prod_row": 2555
+  },
+  {
+   "barcode": "8809732912504",
+   "title": "Mixsoon Premium Centella Asiatica Cream 50ml",
+   "product_id": "16165731107156",
+   "variant_id": "59130761904468",
+   "inventory_item_id": "60140222021972",
+   "status": "done",
+   "handle": "mixsoon-premium-centella-asiatica-cream-50ml",
+   "prod_row": 2556
+  },
+  {
+   "barcode": "8809732912580",
+   "title": "Mixsoon Premium Centella Asiatica Serum 50ml",
+   "product_id": "16165731172692",
+   "variant_id": "59130762199380",
+   "inventory_item_id": "60140222054740",
+   "status": "done",
+   "handle": "mixsoon-premium-centella-asiatica-serum-50ml",
+   "prod_row": 2557
+  },
+  {
+   "barcode": "8809732910289",
+   "title": "Mixsoon Soondy Centella Asiatica Essence 100ml",
+   "product_id": "16165731205460",
+   "variant_id": "59130762232148",
+   "inventory_item_id": "60140222349652",
+   "status": "needs-review",
+   "handle": "mixsoon-soondy-centella-asiatica-essence-100ml",
+   "prod_row": 2558
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8809732910289",
+   "title": "Mixsoon Soondy Centella Asiatica Essence 100ml",
+   "reason": "Three-ingredient INCI (water, butylene glycol, centella asiatica extract) used in the copy comes from Beauty Bay only; Superdrug confirms the 100% centella extract claim but gives no INCI – check the pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": "No new IDs. Used lib values: TAXON face-toner (toner pad), face-serum (Master Serum, PDRN Serum, Premium Serum, Soondy Essence), face-moisturizer (PDRN Cream, Tinted Moisturiser, Premium Cream), eye-cream (Eye Serum), face-cleanser (Gel Cleanser); MO product-form Liquid/Gel/Cream, age-group Adults; BRAND_COL Mixsoon 742254346580. No sunscreen/makeup-remover items, so no target-gender removal was needed; face-toner item got no target-gender/age-group (lib skips it)."
+ },
+ "errors": [],
+ "warnings": [
+  "Titles that differ from supplier name: toner pad titled \"Mixsoon Hyaluronic Acid Toner Pad 80 Pads\" (pattern of e38/e39; 180ml in size column/specs); tinted moisturiser titled \"Mixsoon PDRN Collagen Tinted Moisturiser 50ml – 10 Ease\" (shade name Ease from 2 sources, UK spelling).",
+  "EAN not confirmed on any page for 8809732914423 (toner pad), 8809732916311 (tinted moisturiser), 8809732912504 (Premium Cream) – identity by name/size(/shade).",
+  "Supplier form Face Toner kept in sheet column G for Premium Centella Serum and Soondy Essence (listed as serum/essence in Shopify, face-serum taxonomy).",
+  "Daily Plan J placeholder \"planned – bulk run 24/12\" replaced with \"drafted\" as instructed."
+ ]
+}

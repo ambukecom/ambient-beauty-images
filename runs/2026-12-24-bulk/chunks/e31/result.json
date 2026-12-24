@@ -1,0 +1,132 @@
+{
+ "created": [
+  {
+   "barcode": "8435474425776",
+   "title": "The Olphactory Wandering Goji Black Tea Diffuser 500ml",
+   "product_id": "16165709185364",
+   "variant_id": "59130505036116",
+   "inventory_item_id": "60139965153620",
+   "status": "done",
+   "handle": "the-olphactory-wandering-goji-black-tea-diffuser-500ml",
+   "prod_row": 2467
+  },
+  {
+   "barcode": "8435474415999",
+   "title": "The Olphactory Wandering Goji Black Tea Reed Diffuser 250ml",
+   "product_id": "16165709218132",
+   "variant_id": "59130505068884",
+   "inventory_item_id": "60139965186388",
+   "status": "needs-review",
+   "handle": "the-olphactory-wandering-goji-black-tea-reed-diffuser-250ml",
+   "prod_row": 2468
+  },
+  {
+   "barcode": "8435474425219",
+   "title": "The Olphactory Wandering Goji Black Tea Scented Candle 135g",
+   "product_id": "16165709250900",
+   "variant_id": "59130505101652",
+   "inventory_item_id": "60139965219156",
+   "status": "needs-review",
+   "handle": "the-olphactory-wandering-goji-black-tea-scented-candle-135g",
+   "prod_row": 2469
+  },
+  {
+   "barcode": "8435474425332",
+   "title": "The Olphactory Wandering Goji Black Tea Scented Candle 360g",
+   "product_id": "16165709283668",
+   "variant_id": "59130505134420",
+   "inventory_item_id": "60139965251924",
+   "status": "done",
+   "handle": "the-olphactory-wandering-goji-black-tea-scented-candle-360g",
+   "prod_row": 2470
+  },
+  {
+   "barcode": "3760294350546",
+   "title": "The Woods Collection Eden Eau de Parfum 100ml",
+   "product_id": "16165709316436",
+   "variant_id": "59130505167188",
+   "inventory_item_id": "60139965284692",
+   "status": "done",
+   "handle": "the-woods-collection-eden-eau-de-parfum-100ml",
+   "prod_row": 2471
+  },
+  {
+   "barcode": "3760294350539",
+   "title": "The Woods Collection Green Walk Eau de Parfum 100ml",
+   "product_id": "16165710332244",
+   "variant_id": "59130508640596",
+   "inventory_item_id": "60139968758100",
+   "status": "done",
+   "handle": "the-woods-collection-green-walk-eau-de-parfum-100ml",
+   "prod_row": 2472
+  },
+  {
+   "barcode": "3760294350553",
+   "title": "The Woods Collection Moonlight Eau de Parfum 100ml",
+   "product_id": "16165710397780",
+   "variant_id": "59130508771668",
+   "inventory_item_id": "60139968889172",
+   "status": "done",
+   "handle": "the-woods-collection-moonlight-eau-de-parfum-100ml",
+   "prod_row": 2473
+  },
+  {
+   "barcode": "3760294350621",
+   "title": "The Woods Collection Natural Bloom Eau de Parfum 100ml Gift Set with 5ml Travel Spray",
+   "product_id": "16165710430548",
+   "variant_id": "59130508804436",
+   "inventory_item_id": "60139968921940",
+   "status": "done",
+   "handle": "the-woods-collection-natural-bloom-eau-de-parfum-100ml-gift-set-with-5ml-travel-spray",
+   "prod_row": 2474
+  },
+  {
+   "barcode": "3760294351390",
+   "title": "The Woods Collection Natural Eclipse Eau de Parfum 100ml Gift Set with 5ml Eau de Parfum",
+   "product_id": "16165710496084",
+   "variant_id": "59130508968276",
+   "inventory_item_id": "60139969085780",
+   "status": "needs-review",
+   "handle": "the-woods-collection-natural-eclipse-eau-de-parfum-100ml-gift-set-with-5ml-eau-de-parfum",
+   "prod_row": 2475
+  },
+  {
+   "barcode": "3760294350713",
+   "title": "The Woods Collection Panorama Eau de Parfum 100ml",
+   "product_id": "16165710561620",
+   "variant_id": "59130509033812",
+   "inventory_item_id": "60139969151316",
+   "status": "done",
+   "handle": "the-woods-collection-panorama-eau-de-parfum-100ml",
+   "prod_row": 2476
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474415999",
+   "title": "The Olphactory Wandering Goji Black Tea Reed Diffuser 250ml",
+   "reason": "250ml size/EAN not found online; scent and reed format taken from same-scent 100ml (TJ Hughes) and 500ml (Notino/aio.lv) diffusers."
+  },
+  {
+   "barcode": "8435474425219",
+   "title": "The Olphactory Wandering Goji Black Tea Scented Candle 135g",
+   "reason": "135g size/EAN not found online; only goji berries + black tea confirmed (200g candle at Notino + makeup.ie); wax/burn time not stated."
+  },
+  {
+   "barcode": "3760294351390",
+   "title": "The Woods Collection Natural Eclipse Eau de Parfum 100ml Gift Set with 5ml Eau de Parfum",
+   "reason": "Gift set EAN not found online; contents (100ml + 5ml EDP) from supplier name only. Notes confirmed by Ferwer + Parfum-Centrum."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "GPC": {
+   "home-fragrance": 592
+  }
+ },
+ "errors": [],
+ "notes": "Home fragrance (The Olphactory) listed as category 'Bath & Body' (product type Bath & Body; taxonomy hg-3-40-7 Reed Diffusers / hg-3-40-2 Candles) per e25–e29 precedent; reed diffusers: target-gender & fragrance metafields dropped, GPC 592; candles: Google metafields only, GPC 588. The Woods Collection EDPs/gift sets listed as normal Fragrances (Unisex Fragrances, hb-3-2-8). Drafts Stock column D = 'Fragrance' (supplier category). Brand collections 742254707028 / 742254739796 joined. Daily Plan J was pre-filled 'planned – bulk run 24/12' and was replaced with 'drafted' as the brief instructs."
+}

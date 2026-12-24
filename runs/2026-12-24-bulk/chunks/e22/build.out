@@ -1,0 +1,13 @@
+63 148 done Revlon Fire & Ice Eau de Cologne 50ml
+64 153 done Revlon Jean Naté After Bath Splash 887ml
+60 154 done Rituals Amsterdam Collection Home Perfume 200ml
+57 153 done Roberto Cavalli Eau de Parfum 75ml
+67 155 done Roberto Cavalli Paradiso Azzurro Eau de Parfum 75ml
+65 152 done Roberto Cavalli Paradiso Rosa Eau de Parfum 75ml
+Revlon Fire & Ice Eau de Cologne 50ml | 63 148
+Revlon Jean Naté After Bath Splash 887ml | 64 153
+Rituals Amsterdam Collection Home Perfume 200ml | 60 154
+Roberto Cavalli Eau de Parfum 75ml | 57 153
+Roberto Cavalli Paradiso Azzurro Eau de Parfum 75ml | 67 155
+Roberto Cavalli Paradiso Rosa Eau de Parfum 75ml | 65 152
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

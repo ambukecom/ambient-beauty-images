@@ -1,0 +1,21 @@
+70 140 done Mixsoon Hyaluronic Acid Toner Pad 80 Pads
+64 145 done Mixsoon Master Serum 60ml
+62 146 done Mixsoon PDRN Collagen Cream 50ml
+70 148 done Mixsoon PDRN Collagen Eye Serum 20ml
+69 155 done Mixsoon PDRN Collagen Gel Cleanser 100ml
+65 147 done Mixsoon PDRN Collagen Serum 30ml
+70 146 done Mixsoon PDRN Collagen Tinted Moisturiser 50ml – 10 Ease
+65 149 done Mixsoon Premium Centella Asiatica Cream 50ml
+66 146 done Mixsoon Premium Centella Asiatica Serum 50ml
+69 152 needs-review Mixsoon Soondy Centella Asiatica Essence 100ml
+Mixsoon Hyaluronic Acid Toner Pad 80 Pads | 70 140
+Mixsoon Master Serum 60ml | 64 145
+Mixsoon PDRN Collagen Cream 50ml | 62 146
+Mixsoon PDRN Collagen Eye Serum 20ml | 70 148
+Mixsoon PDRN Collagen Gel Cleanser 100ml | 69 155
+Mixsoon PDRN Collagen Serum 30ml | 65 147
+Mixsoon PDRN Collagen Tinted Moisturiser 50ml – 10 Ease | 70 146
+Mixsoon Premium Centella Asiatica Cream 50ml | 65 149
+Mixsoon Premium Centella Asiatica Serum 50ml | 66 146
+Mixsoon Soondy Centella Asiatica Essence 100ml | 69 152
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

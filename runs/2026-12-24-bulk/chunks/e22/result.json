@@ -1,0 +1,82 @@
+{
+ "created": [
+  {
+   "barcode": "0309973112018",
+   "title": "Revlon Fire & Ice Eau de Cologne 50ml",
+   "product_id": "16165673697620",
+   "variant_id": "59130057687380",
+   "inventory_item_id": "60139517608276",
+   "status": "done",
+   "handle": "revlon-fire-ice-eau-de-cologne-50ml",
+   "prod_row": 2388
+  },
+  {
+   "barcode": "0309979845507",
+   "title": "Revlon Jean Naté After Bath Splash 887ml",
+   "product_id": "16165673763156",
+   "variant_id": "59130057752916",
+   "inventory_item_id": "60139517673812",
+   "status": "done",
+   "handle": "revlon-jean-nate-after-bath-splash-887ml",
+   "prod_row": 2389
+  },
+  {
+   "barcode": "8719134194296",
+   "title": "Rituals Amsterdam Collection Home Perfume 200ml",
+   "product_id": "16165673795924",
+   "variant_id": "59130057785684",
+   "inventory_item_id": "60139517706580",
+   "status": "done",
+   "handle": "rituals-amsterdam-collection-home-perfume-200ml",
+   "prod_row": 2390
+  },
+  {
+   "barcode": "3607345730738",
+   "title": "Roberto Cavalli Eau de Parfum 75ml",
+   "product_id": "16165674320212",
+   "variant_id": "59130058342740",
+   "inventory_item_id": "60139518263636",
+   "status": "done",
+   "handle": "roberto-cavalli-eau-de-parfum-75ml",
+   "prod_row": 2391
+  },
+  {
+   "barcode": "3614220940991",
+   "title": "Roberto Cavalli Paradiso Azzurro Eau de Parfum 75ml",
+   "product_id": "16165674352980",
+   "variant_id": "59130058375508",
+   "inventory_item_id": "60139518296404",
+   "status": "done",
+   "handle": "roberto-cavalli-paradiso-azzurro-eau-de-parfum-75ml",
+   "prod_row": 2392
+  },
+  {
+   "barcode": "8052464898206",
+   "title": "Roberto Cavalli Paradiso Rosa Eau de Parfum 75ml",
+   "product_id": "16165674385748",
+   "variant_id": "59130058408276",
+   "inventory_item_id": "60139518329172",
+   "status": "done",
+   "handle": "roberto-cavalli-paradiso-rosa-eau-de-parfum-75ml",
+   "prod_row": 2393
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {
+   "air-freshener": "hg-3-40-1"
+  },
+  "GPC": {
+   "home-fragrance": 592
+  },
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J2279:J2284 held the placeholder 'planned – bulk run 24/12'; replaced with 'drafted' as other workers did for their rows.",
+  "Rituals room spray: cat_name Bath & Body (c13 home-fragrance precedent), taxonomy Air Fresheners hg-3-40-1, shopify category metafields omitted (Google metafields only); Drafts sheet category 'Bath & Body'.",
+  "Jean Naté: product-form Liquid, dispenser-type omitted (splash bottle)."
+ ]
+}

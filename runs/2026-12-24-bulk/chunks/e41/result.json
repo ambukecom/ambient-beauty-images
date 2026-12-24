@@ -1,0 +1,108 @@
+{
+ "created": [
+  {
+   "barcode": "8809732912528",
+   "title": "Mixsoon Soybean Milk Serum 50ml",
+   "product_id": "16165726224724",
+   "variant_id": "59130728382804",
+   "inventory_item_id": "60140188500308",
+   "status": "done",
+   "handle": "mixsoon-soybean-milk-serum-50ml",
+   "prod_row": 2559
+  },
+  {
+   "barcode": "0729238149533",
+   "title": "Shiseido Benefiance Wrinkle Smoothing Cream 50ml",
+   "product_id": "16165726323028",
+   "variant_id": "59130729759060",
+   "inventory_item_id": "60140189876564",
+   "status": "done",
+   "handle": "shiseido-benefiance-wrinkle-smoothing-cream-50ml",
+   "prod_row": 2560
+  },
+  {
+   "barcode": "0729238155800",
+   "title": "Shiseido Benefiance Wrinkle Smoothing Contour Serum 30ml",
+   "product_id": "16165726388564",
+   "variant_id": "59130729824596",
+   "inventory_item_id": "60140189942100",
+   "status": "done",
+   "handle": "shiseido-benefiance-wrinkle-smoothing-contour-serum-30ml",
+   "prod_row": 2561
+  },
+  {
+   "barcode": "0729238143487",
+   "title": "Shiseido Firming Massage Mask 50ml",
+   "product_id": "16165726454100",
+   "variant_id": "59130730381652",
+   "inventory_item_id": "60140189974868",
+   "status": "done",
+   "handle": "shiseido-firming-massage-mask-50ml",
+   "prod_row": 2562
+  },
+  {
+   "barcode": "0768614143857",
+   "title": "Shiseido Men Cleansing Foam 125ml",
+   "product_id": "16165726519636",
+   "variant_id": "59130730447188",
+   "inventory_item_id": "60140190564692",
+   "status": "done",
+   "handle": "shiseido-men-cleansing-foam-125ml",
+   "prod_row": 2563
+  },
+  {
+   "barcode": "0729238171541",
+   "title": "Shiseido Men Energising Moisturiser Extra Light Fluid 100ml",
+   "product_id": "16165728485716",
+   "variant_id": "59130751713620",
+   "inventory_item_id": "60140211831124",
+   "status": "done",
+   "handle": "shiseido-men-energising-moisturiser-extra-light-fluid-100ml",
+   "prod_row": 2564
+  },
+  {
+   "barcode": "0729238143944",
+   "title": "Shiseido Men Hydro Master Gel 75ml",
+   "product_id": "16165728551252",
+   "variant_id": "59130751910228",
+   "inventory_item_id": "60140212027732",
+   "status": "done",
+   "handle": "shiseido-men-hydro-master-gel-75ml",
+   "prod_row": 2565
+  },
+  {
+   "barcode": "0768614143819",
+   "title": "Shiseido Men Moisturising Recovery Cream 50ml",
+   "product_id": "16165728616788",
+   "variant_id": "59130751975764",
+   "inventory_item_id": "60140212093268",
+   "status": "done",
+   "handle": "shiseido-men-moisturising-recovery-cream-50ml",
+   "prod_row": 2566
+  },
+  {
+   "barcode": "0729238184107",
+   "title": "Shiseido Men Total Revitalizer Eye Cream 15ml",
+   "product_id": "16165728682324",
+   "variant_id": "59130752172372",
+   "inventory_item_id": "60140212289876",
+   "status": "done",
+   "handle": "shiseido-men-total-revitalizer-eye-cream-15ml",
+   "prod_row": 2567
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": "No new IDs. Used lib TAXON face-serum, face-moisturizer, face-mask, face-cleanser, eye-cream; MO product-form Cream/Liquid/Foam/Lotion/Gel; BRAND_COL Mixsoon 742254346580, Shiseido 716536873300. Eye Creams (hb-3-2-9-19) rejects age-group – dropped at runtime for the eye cream."
+ },
+ "errors": [],
+ "warnings": [
+  "Eye Creams hb-3-2-9-19 rejected age-group metafield (owner subtype) – retried without it, OK.",
+  "EAN not seen on any page for Men Cleansing Foam 0768614143857, Men Hydro Master Gel 0729238143944 (Notino image shows 768614143949), Men Moisturising Recovery Cream 0768614143819 – identity by name/size; these older Shiseido Men lines and the Firming Massage Mask are marked discontinued by several retailers.",
+  "Titles differ from supplier names: Benefiance '...Contour Serum 30ml' (supplier 'Wrinkle Smoothing Serum'), 'Men Energising Moisturiser Extra Light Fluid' (UK spelling), 'Men Total Revitalizer Eye Cream 15ml' (added 'Cream'). Mixsoon Soybean Milk Serum form written as 'Face Serum' (supplier said Face Cream)."
+ ]
+}

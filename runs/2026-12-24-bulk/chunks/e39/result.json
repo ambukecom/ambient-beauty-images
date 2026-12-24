@@ -1,0 +1,122 @@
+{
+ "created": [
+  {
+   "barcode": "8809732914393",
+   "title": "Mixsoon Centella Cleansing Water 300ml",
+   "product_id": "16165701124436",
+   "variant_id": "59130326155604",
+   "inventory_item_id": "60139785486676",
+   "status": "done",
+   "handle": "mixsoon-centella-cleansing-water-300ml",
+   "prod_row": 2539
+  },
+  {
+   "barcode": "8809732910791",
+   "title": "Mixsoon Centella Sun Cream SPF50+ PA++++ 50g",
+   "product_id": "16165701157204",
+   "variant_id": "59130326188372",
+   "inventory_item_id": "60139786305876",
+   "status": "done",
+   "handle": "mixsoon-centella-sun-cream-spf50-pa-50g",
+   "prod_row": 2540
+  },
+  {
+   "barcode": "8809732915154",
+   "title": "Mixsoon Cica Hyal Deep Soothing Cream 50ml",
+   "product_id": "16165701255508",
+   "variant_id": "59130327302484",
+   "inventory_item_id": "60139786371412",
+   "status": "done",
+   "handle": "mixsoon-cica-hyal-deep-soothing-cream-50ml",
+   "prod_row": 2541
+  },
+  {
+   "barcode": "8809732914317",
+   "title": "Mixsoon Collagen Cleansing Balm 50ml",
+   "product_id": "16165701321044",
+   "variant_id": "59130327368020",
+   "inventory_item_id": "60139787485524",
+   "status": "done",
+   "handle": "mixsoon-collagen-cleansing-balm-50ml",
+   "prod_row": 2542
+  },
+  {
+   "barcode": "8809732914843",
+   "title": "Mixsoon Collagen Glass Skin Mask 80ml",
+   "product_id": "16165702533460",
+   "variant_id": "59130358202708",
+   "inventory_item_id": "60139818320212",
+   "status": "done",
+   "handle": "mixsoon-collagen-glass-skin-mask-80ml",
+   "prod_row": 2543
+  },
+  {
+   "barcode": "8809732914416",
+   "title": "Mixsoon Collagen Toner Pad 110 Pads",
+   "product_id": "16165702566228",
+   "variant_id": "59130358235476",
+   "inventory_item_id": "60139818352980",
+   "status": "done",
+   "handle": "mixsoon-collagen-toner-pad-110-pads",
+   "prod_row": 2544
+  },
+  {
+   "barcode": "8809732913945",
+   "title": "Mixsoon Galactomyces Ferment Essence 30ml",
+   "product_id": "16165702631764",
+   "variant_id": "59130358563156",
+   "inventory_item_id": "60139818680660",
+   "status": "done",
+   "handle": "mixsoon-galactomyces-ferment-essence-30ml",
+   "prod_row": 2545
+  },
+  {
+   "barcode": "8809732910135",
+   "title": "Mixsoon Galactomyces Toner 300ml",
+   "product_id": "16165703483732",
+   "variant_id": "59130370949460",
+   "inventory_item_id": "60139831066964",
+   "status": "done",
+   "handle": "mixsoon-galactomyces-toner-300ml",
+   "prod_row": 2546
+  },
+  {
+   "barcode": "8809732910760",
+   "title": "Mixsoon Glacier Water Hyaluronic Acid Serum 300ml",
+   "product_id": "16165703516500",
+   "variant_id": "59130370982228",
+   "inventory_item_id": "60139831099732",
+   "status": "done",
+   "handle": "mixsoon-glacier-water-hyaluronic-acid-serum-300ml",
+   "prod_row": 2547
+  },
+  {
+   "barcode": "8809732911613",
+   "title": "Mixsoon H.C.T. Bubble Cleanser 150ml",
+   "product_id": "16165703549268",
+   "variant_id": "59130371014996",
+   "inventory_item_id": "60139831132500",
+   "status": "needs-review",
+   "handle": "mixsoon-hct-bubble-cleanser-150ml",
+   "prod_row": 2548
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8809732911613",
+   "title": "Mixsoon H.C.T. Bubble Cleanser 150ml",
+   "reason": "NEEDS REVIEW: key ingredients only confirmed by one page – Superdrug marketplace INCI lists salicylic acid (5,000ppm), tea tree, houttuynia (heartleaf) and centella extracts and citric acid (AHA/BHA); Dodoskin lists no ingredients and a second ingredient page could not be read (web-fetch limit). Ingredients and the meaning of 'H.C.T.' left out of the copy – please confirm from the pack and add a Key Ingredients section."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Taxonomies used from lib: makeup-remover, sunscreen, face-moisturizer, face-cleanser, face-mask, face-toner, face-serum (no new TAXON/MO/BRAND_COL ids; Mixsoon brand collection already in BRAND_COL).",
+  "target-gender metafield removed for sunscreen and makeup-remover items at runtime (lib.metafields() does not exclude them)."
+ ]
+}

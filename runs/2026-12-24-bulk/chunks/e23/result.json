@@ -1,0 +1,89 @@
+{
+ "created": [
+  {
+   "barcode": "8032529114076",
+   "title": "Salvatore Ferragamo Incanto Charms Eau de Toilette 100ml",
+   "product_id": "16165672157524",
+   "variant_id": "59130047103316",
+   "inventory_item_id": "60139507024212",
+   "status": "done",
+   "handle": "salvatore-ferragamo-incanto-charms-eau-de-toilette-100ml",
+   "prod_row": 2394
+  },
+  {
+   "barcode": "0810912039568",
+   "title": "Sol de Janeiro Cheirosa '40 Jelly Perfume Balm 4g",
+   "product_id": "16165672288596",
+   "variant_id": "59130049364308",
+   "inventory_item_id": "60139507319124",
+   "status": "done",
+   "handle": "sol-de-janeiro-cheirosa-40-jelly-perfume-balm-4g",
+   "prod_row": 2395
+  },
+  {
+   "barcode": "0810912039544",
+   "title": "Sol de Janeiro Cheirosa '62 Jelly Perfume Balm 4g",
+   "product_id": "16165672354132",
+   "variant_id": "59130049528148",
+   "inventory_item_id": "60139509449044",
+   "status": "done",
+   "handle": "sol-de-janeiro-cheirosa-62-jelly-perfume-balm-4g",
+   "prod_row": 2396
+  },
+  {
+   "barcode": "0810912039605",
+   "title": "Sol de Janeiro Cheirosa '68 Jelly Perfume Balm 4g",
+   "product_id": "16165672452436",
+   "variant_id": "59130051363156",
+   "inventory_item_id": "60139509514580",
+   "status": "done",
+   "handle": "sol-de-janeiro-cheirosa-68-jelly-perfume-balm-4g",
+   "prod_row": 2397
+  },
+  {
+   "barcode": "6298042001381",
+   "title": "Street Origins Cape Town Grace Eau de Parfum 75ml",
+   "product_id": "16165672550740",
+   "variant_id": "59130052018516",
+   "inventory_item_id": "60139511939412",
+   "status": "done",
+   "handle": "street-origins-cape-town-grace-eau-de-parfum-75ml",
+   "prod_row": 2398
+  },
+  {
+   "barcode": "6290360379777",
+   "title": "Street Origins Oui Belong in Paris Extrait de Parfum 75ml",
+   "product_id": "16165673632084",
+   "variant_id": "59130057621844",
+   "inventory_item_id": "60139517542740",
+   "status": "done",
+   "handle": "street-origins-oui-belong-in-paris-extrait-de-parfum-75ml",
+   "prod_row": 2399
+  },
+  {
+   "barcode": "6290360379852",
+   "title": "Street Origins That's London, Love Extrait de Parfum 75ml",
+   "product_id": "16165673664852",
+   "variant_id": "59130057654612",
+   "inventory_item_id": "60139517575508",
+   "status": "done",
+   "handle": "street-origins-thats-london-love-extrait-de-parfum-75ml",
+   "prod_row": 2400
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "flags": [
+  "Sol de Janeiro Jelly Perfume Balms (3): product-form and dispenser-type metafields left out (store has no Balm/Stick metaobject); tags = vendor, Women, 'Perfume Balm'; unit g; sheet form 'Perfume Balm' (supplier said Eau de Parfum).",
+  "Street Origins That's London, Love: supplier name/form said Eau de Parfum; listed as Extrait de Parfum (Superdrug EAN match + Ferwer + Whatscent; extrait EAN series). Stockfile name kept as supplier's.",
+  "Street Origins Oui Belong in Paris: supplier form said EDP; listed as Extrait (name + sources).",
+  "Street Origins Cape Town Grace: EAN 6298042001381 not found online (fits brand's EDP EAN series) - check box.",
+  "Daily Plan J2285:J2291 contained the placeholder 'planned – bulk run 24/12'; overwritten with 'drafted' as instructed by the brief."
+ ]
+}

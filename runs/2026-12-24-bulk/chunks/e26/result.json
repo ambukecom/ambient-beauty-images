@@ -1,0 +1,139 @@
+{
+ "created": [
+  {
+   "barcode": "8435474426636",
+   "title": "The Olphactory Bliss Green Leaves Scented Candle 360g",
+   "product_id": "16165673435476",
+   "variant_id": "59130057425236",
+   "inventory_item_id": "60139517346132",
+   "status": "done",
+   "handle": "the-olphactory-bliss-green-leaves-scented-candle-360g",
+   "prod_row": 2417
+  },
+  {
+   "barcode": "8435474425813",
+   "title": "The Olphactory Breathe Oxygen Diffuser 500ml",
+   "product_id": "16165673468244",
+   "variant_id": "59130057458004",
+   "inventory_item_id": "60139517378900",
+   "status": "done",
+   "handle": "the-olphactory-breathe-oxygen-diffuser-500ml",
+   "prod_row": 2418
+  },
+  {
+   "barcode": "8435474410017",
+   "title": "The Olphactory Breathe Oxygen Reed Diffuser 100ml",
+   "product_id": "16165673501012",
+   "variant_id": "59130057490772",
+   "inventory_item_id": "60139517411668",
+   "status": "needs-review",
+   "handle": "the-olphactory-breathe-oxygen-reed-diffuser-100ml",
+   "prod_row": 2419
+  },
+  {
+   "barcode": "8435474425806",
+   "title": "The Olphactory Bright Orange Cinnamon Diffuser 500ml",
+   "product_id": "16165673533780",
+   "variant_id": "59130057523540",
+   "inventory_item_id": "60139517444436",
+   "status": "done",
+   "handle": "the-olphactory-bright-orange-cinnamon-diffuser-500ml",
+   "prod_row": 2420
+  },
+  {
+   "barcode": "8435474418471",
+   "title": "The Olphactory Bright Orange Cinnamon Home Spray 500ml",
+   "product_id": "16165673566548",
+   "variant_id": "59130057556308",
+   "inventory_item_id": "60139517477204",
+   "status": "done",
+   "handle": "the-olphactory-bright-orange-cinnamon-home-spray-500ml",
+   "prod_row": 2421
+  },
+  {
+   "barcode": "8435474410024",
+   "title": "The Olphactory Bright Orange Cinnamon Reed Diffuser 100ml",
+   "product_id": "16165674484052",
+   "variant_id": "59130058506580",
+   "inventory_item_id": "60139518427476",
+   "status": "done",
+   "handle": "the-olphactory-bright-orange-cinnamon-reed-diffuser-100ml",
+   "prod_row": 2422
+  },
+  {
+   "barcode": "8435474409967",
+   "title": "The Olphactory Bright Orange Cinnamon Reed Diffuser 250ml",
+   "product_id": "16165674516820",
+   "variant_id": "59130058539348",
+   "inventory_item_id": "60139518460244",
+   "status": "done",
+   "handle": "the-olphactory-bright-orange-cinnamon-reed-diffuser-250ml",
+   "prod_row": 2423
+  },
+  {
+   "barcode": "8435474428371",
+   "title": "The Olphactory Bright Orange Cinnamon Scented Candle 135g",
+   "product_id": "16165674549588",
+   "variant_id": "59130058572116",
+   "inventory_item_id": "60139518493012",
+   "status": "needs-review",
+   "handle": "the-olphactory-bright-orange-cinnamon-scented-candle-135g",
+   "prod_row": 2424
+  },
+  {
+   "barcode": "8435474425844",
+   "title": "The Olphactory Cedar Oud Diffuser 500ml",
+   "product_id": "16165674582356",
+   "variant_id": "59130058604884",
+   "inventory_item_id": "60139518525780",
+   "status": "needs-review",
+   "handle": "the-olphactory-cedar-oud-diffuser-500ml",
+   "prod_row": 2425
+  },
+  {
+   "barcode": "8435474423604",
+   "title": "The Olphactory Cedar Oud Reed Diffuser 100ml",
+   "product_id": "16165674615124",
+   "variant_id": "59130058637652",
+   "inventory_item_id": "60139518558548",
+   "status": "needs-review",
+   "handle": "the-olphactory-cedar-oud-reed-diffuser-100ml",
+   "prod_row": 2426
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474410017",
+   "title": "The Olphactory Breathe Oxygen Reed Diffuser 100ml",
+   "reason": "Notes: TJ Hughes 100ml page (EAN match) gives a different pyramid from the agreed Breathe Oxygen pyramid (TJ 500ml + makeup.uk) used in the listing; check the 100ml pack."
+  },
+  {
+   "barcode": "8435474428371",
+   "title": "The Olphactory Bright Orange Cinnamon Scented Candle 135g",
+   "reason": "Notes: only TJ Hughes describes this candle and its 135g/360g pages disagree; no second source, so listing uses only orange + cinnamon from the name."
+  },
+  {
+   "barcode": "8435474425844",
+   "title": "The Olphactory Cedar Oud Diffuser 500ml",
+   "reason": "Note tiers conflict between TJ Hughes and makeup.uk; listing shows only the notes both name (in makeup.uk order); check the pack."
+  },
+  {
+   "barcode": "8435474423604",
+   "title": "The Olphactory Cedar Oud Reed Diffuser 100ml",
+   "reason": "Note tiers conflict between TJ Hughes and makeup.uk; listing shows only the notes both name (in makeup.uk order); check the pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "air-freshener": "hg-3-40-1"
+  },
+  "GPC": {
+   "home-fragrance": 592
+  },
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": "Home fragrance listed as Shopify category Bath & Body (precedent 12/13 b4, 23/12 c13/d26); Products C = Bath & Body, Drafts Stock D = Fragrance (supplier tab). Supplier forms Atomiser/Room Spray corrected to Reed Diffuser in Products G where the product is a reed diffuser. Reed diffuser/candle/air freshener categories: no shopify target-gender/fragrance metafields set, only Google Shopping metafields. Titles = supplier names exactly. Store automation added new-arrival smart collection 739301753172 (ignored)."
+}

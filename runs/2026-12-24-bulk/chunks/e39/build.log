@@ -1,0 +1,11 @@
+Mixsoon Centella Cleansing Water 300ml | 62 152
+Mixsoon Centella Sun Cream SPF50+ PA++++ 50g | 67 141
+Mixsoon Cica Hyal Deep Soothing Cream 50ml | 65 145
+Mixsoon Collagen Cleansing Balm 50ml | 61 148
+Mixsoon Collagen Glass Skin Mask 80ml | 63 147
+Mixsoon Collagen Toner Pad 110 Pads | 60 148
+Mixsoon Galactomyces Ferment Essence 30ml | 63 150
+Mixsoon Galactomyces Toner 300ml | 60 143
+Mixsoon Glacier Water Hyaluronic Acid Serum 300ml | 67 155
+Mixsoon H.C.T. Bubble Cleanser 150ml | 60 142
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

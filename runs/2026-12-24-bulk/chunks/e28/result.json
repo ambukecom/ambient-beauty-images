@@ -1,0 +1,133 @@
+{
+ "created": [
+  {
+   "barcode": "8435474418495",
+   "title": "The Olphactory Further Verbena Home Spray 500ml",
+   "product_id": "16165670814036",
+   "variant_id": "59130030522708",
+   "inventory_item_id": "60139490443604",
+   "status": "needs-review",
+   "handle": "the-olphactory-further-verbena-home-spray-500ml",
+   "prod_row": 2437
+  },
+  {
+   "barcode": "8435474410048",
+   "title": "The Olphactory Further Verbena Reed Diffuser 100ml",
+   "product_id": "16165670912340",
+   "variant_id": "59130031178068",
+   "inventory_item_id": "60139491098964",
+   "status": "done",
+   "handle": "the-olphactory-further-verbena-reed-diffuser-100ml",
+   "prod_row": 2438
+  },
+  {
+   "barcode": "8435474425189",
+   "title": "The Olphactory Further Verbena Scented Candle 135g",
+   "product_id": "16165673304404",
+   "variant_id": "59130057294164",
+   "inventory_item_id": "60139517215060",
+   "status": "needs-review",
+   "handle": "the-olphactory-further-verbena-scented-candle-135g",
+   "prod_row": 2439
+  },
+  {
+   "barcode": "8435474425790",
+   "title": "The Olphactory Grace Mint Tea Basil Diffuser 500ml",
+   "product_id": "16165673337172",
+   "variant_id": "59130057326932",
+   "inventory_item_id": "60139517247828",
+   "status": "done",
+   "handle": "the-olphactory-grace-mint-tea-basil-diffuser-500ml",
+   "prod_row": 2440
+  },
+  {
+   "barcode": "8435474419768",
+   "title": "The Olphactory Grace Mint Tea Basil Reed Diffuser 100ml",
+   "product_id": "16165673369940",
+   "variant_id": "59130057359700",
+   "inventory_item_id": "60139517280596",
+   "status": "done",
+   "handle": "the-olphactory-grace-mint-tea-basil-reed-diffuser-100ml",
+   "prod_row": 2441
+  },
+  {
+   "barcode": "8435474419775",
+   "title": "The Olphactory Grace Mint Tea Basil Reed Diffuser 250ml",
+   "product_id": "16165674058068",
+   "variant_id": "59130058080596",
+   "inventory_item_id": "60139518001492",
+   "status": "done",
+   "handle": "the-olphactory-grace-mint-tea-basil-reed-diffuser-250ml",
+   "prod_row": 2442
+  },
+  {
+   "barcode": "8435474425868",
+   "title": "The Olphactory Heaven White Lotus Diffuser 500ml",
+   "product_id": "16165674090836",
+   "variant_id": "59130058113364",
+   "inventory_item_id": "60139518034260",
+   "status": "done",
+   "handle": "the-olphactory-heaven-white-lotus-diffuser-500ml",
+   "prod_row": 2443
+  },
+  {
+   "barcode": "8435474428470",
+   "title": "The Olphactory Hilarious Cannabis Diffuser 500ml",
+   "product_id": "16165674123604",
+   "variant_id": "59130058146132",
+   "inventory_item_id": "60139518067028",
+   "status": "needs-review",
+   "handle": "the-olphactory-hilarious-cannabis-diffuser-500ml",
+   "prod_row": 2444
+  },
+  {
+   "barcode": "8435474428531",
+   "title": "The Olphactory Hilarious Cannabis Reed Diffuser 100ml",
+   "product_id": "16165674418516",
+   "variant_id": "59130058441044",
+   "inventory_item_id": "60139518361940",
+   "status": "done",
+   "handle": "the-olphactory-hilarious-cannabis-reed-diffuser-100ml",
+   "prod_row": 2445
+  },
+  {
+   "barcode": "8435474428500",
+   "title": "The Olphactory Hilarious Cannabis Reed Diffuser 250ml",
+   "product_id": "16165674451284",
+   "variant_id": "59130058473812",
+   "inventory_item_id": "60139518394708",
+   "status": "done",
+   "handle": "the-olphactory-hilarious-cannabis-reed-diffuser-250ml",
+   "prod_row": 2446
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474418495",
+   "title": "The Olphactory Further Verbena Home Spray 500ml",
+   "reason": "EAN not found online; room spray vs laundry spray unclear (Rackhams lists a 500ml Further Verbena Laundry Spray); no notes pyramid, verbena only."
+  },
+  {
+   "barcode": "8435474425189",
+   "title": "The Olphactory Further Verbena Scented Candle 135g",
+   "reason": "EAN not found online; 135g size and pyramid only from TJ Hughes; notino 360g Further candle has different pyramid – only verbena, lemon, musk listed."
+  },
+  {
+   "barcode": "8435474428470",
+   "title": "The Olphactory Hilarious Cannabis Diffuser 500ml",
+   "reason": "EAN and 500ml size not found online; format assumed to be 500ml reed diffuser (like Grace/Heaven 500ml EAN matches on aio.lv)."
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "air-freshener": "hg-3-40-1"
+  },
+  "MO": {},
+  "BRAND_COL": {},
+  "GPC": {
+   "home-fragrance": 592
+  }
+ },
+ "errors": []
+}

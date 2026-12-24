@@ -1,0 +1,82 @@
+{
+ "created": [
+  {
+   "barcode": "3137370361336",
+   "title": "Nina Ricci Nina Illusion Eau de Parfum 80ml",
+   "product_id": "16165650891092",
+   "variant_id": "59129902170452",
+   "inventory_item_id": "60139361861972",
+   "status": "done",
+   "handle": "nina-ricci-nina-illusion-eau-de-parfum-80ml",
+   "prod_row": 2236
+  },
+  {
+   "barcode": "3137370359494",
+   "title": "Nina Ricci Nina Le Parfum Eau de Parfum 80ml",
+   "product_id": "16165650956628",
+   "variant_id": "59129902235988",
+   "inventory_item_id": "60139361960276",
+   "status": "done",
+   "handle": "nina-ricci-nina-le-parfum-eau-de-parfum-80ml",
+   "prod_row": 2237
+  },
+  {
+   "barcode": "3137370358916",
+   "title": "Nina Ricci Nina Nature Eau de Toilette 50ml",
+   "product_id": "16165651022164",
+   "variant_id": "59129902301524",
+   "inventory_item_id": "60139362025812",
+   "status": "done",
+   "handle": "nina-ricci-nina-nature-eau-de-toilette-50ml",
+   "prod_row": 2238
+  },
+  {
+   "barcode": "3137370352167",
+   "title": "Nina Ricci Nina Rose Eau de Toilette 50ml",
+   "product_id": "16165651120468",
+   "variant_id": "59129902399828",
+   "inventory_item_id": "60139362124116",
+   "status": "done",
+   "handle": "nina-ricci-nina-rose-eau-de-toilette-50ml",
+   "prod_row": 2239
+  },
+  {
+   "barcode": "3137370352914",
+   "title": "Nina Ricci Nina Rose Garden Eau de Toilette 50ml",
+   "product_id": "16165649416532",
+   "variant_id": "59129900630356",
+   "inventory_item_id": "60139360354644",
+   "status": "done",
+   "handle": "nina-ricci-nina-rose-garden-eau-de-toilette-50ml",
+   "prod_row": 2240
+  },
+  {
+   "barcode": "3137370363125",
+   "title": "Nina Ricci Nina Rouge Crush Eau de Parfum 30ml",
+   "product_id": "16165649449300",
+   "variant_id": "59129900663124",
+   "inventory_item_id": "60139360387412",
+   "status": "done",
+   "handle": "nina-ricci-nina-rouge-crush-eau-de-parfum-30ml",
+   "prod_row": 2241
+  },
+  {
+   "barcode": "3137370351450",
+   "title": "Nina Ricci Nina Rouge Eau de Toilette 50ml Gift Set with Fancy Pink Lipstick",
+   "product_id": "16165649514836",
+   "variant_id": "59129900728660",
+   "inventory_item_id": "60139360452948",
+   "status": "done",
+   "handle": "nina-ricci-nina-rouge-eau-de-toilette-50ml-gift-set-with-fancy-pink-lipstick",
+   "prod_row": 2242
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

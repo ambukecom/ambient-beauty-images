@@ -1,0 +1,72 @@
+{
+ "created": [
+  {
+   "barcode": "3760260450386",
+   "title": "Montale Oudmazing Eau de Parfum 100ml",
+   "product_id": "16165648630100",
+   "variant_id": "59129899843924",
+   "inventory_item_id": "60139359568212",
+   "status": "done",
+   "handle": "montale-oudmazing-eau-de-parfum-100ml",
+   "prod_row": 2214
+  },
+  {
+   "barcode": "3760260451550",
+   "title": "Montale Rose Night Eau de Parfum 100ml",
+   "product_id": "16165648662868",
+   "variant_id": "59129899876692",
+   "inventory_item_id": "60139359600980",
+   "status": "done",
+   "handle": "montale-rose-night-eau-de-parfum-100ml",
+   "prod_row": 2215
+  },
+  {
+   "barcode": "3760260453332",
+   "title": "Montale Soleil de Capri Eau de Parfum 100ml",
+   "product_id": "16165648728404",
+   "variant_id": "59129899942228",
+   "inventory_item_id": "60139359666516",
+   "status": "done",
+   "handle": "montale-soleil-de-capri-eau-de-parfum-100ml",
+   "prod_row": 2216
+  },
+  {
+   "barcode": "3760260453424",
+   "title": "Montale Sweet Oriental Dream Eau de Parfum 100ml",
+   "product_id": "16165650301268",
+   "variant_id": "59129901580628",
+   "inventory_item_id": "60139361304916",
+   "status": "done",
+   "handle": "montale-sweet-oriental-dream-eau-de-parfum-100ml",
+   "prod_row": 2217
+  },
+  {
+   "barcode": "3760260453509",
+   "title": "Montale Vanilla Extasy Eau de Parfum 100ml",
+   "product_id": "16165650334036",
+   "variant_id": "59129901613396",
+   "inventory_item_id": "60139361337684",
+   "status": "done",
+   "handle": "montale-vanilla-extasy-eau-de-parfum-100ml",
+   "prod_row": 2218
+  },
+  {
+   "barcode": "3760260453745",
+   "title": "Montale Wild Pears Eau de Parfum 100ml",
+   "product_id": "16165650366804",
+   "variant_id": "59129901646164",
+   "inventory_item_id": "60139361370452",
+   "status": "done",
+   "handle": "montale-wild-pears-eau-de-parfum-100ml",
+   "prod_row": 2219
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

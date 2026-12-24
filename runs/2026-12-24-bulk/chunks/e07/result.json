@@ -1,0 +1,149 @@
+{
+ "created": [
+  {
+   "barcode": "3534886893120",
+   "title": "Orchid Elation Collection Ambit Eau de Parfum 100ml",
+   "product_id": "16165649088852",
+   "variant_id": "59129900302676",
+   "inventory_item_id": "60139360026964",
+   "status": "done",
+   "handle": "orchid-elation-collection-ambit-eau-de-parfum-100ml",
+   "prod_row": 2253
+  },
+  {
+   "barcode": "3534886893144",
+   "title": "Orchid Elation Collection Dion Eau de Parfum 100ml",
+   "product_id": "16165649154388",
+   "variant_id": "59129900368212",
+   "inventory_item_id": "60139360092500",
+   "status": "needs-review",
+   "handle": "orchid-elation-collection-dion-eau-de-parfum-100ml",
+   "prod_row": 2254
+  },
+  {
+   "barcode": "3534886893151",
+   "title": "Orchid Elation Collection Eloise Eau de Parfum 100ml",
+   "product_id": "16165649187156",
+   "variant_id": "59129900400980",
+   "inventory_item_id": "60139360125268",
+   "status": "needs-review",
+   "handle": "orchid-elation-collection-eloise-eau-de-parfum-100ml",
+   "prod_row": 2255
+  },
+  {
+   "barcode": "3534886893137",
+   "title": "Orchid Elation Collection Forever Eau de Parfum 100ml",
+   "product_id": "16165649219924",
+   "variant_id": "59129900433748",
+   "inventory_item_id": "60139360158036",
+   "status": "done",
+   "handle": "orchid-elation-collection-forever-eau-de-parfum-100ml",
+   "prod_row": 2256
+  },
+  {
+   "barcode": "3534886893113",
+   "title": "Orchid Elation Collection Harvey Eau de Parfum 100ml",
+   "product_id": "16165649318228",
+   "variant_id": "59129900532052",
+   "inventory_item_id": "60139360256340",
+   "status": "needs-review",
+   "handle": "orchid-elation-collection-harvey-eau-de-parfum-100ml",
+   "prod_row": 2257
+  },
+  {
+   "barcode": "3534886893106",
+   "title": "Orchid Elation Collection Lazuli Eau de Parfum 100ml",
+   "product_id": "16165651087700",
+   "variant_id": "59129902367060",
+   "inventory_item_id": "60139362091348",
+   "status": "needs-review",
+   "handle": "orchid-elation-collection-lazuli-eau-de-parfum-100ml",
+   "prod_row": 2258
+  },
+  {
+   "barcode": "6291105874052",
+   "title": "Orchid Elegant Eau de Parfum 100ml",
+   "product_id": "16165651186004",
+   "variant_id": "59129902465364",
+   "inventory_item_id": "60139362189652",
+   "status": "needs-review",
+   "handle": "orchid-elegant-eau-de-parfum-100ml",
+   "prod_row": 2259
+  },
+  {
+   "barcode": "6291105874137",
+   "title": "Orchid Elysium Eau de Parfum 100ml",
+   "product_id": "16165651218772",
+   "variant_id": "59129902498132",
+   "inventory_item_id": "60139362222420",
+   "status": "done",
+   "handle": "orchid-elysium-eau-de-parfum-100ml",
+   "prod_row": 2260
+  },
+  {
+   "barcode": "6291105874373",
+   "title": "Orchid Emotion Eau de Parfum 100ml",
+   "product_id": "16165651251540",
+   "variant_id": "59129902530900",
+   "inventory_item_id": "60139362255188",
+   "status": "needs-review",
+   "handle": "orchid-emotion-eau-de-parfum-100ml",
+   "prod_row": 2261
+  },
+  {
+   "barcode": "6291105873833",
+   "title": "Orchid Erea Eau de Parfum 100ml",
+   "product_id": "16165651284308",
+   "variant_id": "59129902563668",
+   "inventory_item_id": "60139362287956",
+   "status": "needs-review",
+   "handle": "orchid-erea-eau-de-parfum-100ml",
+   "prod_row": 2262
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3534886893144",
+   "title": "Orchid Elation Collection Dion Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no named notes pyramid confirmed"
+  },
+  {
+   "barcode": "3534886893151",
+   "title": "Orchid Elation Collection Eloise Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no notes pyramid found from any source"
+  },
+  {
+   "barcode": "3534886893113",
+   "title": "Orchid Elation Collection Harvey Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: notes not confirmed by 2 sources"
+  },
+  {
+   "barcode": "3534886893106",
+   "title": "Orchid Elation Collection Lazuli Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: tiered notes differ between sources"
+  },
+  {
+   "barcode": "6291105874052",
+   "title": "Orchid Elegant Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no tiered pyramid confirmed"
+  },
+  {
+   "barcode": "6291105874373",
+   "title": "Orchid Emotion Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: sources conflict on notes and gender"
+  },
+  {
+   "barcode": "6291105873833",
+   "title": "Orchid Erea Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no full pyramid; sources disagree on gender"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": "Vendor Orchid / brand collection 742254444884 used for all. No maker beyond brand Orchid named by any source; not confirmed as Gulf Orchid. Daily Plan J was pre-filled planned and was replaced with drafted as the brief specifies."
+}

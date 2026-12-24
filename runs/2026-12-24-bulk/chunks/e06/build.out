@@ -1,0 +1,11 @@
+Orchid Ambero Eau de Parfum 100ml | 58 144
+Orchid Aperol Spritz Eau de Parfum 100ml | 60 150
+Orchid Black & White Collection Element N.06 Eau de Parfum 100ml | 61 155
+Orchid Black and White Collection Element No. 03 Eau de Parfum 100ml | 66 155
+Orchid Black and White Collection Element No. 09 Eau de Parfum 100ml | 66 145
+Orchid Black and White Collection Element No.04 Eau de Parfum 100ml | 64 148
+Orchid Cherish Pour Femme Eau de Parfum 100ml | 62 155
+Orchid Cosmopolitan Eau de Parfum 100ml | 58 147
+Orchid Divine Eau de Parfum 100ml | 59 146
+Orchid Dreamy Day Eau de Parfum 100ml | 53 150
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

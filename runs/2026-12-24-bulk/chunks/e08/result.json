@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "6291105874397",
+   "title": "Orchid Evoke Eau de Parfum 100ml",
+   "product_id": "16165652365652",
+   "variant_id": "59129906921812",
+   "inventory_item_id": "60139366646100",
+   "status": "done",
+   "handle": "orchid-evoke-eau-de-parfum-100ml",
+   "prod_row": 2263
+  },
+  {
+   "barcode": "6291105874465",
+   "title": "Orchid Exotic Shade Eau de Parfum 100ml",
+   "product_id": "16165652431188",
+   "variant_id": "59129907085652",
+   "inventory_item_id": "60139366809940",
+   "status": "done",
+   "handle": "orchid-exotic-shade-eau-de-parfum-100ml",
+   "prod_row": 2264
+  },
+  {
+   "barcode": "6291105874069",
+   "title": "Orchid Flora Eau de Parfum 100ml",
+   "product_id": "16165652627796",
+   "variant_id": "59129908265300",
+   "inventory_item_id": "60139367661908",
+   "status": "done",
+   "handle": "orchid-flora-eau-de-parfum-100ml",
+   "prod_row": 2265
+  },
+  {
+   "barcode": "6291105874076",
+   "title": "Orchid Glorious Eau de Parfum 100ml",
+   "product_id": "16165652758868",
+   "variant_id": "59129908429140",
+   "inventory_item_id": "60139368153428",
+   "status": "done",
+   "handle": "orchid-glorious-eau-de-parfum-100ml",
+   "prod_row": 2266
+  },
+  {
+   "barcode": "6291105873840",
+   "title": "Orchid Gyan Eau de Parfum 100ml",
+   "product_id": "16165652889940",
+   "variant_id": "59129911050580",
+   "inventory_item_id": "60139370774868",
+   "status": "needs-review",
+   "handle": "orchid-gyan-eau-de-parfum-100ml",
+   "prod_row": 2267
+  },
+  {
+   "barcode": "6291105875004",
+   "title": "Orchid Heritage Eau de Parfum 100ml",
+   "product_id": "16165654561108",
+   "variant_id": "59129918325076",
+   "inventory_item_id": "60139377656148",
+   "status": "done",
+   "handle": "orchid-heritage-eau-de-parfum-100ml",
+   "prod_row": 2268
+  },
+  {
+   "barcode": "6291105873796",
+   "title": "Orchid Magnificent Night Eau de Parfum 100ml",
+   "product_id": "16165654593876",
+   "variant_id": "59129918357844",
+   "inventory_item_id": "60139378082132",
+   "status": "done",
+   "handle": "orchid-magnificent-night-eau-de-parfum-100ml",
+   "prod_row": 2269
+  },
+  {
+   "barcode": "6291105875073",
+   "title": "Orchid Margarita Eau de Parfum 100ml",
+   "product_id": "16165654659412",
+   "variant_id": "59129918423380",
+   "inventory_item_id": "60139378147668",
+   "status": "done",
+   "handle": "orchid-margarita-eau-de-parfum-100ml",
+   "prod_row": 2270
+  },
+  {
+   "barcode": "3534886810332",
+   "title": "Orchid Modena Contessa Eau de Parfum 85ml",
+   "product_id": "16165654724948",
+   "variant_id": "59129918488916",
+   "inventory_item_id": "60139378213204",
+   "status": "needs-review",
+   "handle": "orchid-modena-contessa-eau-de-parfum-85ml",
+   "prod_row": 2271
+  },
+  {
+   "barcode": "3534886810349",
+   "title": "Orchid Modena Sardinia Eau de Parfum 85ml",
+   "product_id": "16165654757716",
+   "variant_id": "59129918521684",
+   "inventory_item_id": "60139378245972",
+   "status": "done",
+   "handle": "orchid-modena-sardinia-eau-de-parfum-85ml",
+   "prod_row": 2272
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6291105873840",
+   "title": "Orchid Gyan Eau de Parfum 100ml",
+   "reason": "Notes not confirmed by 2 sources (general wording); supplier gender Men kept but retailers sell it as unisex/women"
+  },
+  {
+   "barcode": "3534886810332",
+   "title": "Orchid Modena Contessa Eau de Parfum 85ml",
+   "reason": "Notes only from Rackhams (general floral wording); EAN not found online"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Glorious: TJ Hughes + Rackhams name the maker Paris Corner (Pendora Scents line); vendor kept Orchid per instructions.",
+  "Titles aligned with sibling Orchid drafts from other workers (no 'Pour Homme'/'Per Donne'/'The Fusion Scentology' in titles); handles set accordingly after creation.",
+  "Sibling draft is titled 'Modena Venezia' but UK sources spell it 'Veneza' (other worker's product, not changed)."
+ ]
+}

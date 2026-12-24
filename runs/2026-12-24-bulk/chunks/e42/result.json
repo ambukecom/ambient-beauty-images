@@ -1,0 +1,65 @@
+{
+ "created": [
+  {
+   "barcode": "0850278004336",
+   "title": "Bondi Sands Everyday Liquid Gold Gradual Tanning Oil 270ml",
+   "product_id": "16165726159188",
+   "variant_id": "59130728317268",
+   "inventory_item_id": "60140188434772",
+   "status": "done",
+   "handle": "bondi-sands-everyday-liquid-gold-gradual-tanning-oil-270ml",
+   "prod_row": 2568
+  },
+  {
+   "barcode": "3349668613823",
+   "title": "Paco Rabanne Invictus Eau de Toilette 100ml Gift Set with 150ml Deodorant Spray and 10ml Travel Spray",
+   "product_id": "16165726191956",
+   "variant_id": "59130728350036",
+   "inventory_item_id": "60140188467540",
+   "status": "done",
+   "handle": "paco-rabanne-invictus-eau-de-toilette-100ml-gift-set-with-150ml-deodorant-spray-and-10ml-travel-spray",
+   "prod_row": 2569
+  },
+  {
+   "barcode": "8056860213670",
+   "title": "Roberto Cavalli Signature Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+   "product_id": "16165726290260",
+   "variant_id": "59130729726292",
+   "inventory_item_id": "60140189843796",
+   "status": "needs-review",
+   "handle": "roberto-cavalli-signature-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion",
+   "prod_row": 2570
+  },
+  {
+   "barcode": "0810912035676",
+   "title": "Sol de Janeiro GlowMotions Rio Sunset Bronze Glow Oil 75ml",
+   "product_id": "16165726355796",
+   "variant_id": "59130729791828",
+   "inventory_item_id": "60140189909332",
+   "status": "done",
+   "handle": "sol-de-janeiro-glowmotions-rio-sunset-bronze-glow-oil-75ml",
+   "prod_row": 2571
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8056860213670",
+   "title": "Roberto Cavalli Signature Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+   "reason": "Kruidvat NL lists EAN 8056860213670 as Cavalli Signature set with 30ml EDP + 100ml body lotion, supplier says 100ml EDP – check EDP size on the pack (title/specs use supplier 100ml)."
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "tanning-oil": "hb-3-2-9-16-2",
+   "body-oil": "hb-3-2-9-3"
+  },
+  "MO": {},
+  "BRAND_COL": {},
+  "runtime_notes": [
+   "target-gender removed from mf for tanning-oil (hb-3-2-9-16-2) and body-oil (hb-3-2-9-3): categories have no Target gender attribute; tanning-oil also has no Age group attribute",
+   "perfume gift sets filed under supplier category Bath & Body: taxonomy Bath & Body Gift Sets hb-3-2-2, GPC 479, >4 tags"
+  ]
+ },
+ "errors": []
+}

@@ -1,0 +1,117 @@
+{
+ "created": [
+  {
+   "barcode": "3760260450454",
+   "title": "Montale Amber & Spices Eau de Parfum 100ml",
+   "product_id": "16165653840212",
+   "variant_id": "59129916817748",
+   "inventory_item_id": "60139376542036",
+   "status": "done",
+   "handle": "montale-amber-spices-eau-de-parfum-100ml",
+   "prod_row": 2204
+  },
+  {
+   "barcode": "3760260450669",
+   "title": "Montale Aoud Damascus Eau de Parfum 100ml",
+   "product_id": "16165653872980",
+   "variant_id": "59129916850516",
+   "inventory_item_id": "60139376574804",
+   "status": "done",
+   "handle": "montale-aoud-damascus-eau-de-parfum-100ml",
+   "prod_row": 2205
+  },
+  {
+   "barcode": "3760260450157",
+   "title": "Montale Aoud Forest Eau de Parfum 100ml",
+   "product_id": "16165653905748",
+   "variant_id": "59129916883284",
+   "inventory_item_id": "60139376607572",
+   "status": "done",
+   "handle": "montale-aoud-forest-eau-de-parfum-100ml",
+   "prod_row": 2206
+  },
+  {
+   "barcode": "3760260454223",
+   "title": "Montale Aoud Lagoon Eau de Parfum 100ml",
+   "product_id": "16165653938516",
+   "variant_id": "59129916916052",
+   "inventory_item_id": "60139376640340",
+   "status": "done",
+   "handle": "montale-aoud-lagoon-eau-de-parfum-100ml",
+   "prod_row": 2207
+  },
+  {
+   "barcode": "3760260454261",
+   "title": "Montale Aoud Legend Eau de Parfum 100ml",
+   "product_id": "16165653971284",
+   "variant_id": "59129916948820",
+   "inventory_item_id": "60139376673108",
+   "status": "done",
+   "handle": "montale-aoud-legend-eau-de-parfum-100ml",
+   "prod_row": 2208
+  },
+  {
+   "barcode": "3760260451307",
+   "title": "Montale Black Musk Eau de Parfum 100ml",
+   "product_id": "16165654921556",
+   "variant_id": "59129920258388",
+   "inventory_item_id": "60139379982676",
+   "status": "done",
+   "handle": "montale-black-musk-eau-de-parfum-100ml",
+   "prod_row": 2209
+  },
+  {
+   "barcode": "3760260451383",
+   "title": "Montale Boise Fruite Eau de Parfum 100ml",
+   "product_id": "16165654987092",
+   "variant_id": "59129920323924",
+   "inventory_item_id": "60139380048212",
+   "status": "done",
+   "handle": "montale-boise-fruite-eau-de-parfum-100ml",
+   "prod_row": 2210
+  },
+  {
+   "barcode": "3760260450072",
+   "title": "Montale Intense Café Eau de Parfum 50ml",
+   "product_id": "16165655052628",
+   "variant_id": "59129920389460",
+   "inventory_item_id": "60139380113748",
+   "status": "done",
+   "handle": "montale-intense-cafe-eau-de-parfum-50ml",
+   "prod_row": 2211
+  },
+  {
+   "barcode": "3760260453837",
+   "title": "Montale Intense Pepper Eau de Parfum 50ml",
+   "product_id": "16165655085396",
+   "variant_id": "59129920454996",
+   "inventory_item_id": "60139380179284",
+   "status": "done",
+   "handle": "montale-intense-pepper-eau-de-parfum-50ml",
+   "prod_row": 2212
+  },
+  {
+   "barcode": "3760260452595",
+   "title": "Montale Jasmin Full Eau de Parfum 100ml",
+   "product_id": "16165655118164",
+   "variant_id": "59129920487764",
+   "inventory_item_id": "60139380212052",
+   "status": "done",
+   "handle": "montale-jasmin-full-eau-de-parfum-100ml",
+   "prod_row": 2213
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Intense Pepper 50ml (3760260453837) was first created with qty 1 by a build typo; corrected to the Clean Variant qty 5 with inventorySetQuantities (changeFrom 1) before sheets were written. Verified totalInventory 5.",
+  "Gender kept from supplier although retailers market as unisex: Aoud Damascus (Women), Aoud Lagoon (Men).",
+  "Titles use brand spelling: 'Intense Café' (supplier Cafe), 'Jasmin Full' (supplier Jasmine Full)."
+ ]
+}

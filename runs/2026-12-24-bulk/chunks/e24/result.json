@@ -1,0 +1,81 @@
+{
+ "created": [
+  {
+   "barcode": "6281085036939",
+   "title": "Surrati Dolce Marina Eau de Parfum 140ml",
+   "product_id": "16165669568852",
+   "variant_id": "59130008535380",
+   "inventory_item_id": "60139468456276",
+   "status": "done",
+   "handle": "surrati-dolce-marina-eau-de-parfum-140ml",
+   "prod_row": 2401
+  },
+  {
+   "barcode": "6295124027826",
+   "title": "Swiss Arabian Amaali Concentrated Perfume Oil 15ml",
+   "product_id": "16165669634388",
+   "variant_id": "59130008568148",
+   "inventory_item_id": "60139468489044",
+   "status": "done",
+   "handle": "swiss-arabian-amaali-concentrated-perfume-oil-15ml",
+   "prod_row": 2402
+  },
+  {
+   "barcode": "6295124047138",
+   "title": "Swiss Arabian Gharaam Concentrated Perfume Oil 12ml",
+   "product_id": "16165669667156",
+   "variant_id": "59130009256276",
+   "inventory_item_id": "60139469177172",
+   "status": "done",
+   "handle": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml",
+   "prod_row": 2403
+  },
+  {
+   "barcode": "6295124044489",
+   "title": "Swiss Arabian Shaghaf Oud Concentrated Perfume Oil 12ml",
+   "product_id": "16165671076180",
+   "variant_id": "59130034356564",
+   "inventory_item_id": "60139494277460",
+   "status": "done",
+   "handle": "swiss-arabian-shaghaf-oud-concentrated-perfume-oil-12ml",
+   "prod_row": 2404
+  },
+  {
+   "barcode": "7611160127679",
+   "title": "Victorinox Swiss Army Black Steel Eau de Toilette 100ml",
+   "product_id": "16165671174484",
+   "variant_id": "59130035798356",
+   "inventory_item_id": "60139494342996",
+   "status": "done",
+   "handle": "victorinox-swiss-army-black-steel-eau-de-toilette-100ml",
+   "prod_row": 2405
+  },
+  {
+   "barcode": "0025929180732",
+   "title": "Taylor of London Chique Concentrated Cologne 100ml",
+   "product_id": "16165671240020",
+   "variant_id": "59130035863892",
+   "inventory_item_id": "60139495784788",
+   "status": "done",
+   "handle": "taylor-of-london-chique-concentrated-cologne-100ml",
+   "prod_row": 2406
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {
+   "dispenser-type": {
+    "Bottle": "652353339732"
+   }
+  },
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Perfume oils (Amaali, Gharaam, Shaghaf Oud): metafields product-form Liquid + dispenser-type Bottle instead of Spray; tag concentration 'Perfume Oil'.",
+  "Chique: concentration tag 'Eau De Cologne', spec 'Concentrated Cologne (EDC)'.",
+  "Daily Plan J was pre-filled 'planned – bulk run 24/12' and was replaced by 'drafted' as the brief instructs."
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "created": [
+  {
+   "barcode": "3587925403392",
+   "title": "Prime Collection Mansoub Eau de Parfum 100ml",
+   "product_id": "16165660459348",
+   "variant_id": "59129950830932",
+   "inventory_item_id": "60139410555220",
+   "status": "needs-review",
+   "handle": "prime-collection-mansoub-eau-de-parfum-100ml",
+   "prod_row": 2365
+  },
+  {
+   "barcode": "3587925403361",
+   "title": "Prime Collection Maria Eau de Parfum 100ml",
+   "product_id": "16165660524884",
+   "variant_id": "59129950896468",
+   "inventory_item_id": "60139410620756",
+   "status": "needs-review",
+   "handle": "prime-collection-maria-eau-de-parfum-100ml",
+   "prod_row": 2366
+  },
+  {
+   "barcode": "3587925403460",
+   "title": "Prime Collection Prime Blue Eau de Toilette 100ml",
+   "product_id": "16165660590420",
+   "variant_id": "59129950962004",
+   "inventory_item_id": "60139410686292",
+   "status": "needs-review",
+   "handle": "prime-collection-prime-blue-eau-de-toilette-100ml",
+   "prod_row": 2367
+  },
+  {
+   "barcode": "3587925403484",
+   "title": "Prime Collection Timeless Oud Eau de Parfum 100ml",
+   "product_id": "16165660655956",
+   "variant_id": "59129951027540",
+   "inventory_item_id": "60139410751828",
+   "status": "needs-review",
+   "handle": "prime-collection-timeless-oud-eau-de-parfum-100ml",
+   "prod_row": 2368
+  },
+  {
+   "barcode": "3494800520047",
+   "title": "Princesse Marina de Bourbon Asteria Eau de Parfum 30ml",
+   "product_id": "16165660688724",
+   "variant_id": "59129951060308",
+   "inventory_item_id": "60139410784596",
+   "status": "done",
+   "handle": "princesse-marina-de-bourbon-asteria-eau-de-parfum-30ml",
+   "prod_row": 2369
+  },
+  {
+   "barcode": "3494800023029",
+   "title": "Princesse Marina de Bourbon Royal Marina Turquoise Eau de Parfum 50ml",
+   "product_id": "16165661573460",
+   "variant_id": "59129952174420",
+   "inventory_item_id": "60139411898708",
+   "status": "done",
+   "handle": "princesse-marina-de-bourbon-royal-marina-turquoise-eau-de-parfum-50ml",
+   "prod_row": 2370
+  },
+  {
+   "barcode": "3494800019022",
+   "title": "Princesse Marina de Bourbon Symbol Royal Eau de Parfum 50ml",
+   "product_id": "16165661638996",
+   "variant_id": "59129952239956",
+   "inventory_item_id": "60139411964244",
+   "status": "done",
+   "handle": "princesse-marina-de-bourbon-symbol-royal-eau-de-parfum-50ml",
+   "prod_row": 2371
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3587925403392",
+   "title": "Prime Collection Mansoub Eau de Parfum 100ml",
+   "reason": "No notes pyramid in any source; general wording"
+  },
+  {
+   "barcode": "3587925403361",
+   "title": "Prime Collection Maria Eau de Parfum 100ml",
+   "reason": "No notes pyramid in any source; general wording"
+  },
+  {
+   "barcode": "3587925403460",
+   "title": "Prime Collection Prime Blue Eau de Toilette 100ml",
+   "reason": "Only one source (Boohooman, notes + calls it Armaf EDP); EDT vs EDP to check on box"
+  },
+  {
+   "barcode": "3587925403484",
+   "title": "Prime Collection Timeless Oud Eau de Parfum 100ml",
+   "reason": "Notes only from one source (TJC); general wording"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

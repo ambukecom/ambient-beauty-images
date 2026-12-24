@@ -1,0 +1,148 @@
+{
+ "created": [
+  {
+   "barcode": "6291105873826",
+   "title": "Orchid Ambero Eau de Parfum 100ml",
+   "product_id": "16165650825556",
+   "variant_id": "59129902104916",
+   "inventory_item_id": "60139361829204",
+   "status": "done",
+   "handle": "orchid-ambero-eau-de-parfum-100ml",
+   "prod_row": 2243
+  },
+  {
+   "barcode": "6291105875080",
+   "title": "Orchid Aperol Spritz Eau de Parfum 100ml",
+   "product_id": "16165650923860",
+   "variant_id": "59129902203220",
+   "inventory_item_id": "60139361927508",
+   "status": "done",
+   "handle": "orchid-aperol-spritz-eau-de-parfum-100ml",
+   "prod_row": 2244
+  },
+  {
+   "barcode": "6291105874441",
+   "title": "Orchid Black & White Collection Element N.06 Eau de Parfum 100ml",
+   "product_id": "16165650989396",
+   "variant_id": "59129902268756",
+   "inventory_item_id": "60139361993044",
+   "status": "needs-review",
+   "handle": "orchid-black-white-collection-element-n06-eau-de-parfum-100ml",
+   "prod_row": 2245
+  },
+  {
+   "barcode": "6291105874427",
+   "title": "Orchid Black and White Collection Element No. 03 Eau de Parfum 100ml",
+   "product_id": "16165651054932",
+   "variant_id": "59129902334292",
+   "inventory_item_id": "60139362058580",
+   "status": "done",
+   "handle": "orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml",
+   "prod_row": 2246
+  },
+  {
+   "barcode": "6291105874458",
+   "title": "Orchid Black and White Collection Element No. 09 Eau de Parfum 100ml",
+   "product_id": "16165651153236",
+   "variant_id": "59129902432596",
+   "inventory_item_id": "60139362156884",
+   "status": "needs-review",
+   "handle": "orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml",
+   "prod_row": 2247
+  },
+  {
+   "barcode": "6291105874434",
+   "title": "Orchid Black and White Collection Element No.04 Eau de Parfum 100ml",
+   "product_id": "16165654069588",
+   "variant_id": "59129917112660",
+   "inventory_item_id": "60139376836948",
+   "status": "needs-review",
+   "handle": "orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml",
+   "prod_row": 2248
+  },
+  {
+   "barcode": "6291105875011",
+   "title": "Orchid Cherish Pour Femme Eau de Parfum 100ml",
+   "product_id": "16165654102356",
+   "variant_id": "59129917145428",
+   "inventory_item_id": "60139376869716",
+   "status": "needs-review",
+   "handle": "orchid-cherish-pour-femme-eau-de-parfum-100ml",
+   "prod_row": 2249
+  },
+  {
+   "barcode": "6291105875097",
+   "title": "Orchid Cosmopolitan Eau de Parfum 100ml",
+   "product_id": "16165654135124",
+   "variant_id": "59129917178196",
+   "inventory_item_id": "60139376902484",
+   "status": "needs-review",
+   "handle": "orchid-cosmopolitan-eau-de-parfum-100ml",
+   "prod_row": 2250
+  },
+  {
+   "barcode": "6291105874120",
+   "title": "Orchid Divine Eau de Parfum 100ml",
+   "product_id": "16165654200660",
+   "variant_id": "59129917243732",
+   "inventory_item_id": "60139376968020",
+   "status": "needs-review",
+   "handle": "orchid-divine-eau-de-parfum-100ml",
+   "prod_row": 2251
+  },
+  {
+   "barcode": "6291105874472",
+   "title": "Orchid Dreamy Day Eau de Parfum 100ml",
+   "product_id": "16165654233428",
+   "variant_id": "59129917276500",
+   "inventory_item_id": "60139377000788",
+   "status": "needs-review",
+   "handle": "orchid-dreamy-day-eau-de-parfum-100ml",
+   "prod_row": 2252
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6291105874441",
+   "title": "Orchid Black & White Collection Element N.06 Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no named notes found - Centrepoint QA (Orchid Element 06 EDP 100ml, men) gives only 'fresh & invigorating / balanced aromatics / woody & musk accents', family 'woody & earthy'; Welzo (Black & White Collection Element, variants 03/04/06/09, 100ml EDP) gives only general copy. General wording used. EAN 6291105874441 not matched online. Men = supplier + Centrepoint."
+  },
+  {
+   "barcode": "6291105874458",
+   "title": "Orchid Black and White Collection Element No. 09 Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: pyramid only from Centrepoint AE (Orchid Black White 09 EDP 100ml unisex: grapefruit, black pepper, elemi / cedarwood, vetiver, lavender / musk, tonka, leather; family woody & earthy) - no second source (Welzo lists No. 09 without notes), so notes left out and general wording used. EAN 6291105874458 not matched online. Unisex = supplier + Centrepoint."
+  },
+  {
+   "barcode": "6291105874434",
+   "title": "Orchid Black and White Collection Element No.04 Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no named notes - TJ Hughes (Element No.04 EDP 100ml) gives 'fresh & spicy top, floral & woody heart, rich lasting base'; Splash Fashions SA (Black White Collection Element N°04) gives 'fresh, fruity / floral, soft aromatic / warm woods, musk', family floral, gender WOMEN. General wording used. EAN 6291105874434 = Welzo (Element No. 04 GTIN). Gender conflict: supplier Men (kept) vs Splash Women - please check."
+  },
+  {
+   "barcode": "6291105875011",
+   "title": "Orchid Cherish Pour Femme Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no notes pyramid found. EAN 6291105875011 = Welzo (Cherish Pour Femme EDP 100ml, GTIN) + eBay.de (Cherish Pour Femme EDP 100ml, EAN). Floral/fresh = Welzo + Cosmetify. Title uses 'Pour Femme' as all sources name it. Women = supplier + sources."
+  },
+  {
+   "barcode": "6291105875097",
+   "title": "Orchid Cosmopolitan Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: notes only from Centrepoint SA (Cosmopolitan Scentology EDP 100ml: nutmeg, date, bergamot, cinnamon, coriander / chocolate, sandalwood, coconut cream / musk, oakmoss, cedarwood, amberwood; warm & spicy; Women) - Splash is the same retail group; Cosmetify lists only fruity, floral, woody, fresh (men); Rackhams (The Fusion Scentology Cosmopolitan EDP 100ml, unisex) has no notes. General wording used; family left general. EAN 6291105875097 not matched online. Unisex = supplier + Rackhams (gender conflict across retailers)."
+  },
+  {
+   "barcode": "6291105874120",
+   "title": "Orchid Divine Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no notes pyramid found. EAN 6291105874120 = Welzo (Orchid Divine EDP 100ml GTIN; floral, marketed for women; layering tip). Cosmetify (Orchid Divine EDP 100ml) lists only citrus, floral, woody, musk and files it under men. Floral = both. Unisex = supplier (retailers conflict)."
+  },
+  {
+   "barcode": "6291105874472",
+   "title": "Orchid Dreamy Day Eau de Parfum 100ml",
+   "reason": "NEEDS REVIEW: no named notes. EAN 6291105874472 = Welzo (Dreamy Day EDP 100ml GTIN; unisex, calming floral, sits close to the skin). TJ Hughes (Dreamy Day EDP 100ml) describes citrus & soft fruits / florals / white musk & creamy woods (no named notes, calls it feminine); Cosmetify: floral & fresh, serene-morning theme (men). Floral/fresh = all three. Unisex = supplier + Welzo."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

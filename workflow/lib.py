@@ -85,7 +85,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "hair-mask": "hb-3-10-14-1", "mascara": "hb-3-2-6-3-8", "aftershave": "hb-3-14-1",
          "body-scrub": "hb-3-2-1-12", "body-mist": "hb-3-2-8-1",
          "deodorant": "hb-3-5-2", "bar-soap": "hb-3-2-1-1", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23",
-         "bath-bomb": "hb-3-2-1-11", "shaving-cream": "hb-3-14-11", "pre-shave-oil": "hb-3-14-20", "hair-spray": "hb-3-10-10-6", "foundation": "hb-3-2-6-4-4-4", "acne-treatment": "hb-3-2-9-1", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1", "bath-gift-set": "hb-3-2-2", "reed-diffuser": "hg-3-40-7", "makeup-remover": "hb-3-2-9-11", "sunscreen": "hb-3-2-9-15", "hair-oil": "hb-3-10-14-2", "hair-kit": "hb-3-10-1", "hair-serum": "hb-3-10-14-3",
+         "bath-bomb": "hb-3-2-1-11", "shaving-cream": "hb-3-14-11", "pre-shave-oil": "hb-3-14-20", "hair-spray": "hb-3-10-10-6", "foundation": "hb-3-2-6-4-4-4", "acne-treatment": "hb-3-2-9-1", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1", "bath-gift-set": "hb-3-2-2", "reed-diffuser": "hg-3-40-7", "makeup-remover": "hb-3-2-9-11", "sunscreen": "hb-3-2-9-15", "hair-oil": "hb-3-10-14-2", "hair-kit": "hb-3-10-1", "hair-serum": "hb-3-10-14-3", "air-freshener": "hg-3-40-1", "tanning-oil": "hb-3-2-9-16-2", "body-oil": "hb-3-2-9-3",
          "face-toner": "hb-3-2-9-17-2", "face-serum": "hb-3-2-9-21", "hair-powder": "hb-3-10-10-5",
          "compact-mirror": "hb-3-2-5-1-6-1", "luminizer": "hb-3-2-6-4-5",
          "lipstick": "hb-3-2-6-5-6", "hair-gel": "hb-3-10-10-2", "hair-wax": "hb-3-10-10-4", "face-cleanser": "hb-3-2-9-6", "beard-oil": "hb-3-14-17",
@@ -94,14 +94,14 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "face-mask": "hb-3-2-9-13", "hair-cream": "hb-3-10-10-1", "bronzer": "hb-3-2-6-4-1-2", "blush": "hb-3-2-6-4-1-1",
          "concealer": "hb-3-2-6-4-4-3", "eye-cream": "hb-3-2-9-19", "lip-gloss": "hb-3-2-6-5-2", "makeup-kit": "hb-3-2-6-8", "lip-balm": "hb-3-2-9-9-1",
          "lip-liner": "hb-3-2-6-5-3", "cream-eyeshadow": "hb-3-2-6-3-2-2", "eyeliner": "hb-3-2-6-3-4", "face-powder": "hb-3-2-6-4-2", "single-eyeshadow": "hb-3-2-6-3-2-4", "hair-color": "hb-3-10-2", "hair-mousse": "hb-3-10-10-3"}
-GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915, "lipstick": 2645, "candle": 588, "makeup": 477}
+GPC = {"body-scrub": 2747, "fragrance": 479, "shampoo": 543615, "conditioner": 543616, "body-wash": 2747, "hair-care": 486, "mascara": 2834, "skin-care": 567, "personal-care": 2915, "lipstick": 2645, "candle": 588, "makeup": 477, "home-fragrance": 592}
 
 # ---- metaobject IDs (category metafields) ----
 MO = {
     "target-gender": {"Men": "140156862804", "Women": "124573286740", "Unisex": "140156961108"},
     "age-group": {"Adults": "186959888724"},
     "product-form": {"Foam": "186960413012", "Lotion": "652383027540", "Spray": "652353503572", "Gel": "652382994772", "Cream": "186959364436", "Liquid": "186959790420"},
-    "dispenser-type": {"Spray": "151079813460"},
+    "dispenser-type": {"Spray": "151079813460", "Bottle": "652353339732"},
     "package-type": {"Bottle": "652385583444"},
     "suitable-for-hair-type": {"Fine": "660165460308", "Damaged": "186959921492", "Colored": "186959855956"},
     "conditioner-effect": {"Color protection": "186961559892", "Shine": "186961658196", "Detangling": "186961592660", "Strengthening": "660039237972"},
@@ -214,7 +214,7 @@ def metafields(p_json, ids, path="."):
             if ref:
                 L.append({"ownerId": pid, "namespace": "shopify", "key": key,
                           "type": "list.metaobject_reference", "value": json.dumps(ref)})
-        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"], TAXON["acne-treatment"], TAXON["foundation"], TAXON["face-toner"], TAXON["luminizer"], TAXON["compact-mirror"], TAXON["lipstick"], TAXON["candle"], TAXON["eyebrow"], TAXON["eyeshadow-palette"], TAXON["liquid-lipstick"], TAXON["bronzer"], TAXON["blush"], TAXON["concealer"], TAXON["lip-gloss"], TAXON["makeup-kit"], TAXON["lip-liner"], TAXON["cream-eyeshadow"], TAXON["eyeliner"], TAXON["face-powder"], TAXON["single-eyeshadow"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
+        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"], TAXON["acne-treatment"], TAXON["foundation"], TAXON["face-toner"], TAXON["luminizer"], TAXON["compact-mirror"], TAXON["lipstick"], TAXON["candle"], TAXON["eyebrow"], TAXON["eyeshadow-palette"], TAXON["liquid-lipstick"], TAXON["bronzer"], TAXON["blush"], TAXON["concealer"], TAXON["lip-gloss"], TAXON["makeup-kit"], TAXON["lip-liner"], TAXON["cream-eyeshadow"], TAXON["eyeliner"], TAXON["face-powder"], TAXON["single-eyeshadow"], TAXON["sunscreen"], TAXON["makeup-remover"], TAXON["reed-diffuser"], TAXON["tanning-oil"], TAXON["body-oil"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
             s("target-gender", [p["gender"]])
         for key, labels in p.get("mf", {}).items():
             s(key, labels)
@@ -251,7 +251,7 @@ def collections_and_publish(p_json, pids):
 # Description: hook <p>, opening <p>, Fragrance Notes (only place notes are listed) / Key Ingredients,
 # Product Specifications, Why You'll Love It (3-4 bold lead-ins), Frequently Asked Questions (3, product-specific).
 # SEO title: Brand + Name + Concentration + Size – Gender + family (aim <= 70). Meta description 140-155 chars.
-FLOZ = {"20": "0.7 fl oz", "30": "1 fl oz", "50": "1.7 fl oz", "60": "2 fl oz", "75": "2.5 fl oz", "80": "2.7 fl oz", "85": "2.9 fl oz",
+FLOZ = {"20": "0.7 fl oz", "30": "1 fl oz", "40": "1.35 fl oz", "300": "10.1 fl oz", "50": "1.7 fl oz", "60": "2 fl oz", "75": "2.5 fl oz", "80": "2.7 fl oz", "85": "2.9 fl oz",
         "90": "3 fl oz", "95": "3.2 fl oz", "100": "3.4 fl oz", "105": "3.5 fl oz", "125": "4.2 fl oz", "150": "5 fl oz", "200": "6.8 fl oz"}
 
 def std_body(hook, opening, blocks, specs, love, faqs):

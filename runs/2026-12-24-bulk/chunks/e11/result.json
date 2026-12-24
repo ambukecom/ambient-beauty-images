@@ -1,0 +1,158 @@
+{
+ "created": [
+  {
+   "barcode": "6291105874175",
+   "title": "Orchid Rotana Shaza Eau de Parfum 100ml",
+   "product_id": "16165660393812",
+   "variant_id": "59129950765396",
+   "inventory_item_id": "60139410489684",
+   "status": "needs-review",
+   "handle": "orchid-rotana-shaza-eau-de-parfum-100ml",
+   "prod_row": 2293
+  },
+  {
+   "barcode": "6291105874182",
+   "title": "Orchid Rotana Wajd Eau de Parfum 100ml",
+   "product_id": "16165660426580",
+   "variant_id": "59129950798164",
+   "inventory_item_id": "60139410522452",
+   "status": "needs-review",
+   "handle": "orchid-rotana-wajd-eau-de-parfum-100ml",
+   "prod_row": 2294
+  },
+  {
+   "barcode": "6291105874038",
+   "title": "Orchid Rotana Walhan Eau de Parfum 100ml",
+   "product_id": "16165660492116",
+   "variant_id": "59129950863700",
+   "inventory_item_id": "60139410587988",
+   "status": "needs-review",
+   "handle": "orchid-rotana-walhan-eau-de-parfum-100ml",
+   "prod_row": 2295
+  },
+  {
+   "barcode": "6291105873857",
+   "title": "Orchid Rubinia Eau de Parfum 100ml",
+   "product_id": "16165660557652",
+   "variant_id": "59129950929236",
+   "inventory_item_id": "60139410653524",
+   "status": "done",
+   "handle": "orchid-rubinia-eau-de-parfum-100ml",
+   "prod_row": 2296
+  },
+  {
+   "barcode": "6291105874991",
+   "title": "Orchid Serenity Pour Femme Eau de Parfum 100ml",
+   "product_id": "16165660623188",
+   "variant_id": "59129950994772",
+   "inventory_item_id": "60139410719060",
+   "status": "needs-review",
+   "handle": "orchid-serenity-pour-femme-eau-de-parfum-100ml",
+   "prod_row": 2297
+  },
+  {
+   "barcode": "6291105874113",
+   "title": "Orchid Rotana Shouq Qalbi Eau de Parfum 100ml",
+   "product_id": "16165662196052",
+   "variant_id": "59129952797012",
+   "inventory_item_id": "60139412521300",
+   "status": "needs-review",
+   "handle": "orchid-rotana-shouq-qalbi-eau-de-parfum-100ml",
+   "prod_row": 2298
+  },
+  {
+   "barcode": "6291105873864",
+   "title": "Orchid Signature Chaillot Eau de Parfum 100ml",
+   "product_id": "16165662228820",
+   "variant_id": "59129952829780",
+   "inventory_item_id": "60139412554068",
+   "status": "needs-review",
+   "handle": "orchid-signature-chaillot-eau-de-parfum-100ml",
+   "prod_row": 2299
+  },
+  {
+   "barcode": "6291105873871",
+   "title": "Orchid Signature Charonne Eau de Parfum 100ml",
+   "product_id": "16165662261588",
+   "variant_id": "59129952862548",
+   "inventory_item_id": "60139412586836",
+   "status": "needs-review",
+   "handle": "orchid-signature-charonne-eau-de-parfum-100ml",
+   "prod_row": 2300
+  },
+  {
+   "barcode": "6291105873888",
+   "title": "Orchid Signature Montparnasse Eau de Parfum 100ml",
+   "product_id": "16165662294356",
+   "variant_id": "59129952895316",
+   "inventory_item_id": "60139412619604",
+   "status": "needs-review",
+   "handle": "orchid-signature-montparnasse-eau-de-parfum-100ml",
+   "prod_row": 2301
+  },
+  {
+   "barcode": "6291105873895",
+   "title": "Orchid Signature Pantheon Eau de Parfum 100ml",
+   "product_id": "16165662359892",
+   "variant_id": "59129953059156",
+   "inventory_item_id": "60139412783444",
+   "status": "needs-review",
+   "handle": "orchid-signature-pantheon-eau-de-parfum-100ml",
+   "prod_row": 2302
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6291105874175",
+   "title": "Orchid Rotana Shaza Eau de Parfum 100ml",
+   "reason": "No notes pyramid on any source; general floral woody wording; gender conflict (Cosmetify men's)"
+  },
+  {
+   "barcode": "6291105874182",
+   "title": "Orchid Rotana Wajd Eau de Parfum 100ml",
+   "reason": "No named notes on any source; no EAN match online; gender conflict (Cosmetify men's)"
+  },
+  {
+   "barcode": "6291105874038",
+   "title": "Orchid Rotana Walhan Eau de Parfum 100ml",
+   "reason": "Named notes only on Splash; notes left out; gender conflict (Splash/Cosmetify men's)"
+  },
+  {
+   "barcode": "6291105874991",
+   "title": "Orchid Serenity Pour Femme Eau de Parfum 100ml",
+   "reason": "Named notes only on Welzo (EAN match); notes left out"
+  },
+  {
+   "barcode": "6291105874113",
+   "title": "Orchid Rotana Shouq Qalbi Eau de Parfum 100ml",
+   "reason": "Named notes only on Splash; notes left out; gender conflict (Welzo women, Cosmetify/Splash men)"
+  },
+  {
+   "barcode": "6291105873864",
+   "title": "Orchid Signature Chaillot Eau de Parfum 100ml",
+   "reason": "Only accords (no named notes) from Rackhams+Splash; no EAN match; Splash says 90ml"
+  },
+  {
+   "barcode": "6291105873871",
+   "title": "Orchid Signature Charonne Eau de Parfum 100ml",
+   "reason": "Only accords (no named notes); no EAN match; Splash says 90ml; Cosmetify men's"
+  },
+  {
+   "barcode": "6291105873888",
+   "title": "Orchid Signature Montparnasse Eau de Parfum 100ml",
+   "reason": "Only accords from Rackhams (Cosmetify tags); no EAN match; Cosmetify men's"
+  },
+  {
+   "barcode": "6291105873895",
+   "title": "Orchid Signature Pantheon Eau de Parfum 100ml",
+   "reason": "Named notes conflict Welzo vs Splash; notes left out; Splash says 90ml; Cosmetify men's"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

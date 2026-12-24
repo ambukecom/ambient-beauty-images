@@ -1,0 +1,81 @@
+{
+ "created": [
+  {
+   "barcode": "3760294350843",
+   "title": "The Woods Collection Sunrise Eau de Parfum 100ml",
+   "product_id": "16165697192276",
+   "variant_id": "59130276774228",
+   "inventory_item_id": "60139736891732",
+   "status": "done",
+   "handle": "the-woods-collection-sunrise-eau-de-parfum-100ml",
+   "prod_row": 2477
+  },
+  {
+   "barcode": "3760294350584",
+   "title": "The Woods Collection Timeless Sands Eau de Parfum 100ml",
+   "product_id": "16165697257812",
+   "variant_id": "59130277069140",
+   "inventory_item_id": "60139737186644",
+   "status": "done",
+   "handle": "the-woods-collection-timeless-sands-eau-de-parfum-100ml",
+   "prod_row": 2478
+  },
+  {
+   "barcode": "3760294350591",
+   "title": "The Woods Collection Twilight Eau de Parfum 100ml",
+   "product_id": "16165697290580",
+   "variant_id": "59130277101908",
+   "inventory_item_id": "60139737219412",
+   "status": "done",
+   "handle": "the-woods-collection-twilight-eau-de-parfum-100ml",
+   "prod_row": 2479
+  },
+  {
+   "barcode": "3760294350607",
+   "title": "The Woods Collection Wild Roses Eau de Parfum 100ml",
+   "product_id": "16165698535764",
+   "variant_id": "59130286834004",
+   "inventory_item_id": "60139746951508",
+   "status": "needs-review",
+   "handle": "the-woods-collection-wild-roses-eau-de-parfum-100ml",
+   "prod_row": 2480
+  },
+  {
+   "barcode": "8011003996179",
+   "title": "Versace The Dreamer Eau de Toilette 50ml",
+   "product_id": "16165698601300",
+   "variant_id": "59130287128916",
+   "inventory_item_id": "60139747246420",
+   "status": "done",
+   "handle": "versace-the-dreamer-eau-de-toilette-50ml",
+   "prod_row": 2481
+  },
+  {
+   "barcode": "8018365250260",
+   "title": "Versace Woman Eau de Parfum 50ml",
+   "product_id": "16165698634068",
+   "variant_id": "59130287161684",
+   "inventory_item_id": "60139747279188",
+   "status": "done",
+   "handle": "versace-woman-eau-de-parfum-50ml",
+   "prod_row": 2482
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3760294350607",
+   "title": "The Woods Collection Wild Roses Eau de Parfum 100ml",
+   "reason": "Notes rose/jasmine/amber/musk confirmed by 2 sources but pyramid tiers not confirmed (only FragranceNet tiers; EAN-matched Laure mentions citrus opening) – shown as Key Notes"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J cells held the placeholder 'planned – bulk run 24/12' and were replaced with 'drafted' as the brief instructs."
+ ]
+}

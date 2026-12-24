@@ -1,0 +1,156 @@
+{
+ "created": [
+  {
+   "barcode": "3534886810363",
+   "title": "Orchid Modena Sicilia Eau de Parfum 85ml",
+   "product_id": "16165650432340",
+   "variant_id": "59129901711700",
+   "inventory_item_id": "60139361435988",
+   "status": "needs-review",
+   "handle": "orchid-modena-sicilia-eau-de-parfum-85ml",
+   "prod_row": 2273
+  },
+  {
+   "barcode": "3534886810356",
+   "title": "Orchid Modena Venezia Eau de Parfum 85ml",
+   "product_id": "16165650465108",
+   "variant_id": "59129901744468",
+   "inventory_item_id": "60139361468756",
+   "status": "needs-review",
+   "handle": "orchid-modena-venezia-eau-de-parfum-85ml",
+   "prod_row": 2274
+  },
+  {
+   "barcode": "6291105873802",
+   "title": "Orchid Oceania Aqua The Collection Eau de Parfum 100ml",
+   "product_id": "16165650530644",
+   "variant_id": "59129901810004",
+   "inventory_item_id": "60139361534292",
+   "status": "done",
+   "handle": "orchid-oceania-aqua-the-collection-eau-de-parfum-100ml",
+   "prod_row": 2275
+  },
+  {
+   "barcode": "6291105874151",
+   "title": "Orchid Opulent Eau de Parfum 100ml",
+   "product_id": "16165650563412",
+   "variant_id": "59129901842772",
+   "inventory_item_id": "60139361567060",
+   "status": "needs-review",
+   "handle": "orchid-opulent-eau-de-parfum-100ml",
+   "prod_row": 2276
+  },
+  {
+   "barcode": "6291105875066",
+   "title": "Orchid Pina Colada Eau de Parfum 100ml",
+   "product_id": "16165650628948",
+   "variant_id": "59129901908308",
+   "inventory_item_id": "60139361632596",
+   "status": "needs-review",
+   "handle": "orchid-pina-colada-eau-de-parfum-100ml",
+   "prod_row": 2277
+  },
+  {
+   "barcode": "6291105874380",
+   "title": "Orchid Revolt Eau de Parfum 100ml",
+   "product_id": "16165653643604",
+   "variant_id": "59129916588372",
+   "inventory_item_id": "60139376312660",
+   "status": "done",
+   "handle": "orchid-revolt-eau-de-parfum-100ml",
+   "prod_row": 2278
+  },
+  {
+   "barcode": "6291105874014",
+   "title": "Orchid Rotana Al Fatenah Eau de Parfum 100ml",
+   "product_id": "16165653676372",
+   "variant_id": "59129916621140",
+   "inventory_item_id": "60139376345428",
+   "status": "needs-review",
+   "handle": "orchid-rotana-al-fatenah-eau-de-parfum-100ml",
+   "prod_row": 2279
+  },
+  {
+   "barcode": "6291105874205",
+   "title": "Orchid Rotana Al Ghaliah Eau de Parfum 100ml",
+   "product_id": "16165653709140",
+   "variant_id": "59129916653908",
+   "inventory_item_id": "60139376378196",
+   "status": "needs-review",
+   "handle": "orchid-rotana-al-ghaliah-eau-de-parfum-100ml",
+   "prod_row": 2280
+  },
+  {
+   "barcode": "6291105873994",
+   "title": "Orchid Rotana Areej Gold Eau de Parfum 100ml",
+   "product_id": "16165653741908",
+   "variant_id": "59129916686676",
+   "inventory_item_id": "60139376410964",
+   "status": "needs-review",
+   "handle": "orchid-rotana-areej-gold-eau-de-parfum-100ml",
+   "prod_row": 2281
+  },
+  {
+   "barcode": "6291105874007",
+   "title": "Orchid Rotana Areej Silver Eau de Parfum 100ml",
+   "product_id": "16165653774676",
+   "variant_id": "59129916719444",
+   "inventory_item_id": "60139376443732",
+   "status": "needs-review",
+   "handle": "orchid-rotana-areej-silver-eau-de-parfum-100ml",
+   "prod_row": 2282
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3534886810363",
+   "title": "Orchid Modena Sicilia Eau de Parfum 85ml",
+   "reason": "Notes from only one source (Rackhams); no EAN match online"
+  },
+  {
+   "barcode": "3534886810356",
+   "title": "Orchid Modena Venezia Eau de Parfum 85ml",
+   "reason": "Notes from only one source (Rackhams); retailers spell it 'Veneza'; no EAN match"
+  },
+  {
+   "barcode": "6291105874151",
+   "title": "Orchid Opulent Eau de Parfum 100ml",
+   "reason": "Notes conflict between TJ Hughes and Splash; only heart rose+jasmine agreed; gender conflict across retailers"
+  },
+  {
+   "barcode": "6291105875066",
+   "title": "Orchid Pina Colada Eau de Parfum 100ml",
+   "reason": "Notes conflict (Splash vs Parfumo vs Rackhams wrong copy); notes left out; no EAN match"
+  },
+  {
+   "barcode": "6291105874014",
+   "title": "Orchid Rotana Al Fatenah Eau de Parfum 100ml",
+   "reason": "Pyramid only on Splash; notes left out; gender conflict"
+  },
+  {
+   "barcode": "6291105874205",
+   "title": "Orchid Rotana Al Ghaliah Eau de Parfum 100ml",
+   "reason": "Pyramid only on Rackhams; notes left out; no EAN match"
+  },
+  {
+   "barcode": "6291105873994",
+   "title": "Orchid Rotana Areej Gold Eau de Parfum 100ml",
+   "reason": "Notes conflict; name Areej/Aneej across sources; notes left out"
+  },
+  {
+   "barcode": "6291105874007",
+   "title": "Orchid Rotana Areej Silver Eau de Parfum 100ml",
+   "reason": "Notes only on Rackhams; gender conflict (men vs women); Areej/Aneej naming; no EAN match"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Vendor 'Orchid' + brand collection 742254444884 used for all. Sources suggest maker is Gulf Orchid (UAE) (Parfumo lists Pina Colada under Gulf Orchid; Welzo calls Orchid a family-owned Gulf house est. 1987). Rotana items share the Orchid 6291105 EAN prefix. Modena items carry French-prefix EANs 3534886."
+ ]
+}

@@ -1,0 +1,128 @@
+{
+ "created": [
+  {
+   "barcode": "5051389020078",
+   "title": "Revlon Charlie Black Eau de Toilette 30ml",
+   "product_id": "16165676155220",
+   "variant_id": "59130063094100",
+   "inventory_item_id": "60139523146068",
+   "status": "done",
+   "handle": "revlon-charlie-black-eau-de-toilette-30ml",
+   "prod_row": 2378
+  },
+  {
+   "barcode": "5000386004628",
+   "title": "Revlon Charlie Blue Eau de Toilette 100ml",
+   "product_id": "16165676187988",
+   "variant_id": "59130063126868",
+   "inventory_item_id": "60139523178836",
+   "status": "done",
+   "handle": "revlon-charlie-blue-eau-de-toilette-100ml",
+   "prod_row": 2379
+  },
+  {
+   "barcode": "5000386024596",
+   "title": "Revlon Charlie Blue Eau Fraiche Eau de Toilette 100ml",
+   "product_id": "16165676220756",
+   "variant_id": "59130063159636",
+   "inventory_item_id": "60139523211604",
+   "status": "needs-review",
+   "handle": "revlon-charlie-blue-eau-fraiche-eau-de-toilette-100ml",
+   "prod_row": 2380
+  },
+  {
+   "barcode": "5000386111838",
+   "title": "Revlon Charlie Gold Eau de Toilette 100ml",
+   "product_id": "16165676253524",
+   "variant_id": "59130063192404",
+   "inventory_item_id": "60139523244372",
+   "status": "done",
+   "handle": "revlon-charlie-gold-eau-de-toilette-100ml",
+   "prod_row": 2381
+  },
+  {
+   "barcode": "5000386120359",
+   "title": "Revlon Charlie Gold Eau Fraiche Eau de Toilette 100ml",
+   "product_id": "16165676286292",
+   "variant_id": "59130063225172",
+   "inventory_item_id": "60139523277140",
+   "status": "needs-review",
+   "handle": "revlon-charlie-gold-eau-fraiche-eau-de-toilette-100ml",
+   "prod_row": 2382
+  },
+  {
+   "barcode": "5000386008466",
+   "title": "Revlon Charlie Red Eau de Toilette 100ml",
+   "product_id": "16165676810580",
+   "variant_id": "59130065125716",
+   "inventory_item_id": "60139525177684",
+   "status": "done",
+   "handle": "revlon-charlie-red-eau-de-toilette-100ml",
+   "prod_row": 2383
+  },
+  {
+   "barcode": "5000386001047",
+   "title": "Revlon Charlie Red Eau Fraiche Eau de Toilette 100ml",
+   "product_id": "16165676843348",
+   "variant_id": "59130065158484",
+   "inventory_item_id": "60139525210452",
+   "status": "needs-review",
+   "handle": "revlon-charlie-red-eau-fraiche-eau-de-toilette-100ml",
+   "prod_row": 2384
+  },
+  {
+   "barcode": "5000386147745",
+   "title": "Revlon Charlie Silver Eau de Toilette 100ml",
+   "product_id": "16165676876116",
+   "variant_id": "59130065289556",
+   "inventory_item_id": "60139525341524",
+   "status": "done",
+   "handle": "revlon-charlie-silver-eau-de-toilette-100ml",
+   "prod_row": 2385
+  },
+  {
+   "barcode": "5000386101310",
+   "title": "Revlon Charlie White Eau de Toilette 100ml",
+   "product_id": "16165676908884",
+   "variant_id": "59130065322324",
+   "inventory_item_id": "60139525374292",
+   "status": "done",
+   "handle": "revlon-charlie-white-eau-de-toilette-100ml",
+   "prod_row": 2386
+  },
+  {
+   "barcode": "0309979057993",
+   "title": "Revlon Ciara 100% Strength Eau de Cologne 68ml",
+   "product_id": "16165676941652",
+   "variant_id": "59130065355092",
+   "inventory_item_id": "60139525407060",
+   "status": "done",
+   "handle": "revlon-ciara-100-strength-eau-de-cologne-68ml",
+   "prod_row": 2387
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "5000386024596",
+   "title": "Revlon Charlie Blue Eau Fraiche Eau de Toilette 100ml",
+   "reason": "No top/heart/base pyramid confirmed by 2 sources (sources disagree); notes kept general; EAN not found online."
+  },
+  {
+   "barcode": "5000386120359",
+   "title": "Revlon Charlie Gold Eau Fraiche Eau de Toilette 100ml",
+   "reason": "Only untiered note lists (FragranceNet + Ferwer); no pyramid; notes kept general; EAN not found online."
+  },
+  {
+   "barcode": "5000386001047",
+   "title": "Revlon Charlie Red Eau Fraiche Eau de Toilette 100ml",
+   "reason": "No reliable pyramid (only OnBuy, whose EAN is the Charlie Red EDT barcode); notes kept general. EAN confirmed by Superdrug."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

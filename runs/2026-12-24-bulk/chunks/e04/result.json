@@ -1,0 +1,117 @@
+{
+ "created": [
+  {
+   "barcode": "3423222106850",
+   "title": "Narciso Rodriguez All of Me Eau de Parfum 150ml Refill",
+   "product_id": "16165654364500",
+   "variant_id": "59129917702484",
+   "inventory_item_id": "60139377426772",
+   "status": "DRAFT",
+   "handle": "narciso-rodriguez-all-of-me-eau-de-parfum-150ml-refill",
+   "prod_row": 2226
+  },
+  {
+   "barcode": "3423478807556",
+   "title": "Narciso Rodriguez Bleu Noir Eau de Parfum 50ml",
+   "product_id": "16165654397268",
+   "variant_id": "59129917735252",
+   "inventory_item_id": "60139377459540",
+   "status": "DRAFT",
+   "handle": "narciso-rodriguez-bleu-noir-eau-de-parfum-50ml",
+   "prod_row": 2227
+  },
+  {
+   "barcode": "3423222121976",
+   "title": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml",
+   "product_id": "16165654430036",
+   "variant_id": "59129917768020",
+   "inventory_item_id": "60139377492308",
+   "status": "DRAFT",
+   "handle": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml",
+   "prod_row": 2228
+  },
+  {
+   "barcode": "3137370351320",
+   "title": "Nina Ricci Bella Eau de Toilette 50ml Gift Set with 75ml Body Lotion",
+   "product_id": "16165654462804",
+   "variant_id": "59129917800788",
+   "inventory_item_id": "60139377525076",
+   "status": "DRAFT",
+   "handle": "nina-ricci-bella-eau-de-toilette-50ml-gift-set-with-75ml-body-lotion",
+   "prod_row": 2229
+  },
+  {
+   "barcode": "3137370343134",
+   "title": "Nina Ricci L'Air du Paradis Eau de Toilette 100ml",
+   "product_id": "16165654495572",
+   "variant_id": "59129917833556",
+   "inventory_item_id": "60139377557844",
+   "status": "DRAFT",
+   "handle": "nina-ricci-lair-du-paradis-eau-de-toilette-100ml",
+   "prod_row": 2230
+  },
+  {
+   "barcode": "3137370207078",
+   "title": "Nina Ricci L'Air du Temps Body Lotion 200ml",
+   "product_id": "16165655380308",
+   "variant_id": "59129921143124",
+   "inventory_item_id": "60139380867412",
+   "status": "DRAFT",
+   "handle": "nina-ricci-lair-du-temps-body-lotion-200ml",
+   "prod_row": 2231
+  },
+  {
+   "barcode": "3137370207016",
+   "title": "Nina Ricci L'Air du Temps Eau de Toilette 100ml",
+   "product_id": "16165655413076",
+   "variant_id": "59129921175892",
+   "inventory_item_id": "60139380900180",
+   "status": "DRAFT",
+   "handle": "nina-ricci-lair-du-temps-eau-de-toilette-100ml",
+   "prod_row": 2232
+  },
+  {
+   "barcode": "3137370209133",
+   "title": "Nina Ricci Nina Body Lotion 200ml",
+   "product_id": "16165655445844",
+   "variant_id": "59129921208660",
+   "inventory_item_id": "60139380932948",
+   "status": "DRAFT",
+   "handle": "nina-ricci-nina-body-lotion-200ml",
+   "prod_row": 2233
+  },
+  {
+   "barcode": "3137370180760",
+   "title": "Nina Ricci Nina Eau de Toilette 80ml",
+   "product_id": "16165655511380",
+   "variant_id": "59129921274196",
+   "inventory_item_id": "60139380998484",
+   "status": "DRAFT",
+   "handle": "nina-ricci-nina-eau-de-toilette-80ml",
+   "prod_row": 2234
+  },
+  {
+   "barcode": "3137370357339",
+   "title": "Nina Ricci Nina Fleur Eau de Toilette 80ml",
+   "product_id": "16165655544148",
+   "variant_id": "59129921306964",
+   "inventory_item_id": "60139381031252",
+   "status": "DRAFT",
+   "handle": "nina-ricci-nina-fleur-eau-de-toilette-80ml",
+   "prod_row": 2235
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J2117:J2126 held the coordinator placeholder 'planned – bulk run 24/12'; replaced with 'drafted' as the brief specifies (same as other chunks).",
+  "Body lotions (3137370207078, 3137370209133) created under Bath & Body (taxonomy body-lotion hb-3-2-9-10, product type Body Lotion, Bath & Body collection); sheet category 'Bath & Body'.",
+  "All of Me 150ml Refill: product-form set to Liquid and dispenser-type Spray omitted (refill bottle, no spray)."
+ ]
+}

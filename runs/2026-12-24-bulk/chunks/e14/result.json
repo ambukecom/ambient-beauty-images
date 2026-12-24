@@ -1,0 +1,98 @@
+{
+ "created": [
+  {
+   "barcode": "0085715003515",
+   "title": "Oscar de la Renta Esprit d'Oscar Eau de Parfum 100ml",
+   "product_id": "16165661081940",
+   "variant_id": "59129951584596",
+   "inventory_item_id": "60139411308884",
+   "status": "done",
+   "handle": "oscar-de-la-renta-esprit-doscar-eau-de-parfum-100ml",
+   "prod_row": 2323
+  },
+  {
+   "barcode": "0085715561039",
+   "title": "Oscar de la Renta Extraordinary Eau de Parfum 90ml",
+   "product_id": "16165661147476",
+   "variant_id": "59129951650132",
+   "inventory_item_id": "60139411374420",
+   "status": "done",
+   "handle": "oscar-de-la-renta-extraordinary-eau-de-parfum-90ml",
+   "prod_row": 2324
+  },
+  {
+   "barcode": "0085715571007",
+   "title": "Oscar de la Renta Oscar Eau de Toilette 100ml",
+   "product_id": "16165661180244",
+   "variant_id": "59129951682900",
+   "inventory_item_id": "60139411407188",
+   "status": "done",
+   "handle": "oscar-de-la-renta-oscar-eau-de-toilette-100ml",
+   "prod_row": 2325
+  },
+  {
+   "barcode": "0085715571502",
+   "title": "Oscar de la Renta Oscar Eau de Toilette 200ml",
+   "product_id": "16165661213012",
+   "variant_id": "59129951715668",
+   "inventory_item_id": "60139411439956",
+   "status": "done",
+   "handle": "oscar-de-la-renta-oscar-eau-de-toilette-200ml",
+   "prod_row": 2326
+  },
+  {
+   "barcode": "0085715592750",
+   "title": "Oscar de la Renta Oscar Eau de Toilette 100ml Gift Set",
+   "product_id": "16165661245780",
+   "variant_id": "59129951748436",
+   "inventory_item_id": "60139411472724",
+   "status": "done",
+   "handle": "oscar-de-la-renta-oscar-eau-de-toilette-100ml-gift-set",
+   "prod_row": 2327
+  },
+  {
+   "barcode": "0085715593009",
+   "title": "Oscar de la Renta Pour Lui Eau de Toilette 90ml",
+   "product_id": "16165662753108",
+   "variant_id": "59129953485140",
+   "inventory_item_id": "60139413209428",
+   "status": "needs-review",
+   "handle": "oscar-de-la-renta-pour-lui-eau-de-toilette-90ml",
+   "prod_row": 2328
+  },
+  {
+   "barcode": "0085715003621",
+   "title": "Oscar de la Renta So de la Renta Eau de Toilette 100ml",
+   "product_id": "16165662785876",
+   "variant_id": "59129953517908",
+   "inventory_item_id": "60139413242196",
+   "status": "done",
+   "handle": "oscar-de-la-renta-so-de-la-renta-eau-de-toilette-100ml",
+   "prod_row": 2329
+  },
+  {
+   "barcode": "0085715583161",
+   "title": "Oscar de la Renta Volupte Eau de Toilette 100ml",
+   "product_id": "16165662818644",
+   "variant_id": "59129953550676",
+   "inventory_item_id": "60139413274964",
+   "status": "done",
+   "handle": "oscar-de-la-renta-volupte-eau-de-toilette-100ml",
+   "prod_row": 2330
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "0085715593009",
+   "title": "Oscar de la Renta Pour Lui Eau de Toilette 90ml",
+   "reason": "Notes pyramid: majority of 4 retailers used, but the EAN-matched retailer (Scentia FR) lists a different pyramid (possibly newer formula) – confirm against box."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

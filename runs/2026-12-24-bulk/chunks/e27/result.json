@@ -1,0 +1,157 @@
+{
+ "created": [
+  {
+   "barcode": "8435474423611",
+   "title": "The Olphactory Cedar Oud Reed Diffuser 250ml",
+   "product_id": "16165674156372",
+   "variant_id": "59130058178900",
+   "inventory_item_id": "60139518099796",
+   "status": "done",
+   "handle": "the-olphactory-cedar-oud-reed-diffuser-250ml",
+   "prod_row": 2427
+  },
+  {
+   "barcode": "8435474425363",
+   "title": "The Olphactory Cedar Oud Scented Candle 360g",
+   "product_id": "16165674189140",
+   "variant_id": "59130058211668",
+   "inventory_item_id": "60139518132564",
+   "status": "done",
+   "handle": "the-olphactory-cedar-oud-scented-candle-360g",
+   "prod_row": 2428
+  },
+  {
+   "barcode": "8435474428463",
+   "title": "The Olphactory Cottagecore Fig Diffuser 500ml",
+   "product_id": "16165674221908",
+   "variant_id": "59130058244436",
+   "inventory_item_id": "60139518165332",
+   "status": "needs-review",
+   "handle": "the-olphactory-cottagecore-fig-diffuser-500ml",
+   "prod_row": 2429
+  },
+  {
+   "barcode": "8435474428524",
+   "title": "The Olphactory Cottagecore Fig Reed Diffuser 100ml",
+   "product_id": "16165674254676",
+   "variant_id": "59130058277204",
+   "inventory_item_id": "60139518198100",
+   "status": "needs-review",
+   "handle": "the-olphactory-cottagecore-fig-reed-diffuser-100ml",
+   "prod_row": 2430
+  },
+  {
+   "barcode": "8435474428586",
+   "title": "The Olphactory Cottagecore Fig Scented Candle 360g",
+   "product_id": "16165674287444",
+   "variant_id": "59130058309972",
+   "inventory_item_id": "60139518230868",
+   "status": "needs-review",
+   "handle": "the-olphactory-cottagecore-fig-scented-candle-360g",
+   "prod_row": 2431
+  },
+  {
+   "barcode": "8435474428487",
+   "title": "The Olphactory Forever Citrus Shades Diffuser 500ml",
+   "product_id": "16165674910036",
+   "variant_id": "59130059096404",
+   "inventory_item_id": "60139519148372",
+   "status": "needs-review",
+   "handle": "the-olphactory-forever-citrus-shades-diffuser-500ml",
+   "prod_row": 2432
+  },
+  {
+   "barcode": "8435474428548",
+   "title": "The Olphactory Forever Citrus Shades Reed Diffuser 100ml",
+   "product_id": "16165674942804",
+   "variant_id": "59130059129172",
+   "inventory_item_id": "60139519181140",
+   "status": "needs-review",
+   "handle": "the-olphactory-forever-citrus-shades-reed-diffuser-100ml",
+   "prod_row": 2433
+  },
+  {
+   "barcode": "8435474428517",
+   "title": "The Olphactory Forever Citrus Shades Reed Diffuser 250ml",
+   "product_id": "16165674975572",
+   "variant_id": "59130059161940",
+   "inventory_item_id": "60139519213908",
+   "status": "needs-review",
+   "handle": "the-olphactory-forever-citrus-shades-reed-diffuser-250ml",
+   "prod_row": 2434
+  },
+  {
+   "barcode": "8435474428661",
+   "title": "The Olphactory Forever Citrus Shades Scented Candle 135g",
+   "product_id": "16165675008340",
+   "variant_id": "59130059194708",
+   "inventory_item_id": "60139519246676",
+   "status": "needs-review",
+   "handle": "the-olphactory-forever-citrus-shades-scented-candle-135g",
+   "prod_row": 2435
+  },
+  {
+   "barcode": "8435474425851",
+   "title": "The Olphactory Further Verbena Diffuser 500ml",
+   "product_id": "16165675041108",
+   "variant_id": "59130059227476",
+   "inventory_item_id": "60139519279444",
+   "status": "needs-review",
+   "handle": "the-olphactory-further-verbena-diffuser-500ml",
+   "prod_row": 2436
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474428463",
+   "title": "The Olphactory Cottagecore Fig Diffuser 500ml",
+   "reason": "500ml 'Diffuser' format not confirmed (reed vs other; Notino 500ml Cottagecore Fig is a catalytic lamp refill); notes only from TJ Hughes – description names fig only."
+  },
+  {
+   "barcode": "8435474428524",
+   "title": "The Olphactory Cottagecore Fig Reed Diffuser 100ml",
+   "reason": "Only TJ Hughes has this 100ml reed diffuser; Notino confirms fig/fruity only – description names fig only."
+  },
+  {
+   "barcode": "8435474428586",
+   "title": "The Olphactory Cottagecore Fig Scented Candle 360g",
+   "reason": "360g candle only at TJ Hughes; Notino has 200g only (fig, fruity) – description names fig only, wax not stated."
+  },
+  {
+   "barcode": "8435474428487",
+   "title": "The Olphactory Forever Citrus Shades Diffuser 500ml",
+   "reason": "500ml 'Diffuser' format not confirmed; TJ Hughes scent copies conflict; Notino confirms citrus only – description kept to citrus."
+  },
+  {
+   "barcode": "8435474428548",
+   "title": "The Olphactory Forever Citrus Shades Reed Diffuser 100ml",
+   "reason": "Pyramid only from TJ Hughes; Notino confirms citrus only – description kept to citrus."
+  },
+  {
+   "barcode": "8435474428517",
+   "title": "The Olphactory Forever Citrus Shades Reed Diffuser 250ml",
+   "reason": "EAN matched (Notino FR) but pyramid only from TJ Hughes – description kept to citrus."
+  },
+  {
+   "barcode": "8435474428661",
+   "title": "The Olphactory Forever Citrus Shades Scented Candle 135g",
+   "reason": "135g candle only at TJ Hughes; Notino has 360g only (citrus) – description kept to citrus."
+  },
+  {
+   "barcode": "8435474425851",
+   "title": "The Olphactory Further Verbena Diffuser 500ml",
+   "reason": "500ml 'Diffuser' format not confirmed (Notino 500ml Further Verbena is a catalytic refill / room spray with other EANs); TJ Hughes 100ml page gives a conflicting pyramid."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "GPC": {
+   "home-fragrance": 592
+  }
+ },
+ "errors": [],
+ "notes": "Home fragrance listed as Shopify category 'Bath & Body' (product type Bath & Body, taxonomy hg-3-40-7 Reed Diffusers / hg-3-40-2 Candles) per c13/d26 precedent; Drafts Stock tab D = 'Fragrance' (supplier category). target-gender metafield dropped for reed-diffuser taxonomy (brief tip); candles get no category metafields. Brand collection 742254707028 joined."
+}

@@ -1,0 +1,123 @@
+{
+ "created": [
+  {
+   "barcode": "3386469115507",
+   "title": "Paul Smith Women Eau de Parfum 100ml",
+   "product_id": "16165662490964",
+   "variant_id": "59129953222996",
+   "inventory_item_id": "60139412947284",
+   "status": "done",
+   "handle": "paul-smith-women-eau-de-parfum-100ml",
+   "prod_row": 2338
+  },
+  {
+   "barcode": "8436611101126",
+   "title": "Pepe Jeans Addictive For Her Eau de Parfum 80ml",
+   "product_id": "16165662556500",
+   "variant_id": "59129953288532",
+   "inventory_item_id": "60139413012820",
+   "status": "done",
+   "handle": "pepe-jeans-addictive-for-her-eau-de-parfum-80ml",
+   "prod_row": 2339
+  },
+  {
+   "barcode": "8436611101119",
+   "title": "Pepe Jeans Addictive For Him Eau de Parfum 100ml",
+   "product_id": "16165662622036",
+   "variant_id": "59129953354068",
+   "inventory_item_id": "60139413078356",
+   "status": "done",
+   "handle": "pepe-jeans-addictive-for-him-eau-de-parfum-100ml",
+   "prod_row": 2340
+  },
+  {
+   "barcode": "8436581947199",
+   "title": "Pepe Jeans Bright Eau de Parfum 80ml Refill",
+   "product_id": "16165662687572",
+   "variant_id": "59129953419604",
+   "inventory_item_id": "60139413143892",
+   "status": "needs-review",
+   "handle": "pepe-jeans-bright-eau-de-parfum-80ml-refill",
+   "prod_row": 2341
+  },
+  {
+   "barcode": "8436581947182",
+   "title": "Pepe Jeans Bright Eau de Parfum 80ml",
+   "product_id": "16165662720340",
+   "variant_id": "59129953452372",
+   "inventory_item_id": "60139413176660",
+   "status": "done",
+   "handle": "pepe-jeans-bright-eau-de-parfum-80ml",
+   "prod_row": 2342
+  },
+  {
+   "barcode": "8436581940305",
+   "title": "Pepe Jeans Celebrate For Her Eau de Parfum 80ml",
+   "product_id": "16165663441236",
+   "variant_id": "59129954828628",
+   "inventory_item_id": "60139414552916",
+   "status": "done",
+   "handle": "pepe-jeans-celebrate-for-her-eau-de-parfum-80ml",
+   "prod_row": 2343
+  },
+  {
+   "barcode": "8436581949100",
+   "title": "Pepe Jeans Celebrate For Her Eau de Parfum 80ml Gift Set with Body Lotion",
+   "product_id": "16165663474004",
+   "variant_id": "59129954861396",
+   "inventory_item_id": "60139414585684",
+   "status": "done",
+   "handle": "pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion",
+   "prod_row": 2344
+  },
+  {
+   "barcode": "8436581940268",
+   "title": "Pepe Jeans Celebrate For Him Eau de Parfum 100ml",
+   "product_id": "16165663506772",
+   "variant_id": "59129954894164",
+   "inventory_item_id": "60139414618452",
+   "status": "done",
+   "handle": "pepe-jeans-celebrate-for-him-eau-de-parfum-100ml",
+   "prod_row": 2345
+  },
+  {
+   "barcode": "8436581942538",
+   "title": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml",
+   "product_id": "16165663539540",
+   "variant_id": "59129954926932",
+   "inventory_item_id": "60139414651220",
+   "status": "done",
+   "handle": "pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml",
+   "prod_row": 2346
+  },
+  {
+   "barcode": "8411114057316",
+   "title": "Pepe Jeans For Her Eau de Parfum 80ml Gift Set with Body Lotion",
+   "product_id": "16165663572308",
+   "variant_id": "59129954959700",
+   "inventory_item_id": "60139414683988",
+   "status": "needs-review",
+   "handle": "pepe-jeans-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion",
+   "prod_row": 2347
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8436581947199",
+   "title": "Pepe Jeans Bright Eau de Parfum 80ml Refill",
+   "reason": "NEEDS REVIEW: supplier EAN 8436581947199 not found online (Bright EDP 80ml bottle 8436581947182 = Superdrug, consecutive code). Bright EDP Refill 80ml exists = pepejeans.com NL (PLF100170AA). Refill format (spray or pour/top-up bottle) and refill method not stated anywhere"
+  },
+  {
+   "barcode": "8411114057316",
+   "title": "Pepe Jeans For Her Eau de Parfum 80ml Gift Set with Body Lotion",
+   "reason": "NEEDS REVIEW: supplier EAN 8411114057316 (stockfile also 8436581949087) not found online; Pepe Jeans For Her EDP 80ml alone = 8411114057187 (OnBuy), same prefix. Please confirm the set contents on the pack. Set 80ml EDP + 80ml body lotion = supplier name + Cosma Parfumeries ('London For Her' set EDP"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

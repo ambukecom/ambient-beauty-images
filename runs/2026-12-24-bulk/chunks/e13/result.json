@@ -1,0 +1,133 @@
+{
+ "created": [
+  {
+   "barcode": "6291105874311",
+   "title": "Orchid Victorious Pour Femme Eau de Parfum 100ml",
+   "product_id": "16165662425428",
+   "variant_id": "59129953157460",
+   "inventory_item_id": "60139412881748",
+   "status": "needs-review",
+   "handle": "orchid-victorious-pour-femme-eau-de-parfum-100ml",
+   "prod_row": 2313
+  },
+  {
+   "barcode": "6291105874328",
+   "title": "Orchid Victorious Pour Homme Eau de Parfum 100ml",
+   "product_id": "16165662458196",
+   "variant_id": "59129953190228",
+   "inventory_item_id": "60139412914516",
+   "status": "done",
+   "handle": "orchid-victorious-pour-homme-eau-de-parfum-100ml",
+   "prod_row": 2314
+  },
+  {
+   "barcode": "6291105874410",
+   "title": "Orchid Vigilance Pour Femme Eau de Parfum 100ml",
+   "product_id": "16165662523732",
+   "variant_id": "59129953255764",
+   "inventory_item_id": "60139412980052",
+   "status": "needs-review",
+   "handle": "orchid-vigilance-pour-femme-eau-de-parfum-100ml",
+   "prod_row": 2315
+  },
+  {
+   "barcode": "6291105874403",
+   "title": "Orchid Vigilance Pour Homme Eau de Parfum 100ml",
+   "product_id": "16165662589268",
+   "variant_id": "59129953321300",
+   "inventory_item_id": "60139413045588",
+   "status": "done",
+   "handle": "orchid-vigilance-pour-homme-eau-de-parfum-100ml",
+   "prod_row": 2316
+  },
+  {
+   "barcode": "6291105874083",
+   "title": "Orchid Vivid Eau de Parfum 100ml",
+   "product_id": "16165662654804",
+   "variant_id": "59129953386836",
+   "inventory_item_id": "60139413111124",
+   "status": "needs-review",
+   "handle": "orchid-vivid-eau-de-parfum-100ml",
+   "prod_row": 2317
+  },
+  {
+   "barcode": "0085715592392",
+   "title": "Oscar de la Renta Alibi Eau de Toilette 50ml Gift Set with Shower Gel",
+   "product_id": "16165663277396",
+   "variant_id": "59129954664788",
+   "inventory_item_id": "60139414389076",
+   "status": "needs-review",
+   "handle": "oscar-de-la-renta-alibi-eau-de-toilette-50ml-gift-set-with-shower-gel",
+   "prod_row": 2318
+  },
+  {
+   "barcode": "0085715564009",
+   "title": "Oscar de la Renta Bella Blanca Eau de Parfum 100ml",
+   "product_id": "16165663310164",
+   "variant_id": "59129954697556",
+   "inventory_item_id": "60139414421844",
+   "status": "done",
+   "handle": "oscar-de-la-renta-bella-blanca-eau-de-parfum-100ml",
+   "prod_row": 2319
+  },
+  {
+   "barcode": "0085715566300",
+   "title": "Oscar de la Renta Bella Bouquet Eau de Parfum 100ml",
+   "product_id": "16165663342932",
+   "variant_id": "59129954730324",
+   "inventory_item_id": "60139414454612",
+   "status": "done",
+   "handle": "oscar-de-la-renta-bella-bouquet-eau-de-parfum-100ml",
+   "prod_row": 2320
+  },
+  {
+   "barcode": "0085715564207",
+   "title": "Oscar de la Renta Bella Rosa Eau de Parfum 100ml",
+   "product_id": "16165663375700",
+   "variant_id": "59129954763092",
+   "inventory_item_id": "60139414487380",
+   "status": "done",
+   "handle": "oscar-de-la-renta-bella-rosa-eau-de-parfum-100ml",
+   "prod_row": 2321
+  },
+  {
+   "barcode": "0085715569103",
+   "title": "Oscar de la Renta Bella Tropicale Eau de Parfum 100ml",
+   "product_id": "16165663408468",
+   "variant_id": "59129954795860",
+   "inventory_item_id": "60139414520148",
+   "status": "done",
+   "handle": "oscar-de-la-renta-bella-tropicale-eau-de-parfum-100ml",
+   "prod_row": 2322
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6291105874311",
+   "title": "Orchid Victorious Pour Femme Eau de Parfum 100ml",
+   "reason": "Notes not confirmed (Rackhams and Welzo pyramids conflict) – general wording"
+  },
+  {
+   "barcode": "6291105874410",
+   "title": "Orchid Vigilance Pour Femme Eau de Parfum 100ml",
+   "reason": "No notes pyramid found in any source – general wording; EAN not found online"
+  },
+  {
+   "barcode": "6291105874083",
+   "title": "Orchid Vivid Eau de Parfum 100ml",
+   "reason": "No notes found in any source – general wording"
+  },
+  {
+   "barcode": "0085715592392",
+   "title": "Oscar de la Renta Alibi Eau de Toilette 50ml Gift Set with Shower Gel",
+   "reason": "Concentration conflict: supplier/Superdrug/Cosmetify say EDT, another Superdrug listing with same EAN says EDP; listed as EDT, notes left out – check box"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,132 @@
+{
+ "created": [
+  {
+   "barcode": "5060412679398",
+   "title": "Ted Baker Floralicious Isla Eau de Toilette 100ml",
+   "product_id": "16165673828692",
+   "variant_id": "59130057818452",
+   "inventory_item_id": "60139517739348",
+   "status": "done",
+   "handle": "ted-baker-floralicious-isla-eau-de-toilette-100ml",
+   "prod_row": 2407
+  },
+  {
+   "barcode": "8435474429729",
+   "title": "The Olphactory Acqua Bergamota Reed Diffuser 250ml",
+   "product_id": "16165673861460",
+   "variant_id": "59130057851220",
+   "inventory_item_id": "60139517772116",
+   "status": "done",
+   "handle": "the-olphactory-acqua-bergamota-reed-diffuser-250ml",
+   "prod_row": 2408
+  },
+  {
+   "barcode": "8435474429798",
+   "title": "The Olphactory Acqua Bergamota Reed Diffuser 500ml",
+   "product_id": "16165673894228",
+   "variant_id": "59130057883988",
+   "inventory_item_id": "60139517804884",
+   "status": "done",
+   "handle": "the-olphactory-acqua-bergamota-reed-diffuser-500ml",
+   "prod_row": 2409
+  },
+  {
+   "barcode": "8435474429743",
+   "title": "The Olphactory Amber Whisper Reed Diffuser 250ml",
+   "product_id": "16165673926996",
+   "variant_id": "59130057916756",
+   "inventory_item_id": "60139517837652",
+   "status": "needs-review",
+   "handle": "the-olphactory-amber-whisper-reed-diffuser-250ml",
+   "prod_row": 2410
+  },
+  {
+   "barcode": "8435474429811",
+   "title": "The Olphactory Amber Whisper Diffuser 500ml",
+   "product_id": "16165673959764",
+   "variant_id": "59130057949524",
+   "inventory_item_id": "60139517870420",
+   "status": "needs-review",
+   "handle": "the-olphactory-amber-whisper-diffuser-500ml",
+   "prod_row": 2411
+  },
+  {
+   "barcode": "8435474425769",
+   "title": "The Olphactory Better Half Groom Cologne Reed Diffuser 500ml",
+   "product_id": "16165674680660",
+   "variant_id": "59130058834260",
+   "inventory_item_id": "60139518886228",
+   "status": "done",
+   "handle": "the-olphactory-better-half-groom-cologne-reed-diffuser-500ml",
+   "prod_row": 2412
+  },
+  {
+   "barcode": "8435474426476",
+   "title": "The Olphactory Bliss Green Leaves Reed Diffuser 500ml",
+   "product_id": "16165674713428",
+   "variant_id": "59130058867028",
+   "inventory_item_id": "60139518918996",
+   "status": "done",
+   "handle": "the-olphactory-bliss-green-leaves-reed-diffuser-500ml",
+   "prod_row": 2413
+  },
+  {
+   "barcode": "8435474426391",
+   "title": "The Olphactory Bliss Green Leaves Reed Diffuser 100ml",
+   "product_id": "16165674746196",
+   "variant_id": "59130058899796",
+   "inventory_item_id": "60139518951764",
+   "status": "done",
+   "handle": "the-olphactory-bliss-green-leaves-reed-diffuser-100ml",
+   "prod_row": 2414
+  },
+  {
+   "barcode": "8435474426438",
+   "title": "The Olphactory Bliss Green Leaves Reed Diffuser 250ml",
+   "product_id": "16165674811732",
+   "variant_id": "59130058965332",
+   "inventory_item_id": "60139519017300",
+   "status": "done",
+   "handle": "the-olphactory-bliss-green-leaves-reed-diffuser-250ml",
+   "prod_row": 2415
+  },
+  {
+   "barcode": "8435474426599",
+   "title": "The Olphactory Bliss Green Leaves Scented Candle 135g",
+   "product_id": "16165674844500",
+   "variant_id": "59130059030868",
+   "inventory_item_id": "60139519082836",
+   "status": "done",
+   "handle": "the-olphactory-bliss-green-leaves-scented-candle-135g",
+   "prod_row": 2416
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474429743",
+   "title": "The Olphactory Amber Whisper Reed Diffuser 250ml",
+   "reason": "Scent notes not confirmed: only TJ Hughes lists Amber Whisper and its 250ml and 500ml pages give contradictory notes; no second source or EAN match. Description kept general (amber from the name)."
+  },
+  {
+   "barcode": "8435474429811",
+   "title": "The Olphactory Amber Whisper Diffuser 500ml",
+   "reason": "Scent notes not confirmed: only TJ Hughes lists Amber Whisper and its 250ml and 500ml pages give contradictory notes; no second source or EAN match. Description kept general (amber from the name). Format (reed vs other diffuser) not stated for 500ml; supplier said Atomiser."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "GPC": {
+   "home-fragrance": 592
+  }
+ },
+ "errors": [],
+ "notes": [
+  "Diffusers/candle listed as Bath & Body (product type, Products C) with Reed Diffusers hg-3-40-7 / Candles hg-3-40-2 taxonomy, following c13/d26 precedent; Drafts tab D = Fragrance (supplier category).",
+  "Reed-diffuser mf: target-gender and fragrance stripped from mf.json after metafields() (per brief tip); GPC 592 home fragrance.",
+  "Titles changed from supplier: Ted Baker 'Isla' -> 'Floralicious Isla' (retail name); Olphactory 'Diffuser' -> 'Reed Diffuser' where retailers confirm reed format.",
+  "Bliss Green Leaves: Notino (EAN-matched 100ml) lists different notes from TJ Hughes/Makeup; TJ Hughes/Makeup notes used, flagged in Products notes."
+ ]
+}

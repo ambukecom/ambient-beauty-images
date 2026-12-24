@@ -1,0 +1,87 @@
+{
+ "created": [
+  {
+   "barcode": "3700573885017",
+   "title": "Montana Black Edition Eau de Toilette 125ml",
+   "product_id": "16165649875284",
+   "variant_id": "59129901089108",
+   "inventory_item_id": "60139360813396",
+   "status": "done",
+   "handle": "montana-black-edition-eau-de-toilette-125ml",
+   "prod_row": 2220
+  },
+  {
+   "barcode": "8011003826711",
+   "title": "Moschino Fresh Couture Eau de Toilette 100ml",
+   "product_id": "16165649908052",
+   "variant_id": "59129901121876",
+   "inventory_item_id": "60139360846164",
+   "status": "done",
+   "handle": "moschino-fresh-couture-eau-de-toilette-100ml",
+   "prod_row": 2221
+  },
+  {
+   "barcode": "8011003100033",
+   "title": "Moschino Toujours Glamour Eau de Toilette 100ml",
+   "product_id": "16165651317076",
+   "variant_id": "59129902596436",
+   "inventory_item_id": "60139362320724",
+   "status": "done",
+   "handle": "moschino-toujours-glamour-eau-de-toilette-100ml",
+   "prod_row": 2222
+  },
+  {
+   "barcode": "8011003909827",
+   "title": "Moschino Toy 2 Gummy Eau de Parfum 100ml",
+   "product_id": "16165651349844",
+   "variant_id": "59129902629204",
+   "inventory_item_id": "60139362353492",
+   "status": "done",
+   "handle": "moschino-toy-2-gummy-eau-de-parfum-100ml",
+   "prod_row": 2223
+  },
+  {
+   "barcode": "8011003908134",
+   "title": "Moschino Toy 2 Yummy Eau de Parfum 100ml",
+   "product_id": "16165651382612",
+   "variant_id": "59129902661972",
+   "inventory_item_id": "60139362386260",
+   "status": "needs-review",
+   "handle": "moschino-toy-2-yummy-eau-de-parfum-100ml",
+   "prod_row": 2224
+  },
+  {
+   "barcode": "8011003900152",
+   "title": "Moschino Toy Boy Eau de Parfum 100ml Gift Set with Bath & Shower Gel",
+   "product_id": "16165648466260",
+   "variant_id": "59129899680084",
+   "inventory_item_id": "60139359404372",
+   "status": "needs-review",
+   "handle": "moschino-toy-boy-eau-de-parfum-100ml-gift-set-with-bath-shower-gel",
+   "prod_row": 2225
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8011003908134",
+   "title": "Moschino Toy 2 Yummy Eau de Parfum 100ml",
+   "reason": "Gender conflict: supplier Men (kept), retailers market it for women/unisex"
+  },
+  {
+   "barcode": "8011003900152",
+   "title": "Moschino Toy Boy Eau de Parfum 100ml Gift Set with Bath & Shower Gel",
+   "reason": "Set contents unconfirmed: EAN not found; UK retailers sell 4-piece set incl. 100ml after shave balm, supplier name lists 3 pieces"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J2111:J2116 held the coordinator placeholder \"planned – bulk run 24/12\"; replaced with \"drafted\" as the brief instructs.",
+  "Drafts Stock tab write hit one transient \"service unavailable\"; verified empty and retried successfully."
+ ]
+}

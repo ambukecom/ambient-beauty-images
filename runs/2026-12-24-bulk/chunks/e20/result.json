@@ -1,0 +1,77 @@
+{
+ "created": [
+  {
+   "barcode": "3605972888365",
+   "title": "Ralph Lauren Polo Red Eau de Toilette 75ml Gift Set with Hair and Body Wash",
+   "product_id": "16165666488660",
+   "variant_id": "59129965740372",
+   "inventory_item_id": "60139425661268",
+   "status": "done",
+   "handle": "ralph-lauren-polo-red-eau-de-toilette-75ml-gift-set-with-hair-and-body-wash",
+   "prod_row": 2372
+  },
+  {
+   "barcode": "0679602951616",
+   "title": "Replay #Tank For Her Eau de Toilette 50ml",
+   "product_id": "16165666521428",
+   "variant_id": "59129965773140",
+   "inventory_item_id": "60139425694036",
+   "status": "done",
+   "handle": "replay-tank-for-her-eau-de-toilette-50ml",
+   "prod_row": 2373
+  },
+  {
+   "barcode": "0679602940610",
+   "title": "Replay #Tank For Him Eau de Toilette 50ml",
+   "product_id": "16165666554196",
+   "variant_id": "59129965871444",
+   "inventory_item_id": "60139425792340",
+   "status": "done",
+   "handle": "replay-tank-for-him-eau-de-toilette-50ml",
+   "prod_row": 2374
+  },
+  {
+   "barcode": "0679602636964",
+   "title": "Replay Essential for Him Eau de Toilette 50ml",
+   "product_id": "16165667537236",
+   "variant_id": "59129981206868",
+   "inventory_item_id": "60139441127764",
+   "status": "done",
+   "handle": "replay-essential-for-him-eau-de-toilette-50ml",
+   "prod_row": 2375
+  },
+  {
+   "barcode": "0737052582078",
+   "title": "Replay Jeans Original for Him Eau de Toilette 50ml",
+   "product_id": "16165667602772",
+   "variant_id": "59129981239636",
+   "inventory_item_id": "60139441160532",
+   "status": "done",
+   "handle": "replay-jeans-original-for-him-eau-de-toilette-50ml",
+   "prod_row": 2376
+  },
+  {
+   "barcode": "0679602197120",
+   "title": "Replay Signature for Men Eau de Toilette 30ml",
+   "product_id": "16165667635540",
+   "variant_id": "59129983369556",
+   "inventory_item_id": "60139443290452",
+   "status": "done",
+   "handle": "replay-signature-for-men-eau-de-toilette-30ml",
+   "prod_row": 2377
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "warnings": [
+  "EAN 0679602951616 (#Tank For Her 50ml) and 0679602636964 (Essential for Him 50ml) not found on any web page - check packs",
+  "Polo Red gift set: supplier says shower gel, retailers call it hair and body wash; contents by EAN (Galaxus 2023 set) - check box vs photos",
+  "Daily Plan J held 'planned – bulk run 24/12' placeholder, replaced with 'drafted' as the brief instructs"
+ ]
+}

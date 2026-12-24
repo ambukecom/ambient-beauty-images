@@ -1,0 +1,163 @@
+{
+ "created": [
+  {
+   "barcode": "3587925403323",
+   "title": "Prime Collection Al Malik Eau de Parfum 100ml",
+   "product_id": "16165661475156",
+   "variant_id": "59129952076116",
+   "inventory_item_id": "60139411800404",
+   "status": "DRAFT",
+   "handle": "prime-collection-al-malik-eau-de-parfum-100ml",
+   "prod_row": 2355
+  },
+  {
+   "barcode": "3587925403545",
+   "title": "Prime Collection Amber Absolute Eau de Parfum 100ml",
+   "product_id": "16165661507924",
+   "variant_id": "59129952108884",
+   "inventory_item_id": "60139411833172",
+   "status": "DRAFT",
+   "handle": "prime-collection-amber-absolute-eau-de-parfum-100ml",
+   "prod_row": 2356
+  },
+  {
+   "barcode": "3587925403347",
+   "title": "Prime Collection Ameera Al Arab Eau de Parfum 100ml",
+   "product_id": "16165661540692",
+   "variant_id": "59129952141652",
+   "inventory_item_id": "60139411865940",
+   "status": "DRAFT",
+   "handle": "prime-collection-ameera-al-arab-eau-de-parfum-100ml",
+   "prod_row": 2357
+  },
+  {
+   "barcode": "3587925403521",
+   "title": "Prime Collection Angelic Eau de Parfum 100ml",
+   "product_id": "16165661606228",
+   "variant_id": "59129952207188",
+   "inventory_item_id": "60139411931476",
+   "status": "DRAFT",
+   "handle": "prime-collection-angelic-eau-de-parfum-100ml",
+   "prod_row": 2358
+  },
+  {
+   "barcode": "3587925403491",
+   "title": "Prime Collection Avalon Eau de Parfum 100ml",
+   "product_id": "16165661671764",
+   "variant_id": "59129952272724",
+   "inventory_item_id": "60139411997012",
+   "status": "DRAFT",
+   "handle": "prime-collection-avalon-eau-de-parfum-100ml",
+   "prod_row": 2359
+  },
+  {
+   "barcode": "3587925403477",
+   "title": "Prime Collection Dahlia Eau de Parfum 100ml",
+   "product_id": "16165662949716",
+   "variant_id": "59129953911124",
+   "inventory_item_id": "60139413635412",
+   "status": "DRAFT",
+   "handle": "prime-collection-dahlia-eau-de-parfum-100ml",
+   "prod_row": 2360
+  },
+  {
+   "barcode": "3587925403514",
+   "title": "Prime Collection Divine Eau de Parfum 100ml",
+   "product_id": "16165662982484",
+   "variant_id": "59129953943892",
+   "inventory_item_id": "60139413668180",
+   "status": "DRAFT",
+   "handle": "prime-collection-divine-eau-de-parfum-100ml",
+   "prod_row": 2361
+  },
+  {
+   "barcode": "3587925403354",
+   "title": "Prime Collection Fahd Eau de Parfum 100ml",
+   "product_id": "16165663015252",
+   "variant_id": "59129953976660",
+   "inventory_item_id": "60139413700948",
+   "status": "DRAFT",
+   "handle": "prime-collection-fahd-eau-de-parfum-100ml",
+   "prod_row": 2362
+  },
+  {
+   "barcode": "3587925403385",
+   "title": "Prime Collection Habibi Eau de Parfum 100ml",
+   "product_id": "16165663048020",
+   "variant_id": "59129954009428",
+   "inventory_item_id": "60139413733716",
+   "status": "DRAFT",
+   "handle": "prime-collection-habibi-eau-de-parfum-100ml",
+   "prod_row": 2363
+  },
+  {
+   "barcode": "3587925403330",
+   "title": "Prime Collection Madawi Al Lail Eau de Parfum 100ml",
+   "product_id": "16165663080788",
+   "variant_id": "59129954042196",
+   "inventory_item_id": "60139413766484",
+   "status": "DRAFT",
+   "handle": "prime-collection-madawi-al-lail-eau-de-parfum-100ml",
+   "prod_row": 2364
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3587925403323",
+   "title": "Prime Collection Al Malik Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403545",
+   "title": "Prime Collection Amber Absolute Eau de Parfum 100ml",
+   "reason": "Supplier says EDT but EAN-matched retailers (Superdrug/Galaxus/Cosmetify) say EDP – titled EDP, check box. No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403347",
+   "title": "Prime Collection Ameera Al Arab Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403521",
+   "title": "Prime Collection Angelic Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403491",
+   "title": "Prime Collection Avalon Eau de Parfum 100ml",
+   "reason": "Supplier says EDT but EAN-matched retailers (Superdrug/Galaxus/Cosmetify) say EDP – titled EDP, check box. No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403477",
+   "title": "Prime Collection Dahlia Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403514",
+   "title": "Prime Collection Divine Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403354",
+   "title": "Prime Collection Fahd Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403385",
+   "title": "Prime Collection Habibi Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  },
+  {
+   "barcode": "3587925403330",
+   "title": "Prime Collection Madawi Al Lail Eau de Parfum 100ml",
+   "reason": "No notes pyramid confirmed by 2 sources – general description (scent families single-source, Cosmetify)."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,77 @@
+{
+ "created": [
+  {
+   "barcode": "3386460139182",
+   "title": "Mont Blanc Explorer Platinum Eau de Parfum 100ml Gift Set with 100ml Shower Gel and 7.5ml Eau de Parfum",
+   "product_id": "16165648859476",
+   "variant_id": "59129900073300",
+   "inventory_item_id": "60139359797588",
+   "status": "done",
+   "handle": "mont-blanc-explorer-platinum-eau-de-parfum-100ml-gift-set-with-100ml-shower-gel-and-75ml-eau-de-parfum",
+   "prod_row": 2198
+  },
+  {
+   "barcode": "3386460130585",
+   "title": "Mont Blanc Explorer Ultra Blue Eau de Parfum 60ml Gift Set with 100ml Shower Gel",
+   "product_id": "16165648892244",
+   "variant_id": "59129900106068",
+   "inventory_item_id": "60139359830356",
+   "status": "done",
+   "handle": "mont-blanc-explorer-ultra-blue-eau-de-parfum-60ml-gift-set-with-100ml-shower-gel",
+   "prod_row": 2199
+  },
+  {
+   "barcode": "3386460089364",
+   "title": "Mont Blanc Legend Eau de Toilette 100ml Gift Set with 75g Deodorant Stick",
+   "product_id": "16165648957780",
+   "variant_id": "59129900171604",
+   "inventory_item_id": "60139359895892",
+   "status": "done",
+   "handle": "mont-blanc-legend-eau-de-toilette-100ml-gift-set-with-75g-deodorant-stick",
+   "prod_row": 2200
+  },
+  {
+   "barcode": "3386460084895",
+   "title": "Mont Blanc Legend Spirit Eau de Toilette 50ml Gift Set with 100ml Shower Gel",
+   "product_id": "16165650694484",
+   "variant_id": "59129901973844",
+   "inventory_item_id": "60139361698132",
+   "status": "done",
+   "handle": "mont-blanc-legend-spirit-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel",
+   "prod_row": 2201
+  },
+  {
+   "barcode": "3386460143288",
+   "title": "Mont Blanc Patchouli Ink Eau de Parfum 125ml",
+   "product_id": "16165650727252",
+   "variant_id": "59129902006612",
+   "inventory_item_id": "60139361730900",
+   "status": "done",
+   "handle": "mont-blanc-patchouli-ink-eau-de-parfum-125ml",
+   "prod_row": 2202
+  },
+  {
+   "barcode": "3386460028462",
+   "title": "Mont Blanc Starwalker Eau de Toilette 75ml",
+   "product_id": "16165650792788",
+   "variant_id": "59129902072148",
+   "inventory_item_id": "60139361796436",
+   "status": "done",
+   "handle": "mont-blanc-starwalker-eau-de-toilette-75ml",
+   "prod_row": 2203
+  }
+ ],
+ "skipped": [],
+ "needs_review": [],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J2089:J2094 held the coordinator placeholder 'planned – bulk run 24/12'; overwritten with 'drafted' as the brief instructs.",
+  "Patchouli Ink: musk/vanilla placed in base by worker (sources give them untiered) – flagged in sheet note.",
+  "EANs for Explorer Platinum set, Explorer Ultra Blue set and Legend Spirit set not found on retailer pages; identity from supplier name + contents."
+ ]
+}

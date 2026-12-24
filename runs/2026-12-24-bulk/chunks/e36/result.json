@@ -1,0 +1,125 @@
+{
+ "created": [
+  {
+   "barcode": "8057714451002",
+   "title": "Iceberg Twice Pour Homme Aftershave Balm 150ml",
+   "product_id": "16165711774036",
+   "variant_id": "59130510508372",
+   "inventory_item_id": "60139970625876",
+   "status": "needs-review",
+   "handle": "iceberg-twice-pour-homme-aftershave-balm-150ml",
+   "prod_row": 2509
+  },
+  {
+   "barcode": "3147758030235",
+   "title": "Lancôme Tonique Douceur Hydrating Toner 400ml",
+   "product_id": "16165711806804",
+   "variant_id": "59130510541140",
+   "inventory_item_id": "60139970658644",
+   "status": "done",
+   "handle": "lancome-tonique-douceur-hydrating-toner-400ml",
+   "prod_row": 2510
+  },
+  {
+   "barcode": "8800256118991",
+   "title": "Medicube Collagen Jelly Cream 110ml",
+   "product_id": "16165711839572",
+   "variant_id": "59130510573908",
+   "inventory_item_id": "60139970691412",
+   "status": "done",
+   "handle": "medicube-collagen-jelly-cream-110ml",
+   "prod_row": 2511
+  },
+  {
+   "barcode": "8800289461231",
+   "title": "Medicube Collagen Lifting Mask 27g",
+   "product_id": "16165711872340",
+   "variant_id": "59130510606676",
+   "inventory_item_id": "60139970724180",
+   "status": "done",
+   "handle": "medicube-collagen-lifting-mask-27g",
+   "prod_row": 2512
+  },
+  {
+   "barcode": "8809852977001",
+   "title": "Medicube Deep Vita C Patch 6 Patches",
+   "product_id": "16165711905108",
+   "variant_id": "59130510639444",
+   "inventory_item_id": "60139970756948",
+   "status": "done",
+   "handle": "medicube-deep-vita-c-patch-6-patches",
+   "prod_row": 2513
+  },
+  {
+   "barcode": "8800289466441",
+   "title": "Medicube PDRN Pink Caffeine Collagen Eye Patch 60 Patches",
+   "product_id": "16165712134484",
+   "variant_id": "59130510967124",
+   "inventory_item_id": "60139971084628",
+   "status": "done",
+   "handle": "medicube-pdrn-pink-caffeine-collagen-eye-patch-60-patches",
+   "prod_row": 2515
+  },
+  {
+   "barcode": "8800289461071",
+   "title": "Medicube PDRN Pink Collagen Capsule Cream 55g",
+   "product_id": "16165712167252",
+   "variant_id": "59130510999892",
+   "inventory_item_id": "60139971117396",
+   "status": "done",
+   "handle": "medicube-pdrn-pink-collagen-capsule-cream-55g",
+   "prod_row": 2516
+  },
+  {
+   "barcode": "8800289477379",
+   "title": "Medicube PDRN Pink Lifting Mask 4 x 34g",
+   "product_id": "16165712200020",
+   "variant_id": "59130511032660",
+   "inventory_item_id": "60139971150164",
+   "status": "needs-review",
+   "handle": "medicube-pdrn-pink-lifting-mask-4-x-34g",
+   "prod_row": 2517
+  },
+  {
+   "barcode": "8800289462306",
+   "title": "Medicube PDRN Pink Peptide Serum Mask 23ml",
+   "product_id": "16165712232788",
+   "variant_id": "59130511065428",
+   "inventory_item_id": "60139971182932",
+   "status": "done",
+   "handle": "medicube-pdrn-pink-peptide-serum-mask-23ml",
+   "prod_row": 2518
+  }
+ ],
+ "skipped": [
+  {
+   "barcode": "8800256114603",
+   "name": "Medicube Kojic Acid Turmeric Brightening Gel Mask Pack 4 x 28g",
+   "reason": "Duplicate: already in Shopify as 'Medicube Brightening Kojic Acid Turmeric Gel Mask 4 x 28g' (UNLISTED, product 15533479166292, no barcode on variant). Website Stock row 4307 set to 0; Daily Plan J2408 = skipped."
+  }
+ ],
+ "needs_review": [
+  {
+   "barcode": "8057714451002",
+   "title": "Iceberg Twice Pour Homme Aftershave Balm 150ml",
+   "reason": "Supplier EAN not found online (Galaxus lists 8057714450661 for Twice balm 150ml); check pack is Twice Pour Homme, not Twice Nero."
+  },
+  {
+   "barcode": "8800289477379",
+   "title": "Medicube PDRN Pink Lifting Mask 4 x 34g",
+   "reason": "Supplier name 'PDRN Pink Collagen Lift Mask 34g x 4' matched to Dodoskin 'PDRN Pink Lifting Mask 34g (4 sheet)'; brand now sells similar 'PDRN Pink Tension Up Mask'; EAN not found – check pack name/contents."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No taxonomy/MO/brand additions needed: used existing TAXON aftershave, face-toner, face-moisturizer, face-mask, eye-cream; MO product-form Cream/Liquid/Gel.",
+  "Deep Vita C Patch filed under Skin Care Masks & Peels (hb-3-2-9-13); eye patches under Eye Creams (hb-3-2-9-19) like existing COSRX eye patches.",
+  "Most Medicube supplier EANs not found online (identity confirmed by name/size from 2+ retailers); noted per item.",
+  "WebFetch hourly limit was hit once mid-run; waited for reset, no impact on results."
+ ]
+}

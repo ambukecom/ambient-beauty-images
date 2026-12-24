@@ -1,0 +1,144 @@
+{
+ "created": [
+  {
+   "barcode": "8435474410055",
+   "title": "The Olphactory Relax White Musk Reed Diffuser 100ml",
+   "product_id": "16165709709652",
+   "variant_id": "59130505527636",
+   "inventory_item_id": "60139965645140",
+   "status": "done",
+   "handle": "the-olphactory-relax-white-musk-reed-diffuser-100ml",
+   "prod_row": 2457
+  },
+  {
+   "barcode": "8435474429873",
+   "title": "The Olphactory Silken Tobacco Scented Candle 310g",
+   "product_id": "16165709742420",
+   "variant_id": "59130505560404",
+   "inventory_item_id": "60139965677908",
+   "status": "done",
+   "handle": "the-olphactory-silken-tobacco-scented-candle-310g",
+   "prod_row": 2458
+  },
+  {
+   "barcode": "8435474429965",
+   "title": "The Olphactory Timeless Green Field Diffuser 500ml",
+   "product_id": "16165709775188",
+   "variant_id": "59130505593172",
+   "inventory_item_id": "60139965710676",
+   "status": "needs-review",
+   "handle": "the-olphactory-timeless-green-field-diffuser-500ml",
+   "prod_row": 2459
+  },
+  {
+   "barcode": "8435474429927",
+   "title": "The Olphactory Timeless Green Field Reed Diffuser 100ml",
+   "product_id": "16165709807956",
+   "variant_id": "59130505625940",
+   "inventory_item_id": "60139965743444",
+   "status": "done",
+   "handle": "the-olphactory-timeless-green-field-reed-diffuser-100ml",
+   "prod_row": 2460
+  },
+  {
+   "barcode": "8435474426452",
+   "title": "The Olphactory Utopia Leather Diffuser 500ml",
+   "product_id": "16165709840724",
+   "variant_id": "59130505658708",
+   "inventory_item_id": "60139965776212",
+   "status": "needs-review",
+   "handle": "the-olphactory-utopia-leather-diffuser-500ml",
+   "prod_row": 2461
+  },
+  {
+   "barcode": "8435474426650",
+   "title": "The Olphactory Utopia Leather Home Spray 500ml",
+   "product_id": "16165711020372",
+   "variant_id": "59130509754708",
+   "inventory_item_id": "60139969872212",
+   "status": "needs-review",
+   "handle": "the-olphactory-utopia-leather-home-spray-500ml",
+   "prod_row": 2462
+  },
+  {
+   "barcode": "8435474426377",
+   "title": "The Olphactory Utopia Leather Reed Diffuser 100ml",
+   "product_id": "16165711053140",
+   "variant_id": "59130509787476",
+   "inventory_item_id": "60139969904980",
+   "status": "done",
+   "handle": "the-olphactory-utopia-leather-reed-diffuser-100ml",
+   "prod_row": 2463
+  },
+  {
+   "barcode": "8435474426414",
+   "title": "The Olphactory Utopia Leather Reed Diffuser 250ml",
+   "product_id": "16165711085908",
+   "variant_id": "59130509820244",
+   "inventory_item_id": "60139969937748",
+   "status": "needs-review",
+   "handle": "the-olphactory-utopia-leather-reed-diffuser-250ml",
+   "prod_row": 2464
+  },
+  {
+   "barcode": "8435474426575",
+   "title": "The Olphactory Utopia Leather Scented Candle 135g",
+   "product_id": "16165711118676",
+   "variant_id": "59130509853012",
+   "inventory_item_id": "60139969970516",
+   "status": "needs-review",
+   "handle": "the-olphactory-utopia-leather-scented-candle-135g",
+   "prod_row": 2465
+  },
+  {
+   "barcode": "8435474415982",
+   "title": "The Olphactory Wandering Goji Black Tea Diffuser 100ml",
+   "product_id": "16165711151444",
+   "variant_id": "59130509885780",
+   "inventory_item_id": "60139970003284",
+   "status": "done",
+   "handle": "the-olphactory-wandering-goji-black-tea-diffuser-100ml",
+   "prod_row": 2466
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474429965",
+   "title": "The Olphactory Timeless Green Field Diffuser 500ml",
+   "reason": "500ml size/format not found online (no retailer lists a 500ml Green Field diffuser; EAN 8435474429965 not found) – probably reeds like the 100ml/250ml (EAN sequence), please check the pack; no reed instructions given"
+  },
+  {
+   "barcode": "8435474426452",
+   "title": "The Olphactory Utopia Leather Diffuser 500ml",
+   "reason": "500ml diffuser size/format not found online (EAN 8435474426452 not found; Notino's only 500ml Utopia is a catalytic lamp refill, EAN 8435474429606 – not ours)"
+  },
+  {
+   "barcode": "8435474426650",
+   "title": "The Olphactory Utopia Leather Home Spray 500ml",
+   "reason": "EAN 8435474426650 and the Utopia Leather Home Spray 500ml not found at a UK retailer; Centrepoint/Home Centre UAE lists 'Olphactory Spray Leather Home Perfume 500 ml' (home spray, no notes) – assumed same scent line, please check the pack"
+  },
+  {
+   "barcode": "8435474426414",
+   "title": "The Olphactory Utopia Leather Reed Diffuser 250ml",
+   "reason": "250ml size and EAN 8435474426414 not found online (only the 100ml Utopia reed diffuser is listed at Notino with EAN match) – reed format taken from supplier name + 100ml; please check the pack"
+  },
+  {
+   "barcode": "8435474426575",
+   "title": "The Olphactory Utopia Leather Scented Candle 135g",
+   "reason": "Utopia Leather candle (any size) and EAN 8435474426575 not found online; wax and burn time unknown – left out"
+  }
+ ],
+ "additions": {
+  "TAXON": {
+   "air-freshener": "hg-3-40-1"
+  },
+  "MO": {},
+  "BRAND_COL": {},
+  "GPC": {
+   "home-fragrance": 592
+  },
+  "notes": "Home fragrance listed as Bath & Body (product type + Products col C), unisex; reed diffusers hg-3-40-7 and candles hg-3-40-2 with Google Shopping metafields only (shopify target-gender dropped for reed diffusers; candles none); home spray hg-3-40-1 with target-gender (accepted). Brand collection 742254707028 (in lib). Supplier forms Room Spray/Atomiser corrected to Reed Diffuser in col G where sources confirm reeds (White Musk 100, Green Field 100, Utopia 100, Goji 100) and for Utopia 250 (supplier name says Reed Diffuser; flagged); 500ml 'Diffuser' items kept as 'Diffuser'. WebFetch hourly rate limit hit once mid-research (waited for reset)."
+ },
+ "errors": []
+}

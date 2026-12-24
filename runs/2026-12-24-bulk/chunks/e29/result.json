@@ -1,0 +1,152 @@
+{
+ "created": [
+  {
+   "barcode": "8435474428654",
+   "title": "The Olphactory Hilarious Cannabis Scented Candle 135g",
+   "product_id": "16165675073876",
+   "variant_id": "59130059260244",
+   "inventory_item_id": "60139519312212",
+   "status": "needs-review",
+   "handle": "the-olphactory-hilarious-cannabis-scented-candle-135g",
+   "prod_row": 2447
+  },
+  {
+   "barcode": "8435474428593",
+   "title": "The Olphactory Hilarious Cannabis Scented Candle 360g",
+   "product_id": "16165675106644",
+   "variant_id": "59130059293012",
+   "inventory_item_id": "60139519344980",
+   "status": "needs-review",
+   "handle": "the-olphactory-hilarious-cannabis-scented-candle-360g",
+   "prod_row": 2448
+  },
+  {
+   "barcode": "8435474425820",
+   "title": "The Olphactory Hygge Palo Santo Diffuser 500ml",
+   "product_id": "16165675139412",
+   "variant_id": "59130059325780",
+   "inventory_item_id": "60139519377748",
+   "status": "done",
+   "handle": "the-olphactory-hygge-palo-santo-diffuser-500ml",
+   "prod_row": 2449
+  },
+  {
+   "barcode": "8435474429835",
+   "title": "The Olphactory Majestic Symphony Diffuser 500ml",
+   "product_id": "16165675336020",
+   "variant_id": "59130060276052",
+   "inventory_item_id": "60139520328020",
+   "status": "done",
+   "handle": "the-olphactory-majestic-symphony-diffuser-500ml",
+   "prod_row": 2450
+  },
+  {
+   "barcode": "8435474429828",
+   "title": "The Olphactory Mystique Boughs Diffuser 500ml",
+   "product_id": "16165675368788",
+   "variant_id": "59130060308820",
+   "inventory_item_id": "60139520360788",
+   "status": "needs-review",
+   "handle": "the-olphactory-mystique-boughs-diffuser-500ml",
+   "prod_row": 2451
+  },
+  {
+   "barcode": "8435474429774",
+   "title": "The Olphactory Musk Silhouette Diffuser 250ml",
+   "product_id": "16165675401556",
+   "variant_id": "59130060341588",
+   "inventory_item_id": "60139520393556",
+   "status": "needs-review",
+   "handle": "the-olphactory-musk-silhouette-diffuser-250ml",
+   "prod_row": 2452
+  },
+  {
+   "barcode": "8435474429842",
+   "title": "The Olphactory Musk Silhouette Diffuser 500ml",
+   "product_id": "16165675696468",
+   "variant_id": "59130061390164",
+   "inventory_item_id": "60139521442132",
+   "status": "done",
+   "handle": "the-olphactory-musk-silhouette-diffuser-500ml",
+   "prod_row": 2453
+  },
+  {
+   "barcode": "8435474409974",
+   "title": "The Olphactory Pause Cashmere Reed Diffuser 250ml",
+   "product_id": "16165675729236",
+   "variant_id": "59130061422932",
+   "inventory_item_id": "60139521474900",
+   "status": "needs-review",
+   "handle": "the-olphactory-pause-cashmere-reed-diffuser-250ml",
+   "prod_row": 2454
+  },
+  {
+   "barcode": "8435474429934",
+   "title": "The Olphactory Radiant Spiced Tangerine Diffuser 100ml",
+   "product_id": "16165675893076",
+   "variant_id": "59130062143828",
+   "inventory_item_id": "60139522195796",
+   "status": "needs-review",
+   "handle": "the-olphactory-radiant-spiced-tangerine-diffuser-100ml",
+   "prod_row": 2455
+  },
+  {
+   "barcode": "8435474429972",
+   "title": "The Olphactory Radiant Spiced Tangerine Diffuser 500ml",
+   "product_id": "16165675958612",
+   "variant_id": "59130062209364",
+   "inventory_item_id": "60139522261332",
+   "status": "needs-review",
+   "handle": "the-olphactory-radiant-spiced-tangerine-diffuser-500ml",
+   "prod_row": 2456
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8435474428654",
+   "title": "The Olphactory Hilarious Cannabis Scented Candle 135g",
+   "reason": "No EAN match / no reliable note list; 135g only on TJ Hughes; scent kept general"
+  },
+  {
+   "barcode": "8435474428593",
+   "title": "The Olphactory Hilarious Cannabis Scented Candle 360g",
+   "reason": "No reliable note list (TJ Hughes pages disagree); scent kept general (EAN matched Notino)"
+  },
+  {
+   "barcode": "8435474429828",
+   "title": "The Olphactory Mystique Boughs Diffuser 500ml",
+   "reason": "500ml reed format and EAN not found online (inferred from supplier name + EAN sequence); notes from Arnotts 100ml diffuser + Notino room spray"
+  },
+  {
+   "barcode": "8435474429774",
+   "title": "The Olphactory Musk Silhouette Diffuser 250ml",
+   "reason": "250ml reed format and EAN not found online; supplier form 'Atomiser' corrected to reed diffuser"
+  },
+  {
+   "barcode": "8435474409974",
+   "title": "The Olphactory Pause Cashmere Reed Diffuser 250ml",
+   "reason": "No reliable note list (TJ Hughes 250ml/100ml disagree); kept to clean, powdery cashmere"
+  },
+  {
+   "barcode": "8435474429934",
+   "title": "The Olphactory Radiant Spiced Tangerine Diffuser 100ml",
+   "reason": "Only one retailer (TJ Hughes) with conflicting notes; kept to tangerine + warm spice; Notino page unreadable"
+  },
+  {
+   "barcode": "8435474429972",
+   "title": "The Olphactory Radiant Spiced Tangerine Diffuser 500ml",
+   "reason": "Only one retailer (TJ Hughes) with conflicting notes; kept to tangerine + warm spice; Notino page unreadable"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "GPC": {
+   "home-fragrance": 592
+  },
+  "notes": "Home fragrance listed as Bath & Body (precedent 12/13 b4 candles, 12/23 c13 reed diffusers), product type Bath & Body, taxonomy candle hg-3-40-2 / reed-diffuser hg-3-40-7 (both already in lib). Only Google Shopping metafields set (shopify target-gender/fragrance dropped from mf.json for reed diffusers; candles have none). Brand collection The Olphactory 742254707028 (already in lib, verified). Supplier forms 'Room Spray'/'Atomiser' corrected to 'Reed Diffuser' in Products col G. Titles follow supplier naming ('Diffuser' vs 'Reed Diffuser' as in the supplier name) to match sibling Olphactory drafts; 'Mistique Boughts' corrected to 'Mystique Boughs'. Products were first created as '... Reed Diffuser ...' and renamed (title + handle) by productUpdate before recording; SEO titles/descriptions still say 'Reed Diffuser'."
+ },
+ "errors": []
+}

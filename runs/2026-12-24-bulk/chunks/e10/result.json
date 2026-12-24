@@ -1,0 +1,161 @@
+{
+ "created": [
+  {
+   "barcode": "6291105874045",
+   "title": "Orchid Rotana Ateej Eau de Parfum 100ml",
+   "product_id": "16165660197204",
+   "variant_id": "59129950536020",
+   "inventory_item_id": "60139410260308",
+   "status": "needs-review",
+   "handle": "orchid-rotana-ateej-eau-de-parfum-100ml",
+   "prod_row": 2283
+  },
+  {
+   "barcode": "6291105874342",
+   "title": "Orchid Rotana Basmah Eau de Parfum 100ml",
+   "product_id": "16165660229972",
+   "variant_id": "59129950568788",
+   "inventory_item_id": "60139410293076",
+   "status": "needs-review",
+   "handle": "orchid-rotana-basmah-eau-de-parfum-100ml",
+   "prod_row": 2284
+  },
+  {
+   "barcode": "6291105874168",
+   "title": "Orchid Rotana Dar Al Haee Eau de Parfum 100ml",
+   "product_id": "16165660262740",
+   "variant_id": "59129950601556",
+   "inventory_item_id": "60139410325844",
+   "status": "needs-review",
+   "handle": "orchid-rotana-dar-al-haee-eau-de-parfum-100ml",
+   "prod_row": 2285
+  },
+  {
+   "barcode": "6291105874229",
+   "title": "Orchid Rotana Gharam Eau de Parfum 100ml",
+   "product_id": "16165660295508",
+   "variant_id": "59129950634324",
+   "inventory_item_id": "60139410358612",
+   "status": "needs-review",
+   "handle": "orchid-rotana-gharam-eau-de-parfum-100ml",
+   "prod_row": 2286
+  },
+  {
+   "barcode": "6291105874212",
+   "title": "Orchid Rotana Hamsat Eau de Parfum 100ml",
+   "product_id": "16165660328276",
+   "variant_id": "59129950667092",
+   "inventory_item_id": "60139410391380",
+   "status": "needs-review",
+   "handle": "orchid-rotana-hamsat-eau-de-parfum-100ml",
+   "prod_row": 2287
+  },
+  {
+   "barcode": "6291105874090",
+   "title": "Orchid Rotana Jannat Al Hub Eau de Parfum 100ml",
+   "product_id": "16165661704532",
+   "variant_id": "59129952305492",
+   "inventory_item_id": "60139412029780",
+   "status": "done",
+   "handle": "orchid-rotana-jannat-al-hub-eau-de-parfum-100ml",
+   "prod_row": 2288
+  },
+  {
+   "barcode": "6291105874335",
+   "title": "Orchid Rotana Khayal Eau de Parfum 100ml",
+   "product_id": "16165661737300",
+   "variant_id": "59129952338260",
+   "inventory_item_id": "60139412062548",
+   "status": "needs-review",
+   "handle": "orchid-rotana-khayal-eau-de-parfum-100ml",
+   "prod_row": 2289
+  },
+  {
+   "barcode": "6291105874106",
+   "title": "Orchid Rotana Laylat Earsuha Eau de Parfum 100ml",
+   "product_id": "16165661770068",
+   "variant_id": "59129952371028",
+   "inventory_item_id": "60139412095316",
+   "status": "needs-review",
+   "handle": "orchid-rotana-laylat-earsuha-eau-de-parfum-100ml",
+   "prod_row": 2290
+  },
+  {
+   "barcode": "6291105874021",
+   "title": "Orchid Rotana Qased Eau de Parfum 100ml",
+   "product_id": "16165661802836",
+   "variant_id": "59129952403796",
+   "inventory_item_id": "60139412128084",
+   "status": "needs-review",
+   "handle": "orchid-rotana-qased-eau-de-parfum-100ml",
+   "prod_row": 2291
+  },
+  {
+   "barcode": "6291105874199",
+   "title": "Orchid Rotana Shaghaf Eau de Parfum 100ml",
+   "product_id": "16165661835604",
+   "variant_id": "59129952436564",
+   "inventory_item_id": "60139412160852",
+   "status": "needs-review",
+   "handle": "orchid-rotana-shaghaf-eau-de-parfum-100ml",
+   "prod_row": 2292
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6291105874045",
+   "title": "Orchid Rotana Ateej Eau de Parfum 100ml",
+   "reason": "Pyramids conflict (Welzo vs Splash); notes left out; gender conflict"
+  },
+  {
+   "barcode": "6291105874342",
+   "title": "Orchid Rotana Basmah Eau de Parfum 100ml",
+   "reason": "No named notes on any source; facet wording only; gender conflict"
+  },
+  {
+   "barcode": "6291105874168",
+   "title": "Orchid Rotana Dar Al Haee Eau de Parfum 100ml",
+   "reason": "Pyramids conflict (Welzo vs TJ Hughes); only base amber+musk shown"
+  },
+  {
+   "barcode": "6291105874229",
+   "title": "Orchid Rotana Gharam Eau de Parfum 100ml",
+   "reason": "Pyramid only on Welzo; notes left out; gender conflict"
+  },
+  {
+   "barcode": "6291105874212",
+   "title": "Orchid Rotana Hamsat Eau de Parfum 100ml",
+   "reason": "Pyramid only on Rackhams; only base amber+musk shown"
+  },
+  {
+   "barcode": "6291105874335",
+   "title": "Orchid Rotana Khayal Eau de Parfum 100ml",
+   "reason": "Pyramids conflict (Welzo vs Rackhams); only bergamot top + musk base shown"
+  },
+  {
+   "barcode": "6291105874106",
+   "title": "Orchid Rotana Laylat Earsuha Eau de Parfum 100ml",
+   "reason": "Pyramids conflict (Splash vs Rackhams); only base amber+vanilla shown; gender conflict"
+  },
+  {
+   "barcode": "6291105874021",
+   "title": "Orchid Rotana Qased Eau de Parfum 100ml",
+   "reason": "Full pyramid only on Splash; only base sandalwood+amber shown"
+  },
+  {
+   "barcode": "6291105874199",
+   "title": "Orchid Rotana Shaghaf Eau de Parfum 100ml",
+   "reason": "No named notes on any source; facet wording only"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Vendor 'Orchid' + brand collection 742254444884 used for all. Retailers sell these as 'Rotana <name>'; maker probably Gulf Orchid (UAE) per e09 finding and shared 6291105 EAN prefix. All EANs matched on Welzo."
+ ]
+}

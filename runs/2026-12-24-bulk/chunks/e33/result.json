@@ -1,0 +1,122 @@
+{
+ "created": [
+  {
+   "barcode": "0667554035218",
+   "title": "Victoria's Secret Love Me Eau de Parfum 50ml",
+   "product_id": "16165709873492",
+   "variant_id": "59130505691476",
+   "inventory_item_id": "60139965808980",
+   "status": "done",
+   "handle": "victorias-secret-love-me-eau-de-parfum-50ml",
+   "prod_row": 2483
+  },
+  {
+   "barcode": "0667545855665",
+   "title": "Victoria's Secret Tease Rebel Eau de Parfum 50ml",
+   "product_id": "16165709906260",
+   "variant_id": "59130505724244",
+   "inventory_item_id": "60139965841748",
+   "status": "done",
+   "handle": "victorias-secret-tease-rebel-eau-de-parfum-50ml",
+   "prod_row": 2484
+  },
+  {
+   "barcode": "7611160211767",
+   "title": "Victorinox Swiss Army Wood Eau de Toilette 100ml",
+   "product_id": "16165709939028",
+   "variant_id": "59130505757012",
+   "inventory_item_id": "60139965874516",
+   "status": "done",
+   "handle": "victorinox-swiss-army-wood-eau-de-toilette-100ml",
+   "prod_row": 2485
+  },
+  {
+   "barcode": "3423222106768",
+   "title": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml",
+   "product_id": "16165709971796",
+   "variant_id": "59130505789780",
+   "inventory_item_id": "60139965907284",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml",
+   "prod_row": 2486
+  },
+  {
+   "barcode": "3423222086626",
+   "title": "Zadig & Voltaire This Is Her! Undressed Eau de Parfum 50ml",
+   "product_id": "16165710004564",
+   "variant_id": "59130505822548",
+   "inventory_item_id": "60139965940052",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml",
+   "prod_row": 2487
+  },
+  {
+   "barcode": "3423222048532",
+   "title": "Zadig & Voltaire This Is Her! Vibes of Freedom Eau de Parfum 50ml Gift Set with Body Lotion",
+   "product_id": "16165711184212",
+   "variant_id": "59130509918548",
+   "inventory_item_id": "60139970036052",
+   "status": "needs-review",
+   "handle": "zadig-voltaire-this-is-her-vibes-of-freedom-eau-de-parfum-50ml-gift-set-with-body-lotion",
+   "prod_row": 2488
+  },
+  {
+   "barcode": "3423222086527",
+   "title": "Zadig & Voltaire This Is Her! Zadig Dream Eau de Parfum 100ml",
+   "product_id": "16165711216980",
+   "variant_id": "59130509951316",
+   "inventory_item_id": "60139970068820",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml",
+   "prod_row": 2489
+  },
+  {
+   "barcode": "3423222086596",
+   "title": "Zadig & Voltaire This Is Him! Eau de Toilette 50ml Gift Set with Shower Gel",
+   "product_id": "16165711249748",
+   "variant_id": "59130509984084",
+   "inventory_item_id": "60139970101588",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-him-eau-de-toilette-50ml-gift-set-with-shower-gel",
+   "prod_row": 2490
+  },
+  {
+   "barcode": "3423222086688",
+   "title": "Zadig & Voltaire This Is Him! Undressed Eau de Toilette 100ml",
+   "product_id": "16165711282516",
+   "variant_id": "59130510016852",
+   "inventory_item_id": "60139970134356",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml",
+   "prod_row": 2491
+  },
+  {
+   "barcode": "3423222048358",
+   "title": "Zadig & Voltaire This Is Him! Vibes of Freedom Eau de Toilette 100ml",
+   "product_id": "16165711315284",
+   "variant_id": "59130510049620",
+   "inventory_item_id": "60139970167124",
+   "status": "done",
+   "handle": "zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml",
+   "prod_row": 2492
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3423222048532",
+   "title": "Zadig & Voltaire This Is Her! Vibes of Freedom Eau de Parfum 50ml Gift Set with Body Lotion",
+   "reason": "Body lotion size (50ml) and set barcode come from the supplier only; no page read confirmed them – check the pack."
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "WebFetch hourly limit hit at ~18:52 UTC; waited for 19:00 reset, then finished research.",
+  "Daily Plan J held the planned placeholder 'planned – bulk run 24/12'; overwritten with 'drafted' as the brief specifies."
+ ]
+}

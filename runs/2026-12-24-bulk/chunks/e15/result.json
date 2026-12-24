@@ -1,0 +1,93 @@
+{
+ "created": [
+  {
+   "barcode": "3349668515714",
+   "title": "Paco Rabanne Invictus Aftershave Lotion 100ml",
+   "product_id": "16165661278548",
+   "variant_id": "59129951781204",
+   "inventory_item_id": "60139411505492",
+   "status": "done",
+   "handle": "paco-rabanne-invictus-aftershave-lotion-100ml",
+   "prod_row": 2331
+  },
+  {
+   "barcode": "3349668536504",
+   "title": "Paco Rabanne Invictus Aqua Eau de Toilette 100ml",
+   "product_id": "16165661311316",
+   "variant_id": "59129951813972",
+   "inventory_item_id": "60139411538260",
+   "status": "needs-review",
+   "handle": "paco-rabanne-invictus-aqua-eau-de-toilette-100ml",
+   "prod_row": 2332
+  },
+  {
+   "barcode": "3349668588749",
+   "title": "Paco Rabanne Invictus Victory Eau de Parfum Extreme 50ml",
+   "product_id": "16165661344084",
+   "variant_id": "59129951846740",
+   "inventory_item_id": "60139411571028",
+   "status": "done",
+   "handle": "paco-rabanne-invictus-victory-eau-de-parfum-extreme-50ml",
+   "prod_row": 2333
+  },
+  {
+   "barcode": "3349668599448",
+   "title": "Paco Rabanne Olympéa Solar Eau de Parfum Intense 50ml",
+   "product_id": "16165661376852",
+   "variant_id": "59129951879508",
+   "inventory_item_id": "60139411603796",
+   "status": "done",
+   "handle": "paco-rabanne-olympea-solar-eau-de-parfum-intense-50ml",
+   "prod_row": 2334
+  },
+  {
+   "barcode": "3360370600192",
+   "title": "Paloma Picasso Eau de Parfum 100ml",
+   "product_id": "16165661409620",
+   "variant_id": "59129951912276",
+   "inventory_item_id": "60139411636564",
+   "status": "done",
+   "handle": "paloma-picasso-eau-de-parfum-100ml",
+   "prod_row": 2335
+  },
+  {
+   "barcode": "3360373054749",
+   "title": "Paloma Picasso Eau de Toilette 100ml",
+   "product_id": "16165662064980",
+   "variant_id": "59129952665940",
+   "inventory_item_id": "60139412390228",
+   "status": "needs-review",
+   "handle": "paloma-picasso-eau-de-toilette-100ml",
+   "prod_row": 2336
+  },
+  {
+   "barcode": "3360373007905",
+   "title": "Paloma Picasso Minotaure Eau de Toilette 75ml",
+   "product_id": "16165662130516",
+   "variant_id": "59129952731476",
+   "inventory_item_id": "60139412455764",
+   "status": "done",
+   "handle": "paloma-picasso-minotaure-eau-de-toilette-75ml",
+   "prod_row": 2337
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "3349668536504",
+   "title": "Paco Rabanne Invictus Aqua Eau de Toilette 100ml",
+   "reason": "NEEDS REVIEW: Invictus Aqua exists as a 2016 limited edition and a 2018 version with different pyramids; EAN 3349668536504 not found on any page (the 2018 version uses 3349668562794 per Superdrug + Notino image), so this is probably the 2016 edition – please check the box"
+  },
+  {
+   "barcode": "3360373054749",
+   "title": "Paloma Picasso Eau de Toilette 100ml",
+   "reason": "NEEDS REVIEW: EDT pyramids conflict between sources, so only key notes (no tiers) are shown"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

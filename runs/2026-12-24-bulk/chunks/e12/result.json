@@ -1,0 +1,158 @@
+{
+ "created": [
+  {
+   "barcode": "6291105874366",
+   "title": "Orchid Sostice Eau de Parfum 100ml",
+   "product_id": "16165660754260",
+   "variant_id": "59129951125844",
+   "inventory_item_id": "60139410850132",
+   "status": "needs-review",
+   "handle": "orchid-sostice-eau-de-parfum-100ml",
+   "prod_row": 2303
+  },
+  {
+   "barcode": "6291105873819",
+   "title": "Orchid Sunset Time The Collection Eau de Parfum 100ml",
+   "product_id": "16165660787028",
+   "variant_id": "59129951158612",
+   "inventory_item_id": "60139410882900",
+   "status": "needs-review",
+   "handle": "orchid-sunset-time-the-collection-eau-de-parfum-100ml",
+   "prod_row": 2304
+  },
+  {
+   "barcode": "6291105874984",
+   "title": "Orchid Treasure Eau de Parfum 100ml",
+   "product_id": "16165660819796",
+   "variant_id": "59129951191380",
+   "inventory_item_id": "60139410915668",
+   "status": "done",
+   "handle": "orchid-treasure-eau-de-parfum-100ml",
+   "prod_row": 2305
+  },
+  {
+   "barcode": "6291105873710",
+   "title": "Orchid True Color Chartreuse Eau de Parfum 100ml",
+   "product_id": "16165660852564",
+   "variant_id": "59129951224148",
+   "inventory_item_id": "60139410948436",
+   "status": "needs-review",
+   "handle": "orchid-true-color-chartreuse-eau-de-parfum-100ml",
+   "prod_row": 2306
+  },
+  {
+   "barcode": "6291105873727",
+   "title": "Orchid True Color Crayola Eau de Parfum 100ml",
+   "product_id": "16165660885332",
+   "variant_id": "59129951256916",
+   "inventory_item_id": "60139410981204",
+   "status": "needs-review",
+   "handle": "orchid-true-color-crayola-eau-de-parfum-100ml",
+   "prod_row": 2307
+  },
+  {
+   "barcode": "6291105873741",
+   "title": "Orchid True Color Galactica Eau de Parfum 100ml",
+   "product_id": "16165661966676",
+   "variant_id": "59129952567636",
+   "inventory_item_id": "60139412291924",
+   "status": "needs-review",
+   "handle": "orchid-true-color-galactica-eau-de-parfum-100ml",
+   "prod_row": 2308
+  },
+  {
+   "barcode": "6291105873758",
+   "title": "Orchid True Color Galazia Eau de Parfum 100ml",
+   "product_id": "16165661999444",
+   "variant_id": "59129952600404",
+   "inventory_item_id": "60139412324692",
+   "status": "needs-review",
+   "handle": "orchid-true-color-galazia-eau-de-parfum-100ml",
+   "prod_row": 2309
+  },
+  {
+   "barcode": "6291105873765",
+   "title": "Orchid True Color Wisteria Eau de Parfum 100ml",
+   "product_id": "16165662032212",
+   "variant_id": "59129952633172",
+   "inventory_item_id": "60139412357460",
+   "status": "needs-review",
+   "handle": "orchid-true-color-wisteria-eau-de-parfum-100ml",
+   "prod_row": 2310
+  },
+  {
+   "barcode": "6291105873772",
+   "title": "Orchid True Color Woodbine Eau de Parfum 100ml",
+   "product_id": "16165662097748",
+   "variant_id": "59129952698708",
+   "inventory_item_id": "60139412422996",
+   "status": "needs-review",
+   "handle": "orchid-true-color-woodbine-eau-de-parfum-100ml",
+   "prod_row": 2311
+  },
+  {
+   "barcode": "6291105873789",
+   "title": "Orchid True Color Xanadu Eau de Parfum 100ml",
+   "product_id": "16165662163284",
+   "variant_id": "59129952764244",
+   "inventory_item_id": "60139412488532",
+   "status": "needs-review",
+   "handle": "orchid-true-color-xanadu-eau-de-parfum-100ml",
+   "prod_row": 2312
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "6291105874366",
+   "title": "Orchid Sostice Eau de Parfum 100ml",
+   "reason": "notes not confirmed by 2 sources (TJ Hughes vs Welzo no overlap); retail name Solstice"
+  },
+  {
+   "barcode": "6291105873819",
+   "title": "Orchid Sunset Time The Collection Eau de Parfum 100ml",
+   "reason": "pyramid from TJ Hughes only; Welzo/Cosmetify families only"
+  },
+  {
+   "barcode": "6291105873710",
+   "title": "Orchid True Color Chartreuse Eau de Parfum 100ml",
+   "reason": "pyramid from Rackhams only; gender differs by retailer"
+  },
+  {
+   "barcode": "6291105873727",
+   "title": "Orchid True Color Crayola Eau de Parfum 100ml",
+   "reason": "Rackhams vs Splash pyramids conflict; only agreed heart/base notes shown; gender differs by retailer"
+  },
+  {
+   "barcode": "6291105873741",
+   "title": "Orchid True Color Galactica Eau de Parfum 100ml",
+   "reason": "pyramid from Rackhams only; gender differs by retailer"
+  },
+  {
+   "barcode": "6291105873758",
+   "title": "Orchid True Color Galazia Eau de Parfum 100ml",
+   "reason": "pyramid from Rackhams only; retailer spelling Galazio; gender differs by retailer"
+  },
+  {
+   "barcode": "6291105873765",
+   "title": "Orchid True Color Wisteria Eau de Parfum 100ml",
+   "reason": "pyramid from Rackhams only; gender differs by retailer"
+  },
+  {
+   "barcode": "6291105873772",
+   "title": "Orchid True Color Woodbine Eau de Parfum 100ml",
+   "reason": "pyramid from Rackhams only; gender differs by retailer"
+  },
+  {
+   "barcode": "6291105873789",
+   "title": "Orchid True Color Xanadu Eau de Parfum 100ml",
+   "reason": "no pyramid from any source; character from Cosmetify only"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": []
+}

@@ -1,0 +1,127 @@
+{
+ "created": [
+  {
+   "barcode": "8809732912368",
+   "title": "Mixsoon Bean Toner 100ml",
+   "product_id": "16165711380820",
+   "variant_id": "59130510115156",
+   "inventory_item_id": "60139970232660",
+   "status": "done",
+   "handle": "mixsoon-bean-toner-100ml",
+   "prod_row": 2529
+  },
+  {
+   "barcode": "8809732912658",
+   "title": "Mixsoon Bean Toner Pad 70 Pads",
+   "product_id": "16165711413588",
+   "variant_id": "59130510147924",
+   "inventory_item_id": "60139970265428",
+   "status": "done",
+   "handle": "mixsoon-bean-toner-pad-70-pads",
+   "prod_row": 2530
+  },
+  {
+   "barcode": "8809732910739",
+   "title": "Mixsoon Bifida Face Mask 5 Sheets",
+   "product_id": "16165711446356",
+   "variant_id": "59130510180692",
+   "inventory_item_id": "60139970298196",
+   "status": "needs-review",
+   "handle": "mixsoon-bifida-face-mask-5-sheets",
+   "prod_row": 2531
+  },
+  {
+   "barcode": "8809268158445",
+   "title": "Mixsoon Bifida Ferment Essence 100ml",
+   "product_id": "16165711479124",
+   "variant_id": "59130510213460",
+   "inventory_item_id": "60139970330964",
+   "status": "done",
+   "handle": "mixsoon-bifida-ferment-essence-100ml",
+   "prod_row": 2532
+  },
+  {
+   "barcode": "8809732911576",
+   "title": "Mixsoon Bifida Toner 150ml",
+   "product_id": "16165711511892",
+   "variant_id": "59130510246228",
+   "inventory_item_id": "60139970363732",
+   "status": "done",
+   "handle": "mixsoon-bifida-toner-150ml",
+   "prod_row": 2533
+  },
+  {
+   "barcode": "8809732912641",
+   "title": "Mixsoon Bifida Toner Pad 120 Pads",
+   "product_id": "16165711970644",
+   "variant_id": "59130510704980",
+   "inventory_item_id": "60139970822484",
+   "status": "done",
+   "handle": "mixsoon-bifida-toner-pad-120-pads",
+   "prod_row": 2534
+  },
+  {
+   "barcode": "8809732911163",
+   "title": "Mixsoon Calming Boosting Mist 50ml",
+   "product_id": "16165712003412",
+   "variant_id": "59130510737748",
+   "inventory_item_id": "60139970855252",
+   "status": "needs-review",
+   "handle": "mixsoon-calming-boosting-mist-50ml",
+   "prod_row": 2535
+  },
+  {
+   "barcode": "8809732910111",
+   "title": "Mixsoon Centella Asiatica Toner 300ml",
+   "product_id": "16165712036180",
+   "variant_id": "59130510770516",
+   "inventory_item_id": "60139970888020",
+   "status": "done",
+   "handle": "mixsoon-centella-asiatica-toner-300ml",
+   "prod_row": 2536
+  },
+  {
+   "barcode": "8809732911132",
+   "title": "Mixsoon Centella Asiatica Stick Balm 11.5g",
+   "product_id": "16165712068948",
+   "variant_id": "59130510803284",
+   "inventory_item_id": "60139970920788",
+   "status": "done",
+   "handle": "mixsoon-centella-asiatica-stick-balm-115g",
+   "prod_row": 2537
+  },
+  {
+   "barcode": "8809732912214",
+   "title": "Mixsoon Centella Cleansing Foam 150ml",
+   "product_id": "16165712101716",
+   "variant_id": "59130510836052",
+   "inventory_item_id": "60139970953556",
+   "status": "done",
+   "handle": "mixsoon-centella-cleansing-foam-150ml",
+   "prod_row": 2538
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8809732910739",
+   "title": "Mixsoon Bifida Face Mask 5 Sheets",
+   "reason": "NEEDS REVIEW: sheet size conflict – supplier says 5 x 23g; Superdrug lists 25ml x 5 sheets, Watsons SG 25g x 5"
+  },
+  {
+   "barcode": "8809732911163",
+   "title": "Mixsoon Calming Boosting Mist 50ml",
+   "reason": "NEEDS REVIEW: named ingredients only on one page – Superdrug lists centella asiatica, houttuynia cordata, daisy flower, tea tree leaf extracts and sodium hyaluronate (Lyko/Mirai give no INCI); listing kept general ('calming botanical extracts')"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {},
+  "notes": "No new IDs added. Used existing lib values: TAXON face-toner (toners, toner pads, face mist), face-serum (essence), face-mask, face-moisturizer (stick balm), face-cleanser (foam); MO product-form Liquid/Spray/Foam; BRAND_COL Mixsoon 742254346580. product-form left off for pads, sheet mask and stick balm (no matching label)."
+ },
+ "errors": [],
+ "warnings": [
+  "WebFetch hourly rate limit hit once at ~18:55 UTC; waited for reset. incidecoder (Bean Toner) page could not be opened (permission not answered)."
+ ]
+}

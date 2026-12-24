@@ -1,0 +1,92 @@
+{
+ "created": [
+  {
+   "barcode": "8436581947441",
+   "title": "Pepe Jeans For Him Cocktail Edition Eau de Toilette 30ml Gift Set with Shower Gel and Aftershave Balm",
+   "product_id": "16165660918100",
+   "variant_id": "59129951289684",
+   "inventory_item_id": "60139411013972",
+   "status": "done",
+   "handle": "pepe-jeans-for-him-cocktail-edition-eau-de-toilette-30ml-gift-set-with-shower-gel-and-aftershave-balm",
+   "prod_row": 2348
+  },
+  {
+   "barcode": "8411114057323",
+   "title": "Pepe Jeans For Him Eau de Toilette 100ml Gift Set with Shower Gel",
+   "product_id": "16165660950868",
+   "variant_id": "59129951322452",
+   "inventory_item_id": "60139411046740",
+   "status": "needs-review",
+   "handle": "pepe-jeans-for-him-eau-de-toilette-100ml-gift-set-with-shower-gel",
+   "prod_row": 2349
+  },
+  {
+   "barcode": "8436581945133",
+   "title": "Pepe Jeans London Calling For Her Eau de Parfum 80ml",
+   "product_id": "16165660983636",
+   "variant_id": "59129951355220",
+   "inventory_item_id": "60139411079508",
+   "status": "done",
+   "handle": "pepe-jeans-london-calling-for-her-eau-de-parfum-80ml",
+   "prod_row": 2350
+  },
+  {
+   "barcode": "8436581945140",
+   "title": "Pepe Jeans London Calling For Him Eau de Parfum 100ml",
+   "product_id": "16165661901140",
+   "variant_id": "59129952502100",
+   "inventory_item_id": "60139412226388",
+   "status": "done",
+   "handle": "pepe-jeans-london-calling-for-him-eau-de-parfum-100ml",
+   "prod_row": 2351
+  },
+  {
+   "barcode": "8436581949308",
+   "title": "Pepe Jeans SoBold Eau de Parfum 100ml Refill",
+   "product_id": "16165661933908",
+   "variant_id": "59129952534868",
+   "inventory_item_id": "60139412259156",
+   "status": "done",
+   "handle": "pepe-jeans-sobold-eau-de-parfum-100ml-refill",
+   "prod_row": 2352
+  },
+  {
+   "barcode": "0679602241106",
+   "title": "Police Gentleman Eau de Toilette 100ml",
+   "product_id": "16165662884180",
+   "variant_id": "59129953845588",
+   "inventory_item_id": "60139413569876",
+   "status": "done",
+   "handle": "police-gentleman-eau-de-toilette-100ml",
+   "prod_row": 2353
+  },
+  {
+   "barcode": "0679602159104",
+   "title": "Police To Be Born To Shine Woman Eau de Parfum 75ml",
+   "product_id": "16165662916948",
+   "variant_id": "59129953878356",
+   "inventory_item_id": "60139413602644",
+   "status": "done",
+   "handle": "police-to-be-born-to-shine-woman-eau-de-parfum-75ml",
+   "prod_row": 2354
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8411114057323",
+   "title": "Pepe Jeans For Him Eau de Toilette 100ml Gift Set with Shower Gel",
+   "reason": "Gift set contents (100ml EDT + 80ml shower gel) confirmed only by Cosmetify + supplier name; EAN not found online – check box"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "Daily Plan J2239:J2245 held \"planned – bulk run 24/12\" (pre-filled plan status) and was replaced with \"drafted\" as the brief requires.",
+  "No lib additions; SoBold refill mf changed at runtime: product-form Liquid, dispenser-type removed."
+ ]
+}

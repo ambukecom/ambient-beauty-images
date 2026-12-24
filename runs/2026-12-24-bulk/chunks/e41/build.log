@@ -1,0 +1,19 @@
+62 142 done Mixsoon Soybean Milk Serum 50ml
+68 145 done Shiseido Benefiance Wrinkle Smoothing Cream 50ml
+66 147 done Shiseido Benefiance Wrinkle Smoothing Contour Serum 30ml
+64 146 done Shiseido Firming Massage Mask 50ml
+57 146 done Shiseido Men Cleansing Foam 125ml
+59 146 done Shiseido Men Energising Moisturiser Extra Light Fluid 100ml
+68 144 done Shiseido Men Hydro Master Gel 75ml
+68 145 done Shiseido Men Moisturising Recovery Cream 50ml
+69 140 done Shiseido Men Total Revitalizer Eye Cream 15ml
+Mixsoon Soybean Milk Serum 50ml | 62 142
+Shiseido Benefiance Wrinkle Smoothing Cream 50ml | 68 145
+Shiseido Benefiance Wrinkle Smoothing Contour Serum 30ml | 66 147
+Shiseido Firming Massage Mask 50ml | 64 146
+Shiseido Men Cleansing Foam 125ml | 57 146
+Shiseido Men Energising Moisturiser Extra Light Fluid 100ml | 59 146
+Shiseido Men Hydro Master Gel 75ml | 68 144
+Shiseido Men Moisturising Recovery Cream 50ml | 68 145
+Shiseido Men Total Revitalizer Eye Cream 15ml | 69 140
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

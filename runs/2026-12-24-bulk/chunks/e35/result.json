@@ -1,0 +1,88 @@
+{
+ "created": [
+  {
+   "barcode": "8809634610034",
+   "title": "AXIS-Y Dark Spot Correcting Glow Serum 50ml",
+   "product_id": "16165709480276",
+   "variant_id": "59130505298260",
+   "inventory_item_id": "60139965415764",
+   "status": "done",
+   "handle": "axis-y-dark-spot-correcting-glow-serum-50ml",
+   "prod_row": 2503
+  },
+  {
+   "barcode": "4011700908226",
+   "title": "Baldessarini Signature After Shave Lotion 90ml",
+   "product_id": "16165709545812",
+   "variant_id": "59130505363796",
+   "inventory_item_id": "60139965481300",
+   "status": "done",
+   "handle": "baldessarini-signature-after-shave-lotion-90ml",
+   "prod_row": 2504
+  },
+  {
+   "barcode": "8809937361190",
+   "title": "Biodance Collagen Gel Toner Pads 60 Pieces",
+   "product_id": "16165709611348",
+   "variant_id": "59130505429332",
+   "inventory_item_id": "60139965546836",
+   "status": "done",
+   "handle": "biodance-collagen-gel-toner-pads-60-pieces",
+   "prod_row": 2505
+  },
+  {
+   "barcode": "8809937361466",
+   "title": "Biodance Radiant Vita Niacinamide Real Deep Mask 4 x 34g",
+   "product_id": "16165710758228",
+   "variant_id": "59130509492564",
+   "inventory_item_id": "60139969610068",
+   "status": "needs-review",
+   "handle": "biodance-radiant-vita-niacinamide-real-deep-mask-4-x-34g",
+   "prod_row": 2506
+  },
+  {
+   "barcode": "3401345935571",
+   "title": "Bioderma Sensibio H2O Micellar Water 500ml",
+   "product_id": "16165710790996",
+   "variant_id": "59130509525332",
+   "inventory_item_id": "60139969642836",
+   "status": "needs-review",
+   "handle": "bioderma-sensibio-h2o-micellar-water-500ml",
+   "prod_row": 2507
+  },
+  {
+   "barcode": "0641628002306",
+   "title": "Elemis Pro-Collagen Marine Mask 50ml",
+   "product_id": "16165710823764",
+   "variant_id": "59130509558100",
+   "inventory_item_id": "60139969675604",
+   "status": "done",
+   "handle": "elemis-pro-collagen-marine-mask-50ml",
+   "prod_row": 2508
+  }
+ ],
+ "skipped": [],
+ "needs_review": [
+  {
+   "barcode": "8809937361466",
+   "title": "Biodance Radiant Vita Niacinamide Real Deep Mask 4 x 34g",
+   "reason": "NEEDS REVIEW: supplier EAN 8809937361466 not found online; Superdrug lists this mask under 8809891184590 (other market code?)"
+  },
+  {
+   "barcode": "3401345935571",
+   "title": "Bioderma Sensibio H2O Micellar Water 500ml",
+   "reason": "NEEDS REVIEW: supplier EAN 3401345935571 not found online; Superdrug's 500ml Sensibio lists 3701129812105 (Bioderma's newer code range – 3401… may be an older pack)"
+  }
+ ],
+ "additions": {
+  "TAXON": {},
+  "MO": {},
+  "BRAND_COL": {}
+ },
+ "errors": [],
+ "notes": [
+  "No lib additions needed. Bioderma (makeup-remover hb-3-2-9-11): target-gender metafield removed from mf.json before metafieldsSet. Face-toner (Biodance pads): no target-gender/age-group set.",
+  "Daily Plan J2397:J2402 held the orchestrator placeholder \"planned – bulk run 24/12\"; replaced with \"drafted\" as other workers did.",
+  "WebFetch hourly limit was hit once mid-research; waited for the reset, then continued."
+ ]
+}
