@@ -1,0 +1,62 @@
+{
+ "job_id": "2026-12-24-m7-photos",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "3666057025907",
+   "slug": "clarins-eau-ressourcante-treatment-fragrance-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8011003864294",
+   "slug": "dsquared2-2-wood-eau-de-toilette-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715261014",
+   "slug": "hollister-wave-for-her-eau-de-parfum-100ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3355991004672",
+   "slug": "jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8057714450395",
+   "slug": "iceberg-twice-rosa-eau-de-toilette-125ml-gift-set-with-body-lotion-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3516641525323",
+   "slug": "franck-olivier-in-pink-eau-de-parfum-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3605471700199",
+   "slug": "iceberg-effusion-woman-eau-de-toilette-75ml-v3",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  }
+ ]
+}
