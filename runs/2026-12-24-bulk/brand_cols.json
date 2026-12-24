@@ -1,0 +1,112 @@
+{
+ "AXIS-Y": {
+  "vendor": "AXIS-Y",
+  "collection": "742254215508",
+  "created": true
+ },
+ "Avène": {
+  "vendor": "Avène",
+  "collection": "742254248276",
+  "created": true
+ },
+ "Bioderma": {
+  "vendor": "Bioderma",
+  "collection": "742254281044",
+  "created": true
+ },
+ "Bondi Sands": {
+  "vendor": "Bondi Sands",
+  "collection": "742254313812",
+  "created": true
+ },
+ "Mixsoon": {
+  "vendor": "Mixsoon",
+  "collection": "742254346580",
+  "created": true
+ },
+ "Montana": {
+  "vendor": "Montana",
+  "collection": "742254379348",
+  "created": true
+ },
+ "Nina Ricci": {
+  "vendor": "Nina Ricci",
+  "collection": "742254412116",
+  "created": true
+ },
+ "Orchid": {
+  "vendor": "Orchid",
+  "collection": "742254444884",
+  "created": true
+ },
+ "Oscar de la Renta": {
+  "vendor": "Oscar de la Renta",
+  "collection": "742254477652",
+  "created": true
+ },
+ "Paloma Picasso": {
+  "vendor": "Paloma Picasso",
+  "collection": "742254510420",
+  "created": true
+ },
+ "Paul Smith": {
+  "vendor": "Paul Smith",
+  "collection": "742254543188",
+  "created": true
+ },
+ "Pepe Jeans": {
+  "vendor": "Pepe Jeans",
+  "collection": "742254575956",
+  "created": true
+ },
+ "Prime Collection": {
+  "vendor": "Prime Collection",
+  "collection": "742254608724",
+  "created": true
+ },
+ "Princesse Marina de Bourbon": {
+  "vendor": "Princesse Marina de Bourbon",
+  "collection": "742254641492",
+  "created": true
+ },
+ "Replay": {
+  "vendor": "Replay",
+  "collection": "742254674260",
+  "created": true
+ },
+ "The Olphactory": {
+  "vendor": "The Olphactory",
+  "collection": "742254707028",
+  "created": true
+ },
+ "The Woods Collection": {
+  "vendor": "The Woods Collection",
+  "collection": "742254739796",
+  "created": true
+ },
+ "Zadig & Voltaire": {
+  "vendor": "Zadig & Voltaire",
+  "collection": "742254772564",
+  "created": true
+ },
+ "BioDance": {
+  "vendor": "Biodance",
+  "collection": "715683725652",
+  "created": false
+ },
+ "Sol De Janeiro": {
+  "vendor": "Sol de Janeiro",
+  "collection": "737218396500",
+  "created": false
+ },
+ "Swiss Army Victorinox": {
+  "vendor": "Victorinox",
+  "collection": "742151192916",
+  "created": false
+ },
+ "Victorinox Swiss Army": {
+  "vendor": "Victorinox",
+  "collection": "742151192916",
+  "created": false
+ }
+}
