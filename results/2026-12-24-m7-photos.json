@@ -1,0 +1,117 @@
+{
+  "job_id": "2026-12-24-m7-photos",
+  "items": [
+    {
+      "barcode": "3666057025907",
+      "slug": "clarins-eau-ressourcante-treatment-fragrance-100ml-v3",
+      "images": {
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 0.87,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057025907/clarins-eau-ressourcante-treatment-fragrance-100ml-v3-with-box.jpg",
+          "path": "images/3666057025907/clarins-eau-ressourcante-treatment-fragrance-100ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003864294",
+      "slug": "dsquared2-2-wood-eau-de-toilette-100ml-v3",
+      "images": {
+        "box": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.62,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003864294/dsquared2-2-wood-eau-de-toilette-100ml-v3-with-box.jpg",
+          "path": "images/8011003864294/dsquared2-2-wood-eau-de-toilette-100ml-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715261014",
+      "slug": "hollister-wave-for-her-eau-de-parfum-100ml-v3",
+      "images": {
+        "main": {
+          "source_px": "736x736",
+          "method": "white-background cut-out, base kept",
+          "upscale": 3.11,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715261014/hollister-wave-for-her-eau-de-parfum-100ml-v3.jpg",
+          "path": "images/0085715261014/hollister-wave-for-her-eau-de-parfum-100ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3355991004672",
+      "slug": "jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-v3",
+      "images": {
+        "main": {
+          "source_px": "1650x1650",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.74,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991004672/jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-v3.jpg",
+          "path": "images/3355991004672/jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057714450395",
+      "slug": "iceberg-twice-rosa-eau-de-toilette-125ml-gift-set-with-body-lotion-v3",
+      "images": {
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out, base kept",
+          "upscale": 2.01,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057714450395/iceberg-twice-rosa-eau-de-toilette-125ml-gift-set-with-body-lotion-v3-with-box.jpg",
+          "path": "images/8057714450395/iceberg-twice-rosa-eau-de-toilette-125ml-gift-set-with-body-lotion-v3-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516641525323",
+      "slug": "franck-olivier-in-pink-eau-de-parfum-75ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.07,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516641525323/franck-olivier-in-pink-eau-de-parfum-75ml-v3.jpg",
+          "path": "images/3516641525323/franck-olivier-in-pink-eau-de-parfum-75ml-v3.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3605471700199",
+      "slug": "iceberg-effusion-woman-eau-de-toilette-75ml-v3",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out, base kept",
+          "upscale": 1.44,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3605471700199/iceberg-effusion-woman-eau-de-toilette-75ml-v3.jpg",
+          "path": "images/3605471700199/iceberg-effusion-woman-eau-de-toilette-75ml-v3.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
