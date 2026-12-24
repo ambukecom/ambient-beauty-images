@@ -1914,12 +1914,11 @@
    "76347790066004",
    "76347790098772"
   ],
-  "date": "23/12/2026",
-  "title": "Burberry Hero Mini Gift Set 4 x 10ml EDT, EDP, Parfum & Parfum Intense",
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box photo in folder",
-  "note": "product-page gallery images (notes card, explosion, why-you'll-love-it, studio) added outside this workflow – accepted 22/12"
+  "reason": "the new box photo is the same picture as the main photo – add a photo of the four bottles on their own (main.jpg)",
+  "date": "24/12/2026",
+  "title": "Burberry Hero Mini Gift Set 4 x 10ml EDT, EDP, Parfum & Parfum Intense"
  },
  "3614229829037": {
   "media": [
@@ -11988,13 +11987,14 @@
  },
  "5060524511012": {
   "media": [
+   "76398378516820",
    "76354863366484"
   ],
-  "date": "23/12/2026",
-  "title": "Cristiano Ronaldo CR7 Game On Eau de Toilette 50ml Gift Set with 150ml Shower Gel",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main photo in folder"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Cristiano Ronaldo CR7 Game On Eau de Toilette 50ml Gift Set with 150ml Shower Gel"
  },
  "3616304197437": {
   "media": [
@@ -12095,13 +12095,14 @@
  },
  "0849017013883": {
   "media": [
+   "76398378910036",
    "76354895315284"
   ],
-  "date": "23/12/2026",
-  "title": "Ellen Tracy Sparkling Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main photo in folder"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Ellen Tracy Sparkling Eau de Parfum 100ml Gift Set with 100ml Body Lotion"
  },
  "6291107971186": {
   "media": [
@@ -12189,13 +12190,14 @@
  },
  "3495080362105": {
   "media": [
-   "76354937094484"
+   "76354937094484",
+   "76398378352980"
   ],
-  "date": "23/12/2026",
-  "title": "Alyssa Ashley Red Berry Musk Eau de Parfum 100ml",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box: cut-out washed out – bottle beside the box faded"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Alyssa Ashley Red Berry Musk Eau de Parfum 100ml"
  },
  "0018084811146": {
   "media": [
@@ -12335,12 +12337,13 @@
  },
  "6294015165036": {
   "media": [
+   "76398378418516",
    "75316381417812"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached (correct product, clean) – main photo of the bottle alone is missing",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Armaf L'Homme Parfum Intense Eau de Parfum 100ml"
  },
  "3423473051855": {
@@ -12356,12 +12359,13 @@
  },
  "0085805555313": {
   "media": [
+   "76398378877268",
    "76365347586388"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main.jpg rejected: cropped – cap close-up only, bottle body cut off",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Elizabeth Arden Blue Grass Eau de Parfum 100ml"
  },
  "0085805100865": {
@@ -12440,13 +12444,14 @@
  },
  "8054754400595": {
   "media": [
-   "76371997458772"
+   "76371997458772",
+   "76398378615124"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box photo in the folder (set photo shows EDT, aftershave balm and shower gel, clean cut-out)",
-  "title": "Dolce & Gabbana K Eau de Toilette 100ml Gift Set with Aftershave Balm and Shower Gel",
-  "date": "23/12/2026"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Dolce & Gabbana K Eau de Toilette 100ml Gift Set with Aftershave Balm and Shower Gel"
  },
  "8057971187904": {
   "media": [
@@ -12460,12 +12465,15 @@
   "date": "23/12/2026"
  },
  "0729238208506": {
-  "media": [],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main and box rejected: main cut-out is a blank grey box shape (bottle lost, no label visible); box photo product is tiny and the cut-out left only a thin line",
-  "title": "Shiseido Men Hydrating Lotion 150ml",
-  "date": "23/12/2026"
+  "media": [
+   "76398380712276",
+   "76398380745044"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Shiseido Men Hydrating Lotion 150ml"
  },
  "0810912032071": {
   "media": [
@@ -12987,12 +12995,13 @@
  },
  "6294019030798": {
   "media": [
-   "76377075450196"
+   "76377075450196",
+   "76398380122452"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Le Falconé Juman Exclusive Eau de Parfum 100ml"
  },
  "9911100200010": {
@@ -13030,12 +13039,13 @@
  },
  "6294019026883": {
   "media": [
-   "76377075679572"
+   "76377075679572",
+   "76398380187988"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Le Falconé Mirsaal Valentine Eau de Parfum 100ml"
  },
  "6294019026135": {
@@ -13172,12 +13182,13 @@
  },
  "8436611104912": {
   "media": [
-   "76377077219668"
+   "76377077219668",
+   "76398379434324"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Hackett London Nightwalk Eau de Parfum 100ml"
  },
  "0719346020480": {
@@ -13193,12 +13204,13 @@
  },
  "3616306096202": {
   "media": [
-   "76377077317972"
+   "76377077317972",
+   "76398379630932"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Hugo Boss Boss Bottled Beyond Eau de Parfum 100ml"
  },
  "6294015183016": {
@@ -13236,12 +13248,13 @@
  },
  "6294019017539": {
   "media": [
-   "76377077809492"
+   "76377077809492",
+   "76398380089684"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Le Falconé Bonita Hot Pink Eau de Parfum 100ml"
  },
  "6294019010639": {
@@ -13345,22 +13358,24 @@
  },
  "5203069120350": {
   "media": [
-   "76377078530388"
+   "76377078530388",
+   "76398380056916"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Korres Sikinos Eau de Toilette 50ml"
  },
  "3614229828542": {
   "media": [
-   "76377078694228"
+   "76377078694228",
+   "76398379663700"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Hugo Boss Boss Bottled Eau de Parfum 200ml"
  },
  "0737052352060": {
@@ -13683,12 +13698,13 @@
  },
  "3760260456876": {
   "media": [
-   "76377099993428"
+   "76377099993428",
+   "76398380417364"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Montale Oud Dream Eau de Parfum 50ml"
  },
  "3760260457903": {
@@ -13812,12 +13828,13 @@
  },
  "3614273764933": {
   "media": [
-   "76377101009236"
+   "76377101009236",
+   "76398380581204"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Mugler Angel Elixir Eau de Parfum 50ml Refillable"
  },
  "0849017007776": {
@@ -14953,12 +14970,13 @@
  },
  "6290362162636": {
   "media": [
-   "76378937459028"
+   "76378937459028",
+   "76398379336020"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "box photo: bottom of the box missing – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Gulf Orchid Exotic Oud Eau de Parfum 100ml"
  },
  "6290362160618": {
@@ -15094,12 +15112,13 @@
  },
  "6294019033447": {
   "media": [
-   "76378938638676"
+   "76378938638676",
+   "76398380220756"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "box photo: cut-off reflection under the box – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Le Falconé Muharib Hero Extrait de Parfum 85ml"
  },
  "3386460149327": {
@@ -15137,12 +15156,13 @@
  },
  "3386460145053": {
   "media": [
-   "76378939064660"
+   "76378939064660",
+   "76398380024148"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Kate Spade Bloom Eau de Toilette 60ml"
  },
  "6294015118964": {
@@ -15213,12 +15233,13 @@
  },
  "6290362340607": {
   "media": [
-   "76378939752788"
+   "76378939752788",
+   "76398380319060"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "box photo: right edge of the white box ragged – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Maison Alhambra Victorioso Legacy Eau de Parfum 100ml"
  },
  "6290362341000": {
@@ -15256,12 +15277,13 @@
  },
  "6294019027316": {
   "media": [
-   "76378940539220"
+   "76378940539220",
+   "76398380286292"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "box photo: white blob left beside the box – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Le Falconé Symphony Harmony Eau de Parfum 100ml"
  },
  "3274872480728": {
@@ -15287,12 +15309,13 @@
  },
  "3386460143295": {
   "media": [
-   "76378940703060"
+   "76378940703060",
+   "76398380384596"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "box photo: lower part of the white box lost – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Mont Blanc Vetiver Glacier Eau de Parfum 125ml"
  },
  "3760260453820": {
@@ -15900,12 +15923,13 @@
  },
  "6290360832395": {
   "media": [
-   "76378945978708"
+   "76378945978708",
+   "76398380613972"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
   "title": "Nylaa Oud Al Farah Eau de Parfum 100ml"
  },
  "6297000442839": {
@@ -16712,11 +16736,12 @@
  },
  "3386460036757": {
   "media": [
-   "76381757669716"
+   "76381757669716",
+   "76398378451284"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Boucheron Eau de Toilette 100ml"
  },
@@ -16898,11 +16923,12 @@
  },
  "8011003845705": {
   "media": [
-   "76381759373652"
+   "76381759373652",
+   "76398378844500"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "DSquared² Wood For Him Eau de Toilette 100ml"
  },
@@ -17007,11 +17033,12 @@
  },
  "3614273587716": {
   "media": [
-   "76381760553300"
+   "76381760553300",
+   "76398378549588"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Diesel Only The Brave Eau de Toilette 125ml Gift Set with 35ml Eau de Toilette"
  },
@@ -17028,21 +17055,23 @@
  },
  "8011003872855": {
   "media": [
-   "76381760815444"
+   "76381760815444",
+   "76398378746196"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "DSquared² Original Wood Eau de Parfum 100ml"
  },
  "8011003919406": {
   "media": [
-   "76381760848212"
+   "76381760848212",
+   "76398378811732"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "DSquared² Original Wood Eau de Parfum 100ml Gift Set with 30ml"
  },
@@ -17158,11 +17187,12 @@
  },
  "0085715261861": {
   "media": [
-   "76381762421076"
+   "76381762421076",
+   "76398379467092"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Hollister Feelin' Good For Him Eau de Toilette 50ml Gift Set with Shower Gel"
  },
@@ -17212,11 +17242,12 @@
  },
  "0085715321510": {
   "media": [
-   "76381763076436"
+   "76381763076436",
+   "76398379270484"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Guess 1981 Eau de Toilette 100ml"
  },
@@ -17517,11 +17548,12 @@
  },
  "3355991001671": {
   "media": [
-   "76381781688660"
+   "76381781688660",
+   "76398379991380"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "watermark: sparkle mark on the bottle in the box photo – not uploaded",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Jacques Bogart Silver Scent Platinum Eau de Parfum 100ml"
  },
@@ -17614,11 +17646,12 @@
  },
  "3355991005297": {
   "media": [
-   "76381782802772"
+   "76381782802772",
+   "76398379827540"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Jacques Bogart One Man Show Emerald Edition Eau de Toilette 100ml"
  },
@@ -17650,7 +17683,7 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "reason": "the new box photo is the same picture as the main photo – add a photo of the bottle and lotion on their own (main.jpg)",
   "date": "24/12/2026",
   "title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml Gift Set with 100ml Body Lotion"
  },
@@ -17666,11 +17699,12 @@
  },
  "3700134412164": {
   "media": [
-   "76381783130452"
+   "76381783130452",
+   "76398379237716"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Geparlys Yes I Am The King Nuit d'Orient Eau de Parfum 100ml"
  },
@@ -17698,11 +17732,12 @@
  },
  "8057714450425": {
   "media": [
-   "76381783359828"
+   "76381783359828",
+   "76398379794772"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Iceberg Twice Pour Homme Eau de Toilette 125ml Gift Set with Shower Gel"
  },
@@ -17818,11 +17853,12 @@
  },
  "0737052189765": {
   "media": [
-   "76381784244564"
+   "76381784244564",
+   "76398379729236"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Hugo Boss Boss Bottled Eau de Toilette 200ml"
  },
@@ -17850,21 +17886,23 @@
  },
  "6294015129076": {
   "media": [
-   "76381784506708"
+   "76381784506708",
+   "76398378942804"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Flavia The One Eau de Parfum 100ml"
  },
  "3666057026164": {
   "media": [
-   "76382826856788"
+   "76382826856788",
+   "76398378484052"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Clarins Eau Extraordinaire Treatment Fragrance 100ml"
  },
@@ -18035,11 +18073,12 @@
  },
  "6293708020263": {
   "media": [
-   "76382829969748"
+   "76382829969748",
+   "76398378320212"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Ajmal Alcheme Eau de Parfum 90ml"
  },
@@ -18111,11 +18150,12 @@
  },
  "8058045431091": {
   "media": [
-   "76382831411540"
+   "76382831411540",
+   "76398378385748"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Angel Schlesser Les Eaux d'un Instant Mediterranean Cypress Eau de Toilette 150ml"
  },
@@ -18132,11 +18172,12 @@
  },
  "8011003903436": {
   "media": [
-   "76382831509844"
+   "76382831509844",
+   "76398378713428"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "DSquared² Icon Pour Femme Eau de Parfum 100ml Gift Set with Travel Spray and Cosmetic Bag"
  },
@@ -18196,21 +18237,23 @@
  },
  "6290362161530": {
   "media": [
-   "76382831935828"
+   "76382831935828",
+   "76398379303252"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Gulf Orchid Angel Musk Eau de Parfum 60ml"
  },
  "6290362163282": {
   "media": [
-   "76382831968596"
+   "76382831968596",
+   "76398379368788"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Gulf Orchid Mojito Obsession Eau de Parfum 100ml"
  },
@@ -18227,11 +18270,12 @@
  },
  "6290362163299": {
   "media": [
-   "76382832066900"
+   "76382832066900",
+   "76398379401556"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Gulf Orchid Old Fashioned Eau de Parfum 100ml"
  },
@@ -18303,11 +18347,12 @@
  },
  "0085715261779": {
   "media": [
-   "76382833672532"
+   "76382833672532",
+   "76398379598164"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Hollister Wave For Him Eau de Toilette 50ml + 15ml Gift Set"
  },
@@ -18517,11 +18562,12 @@
  },
  "3355991003019": {
   "media": [
-   "76382835442004"
+   "76382835442004",
+   "76398379860308"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Jacques Bogart Silver Scent Intense Eau de Toilette 100ml"
  },
@@ -18855,31 +18901,34 @@
  },
  "8011003864294": {
   "media": [
-   "76382859723092"
+   "76382859723092",
+   "76398378647892"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "box photo cut-out damaged (white box loses a corner) – not uploaded",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "DSquared² 2 Wood Eau de Toilette 100ml"
  },
  "0085715261014": {
   "media": [
+   "76398379565396",
    "76382859755860"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "main photo is cut off on the left side – not uploaded",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Hollister Wave For Her Eau de Parfum 100ml"
  },
  "3355991004672": {
   "media": [
-   "76382859788628"
+   "76382859788628",
+   "76398379893076"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Jacques Bogart Silver Scent Intense Eau de Toilette 200ml"
  },
@@ -18896,22 +18945,445 @@
  },
  "3516641525323": {
   "media": [
+   "76398379073876",
    "76382859886932"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "main photo is cut off on the left side – not uploaded",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
   "title": "Franck Olivier In Pink Eau de Parfum 75ml"
  },
  "3605471700199": {
   "media": [
-   "76382859919700"
+   "76382859919700",
+   "76398379762004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Iceberg Effusion Woman Eau de Toilette 75ml"
+ },
+ "0022548445594": {
+  "media": [
+   "76398706327892",
+   "76398706360660"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Aramis Intuition Post-Shave Moisturiser 95ml"
+ },
+ "6259582682010": {
+  "media": [
+   "76398706393428",
+   "76398706426196"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Ard Al Zaafaran Ahlam Al Khaleej Eau de Parfum 80ml"
+ },
+ "6438585524750": {
+  "media": [
+   "76398706491732",
+   "76398706524500"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Ard Al Zaafaran Marina Deep & Dark Eau de Parfum 50ml"
+ },
+ "6438585524767": {
+  "media": [
+   "76398706557268",
+   "76398706590036"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Ard Al Zaafaran Marina Eau de Parfum 50ml"
+ },
+ "4011700911158": {
+  "media": [
+   "76398706622804",
+   "76398706655572"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Baldessarini Uomo Eau de Toilette 90ml"
+ },
+ "3607342020849": {
+  "media": [
+   "76398378090836"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
+  "reason": "one good photo attached",
   "date": "24/12/2026",
-  "title": "Iceberg Effusion Woman Eau de Toilette 75ml"
+  "title": "Calvin Klein CK Free Deodorant Stick 75g"
+ },
+ "0192333042335": {
+  "media": [
+   "76398378123604",
+   "76398378156372"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Clinique iD Active Cartridge Concentrate for Imperfections 10ml"
+ },
+ "5425017733522": {
+  "media": [
+   "76398706884948",
+   "76398706917716"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Cuba Strass Tiger Eau de Parfum 100ml"
+ },
+ "0085715961198": {
+  "media": [
+   "76398707048788",
+   "76398707081556"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "DKNY Be Delicious Fresh Blossom Eau de Parfum 100ml Gift Set with Body Mist and Pouch"
+ },
+ "8011003862740": {
+  "media": [
+   "76398707540308",
+   "76398707573076"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "DSquared² Red Wood Eau de Toilette 100ml Gift Set with 150ml Body Lotion"
+ },
+ "8011003904679": {
+  "media": [
+   "76398707605844",
+   "76398707638612"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "DSquared² Wood For Her Eau de Toilette 30ml Gift Set with Body Lotion"
+ },
+ "0887167824812": {
+  "media": [
+   "76398707671380",
+   "76398707704148"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Estée Lauder Bronze Goddess Eau de Parfum 50ml"
+ },
+ "6294015100174": {
+  "media": [
+   "76398707736916",
+   "76398707769684"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Flavia Zolo Eau de Parfum 100ml"
+ },
+ "0085715321305": {
+  "media": [
+   "76398707835220",
+   "76398707867988"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Guess by Marciano for Men Eau de Toilette 100ml"
+ },
+ "6290362164562": {
+  "media": [
+   "76398707933524",
+   "76398707966292"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Gulf Orchid Heavenly Lychee Eau de Parfum 30ml"
+ },
+ "3700675120023": {
+  "media": [
+   "76398707999060",
+   "76398708031828"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Hayari Fehom Eau de Parfum 100ml"
+ },
+ "3700675104078": {
+  "media": [
+   "76398708097364",
+   "76398708130132"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Hayari Only For Him Eau de Parfum 100ml"
+ },
+ "8002135146389": {
+  "media": [
+   "76398708162900",
+   "76398708195668"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Iceberg Effusion Man Eau de Toilette 75ml"
+ },
+ "3423474841554": {
+  "media": [
+   "76398708228436",
+   "76398708261204"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Issey Miyake L'Eau d'Issey Pure Eau de Toilette 90ml"
+ },
+ "0849017008254": {
+  "media": [
+   "76398708293972",
+   "76398708326740"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Izod Eau de Toilette 100ml"
+ },
+ "0810023671664": {
+  "media": [
+   "76398708490580",
+   "76398708523348"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Kylie Minogue Darling Eau de Parfum 75ml"
+ },
+ "3474637292423": {
+  "media": [
+   "76398708654420"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "one good photo attached",
+  "date": "24/12/2026",
+  "title": "L'Oréal Professionnel Serie Expert Absolut Repair Molecular Bi-Phase Oil 30ml"
+ },
+ "6299800201463": {
+  "media": [
+   "76398709014868",
+   "76398709047636"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Louis Cardin Credible Oud Eau de Parfum 100ml"
+ },
+ "6299800201456": {
+  "media": [
+   "76398709113172",
+   "76398709145940"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Louis Cardin Original Oud Eau de Parfum 100ml"
+ },
+ "3595471024473": {
+  "media": [
+   "76398709178708"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "one good photo attached",
+  "date": "24/12/2026",
+  "title": "Mercedes-Benz Leather Woods Diffuser 200ml"
+ },
+ "3423222147082": {
+  "media": [
+   "76398709440852"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "box photo uploaded, no main photo in the folder",
+  "date": "24/12/2026",
+  "title": "Narciso Rodriguez Narciso Poudrée Eau de Parfum 50ml Gift Set with 10ml Travel Spray"
+ },
+ "6290360832449": {
+  "media": [
+   "76398709473620",
+   "76398709506388"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Nylaa Hiya Al Wafa Eau de Parfum 100ml"
+ },
+ "0850056933575": {
+  "media": [
+   "76398709735764"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "one good photo attached",
+  "date": "24/12/2026",
+  "title": "Olaplex No.4 Fine Bond Maintenance Shampoo 250ml"
+ },
+ "0679602461108": {
+  "media": [
+   "76398709768532",
+   "76398709801300"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Police Passion Woman Eau de Toilette 100ml"
+ },
+ "8007376047181": {
+  "media": [
+   "76398709834068",
+   "76398709866836"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Revlon Nutri Color Filters 3 in 1 Cream 100ml – Shadow"
+ },
+ "5060565101371": {
+  "media": [
+   "76398709899604",
+   "76398709932372"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Revox B77 Just Peptides 10% Multi-Cocktail Serum 30ml"
+ },
+ "8719134152593": {
+  "media": [
+   "76398709965140",
+   "76398709997908"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Rituals The Ritual of Karma Sun Protection Face Cream SPF30 50ml"
+ },
+ "5056183609498": {
+  "media": [
+   "76398710128980",
+   "76398710161748"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Skin Proud Icicle Cooling Eye Serum Stick 9g"
+ },
+ "5056183604479": {
+  "media": [
+   "76398710227284",
+   "76398710260052"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Skin Proud Sleep Defence Calming Kombucha Overnight Mask 75ml"
+ },
+ "8809913833079": {
+  "media": [
+   "76398710620500"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "one good photo attached",
+  "date": "24/12/2026",
+  "title": "SKIN1004 Madagascar Centella Watergel Sheet Ampoule Mask 25ml"
+ },
+ "7611160236654": {
+  "media": [
+   "76398710784340",
+   "76398710817108"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Victorinox Swiss Army For Her Apricot Rose Eau de Toilette 100ml"
+ },
+ "4064666042541": {
+  "media": [
+   "76398378189140"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "one good photo attached",
+  "date": "24/12/2026",
+  "title": "Wella Professionals EIMI Mistify Me Light Hairspray 75ml"
+ },
+ "5060322952208": {
+  "media": [
+   "76398710882644",
+   "76398710915412"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "24/12/2026",
+  "title": "Yardley English Lavender Eau de Toilette 125ml"
+ },
+ "8809540517533": {
+  "media": [
+   "76398380646740"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "one good photo attached",
+  "date": "24/12/2026",
+  "title": "Isntree Hyaluronic Acid Toner 200ml"
  }
 }
