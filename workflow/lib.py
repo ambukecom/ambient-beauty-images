@@ -30,6 +30,7 @@ COL = {
 }
 # Skincare / Makeup category collections: look up by title the first time and add here.
 BRAND_COL = {
+    "St. Ives": "742354354516", "Sunkissed": "742354387284",
     "Mercedes-Benz": "710484001108",
     "Hamidi": "716111348052", "Lattafa": "667451425108", "Maison Alhambra": "668572057940",
     "Lacoste": "711869399380", "Jean Paul Gaultier": "669660512596", "L'Oréal": "668571271508",
@@ -87,7 +88,7 @@ TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3
          "body-scrub": "hb-3-2-1-12", "body-mist": "hb-3-2-8-1",
          "deodorant": "hb-3-5-2", "bar-soap": "hb-3-2-1-1", "hand-cream": "hb-3-2-9-22", "body-balm": "hb-3-2-9-23",
          "bath-bomb": "hb-3-2-1-11", "shaving-cream": "hb-3-14-11", "pre-shave-oil": "hb-3-14-20", "hair-spray": "hb-3-10-10-6", "foundation": "hb-3-2-6-4-4-4", "acne-treatment": "hb-3-2-9-1", "hand-soap": "hb-3-2-1-8", "body-lotion": "hb-3-2-9-10", "antiperspirant": "hb-3-5-1", "bath-gift-set": "hb-3-2-2", "reed-diffuser": "hg-3-40-7", "makeup-remover": "hb-3-2-9-11", "sunscreen": "hb-3-2-9-15", "hair-oil": "hb-3-10-14-2", "hair-kit": "hb-3-10-1", "hair-serum": "hb-3-10-14-3", "air-freshener": "hg-3-40-1", "tanning-oil": "hb-3-2-9-16-2", "body-oil": "hb-3-2-9-3", "bath-brush": "hb-3-2-1-3",
-         "face-toner": "hb-3-2-9-17-2", "face-serum": "hb-3-2-9-21", "hair-powder": "hb-3-10-10-5",
+         "face-toner": "hb-3-2-9-17-2", "face-primer": "hb-3-2-6-4-3", "face-serum": "hb-3-2-9-21", "hair-powder": "hb-3-10-10-5",
          "compact-mirror": "hb-3-2-5-1-6-1", "luminizer": "hb-3-2-6-4-5",
          "lipstick": "hb-3-2-6-5-6", "hair-gel": "hb-3-10-10-2", "hair-wax": "hb-3-10-10-4", "face-cleanser": "hb-3-2-9-6", "beard-oil": "hb-3-14-17",
          "face-moisturizer": "hb-3-2-9-20", "candle": "hg-3-40-2", "eyebrow": "hb-3-2-6-3-3",
@@ -215,7 +216,7 @@ def metafields(p_json, ids, path="."):
             if ref:
                 L.append({"ownerId": pid, "namespace": "shopify", "key": key,
                           "type": "list.metaobject_reference", "value": json.dumps(ref)})
-        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"], TAXON["acne-treatment"], TAXON["foundation"], TAXON["face-toner"], TAXON["luminizer"], TAXON["compact-mirror"], TAXON["lipstick"], TAXON["candle"], TAXON["eyebrow"], TAXON["eyeshadow-palette"], TAXON["liquid-lipstick"], TAXON["bronzer"], TAXON["blush"], TAXON["concealer"], TAXON["lip-gloss"], TAXON["makeup-kit"], TAXON["lip-liner"], TAXON["cream-eyeshadow"], TAXON["eyeliner"], TAXON["face-powder"], TAXON["single-eyeshadow"], TAXON["sunscreen"], TAXON["makeup-remover"], TAXON["reed-diffuser"], TAXON["tanning-oil"], TAXON["body-oil"], TAXON["bath-brush"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
+        if p["cat"] not in (TAXON["mascara"], TAXON["body-scrub"], TAXON["hand-cream"], TAXON["body-balm"], TAXON["bar-soap"], TAXON["bath-bomb"], TAXON["hand-soap"], TAXON["acne-treatment"], TAXON["foundation"], TAXON["face-toner"], TAXON["luminizer"], TAXON["compact-mirror"], TAXON["lipstick"], TAXON["candle"], TAXON["eyebrow"], TAXON["eyeshadow-palette"], TAXON["liquid-lipstick"], TAXON["bronzer"], TAXON["blush"], TAXON["concealer"], TAXON["lip-gloss"], TAXON["makeup-kit"], TAXON["lip-liner"], TAXON["cream-eyeshadow"], TAXON["eyeliner"], TAXON["face-powder"], TAXON["single-eyeshadow"], TAXON["sunscreen"], TAXON["makeup-remover"], TAXON["reed-diffuser"], TAXON["tanning-oil"], TAXON["body-oil"], TAXON["bath-brush"], TAXON["face-primer"]):  # bar soap: no target-gender attribute  # these categories have no target-gender attribute (deodorant hb-3-5-2 has no age-group: leave it out of mf)
             s("target-gender", [p["gender"]])
         for key, labels in p.get("mf", {}).items():
             s(key, labels)

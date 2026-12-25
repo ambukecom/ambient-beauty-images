@@ -24675,5 +24675,66 @@
   "reason": "One good photo (main): correct product, clean cut-out; no box photo",
   "date": "25/12/2026",
   "title": "Hackett London Bespoke Body Spray 150ml"
+ },
+ "8801619051825": {
+  "media": [
+   "76420062445908"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "St. Ives Soothing Chamomile Face Wash 200ml"
+ },
+ "5055193544362": {
+  "media": [
+   "76420062544212"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Sunkissed Hydrating Face Mist 100ml"
+ },
+ "5060565105904": {
+  "media": [
+   "76420062806356"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Revox B77 Plex Step 1 Bond Multiply Formula 260ml"
+ },
+ "8436581948004": {
+  "media": [
+   "76420062904660"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Hackett London Essential Body Spray 150ml"
+ },
+ "0085715262066": {
+  "media": [
+   "76420062937428",
+   "76420062970196"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "25/12/2026",
+  "title": "Hollister Wave 2 For Him Hair & Body Wash 100ml"
+ },
+ "8002135151772": {
+  "media": [
+   "76420063166804"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; box photo rejected – second tube shot, not with box, washed-out cap and ragged edges",
+  "date": "25/12/2026",
+  "title": "Iceberg Since 1974 Body Lotion 200ml"
  }
 }
