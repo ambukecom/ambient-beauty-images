@@ -1,0 +1,181 @@
+{
+  "job_id": "2026-12-25-b4-photos",
+  "items": [
+    {
+      "barcode": "8801619051825",
+      "slug": "st-ives-soothing-chamomile-face-wash-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8801619051825/st-ives-soothing-chamomile-face-wash-200ml.jpg",
+          "path": "images/8801619051825/st-ives-soothing-chamomile-face-wash-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8801619051825"
+      ]
+    },
+    {
+      "barcode": "5055193544362",
+      "slug": "sunkissed-hydrating-face-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544362/sunkissed-hydrating-face-mist-100ml.jpg",
+          "path": "images/5055193544362/sunkissed-hydrating-face-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193544362"
+      ]
+    },
+    {
+      "barcode": "5060565105904",
+      "slug": "revox-b77-plex-step-1-bond-multiply-formula-260ml",
+      "images": {
+        "main": {
+          "source_px": "1920x1920",
+          "method": "white-background cut-out",
+          "upscale": 1.0,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565105904/revox-b77-plex-step-1-bond-multiply-formula-260ml.jpg",
+          "path": "images/5060565105904/revox-b77-plex-step-1-bond-multiply-formula-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565105904"
+      ]
+    },
+    {
+      "barcode": "5060565105911",
+      "slug": "revox-b77-plex-step-2-bond-perfect-formula-260ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.4,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565105911/revox-b77-plex-step-2-bond-perfect-formula-260ml.jpg",
+          "path": "images/5060565105911/revox-b77-plex-step-2-bond-perfect-formula-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565105911"
+      ]
+    },
+    {
+      "barcode": "5060565104914",
+      "slug": "revox-b77-plex-step-3-hair-perfecting-treatment-260ml",
+      "images": {
+        "main": {
+          "source_px": "1920x1920",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104914/revox-b77-plex-step-3-hair-perfecting-treatment-260ml.jpg",
+          "path": "images/5060565104914/revox-b77-plex-step-3-hair-perfecting-treatment-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565104914"
+      ]
+    },
+    {
+      "barcode": "8436581948004",
+      "slug": "hackett-london-essential-body-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581948004/hackett-london-essential-body-spray-150ml.jpg",
+          "path": "images/8436581948004/hackett-london-essential-body-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8436581948004"
+      ]
+    },
+    {
+      "barcode": "0085715262066",
+      "slug": "hollister-wave-2-for-him-hair-body-wash-100ml",
+      "images": {
+        "main": {
+          "source_px": "1254x1254",
+          "method": "white-background cut-out",
+          "upscale": 1.61,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715262066/hollister-wave-2-for-him-hair-body-wash-100ml.jpg",
+          "path": "images/0085715262066/hollister-wave-2-for-him-hair-body-wash-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.79,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715262066/hollister-wave-2-for-him-hair-body-wash-100ml-with-box.jpg",
+          "path": "images/0085715262066/hollister-wave-2-for-him-hair-body-wash-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8002135151772",
+      "slug": "iceberg-since-1974-body-lotion-200ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8002135151772/iceberg-since-1974-body-lotion-200ml.jpg",
+          "path": "images/8002135151772/iceberg-since-1974-body-lotion-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.95,
+          "product_share_of_source": 0.38,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8002135151772/iceberg-since-1974-body-lotion-200ml-with-box.jpg",
+          "path": "images/8002135151772/iceberg-since-1974-body-lotion-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809686383566",
+      "slug": "isntree-hyaluronic-acid-aqua-gel-cream-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.24,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809686383566/isntree-hyaluronic-acid-aqua-gel-cream-100ml.jpg",
+          "path": "images/8809686383566/isntree-hyaluronic-acid-aqua-gel-cream-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809686383566"
+      ]
+    }
+  ]
+}
