@@ -1,0 +1,181 @@
+{
+  "job_id": "2026-12-25-b2-photos",
+  "items": [
+    {
+      "barcode": "3587925403330",
+      "slug": "prime-collection-madawi-al-lail-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "593x593",
+          "method": "white-background cut-out",
+          "upscale": 3.68,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3587925403330/prime-collection-madawi-al-lail-eau-de-parfum-100ml.jpg",
+          "path": "images/3587925403330/prime-collection-madawi-al-lail-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3587925403330/prime-collection-madawi-al-lail-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/3587925403330/prime-collection-madawi-al-lail-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183611392",
+      "slug": "body-proud-the-hot-seat-sculpting-booty-cream-120ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.87,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183611392/body-proud-the-hot-seat-sculpting-booty-cream-120ml.jpg",
+          "path": "images/5056183611392/body-proud-the-hot-seat-sculpting-booty-cream-120ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183611392"
+      ]
+    },
+    {
+      "barcode": "5056183609016",
+      "slug": "body-proud-smooth-talk-exfoliating-body-serum-120ml",
+      "images": {
+        "main": {
+          "source_px": "1930x1930",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609016/body-proud-smooth-talk-exfoliating-body-serum-120ml.jpg",
+          "path": "images/5056183609016/body-proud-smooth-talk-exfoliating-body-serum-120ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183609016"
+      ]
+    },
+    {
+      "barcode": "5056183609030",
+      "slug": "body-proud-sleep-hero-overnight-recovery-body-mask-200g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609030/body-proud-sleep-hero-overnight-recovery-body-mask-200g.jpg",
+          "path": "images/5056183609030/body-proud-sleep-hero-overnight-recovery-body-mask-200g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183609030"
+      ]
+    },
+    {
+      "barcode": "5056183608415",
+      "slug": "hair-proud-super-hydrating-conditioner-360ml",
+      "images": {
+        "main": {
+          "source_px": "1517x1517",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183608415/hair-proud-super-hydrating-conditioner-360ml.jpg",
+          "path": "images/5056183608415/hair-proud-super-hydrating-conditioner-360ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183608415"
+      ]
+    },
+    {
+      "barcode": "5056183608446",
+      "slug": "hair-proud-revive-repair-shampoo-360ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.47,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183608446/hair-proud-revive-repair-shampoo-360ml.jpg",
+          "path": "images/5056183608446/hair-proud-revive-repair-shampoo-360ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183608446"
+      ]
+    },
+    {
+      "barcode": "0729238210448",
+      "slug": "shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238210448/shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml.jpg",
+          "path": "images/0729238210448/shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238210448/shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml-with-box.jpg",
+          "path": "images/0729238210448/shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238172890",
+      "slug": "shiseido-ultimune-eye-power-infusing-eye-concentrate-15ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238172890/shiseido-ultimune-eye-power-infusing-eye-concentrate-15ml.jpg",
+          "path": "images/0729238172890/shiseido-ultimune-eye-power-infusing-eye-concentrate-15ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0729238172890"
+      ]
+    },
+    {
+      "barcode": "0729238182851",
+      "slug": "shiseido-essential-energy-hydrating-cream-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.68,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238182851/shiseido-essential-energy-hydrating-cream-50ml.jpg",
+          "path": "images/0729238182851/shiseido-essential-energy-hydrating-cream-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0729238182851"
+      ]
+    }
+  ]
+}
