@@ -1,0 +1,1595 @@
+{
+ "job_id": "2026-12-25-b1-retry",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "7501073186217",
+   "slug": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-011-grey-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184855",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-101-pale-ash-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8007376073906",
+   "slug": "revlon-nutri-color-filters-3-in-1-cream-200ml-1002-pale-platinum-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501015904817",
+   "slug": "revlon-revlonissimo-colorsmetique-intense-blondes-60ml-1212mn-iridescent-grey-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184411",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-3320-intense-dark-burgundy-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073185869",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-43-medium-golden-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184688",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-441-medium-chestnut-ash-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184060",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-82-light-iridescent-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184312",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-823-light-pearly-beige-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184213",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-83-light-golden-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184329",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-831-light-beige-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184671",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-55-light-mahogany-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184619",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-5sn-light-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184763",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-641-dark-chestnut-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184275",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-634-dark-coppery-gold-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184077",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-92-very-light-iridescent-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184350",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-923-very-light-pearly-beige-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184299",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-732-medium-golden-pearl-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073183988",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-744-medium-intense-copper-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073183995",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-745-medium-mahogany-copper-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184633",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-7sn-medium-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184695",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-512-light-pearly-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184718",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-524-light-coppery-pearl-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073185890",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-54-light-copper-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184466",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-565-light-mahogany-red-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073180581",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-834-light-hazel-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073183940",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-84-light-copper-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073183957",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-646-dark-red-copper-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184640",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-8sn-light-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184138",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-901-very-light-natural-ash-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501015912003",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-67mn-dark-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184626",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-6sn-dark-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073186668",
+   "slug": "revlon-revlonissimo-colorsmetique-high-coverage-60ml-425-medium-iridescent-mahogany-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184602",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-10-lightest-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184589",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-8-light-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501015912010",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-87mn-light-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184657",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-9sn-very-light-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184190",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-63-dark-golden-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073180536",
+   "slug": "revlon-revlonissimo-colorsmetique-high-coverage-60ml-642-dark-pearly-chestnut-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184770",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-712-pearly-beige-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184169",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-72-medium-iridescent-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073185906",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-74-medium-copper-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184800",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-741-hazel-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501015911976",
+   "slug": "revlon-revlonissimo-colorsmetique-pure-colors-60ml-700-green-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184237",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-1023-pale-pearly-beige-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7501073184534",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-3-dark-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184664",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-45-medium-mahogany-brown-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073183964",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-7740-intense-light-copper-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184121",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-801-light-natural-ash-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073184008",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-804-light-natural-copper-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7501073186989",
+   "slug": "revlon-revlonissimo-colorsmetique-60ml-813-light-frosty-beige-blonde-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0849017008971",
+   "slug": "izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3534886893120",
+   "slug": "orchid-elation-collection-ambit-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886893144",
+   "slug": "orchid-elation-collection-dion-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886893151",
+   "slug": "orchid-elation-collection-eloise-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886893137",
+   "slug": "orchid-elation-collection-forever-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886893113",
+   "slug": "orchid-elation-collection-harvey-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8011003826711",
+   "slug": "moschino-fresh-couture-eau-de-toilette-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3534886810363",
+   "slug": "orchid-modena-sicilia-eau-de-parfum-85ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886810356",
+   "slug": "orchid-modena-venezia-eau-de-parfum-85ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105873802",
+   "slug": "orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460084895",
+   "slug": "mont-blanc-legend-spirit-eau-de-toilette-50ml-gift-set-with-100ml-shower-gel-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460143288",
+   "slug": "mont-blanc-patchouli-ink-eau-de-parfum-125ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105873826",
+   "slug": "orchid-ambero-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370361336",
+   "slug": "nina-ricci-nina-illusion-eau-de-parfum-80ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3137370359494",
+   "slug": "nina-ricci-nina-le-parfum-eau-de-parfum-80ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874441",
+   "slug": "orchid-black-white-collection-element-n06-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370358916",
+   "slug": "nina-ricci-nina-nature-eau-de-toilette-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874427",
+   "slug": "orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886893106",
+   "slug": "orchid-elation-collection-lazuli-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874458",
+   "slug": "orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874052",
+   "slug": "orchid-elegant-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874137",
+   "slug": "orchid-elysium-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105873833",
+   "slug": "orchid-erea-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8011003100033",
+   "slug": "moschino-toujours-glamour-eau-de-toilette-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874069",
+   "slug": "orchid-flora-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874076",
+   "slug": "orchid-glorious-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874205",
+   "slug": "orchid-rotana-al-ghaliah-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874434",
+   "slug": "orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105875097",
+   "slug": "orchid-cosmopolitan-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874120",
+   "slug": "orchid-divine-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874472",
+   "slug": "orchid-dreamy-day-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222106850",
+   "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-150ml-refill-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222121976",
+   "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370351320",
+   "slug": "nina-ricci-bella-eau-de-toilette-50ml-gift-set-with-75ml-body-lotion-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370343134",
+   "slug": "nina-ricci-lair-du-paradis-eau-de-toilette-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105873796",
+   "slug": "orchid-magnificent-night-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886810332",
+   "slug": "orchid-modena-contessa-eau-de-parfum-85ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3534886810349",
+   "slug": "orchid-modena-sardinia-eau-de-parfum-85ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370209133",
+   "slug": "nina-ricci-nina-body-lotion-200ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370357339",
+   "slug": "nina-ricci-nina-fleur-eau-de-toilette-80ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874342",
+   "slug": "orchid-rotana-basmah-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874168",
+   "slug": "orchid-rotana-dar-al-haee-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874229",
+   "slug": "orchid-rotana-gharam-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874212",
+   "slug": "orchid-rotana-hamsat-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874175",
+   "slug": "orchid-rotana-shaza-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874182",
+   "slug": "orchid-rotana-wajd-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3587925403361",
+   "slug": "prime-collection-maria-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105873819",
+   "slug": "orchid-sunset-time-the-collection-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105873727",
+   "slug": "orchid-true-color-crayola-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8411114057323",
+   "slug": "pepe-jeans-for-him-eau-de-toilette-100ml-gift-set-with-shower-gel-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3494800023029",
+   "slug": "princesse-marina-de-bourbon-royal-marina-turquoise-eau-de-parfum-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874335",
+   "slug": "orchid-rotana-khayal-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105873765",
+   "slug": "orchid-true-color-wisteria-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3360373007905",
+   "slug": "paloma-picasso-minotaure-eau-de-toilette-75ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105873864",
+   "slug": "orchid-signature-chaillot-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874410",
+   "slug": "orchid-vigilance-pour-femme-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105874083",
+   "slug": "orchid-vivid-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8436581947199",
+   "slug": "pepe-jeans-bright-eau-de-parfum-80ml-refill-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0679602159104",
+   "slug": "police-to-be-born-to-shine-woman-eau-de-parfum-75ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3587925403514",
+   "slug": "prime-collection-divine-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3587925403385",
+   "slug": "prime-collection-habibi-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3587925403330",
+   "slug": "prime-collection-madawi-al-lail-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715592392",
+   "slug": "oscar-de-la-renta-alibi-eau-de-toilette-50ml-gift-set-with-shower-gel-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715564009",
+   "slug": "oscar-de-la-renta-bella-blanca-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715564207",
+   "slug": "oscar-de-la-renta-bella-rosa-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8436581942538",
+   "slug": "pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0737052582078",
+   "slug": "replay-jeans-original-for-him-eau-de-toilette-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6295124047138",
+   "slug": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8435474410048",
+   "slug": "the-olphactory-further-verbena-reed-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6295124044489",
+   "slug": "swiss-arabian-shaghaf-oud-concentrated-perfume-oil-12ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0025929180732",
+   "slug": "taylor-of-london-chique-concentrated-cologne-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0810912039605",
+   "slug": "sol-de-janeiro-cheirosa-68-jelly-perfume-balm-4g-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290360379852",
+   "slug": "street-origins-thats-london-love-extrait-de-parfum-75ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8719134194296",
+   "slug": "rituals-amsterdam-collection-home-perfume-200ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429743",
+   "slug": "the-olphactory-amber-whisper-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429811",
+   "slug": "the-olphactory-amber-whisper-diffuser-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474419775",
+   "slug": "the-olphactory-grace-mint-tea-basil-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474423611",
+   "slug": "the-olphactory-cedar-oud-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474428524",
+   "slug": "the-olphactory-cottagecore-fig-reed-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474428500",
+   "slug": "the-olphactory-hilarious-cannabis-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474410024",
+   "slug": "the-olphactory-bright-orange-cinnamon-reed-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474426438",
+   "slug": "the-olphactory-bliss-green-leaves-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474428548",
+   "slug": "the-olphactory-forever-citrus-shades-reed-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474428517",
+   "slug": "the-olphactory-forever-citrus-shades-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474425851",
+   "slug": "the-olphactory-further-verbena-diffuser-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429835",
+   "slug": "the-olphactory-majestic-symphony-diffuser-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429828",
+   "slug": "the-olphactory-mystique-boughs-diffuser-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429774",
+   "slug": "the-olphactory-musk-silhouette-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429842",
+   "slug": "the-olphactory-musk-silhouette-diffuser-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474409974",
+   "slug": "the-olphactory-pause-cashmere-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5000386147745",
+   "slug": "revlon-charlie-silver-eau-de-toilette-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3760294350843",
+   "slug": "the-woods-collection-sunrise-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8011003996179",
+   "slug": "versace-the-dreamer-eau-de-toilette-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732914393",
+   "slug": "mixsoon-centella-cleansing-water-300ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732910791",
+   "slug": "mixsoon-centella-sun-cream-spf50-pa-50g-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732915154",
+   "slug": "mixsoon-cica-hyal-deep-soothing-cream-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732914560",
+   "slug": "mixsoon-bean-balancing-ampoule-mist-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732914522",
+   "slug": "mixsoon-bean-collagen-hydrogel-mask-5-x-35g-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809732914416",
+   "slug": "mixsoon-collagen-toner-pad-110-pads-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732913945",
+   "slug": "mixsoon-galactomyces-ferment-essence-30ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732910135",
+   "slug": "mixsoon-galactomyces-toner-300ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732910760",
+   "slug": "mixsoon-glacier-water-hyaluronic-acid-serum-300ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732910661",
+   "slug": "mixsoon-bean-cream-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732911880",
+   "slug": "mixsoon-bean-essence-30ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474425776",
+   "slug": "the-olphactory-wandering-goji-black-tea-diffuser-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474410055",
+   "slug": "the-olphactory-relax-white-musk-reed-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429873",
+   "slug": "the-olphactory-silken-tobacco-scented-candle-310g-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "0667554035218",
+   "slug": "victorias-secret-love-me-eau-de-parfum-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0667545855665",
+   "slug": "victorias-secret-tease-rebel-eau-de-parfum-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222086626",
+   "slug": "zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3401345935571",
+   "slug": "bioderma-sensibio-h2o-micellar-water-500ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222106140",
+   "slug": "zadig-voltaire-this-is-really-her-eau-de-parfum-intense-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290171075097",
+   "slug": "zimaya-abadi-opulent-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222048532",
+   "slug": "zadig-voltaire-this-is-her-vibes-of-freedom-eau-de-parfum-50ml-gift-set-with-body-lotion-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222086527",
+   "slug": "zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222086688",
+   "slug": "zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423222048358",
+   "slug": "zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732912368",
+   "slug": "mixsoon-bean-toner-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732912658",
+   "slug": "mixsoon-bean-toner-pad-70-pads-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732910739",
+   "slug": "mixsoon-bifida-face-mask-5-sheets-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "box",
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809268158445",
+   "slug": "mixsoon-bifida-ferment-essence-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732911576",
+   "slug": "mixsoon-bifida-toner-150ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3282770153200",
+   "slug": "avene-hyaluron-activ-b3-multi-intensive-night-cream-40ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3282770203493",
+   "slug": "avene-hydrance-aqua-gel-moisturiser-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3282779003131",
+   "slug": "avene-thermal-spring-water-spray-300ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3282770138801",
+   "slug": "avene-tolerance-control-soothing-skin-recovery-cream-40ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8057714451002",
+   "slug": "iceberg-twice-pour-homme-aftershave-balm-150ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8800289461231",
+   "slug": "medicube-collagen-lifting-mask-27g-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732912641",
+   "slug": "mixsoon-bifida-toner-pad-120-pads-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732911163",
+   "slug": "mixsoon-calming-boosting-mist-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732911132",
+   "slug": "mixsoon-centella-asiatica-stick-balm-115g-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238149533",
+   "slug": "shiseido-benefiance-wrinkle-smoothing-cream-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0810912035676",
+   "slug": "sol-de-janeiro-glowmotions-rio-sunset-bronze-glow-oil-75ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238155800",
+   "slug": "shiseido-benefiance-wrinkle-smoothing-contour-serum-30ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0729238143487",
+   "slug": "shiseido-firming-massage-mask-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732914423",
+   "slug": "mixsoon-hyaluronic-acid-toner-pad-80-pads-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732915413",
+   "slug": "mixsoon-pdrn-collagen-cream-50ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732915390",
+   "slug": "mixsoon-pdrn-collagen-eye-serum-20ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732915383",
+   "slug": "mixsoon-pdrn-collagen-gel-cleanser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809732910289",
+   "slug": "mixsoon-soondy-centella-asiatica-essence-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474429927",
+   "slug": "the-olphactory-timeless-green-field-reed-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474426414",
+   "slug": "the-olphactory-utopia-leather-reed-diffuser-250ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8435474415982",
+   "slug": "the-olphactory-wandering-goji-black-tea-diffuser-100ml-v2",
+   "cutout": "white-keep-base",
+   "only": [
+    "main"
+   ]
+  }
+ ]
+}
