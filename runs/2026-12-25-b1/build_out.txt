@@ -1,0 +1,21 @@
+64 145 done Shiseido Benefiance Brightening Gel Cream 50ml
+62 140 done Shiseido Benefiance Wrinkle Smoothing Cream 30ml
+60 152 done Shiseido Essential Energy Hydrating Cream 30ml
+63 151 done Hair Proud Hair Revival Leave-In Scalp and Hair Moisturiser 150ml
+60 144 needs-review Hair Proud Hydrate & Nourish Hair Mask 200ml
+65 143 done Hair Proud Locks Of Love Scalp & Hair Rescue Oil 100ml
+67 152 done Baldessarini Classic Shower Gel 150ml
+66 142 done Body Proud Bright Boost Body Cleanser 60ml
+69 143 done Body Proud Bright Boost Body Moisturiser 360ml
+65 146 done Body Proud Exfoliating Body and Scalp Brush
+Shiseido Benefiance Brightening Gel Cream 50ml | 64 145
+Shiseido Benefiance Wrinkle Smoothing Cream 30ml | 62 140
+Shiseido Essential Energy Hydrating Cream 30ml | 60 152
+Hair Proud Hair Revival Leave-In Scalp and Hair Moisturiser 150ml | 63 151
+Hair Proud Hydrate & Nourish Hair Mask 200ml | 60 144
+Hair Proud Locks Of Love Scalp & Hair Rescue Oil 100ml | 65 143
+Baldessarini Classic Shower Gel 150ml | 67 152
+Body Proud Bright Boost Body Cleanser 60ml | 66 142
+Body Proud Bright Boost Body Moisturiser 360ml | 69 143
+Body Proud Exfoliating Body and Scalp Brush | 65 146
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}

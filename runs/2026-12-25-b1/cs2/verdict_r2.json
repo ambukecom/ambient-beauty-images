@@ -1,0 +1,258 @@
+{
+ "3137370361336": {
+  "main": "none",
+  "box": "bad: grey ragged shadow streaks across washed-out top of white box"
+ },
+ "3137370359494": {
+  "main": "none",
+  "box": "bad: grey ragged shadow streaks across washed-out top of white box"
+ },
+ "6291105874441": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3137370358916": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874427": {
+  "main": "bad: ragged right edge with leftover fragments, base washed out",
+  "box": "none"
+ },
+ "3534886893106": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874458": {
+  "main": "bad: ragged edges with leftover fragments at left and base",
+  "box": "none"
+ },
+ "6291105874052": {
+  "main": "bad: clear bottle edges/base washed out and ragged",
+  "box": "bad: bottle lower half washed out, ragged edges"
+ },
+ "6291105874137": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105873833": {
+  "main": "bad: leftover background/reflection strip below base",
+  "box": "none"
+ },
+ "8011003100033": {
+  "main": "none",
+  "box": "bad: leftover reflection strip below box, ragged bottle base"
+ },
+ "6291105874069": {
+  "main": "bad: clear bottle body washed out to white, outline lost",
+  "box": "bad: bottle washed out, ragged box/bottle bottom"
+ },
+ "6291105874076": {
+  "main": "bad: stray vertical line fragments left of bottle",
+  "box": "ok"
+ },
+ "6291105874205": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874434": {
+  "main": "bad: clear base washed out, ragged bottom edge",
+  "box": "ok"
+ },
+ "6291105875097": {
+  "main": "bad: ragged broken edge at bottle base",
+  "box": "none"
+ },
+ "6291105874120": {
+  "main": "none",
+  "box": "ok"
+ },
+ "6291105874472": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3423222106850": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3423222121976": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3137370351320": {
+  "main": "bad: white lotion tube washed out, left edge lost",
+  "box": "ok"
+ },
+ "3137370343134": {
+  "main": "none",
+  "box": "bad: ragged box top with holes, stray fragments near bottle cap"
+ },
+ "6291105873796": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3534886810332": {
+  "main": "bad: base broken into ragged strips",
+  "box": "bad: bottle base ragged strips"
+ },
+ "3534886810349": {
+  "main": "bad: base broken into ragged strips/fragments",
+  "box": "bad: bottle base ragged strips"
+ },
+ "3137370209133": {
+  "main": "bad: white tube left edge washed out/ragged",
+  "box": "none"
+ },
+ "3137370357339": {
+  "main": "none",
+  "box": "bad: white box washed out and semi-transparent, ragged ghost"
+ },
+ "6291105874342": {
+  "main": "bad: clear cap mostly lost, white fragments above neck",
+  "box": "none"
+ },
+ "6291105874168": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874229": {
+  "main": "bad: base broken with holes and ragged fragments",
+  "box": "none"
+ },
+ "6291105874212": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105874175": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874182": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3587925403361": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105873819": {
+  "main": "none",
+  "box": "ok"
+ },
+ "6291105873727": {
+  "main": "ok",
+  "box": "none"
+ },
+ "8411114057323": {
+  "main": "bad: leftover reflection fragments below items, stray marks",
+  "box": "none"
+ },
+ "3494800023029": {
+  "main": "bad: leftover reflection fragments below base",
+  "box": "none"
+ },
+ "6291105874335": {
+  "main": "bad: clear cap washed out/partly lost",
+  "box": "none"
+ },
+ "6291105873765": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3360373007905": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105873864": {
+  "main": "none",
+  "box": "bad: leftover background fragments (white splatter/tower) between box and bottle"
+ },
+ "6291105874410": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874083": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "8436581947199": {
+  "main": "none",
+  "box": "bad: white box washed out, ragged edges/lettering"
+ },
+ "0679602159104": {
+  "main": "bad: white skull bottle washed out, left side outline lost",
+  "box": "none"
+ },
+ "3587925403514": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3587925403385": {
+  "main": "none",
+  "box": "ok"
+ },
+ "3587925403330": {
+  "main": "bad: white bottle body washed out, outline lost",
+  "box": "bad: white bottle/box edges washed out"
+ },
+ "0085715592392": {
+  "main": "bad: bottle base fragments, tube washed out",
+  "box": "none"
+ },
+ "0085715564009": {
+  "main": "bad: white floral bottle edges ragged with holes/fragments",
+  "box": "none"
+ },
+ "0085715564207": {
+  "main": "ok",
+  "box": "none"
+ },
+ "8436581942538": {
+  "main": "ok",
+  "box": "none"
+ },
+ "0737052582078": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6295124047138": {
+  "main": "none",
+  "box": "bad: holes/washed-out patches in white box top"
+ },
+ "8435474410048": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6295124044489": {
+  "main": "none",
+  "box": "bad: holes/washed-out patches in white box"
+ },
+ "0025929180732": {
+  "main": "bad: leftover reflection strip below base",
+  "box": "none"
+ },
+ "0810912039605": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6290360379852": {
+  "main": "none",
+  "box": "bad: leftover reflection below box and bottle"
+ },
+ "8719134194296": {
+  "main": "bad: white bottle washed out, left side and pump lost",
+  "box": "none"
+ },
+ "8435474429743": {
+  "main": "ok",
+  "box": "bad: white box and bottle washed out, outline lost"
+ },
+ "8435474429811": {
+  "main": "bad: bottle washed out with holes, only reeds intact",
+  "box": "bad: box and bottle washed out with holes, ragged fragments"
+ },
+ "8435474419775": {
+  "main": "ok",
+  "box": "none"
+ }
+}

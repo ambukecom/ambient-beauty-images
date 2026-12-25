@@ -1,0 +1,354 @@
+{
+ "7501073184435": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "7501073183933": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "7501073180482": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "7501073180499": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "5425039223728": {
+  "main": "ok",
+  "box": "bad: wrong edition – box/can label reads Eau de Parfum, title says Eau de Toilette"
+ },
+ "0849017008971": {
+  "main": "none",
+  "box": "bad: cut-out broken – muddy grey halos and ragged edges around bottles"
+ },
+ "8052464896684": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "8011003900152": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3760260450386": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260451550": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260453332": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3386460130585": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3386460089364": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3534886893120": {
+  "main": "bad: cut-out broken – glass body washed out, base lost, ragged edges",
+  "box": "bad: cut-out broken – bottle base washed out with ragged fragments"
+ },
+ "3534886893144": {
+  "main": "bad: cropped/cut-out broken – bottle base cut off, glass washed out",
+  "box": "bad: cut-out broken – bottle base washed out/ragged"
+ },
+ "3534886893151": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "bad: cut-out broken – bottle base washed out/ragged"
+ },
+ "3534886893137": {
+  "main": "bad: cropped – bottle base cut off, ragged sides",
+  "box": "bad: cut-out broken – bottle base washed out/ragged"
+ },
+ "3534886893113": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "bad: cut-out broken – bottle base washed out/ragged"
+ },
+ "3137370352914": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3137370363125": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3137370351450": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3700573885017": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "8011003826711": {
+  "main": "ok",
+  "box": "bad: cropped – bottle base cut off"
+ },
+ "3760260453424": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260453509": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260453745": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3534886810363": {
+  "main": "bad: cut-out broken – glass base ragged with leftover fragments",
+  "box": "ok"
+ },
+ "3534886810356": {
+  "main": "bad: cut-out broken – ragged left edge, leftover background fragments",
+  "box": "ok"
+ },
+ "6291105873802": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "ok"
+ },
+ "6291105874151": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105875066": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3386460084895": {
+  "main": "bad: cut-out broken – shower gel and bottle washed out, bottle mostly lost",
+  "box": "none"
+ },
+ "3386460143288": {
+  "main": "bad: cropped – bottle base and side label cut off",
+  "box": "bad: leftover background fragment (Montblanc script) and bottle base cut off"
+ },
+ "3386460028462": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105873826": {
+  "main": "bad: leftover background fragment – stray shelf strip at base",
+  "box": "ok"
+ },
+ "3137370361336": {
+  "main": "ok",
+  "box": "bad: cut-out broken – box washed out with ragged edges"
+ },
+ "6291105875080": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3137370359494": {
+  "main": "ok",
+  "box": "bad: cut-out broken – box washed out with ragged edges"
+ },
+ "6291105874441": {
+  "main": "bad: cap only – bottle not visible",
+  "box": "bad: cut-out broken – bottle base washed out/ragged"
+ },
+ "3137370358916": {
+  "main": "bad: cap only – bottle not visible",
+  "box": "ok"
+ },
+ "6291105874427": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "ok"
+ },
+ "3534886893106": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "none"
+ },
+ "3137370352167": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874458": {
+  "main": "bad: cropped – bottle base cut off, ragged left edge",
+  "box": "ok"
+ },
+ "6291105874052": {
+  "main": "bad: cap only – bottle not visible",
+  "box": "bad: cut-out broken – glass bottle body washed out/ghosted"
+ },
+ "6291105874137": {
+  "main": "bad: cap only – bottle not visible",
+  "box": "ok"
+ },
+ "6291105874373": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105873833": {
+  "main": "bad: leftover background fragment – stray shelf strip at base",
+  "box": "ok"
+ },
+ "8011003100033": {
+  "main": "ok",
+  "box": "bad: cropped – bottle base cut off"
+ },
+ "8011003909827": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "8011003908134": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105874397": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105874465": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874069": {
+  "main": "bad: cut-out broken – glass body lost, only cap/label fragments",
+  "box": "bad: cut-out broken – bottle glass washed out"
+ },
+ "6291105874076": {
+  "main": "bad: cap only – bottle not visible",
+  "box": "bad: cut-out broken – almost everything washed out, only fragments"
+ },
+ "6291105873840": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874380": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105874014": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105874205": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "ok"
+ },
+ "6291105873994": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105874007": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260450454": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260450669": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3760260450157": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260454223": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3760260454261": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105874434": {
+  "main": "bad: cropped – bottle cut off below label",
+  "box": "bad: cut-out broken – bottle base ragged with fragments"
+ },
+ "6291105875011": {
+  "main": "ok",
+  "box": "none"
+ },
+ "6291105875097": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "ok"
+ },
+ "6291105874120": {
+  "main": "ok",
+  "box": "bad: cropped – bottle base cut off"
+ },
+ "6291105874472": {
+  "main": "bad: cap only – bottle not visible",
+  "box": "ok"
+ },
+ "3423222106850": {
+  "main": "bad: cropped – bottle cut off at bottom",
+  "box": "none"
+ },
+ "3423478807556": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3423222121976": {
+  "main": "bad: cut-out broken – glass washed out, ragged ghost edges",
+  "box": "none"
+ },
+ "3137370351320": {
+  "main": "bad: cut-out broken – lotion tube washed out, edges lost",
+  "box": "bad: cropped – box bottom cut off through NINA RICCI text"
+ },
+ "3137370343134": {
+  "main": "ok",
+  "box": "bad: cut-out broken – ragged box edges, bottle cap/top broken"
+ },
+ "6291105875004": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "6291105873796": {
+  "main": "bad: cropped – bottle base cut off",
+  "box": "ok"
+ },
+ "6291105875073": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3534886810332": {
+  "main": "bad: cut-out broken – ragged base with stray fragments",
+  "box": "bad: cropped – bottle cut off below shoulder"
+ },
+ "3534886810349": {
+  "main": "bad: cut-out broken – glass base detached/ragged fragments",
+  "box": "bad: cropped – bottle cut off below shoulder"
+ },
+ "3760260451307": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260451383": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3760260450072": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3760260453837": {
+  "main": "ok",
+  "box": "none"
+ },
+ "3760260452595": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3137370207078": {
+  "main": "ok",
+  "box": "ok"
+ },
+ "3137370207016": {
+  "main": "ok",
+  "box": "ok"
+ }
+}
