@@ -1,0 +1,2522 @@
+{
+"0849017015405": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409052594516",
+"76409052627284"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Ellen Tracy Dream Florals Red Dahlia Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+"fix": true,
+"count": 2
+},
+"3386460143288": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409052660052",
+"76409052692820"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Mont Blanc Patchouli Ink Eau de Parfum 125ml",
+"fix": true,
+"count": 2
+},
+"3760260450669": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409052725588",
+"76409052758356"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Montale Aoud Damascus Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3760260454223": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409053086036",
+"76409053118804"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Montale Aoud Lagoon Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3760260454261": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409053413716",
+"76409053446484"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Montale Aoud Legend Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3423222121976": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409053479252",
+"76409053512020"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml",
+"fix": true,
+"count": 2
+},
+"7640171195193": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76382834917716",
+"76409053544788"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main cut-out broken – perfume bottle lost, only the cap and the lotion tube remain",
+"title": "Lalique L'Amour Eau de Parfum 50ml Gift Set with Body Lotion",
+"fix": true,
+"count": 2
+},
+"8011003100033": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – box photo rejected: box photo shows the bottle only – no box in the picture",
+"mids": [
+"76409053577556"
+],
+"parts": [
+"main uploaded",
+"box rejected"
+],
+"why": "box photo shows the bottle only – no box in the picture",
+"title": "Moschino Toujours Glamour Eau de Toilette 100ml",
+"fix": true,
+"count": 1
+},
+"3137370351320": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409053610324",
+"76409053643092"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Nina Ricci Bella Eau de Toilette 50ml Gift Set with 75ml Body Lotion",
+"fix": true,
+"count": 2
+},
+"3137370343134": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409053675860",
+"76409053708628"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Nina Ricci L'Air du Paradis Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"3137370357339": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409053872468",
+"76409053905236"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Nina Ricci Nina Fleur Eau de Toilette 80ml",
+"fix": true,
+"count": 2
+},
+"3137370361336": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054069076",
+"76409054101844"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Nina Ricci Nina Illusion Eau de Parfum 80ml",
+"fix": true,
+"count": 2
+},
+"3137370359494": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054134612",
+"76409054167380"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Nina Ricci Nina Le Parfum Eau de Parfum 80ml",
+"fix": true,
+"count": 2
+},
+"3137370352167": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054200148",
+"76409054232916"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Nina Ricci Nina Rose Eau de Toilette 50ml",
+"fix": true,
+"count": 2
+},
+"6291105874427": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054331220",
+"76409054363988"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Black and White Collection Element No. 03 Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874458": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054396756",
+"76409054429524"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Black and White Collection Element No. 09 Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874434": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054626132",
+"76409054658900"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Black and White Collection Element No.04 Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105875011": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054691668",
+"76409054724436"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Cherish Pour Femme Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105875097": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409054757204",
+"76409054789972"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Cosmopolitan Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105873833": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409055150420",
+"76409055183188"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Erea Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874465": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409055215956",
+"76409055248724"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Exotic Shade Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3534886893113": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403129745748",
+"76409055281492"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo cropped – bottle base cut off at the bottom",
+"title": "Orchid Elation Collection Harvey Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3534886893106": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403139739988",
+"76409055445332"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo cropped – bottle base cut off at the bottom",
+"title": "Orchid Elation Collection Lazuli Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874076": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403140723028",
+"76409055478100"
+],
+"parts": [
+"main uploaded",
+"box rejected"
+],
+"why": "box cut-out broken – box lost, only a white strip remains",
+"title": "Orchid Glorious Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105873840": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409055510868",
+"76409055543636"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Gyan Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3534886810363": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409055641940",
+"76409055674708"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Modena Sicilia Eau de Parfum 85ml",
+"fix": true,
+"count": 2
+},
+"3534886810356": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409055707476",
+"76409055740244"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Modena Venezia Eau de Parfum 85ml",
+"fix": true,
+"count": 2
+},
+"6291105873802": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409055773012",
+"76409055805780"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Oceania Aqua The Collection Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874342": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056133460",
+"76409056166228"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Rotana Basmah Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874229": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056198996",
+"76409056231764"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Rotana Gharam Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874335": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056297300",
+"76409056330068"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Rotana Khayal Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105873864": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056362836",
+"76409056395604"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Signature Chaillot Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"0085715592392": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056428372",
+"76409056461140"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Oscar de la Renta Alibi Eau de Toilette 50ml Gift Set with Shower Gel",
+"fix": true,
+"count": 2
+},
+"0085715564009": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056493908",
+"76409056526676"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Oscar de la Renta Bella Blanca Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"0085715592750": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056559444",
+"76409056592212"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Oscar de la Renta Oscar Eau de Toilette 100ml Gift Set",
+"fix": true,
+"count": 2
+},
+"3349668536504": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409056624980",
+"76409056657748"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Paco Rabanne Invictus Aqua Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"3349668588749": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409095881044",
+"76409095913812"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Paco Rabanne Invictus Victory Eau de Parfum Extreme 50ml",
+"fix": true,
+"count": 2
+},
+"8436581947199": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409095946580",
+"76409095979348"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Pepe Jeans Bright Eau de Parfum 80ml Refill",
+"fix": true,
+"count": 2
+},
+"8411114057323": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096012116",
+"76409096044884"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Pepe Jeans For Him Eau de Toilette 100ml Gift Set with Shower Gel",
+"fix": true,
+"count": 2
+},
+"3349668515714": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403098943828",
+"76409096077652"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main bottle looks grey/washed out, not the blue aftershave lotion shown in the box photo – can't confirm it is the aftershave",
+"title": "Paco Rabanne Invictus Aftershave Lotion 100ml",
+"fix": true,
+"count": 2
+},
+"0679602241106": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096307028",
+"76409096339796"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Police Gentleman Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"0679602159104": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096372564",
+"76409096405332"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Police To Be Born To Shine Woman Eau de Parfum 75ml",
+"fix": true,
+"count": 2
+},
+"3587925403347": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096438100",
+"76409096470868"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Prime Collection Ameera Al Arab Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3587925403491": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096503636",
+"76409096536404"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Prime Collection Avalon Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3494800520047": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096733012",
+"76409096765780"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Princesse Marina de Bourbon Asteria Eau de Parfum 30ml",
+"fix": true,
+"count": 2
+},
+"3494800019022": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096798548",
+"76409096831316"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Princesse Marina de Bourbon Symbol Royal Eau de Parfum 50ml",
+"fix": true,
+"count": 2
+},
+"3605972888365": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409096864084",
+"76409096896852"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Ralph Lauren Polo Red Eau de Toilette 75ml Gift Set with Hair and Body Wash",
+"fix": true,
+"count": 2
+},
+"3587925403514": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403116835156",
+"76409097027924"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo shows only the cap – bottle lost in the cut-out",
+"title": "Prime Collection Divine Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"0679602636964": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097060692",
+"76409097093460"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Replay Essential for Him Eau de Toilette 50ml",
+"fix": true,
+"count": 2
+},
+"5000386024596": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097126228",
+"76409097158996"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Revlon Charlie Blue Eau Fraiche Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"5000386120359": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097191764",
+"76409097224532"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Revlon Charlie Gold Eau Fraiche Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"3607345730738": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097257300",
+"76409097290068"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Roberto Cavalli Eau de Parfum 75ml",
+"fix": true,
+"count": 2
+},
+"6290360379852": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097322836",
+"76409097355604"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Street Origins That's London, Love Extrait de Parfum 75ml",
+"fix": true,
+"count": 2
+},
+"6295124027826": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097552212",
+"76409097584980"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Swiss Arabian Amaali Concentrated Perfume Oil 15ml",
+"fix": true,
+"count": 2
+},
+"5000386147745": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403083379028",
+"76409097847124"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo shows only the silver cap – bottle lost in the cut-out",
+"title": "Revlon Charlie Silver Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"6295124047138": {
+"verdict": "one",
+"issue": "Cut-out broken (bottle lost, washed out or ragged)",
+"reason": "Only the main photo is attached – box photo rejected: box cut-out broken – right side of the box torn away, text cut off",
+"mids": [
+"76409097879892"
+],
+"parts": [
+"main uploaded",
+"box rejected"
+],
+"why": "box cut-out broken – right side of the box torn away, text cut off",
+"title": "Swiss Arabian Gharaam Concentrated Perfume Oil 12ml",
+"fix": true,
+"count": 1
+},
+"0025929180732": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409097978196",
+"76409098010964"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Taylor of London Chique Concentrated Cologne 100ml",
+"fix": true,
+"count": 2
+},
+"3760294350843": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409098043732",
+"76409098076500"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Sunrise Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"8011003996179": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409098109268",
+"76409098142036"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Versace The Dreamer Eau de Toilette 50ml",
+"fix": true,
+"count": 2
+},
+"3423222086596": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409098174804",
+"76409098207572"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Zadig & Voltaire This Is Him! Eau de Toilette 50ml Gift Set with Shower Gel",
+"fix": true,
+"count": 2
+},
+"3423222086688": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409098240340",
+"76409098273108"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Zadig & Voltaire This Is Him! Undressed Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"6295124044489": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403131908436",
+"76409098305876"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo label text is mirrored/garbled – looks like a flipped or edited image",
+"title": "Swiss Arabian Shaghaf Oud Concentrated Perfume Oil 12ml",
+"fix": true,
+"count": 2
+},
+"3423222086626": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403094749524",
+"76409098502484"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo cropped – right side of the bottle and label cut off",
+"title": "Zadig & Voltaire This Is Her! Undressed Eau de Parfum 50ml",
+"fix": true,
+"count": 2
+},
+"3423222086527": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76403105988948",
+"76409098535252"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo cropped – bottom of the bottle and label cut off",
+"title": "Zadig & Voltaire This Is Her! Zadig Dream Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3423222048358": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409098633556",
+"76409098666324"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Zadig & Voltaire This Is Him! Vibes of Freedom Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"0018084025376": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409098994004",
+"76409099026772"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Aveda Full Spectrum Pure Tone Hair Colour 80g 2NN",
+"fix": true,
+"count": 2
+},
+"3282770153200": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409099059540"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Avène Hyaluron Activ B3 Multi-Intensive Night Cream 40ml",
+"fix": true,
+"count": 1
+},
+"3282770138801": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409099157844"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Avène Tolérance Control Soothing Skin Recovery Cream 40ml",
+"fix": true,
+"count": 1
+},
+"4011700902330": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409099190612"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Baldessarini Classic Shower Gel 150ml",
+"fix": true,
+"count": 1
+},
+"8809937361190": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409099223380",
+"76409099256148"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Biodance Collagen Gel Toner Pads 60 Pieces",
+"fix": true,
+"count": 2
+},
+"5056183609061": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409099288916"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Body Proud Bright Boost Body Moisturiser 360ml",
+"fix": true,
+"count": 1
+},
+"5056183609078": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409099321684"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Body Proud Exfoliating Body and Scalp Brush",
+"fix": true,
+"count": 1
+},
+"5056183611569": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409130942804"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Hair Proud Hair Revival Leave-In Scalp and Hair Moisturiser 150ml",
+"fix": true,
+"count": 1
+},
+"5056183611064": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131336020"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Hair Proud Locks Of Love Scalp & Hair Rescue Oil 100ml",
+"fix": true,
+"count": 1
+},
+"8800289461231": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131368788"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Medicube Collagen Lifting Mask 27g",
+"fix": true,
+"count": 1
+},
+"5056183608422": {
+"verdict": null,
+"issue": "Can't confirm it's this product",
+"reason": "main photo shows 'Clean & Strong Pre-Cleanse Hair Mask' – can't confirm it is the Hydrate & Nourish Hair Mask",
+"mids": [],
+"parts": [
+"main rejected",
+"no box.jpg in folder"
+],
+"why": "main photo shows 'Clean & Strong Pre-Cleanse Hair Mask' – can't confirm it is the Hydrate & Nourish Hair Mask",
+"title": "Hair Proud Hydrate & Nourish Hair Mask 200ml",
+"fix": true,
+"count": 0
+},
+"8809732914522": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the box photo is attached – main photo rejected: main photo shows a single sachet – the product is a pack of 5 (box photo with 5 sachets used)",
+"mids": [
+"76409131401556"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main photo shows a single sachet – the product is a pack of 5 (box photo with 5 sachets used)",
+"title": "Mixsoon Bean Collagen Hydrogel Mask 5 x 35g",
+"fix": true,
+"count": 1
+},
+"8809268158445": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131434324"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bifida Ferment Essence 100ml",
+"fix": true,
+"count": 1
+},
+"8809732912641": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131532628"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bifida Toner Pad 120 Pads",
+"fix": true,
+"count": 1
+},
+"8809732914393": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131565396"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Centella Cleansing Water 300ml",
+"fix": true,
+"count": 1
+},
+"8809732915154": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131827540"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Cica Hyal Deep Soothing Cream 50ml",
+"fix": true,
+"count": 1
+},
+"8809732914416": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131925844"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Collagen Toner Pad 110 Pads",
+"fix": true,
+"count": 1
+},
+"8809732910890": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131958612"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Master Serum 60ml",
+"fix": true,
+"count": 1
+},
+"8809732915390": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409131991380"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon PDRN Collagen Eye Serum 20ml",
+"fix": true,
+"count": 1
+},
+"8809732915383": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409132024148"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon PDRN Collagen Gel Cleanser 100ml",
+"fix": true,
+"count": 1
+},
+"3386460139182": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409132056916"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mont Blanc Explorer Platinum Eau de Parfum 100ml Gift Set with 100ml Shower Gel and 7.5ml Eau de Parfum",
+"fix": true,
+"count": 1
+},
+"3137370209133": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409132089684"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Nina Ricci Nina Body Lotion 200ml",
+"fix": true,
+"count": 1
+},
+"3534886893120": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409132122452",
+"76409132155220"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Elation Collection Ambit Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3534886810332": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409132187988",
+"76409132220756"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Modena Contessa Eau de Parfum 85ml",
+"fix": true,
+"count": 2
+},
+"3360370600192": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409132319060",
+"76409132351828"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Paloma Picasso Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3360373054749": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409132908884",
+"76409132941652"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Paloma Picasso Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"8411114057316": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409132974420",
+"76409133007188"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Pepe Jeans For Her Eau de Parfum 80ml Gift Set with Body Lotion",
+"fix": true,
+"count": 2
+},
+"3587925403484": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133039956",
+"76409133072724"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Prime Collection Timeless Oud Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"5000386008466": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133105492",
+"76409133138260"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Revlon Charlie Red Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"5000386001047": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133171028",
+"76409133203796"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Revlon Charlie Red Eau Fraiche Eau de Toilette 100ml",
+"fix": true,
+"count": 2
+},
+"0729238155800": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409133236564"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Benefiance Wrinkle Smoothing Contour Serum 30ml",
+"fix": true,
+"count": 1
+},
+"0729238190436": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409133334868"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Benefiance Wrinkle Smoothing Cream 30ml",
+"fix": true,
+"count": 1
+},
+"0729238190429": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409133367636"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Essential Energy Hydrating Cream 30ml",
+"fix": true,
+"count": 1
+},
+"8435474429729": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133400404",
+"76409133433172"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Acqua Bergamota Reed Diffuser 250ml",
+"fix": true,
+"count": 2
+},
+"8435474429798": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133465940",
+"76409133498708"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Acqua Bergamota Reed Diffuser 500ml",
+"fix": true,
+"count": 2
+},
+"8435474425769": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133531476",
+"76409133564244"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Better Half Groom Cologne Reed Diffuser 500ml",
+"fix": true,
+"count": 2
+},
+"8435474425813": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133826388",
+"76409133859156"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Breathe Oxygen Diffuser 500ml",
+"fix": true,
+"count": 2
+},
+"8435474425806": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409133891924",
+"76409133924692"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Bright Orange Cinnamon Diffuser 500ml",
+"fix": true,
+"count": 2
+},
+"8435474425844": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409134022996",
+"76409134055764"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Cedar Oud Diffuser 500ml",
+"fix": true,
+"count": 2
+},
+"8435474429873": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409134088532",
+"76409134121300"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Silken Tobacco Scented Candle 310g",
+"fix": true,
+"count": 2
+},
+"3760294350546": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409134154068",
+"76409134186836"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Eden Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3760294350539": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409134219604",
+"76409134252372"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Green Walk Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3760294350553": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409134285140",
+"76409134317908"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Moonlight Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3760294350621": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409134350676",
+"76409134383444"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Natural Bloom Eau de Parfum 100ml Gift Set with 5ml Travel Spray",
+"fix": true,
+"count": 2
+},
+"3760294350584": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409154699604",
+"76409154732372"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Timeless Sands Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3760294350591": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409154765140",
+"76409154797908"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Twilight Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3423222048532": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409154896212"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Zadig & Voltaire This Is Her! Vibes of Freedom Eau de Parfum 50ml Gift Set with Body Lotion",
+"fix": true,
+"count": 1
+},
+"3282779003131": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409154928980"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Avène Thermal Spring Water Spray 300ml",
+"fix": true,
+"count": 1
+},
+"8809732910661": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155649876"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bean Cream 50ml",
+"fix": true,
+"count": 1
+},
+"8809732912368": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155682644"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bean Toner 100ml",
+"fix": true,
+"count": 1
+},
+"8809732912658": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155715412"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bean Toner Pad 70 Pads",
+"fix": true,
+"count": 1
+},
+"8809732911576": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155748180"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bifida Toner 150ml",
+"fix": true,
+"count": 1
+},
+"8809732911163": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155780948"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Calming Boosting Mist 50ml",
+"fix": true,
+"count": 1
+},
+"8809732911132": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155813716"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Centella Asiatica Stick Balm 11.5g",
+"fix": true,
+"count": 1
+},
+"8809732910791": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155846484"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Centella Sun Cream SPF50+ PA++++ 50g",
+"fix": true,
+"count": 1
+},
+"8809732910135": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155879252"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Galactomyces Toner 300ml",
+"fix": true,
+"count": 1
+},
+"8809732910760": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409155912020"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Glacier Water Hyaluronic Acid Serum 300ml",
+"fix": true,
+"count": 1
+},
+"8809732914423": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409156010324"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Hyaluronic Acid Toner Pad 80 Pads",
+"fix": true,
+"count": 1
+},
+"8809732915413": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409156043092"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon PDRN Collagen Cream 50ml",
+"fix": true,
+"count": 1
+},
+"8809732915406": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409156075860"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon PDRN Collagen Serum 30ml",
+"fix": true,
+"count": 1
+},
+"8809732910289": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409156108628"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Soondy Centella Asiatica Essence 100ml",
+"fix": true,
+"count": 1
+},
+"3534886893137": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409156796756",
+"76409156829524"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Elation Collection Forever Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874052": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409156862292",
+"76409156895060"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Elegant Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"6291105874069": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409156927828",
+"76409156960596"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Flora Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"3534886810349": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409156993364",
+"76409157026132"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Orchid Modena Sardinia Eau de Parfum 85ml",
+"fix": true,
+"count": 2
+},
+"8719134194296": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409157058900"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Rituals Amsterdam Collection Home Perfume 200ml",
+"fix": true,
+"count": 1
+},
+"0729238149533": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409157091668"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Benefiance Wrinkle Smoothing Cream 50ml",
+"fix": true,
+"count": 1
+},
+"0810912035676": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409157189972"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Sol de Janeiro GlowMotions Rio Sunset Bronze Glow Oil 75ml",
+"fix": true,
+"count": 1
+},
+"8435474429811": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409157222740",
+"76409157255508"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Olphactory Amber Whisper Diffuser 500ml",
+"fix": true,
+"count": 2
+},
+"3760294350607": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409157288276",
+"76409157321044"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "The Woods Collection Wild Roses Eau de Parfum 100ml",
+"fix": true,
+"count": 2
+},
+"0667545855665": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409157353812",
+"76409157386580"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Victoria's Secret Tease Rebel Eau de Parfum 50ml",
+"fix": true,
+"count": 2
+},
+"8809732910739": {
+"verdict": null,
+"issue": "Cut-out broken (bottle lost, washed out or ragged)",
+"reason": "both photos washed out – the white sachet is lost against the background (cut-out broken)",
+"mids": [],
+"parts": [
+"main rejected",
+"box rejected"
+],
+"why": "both photos washed out – the white sachet is lost against the background (cut-out broken)",
+"title": "Mixsoon Bifida Face Mask 5 Sheets",
+"fix": true,
+"count": 0
+},
+"3587925403330": {
+"verdict": "one",
+"issue": "Cut-out broken (bottle lost, washed out or ragged)",
+"reason": "Only the box photo is attached – main photo rejected: main cut-out broken – glass bottle lost, only the cap and the label remain",
+"mids": [
+"76409157419348"
+],
+"parts": [
+"main rejected",
+"box uploaded"
+],
+"why": "main cut-out broken – glass bottle lost, only the cap and the label remain",
+"title": "Prime Collection Madawi Al Lail Eau de Parfum 100ml",
+"fix": false,
+"count": 1
+},
+"5056183611392": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409157452116"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Body Proud The Hot Seat Sculpting Booty Cream 120ml",
+"fix": false,
+"count": 1
+},
+"5056183609016": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409157484884"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Body Proud Smooth Talk Exfoliating Body Serum 120ml",
+"fix": false,
+"count": 1
+},
+"5056183608415": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409157517652"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Hair Proud Super Hydrating Conditioner 360ml",
+"fix": false,
+"count": 1
+},
+"5056183608446": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409159090516"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Hair Proud Revive & Repair Shampoo 360ml",
+"fix": false,
+"count": 1
+},
+"0729238210448": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409159123284",
+"76409159156052"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Shiseido Vital Perfection Bright Revitalizing Lotion Enriched 150ml",
+"fix": false,
+"count": 2
+},
+"0729238172890": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409159254356"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Ultimune Eye Power Infusing Eye Concentrate 15ml",
+"fix": false,
+"count": 1
+},
+"0729238182851": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409159287124"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Essential Energy Hydrating Cream 50ml",
+"fix": false,
+"count": 1
+},
+"5056183609030": {
+"verdict": null,
+"issue": "Wrong product in photo",
+"reason": "photo shows only a plain pink lid – the product and its name are not visible",
+"mids": [],
+"parts": [
+"main rejected",
+"no box.jpg in folder"
+],
+"why": "photo shows only a plain pink lid – the product and its name are not visible",
+"title": "Body Proud Sleep Hero Overnight Recovery Body Mask 200g",
+"fix": false,
+"count": 0
+},
+"5056183609894": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409175245140"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Body Proud Bright Boost Body Cleanser 60ml",
+"fix": true,
+"count": 1
+},
+"0783320411915": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409175277908",
+"76409175310676"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Bvlgari Man In Black Eau de Parfum 100ml Gift Set with 15ml Eau de Parfum",
+"fix": true,
+"count": 2
+},
+"8809732914812": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409175343444"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Mixsoon Bean Cleansing Oil 100ml",
+"fix": true,
+"count": 1
+},
+"8436581947441": {
+"verdict": null,
+"issue": "Cut-out broken (bottle lost, washed out or ragged)",
+"reason": "main cut-out broken – middle bottle washed out, logo and 'Cocktail Edition' text ghosted",
+"mids": [],
+"parts": [
+"main rejected",
+"no box.jpg in folder"
+],
+"why": "main cut-out broken – middle bottle washed out, logo and 'Cocktail Edition' text ghosted",
+"title": "Pepe Jeans For Him Cocktail Edition Eau de Toilette 30ml Gift Set with Shower Gel and Aftershave Balm",
+"fix": true,
+"count": 0
+},
+"8007376006270": {
+"verdict": "ok",
+"issue": "",
+"reason": "",
+"mids": [
+"76409175376212",
+"76409175408980"
+],
+"parts": [
+"main uploaded",
+"box uploaded"
+],
+"why": "",
+"title": "Revlon Revlonissimo Color Excel Playful Tones Creme Gel Color 70ml – 500 Pink",
+"fix": true,
+"count": 2
+},
+"0729238222588": {
+"verdict": "one",
+"issue": "Only one photo attached",
+"reason": "Only the main photo is attached – no box.jpg in folder",
+"mids": [
+"76409175441748"
+],
+"parts": [
+"main uploaded",
+"no box.jpg in folder"
+],
+"why": "",
+"title": "Shiseido Benefiance Brightening Gel Cream 50ml",
+"fix": true,
+"count": 1
+}
+}

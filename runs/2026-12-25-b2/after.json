@@ -1,0 +1,2922 @@
+[
+  {
+    "id": "gid://shopify/Product/16163231596884",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409052594516",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/ellen-tracy-dream-florals-red-dahlia-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion-fix20261225.jpg?v=1798185012"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409052627284",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/ellen-tracy-dream-florals-red-dahlia-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion-fix20261225-with-box.jpg?v=1798185012"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165650727252",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409052660052",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261225.jpg?v=1798185013"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409052692820",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261225-with-box.jpg?v=1798185013"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165653872980",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409052725588",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/montale-aoud-damascus-eau-de-parfum-100ml-fix20261225.jpg?v=1798185013"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409052758356",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/montale-aoud-damascus-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185013"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165653938516",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053086036",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/montale-aoud-lagoon-eau-de-parfum-100ml-fix20261225.jpg?v=1798185013"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053118804",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/montale-aoud-lagoon-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185013"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165653971284",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053413716",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/montale-aoud-legend-eau-de-parfum-100ml-fix20261225.jpg?v=1798185013"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053446484",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/montale-aoud-legend-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185013"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654430036",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053479252",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-fix20261225.jpg?v=1798185013"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053512020",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-fix20261225-with-box.jpg?v=1798185013"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16163277537620",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76382834917716",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-lamour-eau-de-parfum-50ml-gift-set-with-body-lotion-v2.jpg?v=1798084600"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053544788",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-lamour-eau-de-parfum-50ml-gift-set-with-body-lotion-fix20261225-with-box.jpg?v=1798185013"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651317076",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053577556",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/moschino-toujours-glamour-eau-de-toilette-100ml-fix20261225.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654462804",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053610324",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-bella-eau-de-toilette-50ml-gift-set-with-75ml-body-lotion-fix20261225.jpg?v=1798185014"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053643092",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-bella-eau-de-toilette-50ml-gift-set-with-75ml-body-lotion-fix20261225-with-box.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654495572",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053675860",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-lair-du-paradis-eau-de-toilette-100ml-fix20261225.jpg?v=1798185014"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053708628",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-lair-du-paradis-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165655544148",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409053872468",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-fleur-eau-de-toilette-80ml-fix20261225.jpg?v=1798185014"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409053905236",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-fleur-eau-de-toilette-80ml-fix20261225-with-box.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165650891092",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054069076",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-illusion-eau-de-parfum-80ml-fix20261225.jpg?v=1798185014"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054101844",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-illusion-eau-de-parfum-80ml-fix20261225-with-box.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165650956628",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054134612",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-le-parfum-eau-de-parfum-80ml-fix20261225.jpg?v=1798185014"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054167380",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-le-parfum-eau-de-parfum-80ml-fix20261225-with-box.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651120468",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054200148",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-rose-eau-de-toilette-50ml-fix20261225.jpg?v=1798185014"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054232916",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-rose-eau-de-toilette-50ml-fix20261225-with-box.jpg?v=1798185014"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651054932",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054331220",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml-fix20261225.jpg?v=1798185015"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054363988",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185015"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651153236",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054396756",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml-fix20261225.jpg?v=1798185015"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054429524",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185015"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654069588",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054626132",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml-fix20261225.jpg?v=1798185015"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054658900",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185015"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654102356",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054691668",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-cherish-pour-femme-eau-de-parfum-100ml-fix20261225.jpg?v=1798185015"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054724436",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-cherish-pour-femme-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185015"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654135124",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409054757204",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-cosmopolitan-eau-de-parfum-100ml-fix20261225.jpg?v=1798185015"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409054789972",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-cosmopolitan-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651284308",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409055150420",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-erea-eau-de-parfum-100ml-fix20261225.jpg?v=1798185015"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055183188",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-erea-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185015"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165652431188",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409055215956",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-exotic-shade-eau-de-parfum-100ml-fix20261225.jpg?v=1798185016"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055248724",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-exotic-shade-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165649318228",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403129745748",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-harvey-eau-de-parfum-100ml-v2.jpg?v=1798162353"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055281492",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-harvey-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651087700",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403139739988",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-lazuli-eau-de-parfum-100ml-v2.jpg?v=1798162406"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055445332",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-lazuli-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165652758868",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403140723028",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-glorious-eau-de-parfum-100ml-v2-with-box.jpg?v=1798162408"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055478100",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-glorious-eau-de-parfum-100ml-fix20261225.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165652889940",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409055510868",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-gyan-eau-de-parfum-100ml-fix20261225.jpg?v=1798185016"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055543636",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-gyan-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165650432340",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409055641940",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-sicilia-eau-de-parfum-85ml-fix20261225.jpg?v=1798185016"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055674708",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-sicilia-eau-de-parfum-85ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165650465108",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409055707476",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-venezia-eau-de-parfum-85ml-fix20261225.jpg?v=1798185016"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055740244",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-venezia-eau-de-parfum-85ml-fix20261225-with-box.jpg?v=1798185016"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165650530644",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409055773012",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261225.jpg?v=1798185017"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409055805780",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185017"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165660229972",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056133460",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-rotana-basmah-eau-de-parfum-100ml-fix20261225.jpg?v=1798185017"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056166228",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-rotana-basmah-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185017"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165660295508",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056198996",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-rotana-gharam-eau-de-parfum-100ml-fix20261225.jpg?v=1798185017"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056231764",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-rotana-gharam-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185017"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661737300",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056297300",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-rotana-khayal-eau-de-parfum-100ml-fix20261225.jpg?v=1798185017"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056330068",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-rotana-khayal-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185017"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165662228820",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056362836",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-signature-chaillot-eau-de-parfum-100ml-fix20261225.jpg?v=1798185018"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056395604",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-signature-chaillot-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185017"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165663277396",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056428372",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/oscar-de-la-renta-alibi-eau-de-toilette-50ml-gift-set-with-shower-gel-fix20261225.jpg?v=1798185017"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056461140",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/oscar-de-la-renta-alibi-eau-de-toilette-50ml-gift-set-with-shower-gel-fix20261225-with-box.jpg?v=1798185017"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165663310164",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056493908",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/oscar-de-la-renta-bella-blanca-eau-de-parfum-100ml-fix20261225.jpg?v=1798185018"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056526676",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/oscar-de-la-renta-bella-blanca-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185018"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661245780",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056559444",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/oscar-de-la-renta-oscar-eau-de-toilette-100ml-gift-set-fix20261225.jpg?v=1798185018"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056592212",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/oscar-de-la-renta-oscar-eau-de-toilette-100ml-gift-set-fix20261225-with-box.jpg?v=1798185018"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661311316",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409056624980",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paco-rabanne-invictus-aqua-eau-de-toilette-100ml-fix20261225.jpg?v=1798185018"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409056657748",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paco-rabanne-invictus-aqua-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185018"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661344084",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409095881044",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paco-rabanne-invictus-victory-eau-de-parfum-extreme-50ml-fix20261225.jpg?v=1798185102"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409095913812",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paco-rabanne-invictus-victory-eau-de-parfum-extreme-50ml-fix20261225-with-box.jpg?v=1798185102"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165662687572",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409095946580",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/pepe-jeans-bright-eau-de-parfum-80ml-refill-fix20261225.jpg?v=1798185102"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409095979348",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/pepe-jeans-bright-eau-de-parfum-80ml-refill-fix20261225-with-box.jpg?v=1798185102"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165660950868",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096012116",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/pepe-jeans-for-him-eau-de-toilette-100ml-gift-set-with-shower-gel-fix20261225.jpg?v=1798185102"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096044884",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/pepe-jeans-for-him-eau-de-toilette-100ml-gift-set-with-shower-gel-fix20261225-with-box.jpg?v=1798185102"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661278548",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403098943828",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paco-rabanne-invictus-aftershave-lotion-100ml.jpg?v=1798162236"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096077652",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paco-rabanne-invictus-aftershave-lotion-100ml-fix20261225-with-box.jpg?v=1798185102"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165662884180",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096307028",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/police-gentleman-eau-de-toilette-100ml-fix20261225.jpg?v=1798185102"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096339796",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/police-gentleman-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165662916948",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096372564",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/police-to-be-born-to-shine-woman-eau-de-parfum-75ml-fix20261225.jpg?v=1798185103"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096405332",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/police-to-be-born-to-shine-woman-eau-de-parfum-75ml-fix20261225-with-box.jpg?v=1798185103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661540692",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096438100",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-ameera-al-arab-eau-de-parfum-100ml-fix20261225.jpg?v=1798185103"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096470868",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-ameera-al-arab-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661671764",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096503636",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-avalon-eau-de-parfum-100ml-fix20261225.jpg?v=1798185103"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096536404",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-avalon-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165660688724",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096733012",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/princesse-marina-de-bourbon-asteria-eau-de-parfum-30ml-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096765780",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/princesse-marina-de-bourbon-asteria-eau-de-parfum-30ml-fix20261225-with-box.jpg?v=1798185103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661638996",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096798548",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/princesse-marina-de-bourbon-symbol-royal-eau-de-parfum-50ml-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096831316",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/princesse-marina-de-bourbon-symbol-royal-eau-de-parfum-50ml-fix20261225-with-box.jpg?v=1798185104"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165666488660",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409096864084",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/ralph-lauren-polo-red-eau-de-toilette-75ml-gift-set-with-hair-and-body-wash-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409096896852",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/ralph-lauren-polo-red-eau-de-toilette-75ml-gift-set-with-hair-and-body-wash-fix20261225-with-box.jpg?v=1798185103"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165662982484",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403116835156",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-divine-eau-de-parfum-100ml-v2.jpg?v=1798162301"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097027924",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-divine-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185104"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165667537236",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097060692",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/replay-essential-for-him-eau-de-toilette-50ml-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097093460",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/replay-essential-for-him-eau-de-toilette-50ml-fix20261225-with-box.jpg?v=1798185104"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165676220756",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097126228",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-blue-eau-fraiche-eau-de-toilette-100ml-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097158996",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-blue-eau-fraiche-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185104"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165676286292",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097191764",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-gold-eau-fraiche-eau-de-toilette-100ml-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097224532",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-gold-eau-fraiche-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185104"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165674320212",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097257300",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/roberto-cavalli-eau-de-parfum-75ml-fix20261225.jpg?v=1798185104"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097290068",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/roberto-cavalli-eau-de-parfum-75ml-fix20261225-with-box.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673664852",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097322836",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/street-origins-thats-london-love-extrait-de-parfum-75ml-fix20261225.jpg?v=1798185105"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097355604",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/street-origins-thats-london-love-extrait-de-parfum-75ml-fix20261225-with-box.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165669634388",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097552212",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/swiss-arabian-amaali-concentrated-perfume-oil-15ml-fix20261225.jpg?v=1798185105"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097584980",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/swiss-arabian-amaali-concentrated-perfume-oil-15ml-fix20261225-with-box.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165676876116",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403083379028",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-silver-eau-de-toilette-100ml-v2.jpg?v=1798162157"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409097847124",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-silver-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165669667156",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097879892",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261225.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165671240020",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409097978196",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/taylor-of-london-chique-concentrated-cologne-100ml-fix20261225.jpg?v=1798185105"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098010964",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/taylor-of-london-chique-concentrated-cologne-100ml-fix20261225-with-box.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165697192276",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409098043732",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261225.jpg?v=1798185105"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098076500",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185105"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165698601300",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409098109268",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/versace-the-dreamer-eau-de-toilette-50ml-fix20261225.jpg?v=1798185106"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098142036",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/versace-the-dreamer-eau-de-toilette-50ml-fix20261225-with-box.jpg?v=1798185106"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711249748",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409098174804",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-him-eau-de-toilette-50ml-gift-set-with-shower-gel-fix20261225.jpg?v=1798185106"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098207572",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-him-eau-de-toilette-50ml-gift-set-with-shower-gel-fix20261225-with-box.jpg?v=1798185106"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711282516",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409098240340",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml-fix20261225.jpg?v=1798185106"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098273108",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185106"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165671076180",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403131908436",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/swiss-arabian-shaghaf-oud-concentrated-perfume-oil-12ml.jpg?v=1798162359"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098305876",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/swiss-arabian-shaghaf-oud-concentrated-perfume-oil-12ml-fix20261225-with-box.jpg?v=1798185106"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165710004564",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403094749524",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-v2.jpg?v=1798162215"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098502484",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-fix20261225-with-box.jpg?v=1798185106"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711216980",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76403105988948",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-v2.jpg?v=1798162264"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098535252",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185106"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711315284",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409098633556",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-fix20261225.jpg?v=1798185107"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409098666324",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16162835923284",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409098994004",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-full-spectrum-pure-tone-hair-colour-80g-2nn-fix20261225.jpg?v=1798185107"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409099026772",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-full-spectrum-pure-tone-hair-colour-80g-2nn-fix20261225-with-box.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711642964",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409099059540",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/avene-hyaluron-activ-b3-multi-intensive-night-cream-40ml-fix20261225.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711741268",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409099157844",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/avene-tolerance-control-soothing-skin-recovery-cream-40ml-fix20261225.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165951242580",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409099190612",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/baldessarini-classic-shower-gel-150ml-fix20261225.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165709611348",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409099223380",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/biodance-collagen-gel-toner-pads-60-pieces-fix20261225.jpg?v=1798185107"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409099256148",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/biodance-collagen-gel-toner-pads-60-pieces-fix20261225-with-box.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165951308116",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409099288916",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/body-proud-bright-boost-body-moisturiser-360ml-fix20261225.jpg?v=1798185107"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165951373652",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409099321684",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/body-proud-exfoliating-body-and-scalp-brush-fix20261225.jpg?v=1798185108"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165950619988",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409130942804",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/hair-proud-hair-revival-leave-in-scalp-and-hair-moisturiser-150ml-fix20261225.jpg?v=1798185187"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165951209812",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131336020",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/hair-proud-locks-of-love-scalp-hair-rescue-oil-100ml-fix20261225.jpg?v=1798185187"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711872340",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131368788",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/medicube-collagen-lifting-mask-27g-fix20261225.jpg?v=1798185187"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165950685524",
+    "status": "DRAFT",
+    "media": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165701812564",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131401556",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bean-collagen-hydrogel-mask-5-x-35g-fix20261225-with-box.jpg?v=1798185187"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711479124",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131434324",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bifida-ferment-essence-100ml-fix20261225.jpg?v=1798185187"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711970644",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131532628",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bifida-toner-pad-120-pads-fix20261225.jpg?v=1798185187"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165701124436",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131565396",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-centella-cleansing-water-300ml-fix20261225.jpg?v=1798185188"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165701255508",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131827540",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-cica-hyal-deep-soothing-cream-50ml-fix20261225.jpg?v=1798185188"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165702566228",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131925844",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-collagen-toner-pad-110-pads-fix20261225.jpg?v=1798185188"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165729173844",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131958612",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-master-serum-60ml-fix20261225.jpg?v=1798185188"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165729272148",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409131991380",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-pdrn-collagen-eye-serum-20ml-fix20261225.jpg?v=1798185188"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165729304916",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132024148",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-pdrn-collagen-gel-cleanser-100ml-fix20261225.jpg?v=1798185188"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165648859476",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132056916",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mont-blanc-explorer-platinum-eau-de-parfum-100ml-gift-set-with-100ml-shower-gel-and-75ml-eau-de-parfum-fix20261225.jpg?v=1798185189"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165655445844",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132089684",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/nina-ricci-nina-body-lotion-200ml-fix20261225.jpg?v=1798185189"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165649088852",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132122452",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-ambit-eau-de-parfum-100ml-fix20261225.jpg?v=1798185189"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409132155220",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-ambit-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185189"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654724948",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132187988",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-contessa-eau-de-parfum-85ml-fix20261225.jpg?v=1798185189"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409132220756",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-contessa-eau-de-parfum-85ml-fix20261225-with-box.jpg?v=1798185189"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165661409620",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132319060",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paloma-picasso-eau-de-parfum-100ml-fix20261225.jpg?v=1798185189"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409132351828",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paloma-picasso-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185189"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165662064980",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132908884",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paloma-picasso-eau-de-toilette-100ml-fix20261225.jpg?v=1798185190"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409132941652",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/paloma-picasso-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185190"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165663572308",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409132974420",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/pepe-jeans-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261225.jpg?v=1798185190"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133007188",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/pepe-jeans-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261225-with-box.jpg?v=1798185190"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165660655956",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133039956",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-timeless-oud-eau-de-parfum-100ml-fix20261225.jpg?v=1798185190"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133072724",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-timeless-oud-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185190"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165676810580",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133105492",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-red-eau-de-toilette-100ml-fix20261225.jpg?v=1798185190"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133138260",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-red-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185191"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165676843348",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133171028",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-red-eau-fraiche-eau-de-toilette-100ml-fix20261225.jpg?v=1798185190"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133203796",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-charlie-red-eau-fraiche-eau-de-toilette-100ml-fix20261225-with-box.jpg?v=1798185190"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165726388564",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133236564",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-benefiance-wrinkle-smoothing-contour-serum-30ml-fix20261225.jpg?v=1798185190"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165950521684",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133334868",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-benefiance-wrinkle-smoothing-cream-30ml-fix20261225.jpg?v=1798185191"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165950587220",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133367636",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-essential-energy-hydrating-cream-30ml-fix20261225.jpg?v=1798185191"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673861460",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133400404",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-acqua-bergamota-reed-diffuser-250ml-fix20261225.jpg?v=1798185191"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133433172",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-acqua-bergamota-reed-diffuser-250ml-fix20261225-with-box.jpg?v=1798185191"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673894228",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133465940",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-acqua-bergamota-reed-diffuser-500ml-fix20261225.jpg?v=1798185191"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133498708",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-acqua-bergamota-reed-diffuser-500ml-fix20261225-with-box.jpg?v=1798185191"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165674680660",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133531476",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-better-half-groom-cologne-reed-diffuser-500ml-fix20261225.jpg?v=1798185191"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133564244",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-better-half-groom-cologne-reed-diffuser-500ml-fix20261225-with-box.jpg?v=1798185192"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673468244",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133826388",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-breathe-oxygen-diffuser-500ml-fix20261225.jpg?v=1798185192"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133859156",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-breathe-oxygen-diffuser-500ml-fix20261225-with-box.jpg?v=1798185192"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673533780",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409133891924",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-bright-orange-cinnamon-diffuser-500ml-fix20261225.jpg?v=1798185192"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409133924692",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-bright-orange-cinnamon-diffuser-500ml-fix20261225-with-box.jpg?v=1798185192"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165674582356",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409134022996",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-cedar-oud-diffuser-500ml-fix20261225.jpg?v=1798185192"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409134055764",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-cedar-oud-diffuser-500ml-fix20261225-with-box.jpg?v=1798185192"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165709742420",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409134088532",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-silken-tobacco-scented-candle-310g-fix20261225.jpg?v=1798185192"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409134121300",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-silken-tobacco-scented-candle-310g-fix20261225-with-box.jpg?v=1798185192"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165709316436",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409134154068",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-eden-eau-de-parfum-100ml-fix20261225.jpg?v=1798185192"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409134186836",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-eden-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185193"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165710332244",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409134219604",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-green-walk-eau-de-parfum-100ml-fix20261225.jpg?v=1798185193"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409134252372",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-green-walk-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185193"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165710397780",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409134285140",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-moonlight-eau-de-parfum-100ml-fix20261225.jpg?v=1798185193"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409134317908",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-moonlight-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185193"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165710430548",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409134350676",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-natural-bloom-eau-de-parfum-100ml-gift-set-with-5ml-travel-spray-fix20261225.jpg?v=1798185193"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409134383444",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-natural-bloom-eau-de-parfum-100ml-gift-set-with-5ml-travel-spray-fix20261225-with-box.jpg?v=1798185193"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165697257812",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409154699604",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-timeless-sands-eau-de-parfum-100ml-fix20261225.jpg?v=1798185261"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409154732372",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-timeless-sands-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185261"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165697290580",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409154765140",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-twilight-eau-de-parfum-100ml-fix20261225.jpg?v=1798185261"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409154797908",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-twilight-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185261"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711184212",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409154896212",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/zadig-voltaire-this-is-her-vibes-of-freedom-eau-de-parfum-50ml-gift-set-with-body-lotion-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711708500",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409154928980",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/avene-thermal-spring-water-spray-300ml-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165703647572",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155649876",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bean-cream-50ml-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711380820",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155682644",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bean-toner-100ml-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711413588",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155715412",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bean-toner-pad-70-pads-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711511892",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155748180",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bifida-toner-150ml-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165712003412",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155780948",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-calming-boosting-mist-50ml-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165712068948",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155813716",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-centella-asiatica-stick-balm-115g-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165701157204",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155846484",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-centella-sun-cream-spf50-pa-50g-fix20261225.jpg?v=1798185262"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165703483732",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155879252",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-galactomyces-toner-300ml-fix20261225.jpg?v=1798185263"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165703516500",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409155912020",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-glacier-water-hyaluronic-acid-serum-300ml-fix20261225.jpg?v=1798185263"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165729108308",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156010324",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-hyaluronic-acid-toner-pad-80-pads-fix20261225.jpg?v=1798185263"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165729206612",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156043092",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-pdrn-collagen-cream-50ml-fix20261225.jpg?v=1798185263"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165731008852",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156075860",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-pdrn-collagen-serum-30ml-fix20261225.jpg?v=1798185263"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165731205460",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156108628",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-soondy-centella-asiatica-essence-100ml-fix20261225.jpg?v=1798185263"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165649219924",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156796756",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-forever-eau-de-parfum-100ml-fix20261225.jpg?v=1798185263"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409156829524",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elation-collection-forever-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165651186004",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156862292",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elegant-eau-de-parfum-100ml-fix20261225.jpg?v=1798185264"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409156895060",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-elegant-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165652627796",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156927828",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-flora-eau-de-parfum-100ml-fix20261225.jpg?v=1798185264"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409156960596",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-flora-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165654757716",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409156993364",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-sardinia-eau-de-parfum-85ml-fix20261225.jpg?v=1798185264"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409157026132",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/orchid-modena-sardinia-eau-de-parfum-85ml-fix20261225-with-box.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673795924",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157058900",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/rituals-amsterdam-collection-home-perfume-200ml-fix20261225.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165726323028",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157091668",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-benefiance-wrinkle-smoothing-cream-50ml-fix20261225.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165726355796",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157189972",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/sol-de-janeiro-glowmotions-rio-sunset-bronze-glow-oil-75ml-fix20261225.jpg?v=1798185264"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165673959764",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157222740",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-amber-whisper-diffuser-500ml-fix20261225.jpg?v=1798185264"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409157255508",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-olphactory-amber-whisper-diffuser-500ml-fix20261225-with-box.jpg?v=1798185265"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165698535764",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157288276",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-wild-roses-eau-de-parfum-100ml-fix20261225.jpg?v=1798185265"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409157321044",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/the-woods-collection-wild-roses-eau-de-parfum-100ml-fix20261225-with-box.jpg?v=1798185265"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165709906260",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157353812",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/victorias-secret-tease-rebel-eau-de-parfum-50ml-fix20261225.jpg?v=1798185265"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409157386580",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/victorias-secret-tease-rebel-eau-de-parfum-50ml-fix20261225-with-box.jpg?v=1798185265"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165711446356",
+    "status": "DRAFT",
+    "media": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165663080788",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157419348",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/prime-collection-madawi-al-lail-eau-de-parfum-100ml-with-box.jpg?v=1798185265"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166284427604",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157452116",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/body-proud-the-hot-seat-sculpting-booty-cream-120ml.jpg?v=1798185265"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166284362068",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157484884",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/body-proud-smooth-talk-exfoliating-body-serum-120ml.jpg?v=1798185265"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166284198228",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409157517652",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/hair-proud-super-hydrating-conditioner-360ml.jpg?v=1798185266"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166282854740",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409159090516",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/hair-proud-revive-repair-shampoo-360ml.jpg?v=1798185266"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166282821972",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409159123284",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml.jpg?v=1798185266"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409159156052",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-vital-perfection-bright-revitalizing-lotion-enriched-150ml-with-box.jpg?v=1798185266"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166282789204",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409159254356",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-ultimune-eye-power-infusing-eye-concentrate-15ml.jpg?v=1798185266"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166282690900",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409159287124",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-essential-energy-hydrating-cream-50ml.jpg?v=1798185266"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16166284296532",
+    "status": "DRAFT",
+    "media": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165951275348",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409175245140",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/body-proud-bright-boost-body-cleanser-60ml-fix20261225.jpg?v=1798185311"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16163144106324",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409175277908",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225.jpg?v=1798185311"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409175310676",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225-with-box.jpg?v=1798185311"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165701747028",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409175343444",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/mixsoon-bean-cleansing-oil-100ml-fix20261225.jpg?v=1798185311"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165660918100",
+    "status": "DRAFT",
+    "media": {
+      "nodes": []
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16162836545876",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409175376212",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225.jpg?v=1798185311"
+          }
+        },
+        {
+          "id": "gid://shopify/MediaImage/76409175408980",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225-with-box.jpg?v=1798185312"
+          }
+        }
+      ]
+    }
+  },
+  {
+    "id": "gid://shopify/Product/16165950456148",
+    "status": "DRAFT",
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/76409175441748",
+          "status": "READY",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/shiseido-benefiance-brightening-gel-cream-50ml-fix20261225.jpg?v=1798185311"
+          }
+        }
+      ]
+    }
+  }
+]
