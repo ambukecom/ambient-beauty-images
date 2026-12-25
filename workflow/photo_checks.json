@@ -24614,5 +24614,66 @@
   "reason": "Only the main photo is attached – no box.jpg in folder",
   "date": "25/12/2026",
   "title": "Shiseido Benefiance Brightening Gel Cream 50ml"
+ },
+ "0729238210431": {
+  "media": [
+   "76412522561876"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Shiseido Vital Perfection Bright Revitalizing Lotion 150ml"
+ },
+ "0729238163799": {
+  "media": [
+   "76412522692948"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Shiseido Vital Perfection Uplifting and Firming Eye Cream 15ml"
+ },
+ "5056183609337": {
+  "media": [
+   "76412522725716",
+   "76412522758484"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked: correct product, clean cut-out",
+  "date": "25/12/2026",
+  "title": "Skin Proud Daily Saviour Skin Restoring Cream 50ml"
+ },
+ "5056183608408": {
+  "media": [
+   "76412522791252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Hair Proud Super Hydrating Shampoo 360ml"
+ },
+ "3360372079927": {
+  "media": [
+   "76412522856788"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Guy Laroche Drakkar Noir Deodorant Spray 150ml"
+ },
+ "8436581948011": {
+  "media": [
+   "76412522889556"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
+  "date": "25/12/2026",
+  "title": "Hackett London Bespoke Body Spray 150ml"
  }
 }
