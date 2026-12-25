@@ -1,0 +1,578 @@
+{
+ "job_id": "2026-12-25-b2-fixes",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "0849017015405",
+   "slug": "ellen-tracy-dream-florals-red-dahlia-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion-fix20261225"
+  },
+  {
+   "barcode": "7640171195193",
+   "slug": "lalique-lamour-eau-de-parfum-50ml-gift-set-with-body-lotion-fix20261225"
+  },
+  {
+   "barcode": "3386460143288",
+   "slug": "mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261225"
+  },
+  {
+   "barcode": "3760260450669",
+   "slug": "montale-aoud-damascus-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760260454223",
+   "slug": "montale-aoud-lagoon-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760260454261",
+   "slug": "montale-aoud-legend-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "8011003100033",
+   "slug": "moschino-toujours-glamour-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "3423222121976",
+   "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-fix20261225"
+  },
+  {
+   "barcode": "3137370351320",
+   "slug": "nina-ricci-bella-eau-de-toilette-50ml-gift-set-with-75ml-body-lotion-fix20261225"
+  },
+  {
+   "barcode": "3137370343134",
+   "slug": "nina-ricci-lair-du-paradis-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "3137370357339",
+   "slug": "nina-ricci-nina-fleur-eau-de-toilette-80ml-fix20261225"
+  },
+  {
+   "barcode": "3137370361336",
+   "slug": "nina-ricci-nina-illusion-eau-de-parfum-80ml-fix20261225"
+  },
+  {
+   "barcode": "3137370359494",
+   "slug": "nina-ricci-nina-le-parfum-eau-de-parfum-80ml-fix20261225"
+  },
+  {
+   "barcode": "3137370352167",
+   "slug": "nina-ricci-nina-rose-eau-de-toilette-50ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874427",
+   "slug": "orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874458",
+   "slug": "orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874434",
+   "slug": "orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105875011",
+   "slug": "orchid-cherish-pour-femme-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105875097",
+   "slug": "orchid-cosmopolitan-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3534886893113",
+   "slug": "orchid-elation-collection-harvey-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3534886893106",
+   "slug": "orchid-elation-collection-lazuli-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105873833",
+   "slug": "orchid-erea-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874465",
+   "slug": "orchid-exotic-shade-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874076",
+   "slug": "orchid-glorious-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105873840",
+   "slug": "orchid-gyan-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3534886810363",
+   "slug": "orchid-modena-sicilia-eau-de-parfum-85ml-fix20261225"
+  },
+  {
+   "barcode": "3534886810356",
+   "slug": "orchid-modena-venezia-eau-de-parfum-85ml-fix20261225"
+  },
+  {
+   "barcode": "6291105873802",
+   "slug": "orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874342",
+   "slug": "orchid-rotana-basmah-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874229",
+   "slug": "orchid-rotana-gharam-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874335",
+   "slug": "orchid-rotana-khayal-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105873864",
+   "slug": "orchid-signature-chaillot-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "0085715592392",
+   "slug": "oscar-de-la-renta-alibi-eau-de-toilette-50ml-gift-set-with-shower-gel-fix20261225"
+  },
+  {
+   "barcode": "0085715564009",
+   "slug": "oscar-de-la-renta-bella-blanca-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "0085715592750",
+   "slug": "oscar-de-la-renta-oscar-eau-de-toilette-100ml-gift-set-fix20261225"
+  },
+  {
+   "barcode": "3349668515714",
+   "slug": "paco-rabanne-invictus-aftershave-lotion-100ml-fix20261225"
+  },
+  {
+   "barcode": "3349668536504",
+   "slug": "paco-rabanne-invictus-aqua-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "3349668588749",
+   "slug": "paco-rabanne-invictus-victory-eau-de-parfum-extreme-50ml-fix20261225"
+  },
+  {
+   "barcode": "8436581947199",
+   "slug": "pepe-jeans-bright-eau-de-parfum-80ml-refill-fix20261225"
+  },
+  {
+   "barcode": "8411114057323",
+   "slug": "pepe-jeans-for-him-eau-de-toilette-100ml-gift-set-with-shower-gel-fix20261225"
+  },
+  {
+   "barcode": "0679602241106",
+   "slug": "police-gentleman-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "0679602159104",
+   "slug": "police-to-be-born-to-shine-woman-eau-de-parfum-75ml-fix20261225"
+  },
+  {
+   "barcode": "3587925403347",
+   "slug": "prime-collection-ameera-al-arab-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3587925403491",
+   "slug": "prime-collection-avalon-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3587925403514",
+   "slug": "prime-collection-divine-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3494800520047",
+   "slug": "princesse-marina-de-bourbon-asteria-eau-de-parfum-30ml-fix20261225"
+  },
+  {
+   "barcode": "3494800019022",
+   "slug": "princesse-marina-de-bourbon-symbol-royal-eau-de-parfum-50ml-fix20261225"
+  },
+  {
+   "barcode": "3605972888365",
+   "slug": "ralph-lauren-polo-red-eau-de-toilette-75ml-gift-set-with-hair-and-body-wash-fix20261225"
+  },
+  {
+   "barcode": "0679602636964",
+   "slug": "replay-essential-for-him-eau-de-toilette-50ml-fix20261225"
+  },
+  {
+   "barcode": "5000386024596",
+   "slug": "revlon-charlie-blue-eau-fraiche-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "5000386120359",
+   "slug": "revlon-charlie-gold-eau-fraiche-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "5000386147745",
+   "slug": "revlon-charlie-silver-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "3607345730738",
+   "slug": "roberto-cavalli-eau-de-parfum-75ml-fix20261225"
+  },
+  {
+   "barcode": "6290360379852",
+   "slug": "street-origins-thats-london-love-extrait-de-parfum-75ml-fix20261225"
+  },
+  {
+   "barcode": "6295124027826",
+   "slug": "swiss-arabian-amaali-concentrated-perfume-oil-15ml-fix20261225"
+  },
+  {
+   "barcode": "6295124047138",
+   "slug": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261225"
+  },
+  {
+   "barcode": "6295124044489",
+   "slug": "swiss-arabian-shaghaf-oud-concentrated-perfume-oil-12ml-fix20261225"
+  },
+  {
+   "barcode": "0025929180732",
+   "slug": "taylor-of-london-chique-concentrated-cologne-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760294350843",
+   "slug": "the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "8011003996179",
+   "slug": "versace-the-dreamer-eau-de-toilette-50ml-fix20261225"
+  },
+  {
+   "barcode": "3423222086626",
+   "slug": "zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-fix20261225"
+  },
+  {
+   "barcode": "3423222086527",
+   "slug": "zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3423222086596",
+   "slug": "zadig-voltaire-this-is-him-eau-de-toilette-50ml-gift-set-with-shower-gel-fix20261225"
+  },
+  {
+   "barcode": "3423222086688",
+   "slug": "zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "3423222048358",
+   "slug": "zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "0018084025376",
+   "slug": "aveda-full-spectrum-pure-tone-hair-colour-80g-2nn-fix20261225"
+  },
+  {
+   "barcode": "3282770153200",
+   "slug": "avene-hyaluron-activ-b3-multi-intensive-night-cream-40ml-fix20261225"
+  },
+  {
+   "barcode": "3282770138801",
+   "slug": "avene-tolerance-control-soothing-skin-recovery-cream-40ml-fix20261225"
+  },
+  {
+   "barcode": "4011700902330",
+   "slug": "baldessarini-classic-shower-gel-150ml-fix20261225"
+  },
+  {
+   "barcode": "8809937361190",
+   "slug": "biodance-collagen-gel-toner-pads-60-pieces-fix20261225"
+  },
+  {
+   "barcode": "5056183609894",
+   "slug": "body-proud-bright-boost-body-cleanser-60ml-fix20261225"
+  },
+  {
+   "barcode": "5056183609061",
+   "slug": "body-proud-bright-boost-body-moisturiser-360ml-fix20261225"
+  },
+  {
+   "barcode": "5056183609078",
+   "slug": "body-proud-exfoliating-body-and-scalp-brush-fix20261225"
+  },
+  {
+   "barcode": "0783320411915",
+   "slug": "bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225"
+  },
+  {
+   "barcode": "5056183611569",
+   "slug": "hair-proud-hair-revival-leave-in-scalp-and-hair-moisturiser-150ml-fix20261225"
+  },
+  {
+   "barcode": "5056183608422",
+   "slug": "hair-proud-hydrate-nourish-hair-mask-200ml-fix20261225"
+  },
+  {
+   "barcode": "5056183611064",
+   "slug": "hair-proud-locks-of-love-scalp-hair-rescue-oil-100ml-fix20261225"
+  },
+  {
+   "barcode": "8800289461231",
+   "slug": "medicube-collagen-lifting-mask-27g-fix20261225"
+  },
+  {
+   "barcode": "8809732914812",
+   "slug": "mixsoon-bean-cleansing-oil-100ml-fix20261225"
+  },
+  {
+   "barcode": "8809732914522",
+   "slug": "mixsoon-bean-collagen-hydrogel-mask-5-x-35g-fix20261225"
+  },
+  {
+   "barcode": "8809268158445",
+   "slug": "mixsoon-bifida-ferment-essence-100ml-fix20261225"
+  },
+  {
+   "barcode": "8809732912641",
+   "slug": "mixsoon-bifida-toner-pad-120-pads-fix20261225"
+  },
+  {
+   "barcode": "8809732914393",
+   "slug": "mixsoon-centella-cleansing-water-300ml-fix20261225"
+  },
+  {
+   "barcode": "8809732915154",
+   "slug": "mixsoon-cica-hyal-deep-soothing-cream-50ml-fix20261225"
+  },
+  {
+   "barcode": "8809732914416",
+   "slug": "mixsoon-collagen-toner-pad-110-pads-fix20261225"
+  },
+  {
+   "barcode": "8809732910890",
+   "slug": "mixsoon-master-serum-60ml-fix20261225"
+  },
+  {
+   "barcode": "8809732915390",
+   "slug": "mixsoon-pdrn-collagen-eye-serum-20ml-fix20261225"
+  },
+  {
+   "barcode": "8809732915383",
+   "slug": "mixsoon-pdrn-collagen-gel-cleanser-100ml-fix20261225"
+  },
+  {
+   "barcode": "3386460139182",
+   "slug": "mont-blanc-explorer-platinum-eau-de-parfum-100ml-gift-set-with-100ml-shower-gel-and-75ml-eau-de-parfum-fix20261225"
+  },
+  {
+   "barcode": "3137370209133",
+   "slug": "nina-ricci-nina-body-lotion-200ml-fix20261225"
+  },
+  {
+   "barcode": "3534886893120",
+   "slug": "orchid-elation-collection-ambit-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3534886810332",
+   "slug": "orchid-modena-contessa-eau-de-parfum-85ml-fix20261225"
+  },
+  {
+   "barcode": "3360370600192",
+   "slug": "paloma-picasso-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3360373054749",
+   "slug": "paloma-picasso-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "8411114057316",
+   "slug": "pepe-jeans-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261225"
+  },
+  {
+   "barcode": "8436581947441",
+   "slug": "pepe-jeans-for-him-cocktail-edition-eau-de-toilette-30ml-gift-set-with-shower-gel-and-aftershave-balm-fix20261225"
+  },
+  {
+   "barcode": "3587925403484",
+   "slug": "prime-collection-timeless-oud-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "5000386008466",
+   "slug": "revlon-charlie-red-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "5000386001047",
+   "slug": "revlon-charlie-red-eau-fraiche-eau-de-toilette-100ml-fix20261225"
+  },
+  {
+   "barcode": "8007376006270",
+   "slug": "revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225"
+  },
+  {
+   "barcode": "0729238222588",
+   "slug": "shiseido-benefiance-brightening-gel-cream-50ml-fix20261225"
+  },
+  {
+   "barcode": "0729238155800",
+   "slug": "shiseido-benefiance-wrinkle-smoothing-contour-serum-30ml-fix20261225"
+  },
+  {
+   "barcode": "0729238190436",
+   "slug": "shiseido-benefiance-wrinkle-smoothing-cream-30ml-fix20261225"
+  },
+  {
+   "barcode": "0729238190429",
+   "slug": "shiseido-essential-energy-hydrating-cream-30ml-fix20261225"
+  },
+  {
+   "barcode": "8435474429729",
+   "slug": "the-olphactory-acqua-bergamota-reed-diffuser-250ml-fix20261225"
+  },
+  {
+   "barcode": "8435474429798",
+   "slug": "the-olphactory-acqua-bergamota-reed-diffuser-500ml-fix20261225"
+  },
+  {
+   "barcode": "8435474425769",
+   "slug": "the-olphactory-better-half-groom-cologne-reed-diffuser-500ml-fix20261225"
+  },
+  {
+   "barcode": "8435474425813",
+   "slug": "the-olphactory-breathe-oxygen-diffuser-500ml-fix20261225"
+  },
+  {
+   "barcode": "8435474425806",
+   "slug": "the-olphactory-bright-orange-cinnamon-diffuser-500ml-fix20261225"
+  },
+  {
+   "barcode": "8435474425844",
+   "slug": "the-olphactory-cedar-oud-diffuser-500ml-fix20261225"
+  },
+  {
+   "barcode": "8435474429873",
+   "slug": "the-olphactory-silken-tobacco-scented-candle-310g-fix20261225"
+  },
+  {
+   "barcode": "3760294350546",
+   "slug": "the-woods-collection-eden-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760294350539",
+   "slug": "the-woods-collection-green-walk-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760294350553",
+   "slug": "the-woods-collection-moonlight-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760294350621",
+   "slug": "the-woods-collection-natural-bloom-eau-de-parfum-100ml-gift-set-with-5ml-travel-spray-fix20261225"
+  },
+  {
+   "barcode": "3760294350584",
+   "slug": "the-woods-collection-timeless-sands-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3760294350591",
+   "slug": "the-woods-collection-twilight-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3423222048532",
+   "slug": "zadig-voltaire-this-is-her-vibes-of-freedom-eau-de-parfum-50ml-gift-set-with-body-lotion-fix20261225"
+  },
+  {
+   "barcode": "3282779003131",
+   "slug": "avene-thermal-spring-water-spray-300ml-fix20261225"
+  },
+  {
+   "barcode": "8809732910661",
+   "slug": "mixsoon-bean-cream-50ml-fix20261225"
+  },
+  {
+   "barcode": "8809732912368",
+   "slug": "mixsoon-bean-toner-100ml-fix20261225"
+  },
+  {
+   "barcode": "8809732912658",
+   "slug": "mixsoon-bean-toner-pad-70-pads-fix20261225"
+  },
+  {
+   "barcode": "8809732911576",
+   "slug": "mixsoon-bifida-toner-150ml-fix20261225"
+  },
+  {
+   "barcode": "8809732911163",
+   "slug": "mixsoon-calming-boosting-mist-50ml-fix20261225"
+  },
+  {
+   "barcode": "8809732911132",
+   "slug": "mixsoon-centella-asiatica-stick-balm-115g-fix20261225"
+  },
+  {
+   "barcode": "8809732910791",
+   "slug": "mixsoon-centella-sun-cream-spf50-pa-50g-fix20261225"
+  },
+  {
+   "barcode": "8809732910135",
+   "slug": "mixsoon-galactomyces-toner-300ml-fix20261225"
+  },
+  {
+   "barcode": "8809732910760",
+   "slug": "mixsoon-glacier-water-hyaluronic-acid-serum-300ml-fix20261225"
+  },
+  {
+   "barcode": "8809732914423",
+   "slug": "mixsoon-hyaluronic-acid-toner-pad-80-pads-fix20261225"
+  },
+  {
+   "barcode": "8809732915413",
+   "slug": "mixsoon-pdrn-collagen-cream-50ml-fix20261225"
+  },
+  {
+   "barcode": "8809732915406",
+   "slug": "mixsoon-pdrn-collagen-serum-30ml-fix20261225"
+  },
+  {
+   "barcode": "8809732910289",
+   "slug": "mixsoon-soondy-centella-asiatica-essence-100ml-fix20261225"
+  },
+  {
+   "barcode": "3534886893137",
+   "slug": "orchid-elation-collection-forever-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874052",
+   "slug": "orchid-elegant-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "6291105874069",
+   "slug": "orchid-flora-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "3534886810349",
+   "slug": "orchid-modena-sardinia-eau-de-parfum-85ml-fix20261225"
+  },
+  {
+   "barcode": "8719134194296",
+   "slug": "rituals-amsterdam-collection-home-perfume-200ml-fix20261225"
+  },
+  {
+   "barcode": "0729238149533",
+   "slug": "shiseido-benefiance-wrinkle-smoothing-cream-50ml-fix20261225"
+  },
+  {
+   "barcode": "0810912035676",
+   "slug": "sol-de-janeiro-glowmotions-rio-sunset-bronze-glow-oil-75ml-fix20261225"
+  },
+  {
+   "barcode": "8435474429811",
+   "slug": "the-olphactory-amber-whisper-diffuser-500ml-fix20261225"
+  },
+  {
+   "barcode": "3760294350607",
+   "slug": "the-woods-collection-wild-roses-eau-de-parfum-100ml-fix20261225"
+  },
+  {
+   "barcode": "0667545855665",
+   "slug": "victorias-secret-tease-rebel-eau-de-parfum-50ml-fix20261225"
+  },
+  {
+   "barcode": "8809732910739",
+   "slug": "mixsoon-bifida-face-mask-5-sheets-fix20261225"
+  }
+ ]
+}
