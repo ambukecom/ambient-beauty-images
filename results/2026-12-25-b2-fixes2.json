@@ -1,0 +1,127 @@
+{
+  "job_id": "2026-12-25-b2-fixes2",
+  "items": [
+    {
+      "barcode": "5056183609894",
+      "slug": "body-proud-bright-boost-body-cleanser-60ml-fix20261225",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609894/body-proud-bright-boost-body-cleanser-60ml-fix20261225.jpg",
+          "path": "images/5056183609894/body-proud-bright-boost-body-cleanser-60ml-fix20261225.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183609894"
+      ]
+    },
+    {
+      "barcode": "0783320411915",
+      "slug": "bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.65,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320411915/bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225.jpg",
+          "path": "images/0783320411915/bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320411915/bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225-with-box.jpg",
+          "path": "images/0783320411915/bvlgari-man-in-black-eau-de-parfum-100ml-gift-set-with-15ml-eau-de-parfum-fix20261225-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809732914812",
+      "slug": "mixsoon-bean-cleansing-oil-100ml-fix20261225",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809732914812/mixsoon-bean-cleansing-oil-100ml-fix20261225.jpg",
+          "path": "images/8809732914812/mixsoon-bean-cleansing-oil-100ml-fix20261225.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809732914812"
+      ]
+    },
+    {
+      "barcode": "8436581947441",
+      "slug": "pepe-jeans-for-him-cocktail-edition-eau-de-toilette-30ml-gift-set-with-shower-gel-and-aftershave-balm-fix20261225",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.38,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947441/pepe-jeans-for-him-cocktail-edition-eau-de-toilette-30ml-gift-set-with-shower-gel-and-aftershave-balm-fix20261225.jpg",
+          "path": "images/8436581947441/pepe-jeans-for-him-cocktail-edition-eau-de-toilette-30ml-gift-set-with-shower-gel-and-aftershave-balm-fix20261225.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8436581947441"
+      ]
+    },
+    {
+      "barcode": "8007376006270",
+      "slug": "revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8007376006270/revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225.jpg",
+          "path": "images/8007376006270/revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8007376006270/revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225-with-box.jpg",
+          "path": "images/8007376006270/revlon-revlonissimo-color-excel-playful-tones-creme-gel-color-70ml-500-pink-fix20261225-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0729238222588",
+      "slug": "shiseido-benefiance-brightening-gel-cream-50ml-fix20261225",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.64,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238222588/shiseido-benefiance-brightening-gel-cream-50ml-fix20261225.jpg",
+          "path": "images/0729238222588/shiseido-benefiance-brightening-gel-cream-50ml-fix20261225.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0729238222588"
+      ]
+    }
+  ]
+}
