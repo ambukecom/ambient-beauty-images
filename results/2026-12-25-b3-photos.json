@@ -1,0 +1,120 @@
+{
+  "job_id": "2026-12-25-b3-photos",
+  "items": [
+    {
+      "barcode": "0729238210431",
+      "slug": "shiseido-vital-perfection-bright-revitalizing-lotion-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.95,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238210431/shiseido-vital-perfection-bright-revitalizing-lotion-150ml.jpg",
+          "path": "images/0729238210431/shiseido-vital-perfection-bright-revitalizing-lotion-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0729238210431"
+      ]
+    },
+    {
+      "barcode": "0729238163799",
+      "slug": "shiseido-vital-perfection-uplifting-and-firming-eye-cream-15ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.02,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0729238163799/shiseido-vital-perfection-uplifting-and-firming-eye-cream-15ml.jpg",
+          "path": "images/0729238163799/shiseido-vital-perfection-uplifting-and-firming-eye-cream-15ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0729238163799"
+      ]
+    },
+    {
+      "barcode": "5056183609337",
+      "slug": "skin-proud-daily-saviour-skin-restoring-cream-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609337/skin-proud-daily-saviour-skin-restoring-cream-50ml.jpg",
+          "path": "images/5056183609337/skin-proud-daily-saviour-skin-restoring-cream-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609337/skin-proud-daily-saviour-skin-restoring-cream-50ml-with-box.jpg",
+          "path": "images/5056183609337/skin-proud-daily-saviour-skin-restoring-cream-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056183608408",
+      "slug": "hair-proud-super-hydrating-shampoo-360ml",
+      "images": {
+        "main": {
+          "source_px": "1198x1198",
+          "method": "white-background cut-out",
+          "upscale": 1.45,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183608408/hair-proud-super-hydrating-shampoo-360ml.jpg",
+          "path": "images/5056183608408/hair-proud-super-hydrating-shampoo-360ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183608408"
+      ]
+    },
+    {
+      "barcode": "3360372079927",
+      "slug": "guy-laroche-drakkar-noir-deodorant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360372079927/guy-laroche-drakkar-noir-deodorant-spray-150ml.jpg",
+          "path": "images/3360372079927/guy-laroche-drakkar-noir-deodorant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3360372079927"
+      ]
+    },
+    {
+      "barcode": "8436581948011",
+      "slug": "hackett-london-bespoke-body-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.05,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581948011/hackett-london-bespoke-body-spray-150ml.jpg",
+          "path": "images/8436581948011/hackett-london-bespoke-body-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8436581948011"
+      ]
+    }
+  ]
+}
