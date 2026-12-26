@@ -1,0 +1,11 @@
+Sunkissed Night Repair Serum 30ml | 68 145
+Sunkissed Twist To Swirl Cleansing Balm 40g | 65 147
+Sunkissed Vitamin C Energising Face Mist 100ml | 70 149
+Revox B77 Plex Step 6 Bond Smoothing Crème 260ml | 70 144
+Lancaster Le Parfum Solaire Hydrating Sunny Body Lotion 150ml | 70 150
+Lancôme Ô Oui Juicy Hair & Body Mist 100ml | 66 155
+Lattafa Fakhar Perfumed Body Mist 250ml | 68 146
+Lattafa Mayar Cherry Intense Perfumed Body Mist 250ml | 70 147
+Lattafa Sehr Perfumed Body Mist 250ml | 66 148
+Lattafa Yara Tous Perfumed Body Mist 250ml | 66 145
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}
