@@ -6962,13 +6962,19 @@
  },
  "3423222081409": {
   "media": [
-   "76072809726292"
+   "76072809726292",
+   "76260557881684",
+   "76260557914452",
+   "76260557947220",
+   "76260557979988",
+   "76260558012756"
   ],
   "verdict": "one",
   "issue": "Product too small or cropped",
   "reason": "Rechecked 12/12: new box photo uploaded (replaces old box); new main still cropped – shows only the cap and top of the bottle, blurry close-up",
   "date": "12/12/2026",
-  "title": "Narciso Rodriguez All of Me Body Lotion 200ml"
+  "title": "Narciso Rodriguez All of Me Body Lotion 200ml",
+  "note": "product-page gallery images (notes card, explosion, why-you'll-love-it, studio) added outside this workflow – accepted 26/12 (verdict kept)"
  },
  "3423470890037": {
   "verdict": "ok",
@@ -7726,13 +7732,19 @@
  },
  "3616304248764": {
   "media": [
-   "76078803452244"
+   "76078803452244",
+   "76330724327764",
+   "76330724360532",
+   "76330724393300",
+   "76330724426068",
+   "76330724458836"
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
   "reason": "Only the main photo is attached (checked: correct product, clean cut-out); no box photo in folder",
   "date": "12/12/2026",
-  "title": "Vera Wang Rock Princess Hair & Body Mist 250ml"
+  "title": "Vera Wang Rock Princess Hair & Body Mist 250ml",
+  "note": "product-page gallery images (notes card, explosion, why-you'll-love-it, studio) added outside this workflow – accepted 26/12 (verdict kept)"
  },
  "0197575027478": {
   "media": [
@@ -17193,13 +17205,18 @@
  "6290362162469": {
   "media": [
    "76381762191700",
-   "76381762224468"
+   "76381762224468",
+   "76405652914516",
+   "76405652947284",
+   "76405652980052",
+   "76405653012820"
   ],
   "verdict": "ok",
   "issue": "",
   "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
-  "title": "Gulf Orchid Highness Eau de Parfum 105ml"
+  "title": "Gulf Orchid Highness Eau de Parfum 105ml",
+  "note": "product-page gallery images (notes card, explosion, why-you'll-love-it, studio) added outside this workflow – accepted 26/12 (verdict kept)"
  },
  "0085715261861": {
   "media": [
@@ -17685,13 +17702,18 @@
  "3355991005976": {
   "media": [
    "76381782966612",
-   "76381782999380"
+   "76381782999380",
+   "76402302386516",
+   "76402302419284",
+   "76402302452052",
+   "76402302484820"
   ],
   "verdict": "ok",
   "issue": "",
   "reason": "Photos checked: correct product, clean cut-out",
   "date": "24/12/2026",
-  "title": "Jacques Bogart One Man Show 24K Edition Eau de Parfum 100ml"
+  "title": "Jacques Bogart One Man Show 24K Edition Eau de Parfum 100ml",
+  "note": "product-page gallery images (notes card, explosion, why-you'll-love-it, studio) added outside this workflow – accepted 26/12 (verdict kept)"
  },
  "0849017015405": {
   "media": [
