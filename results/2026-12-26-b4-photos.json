@@ -1,0 +1,59 @@
+{
+  "job_id": "2026-12-26-b4-photos",
+  "items": [
+    {
+      "barcode": "5060565104945",
+      "slug": "revox-b77-plex-step-6-bond-smoothing-creme-260ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.67,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104945/revox-b77-plex-step-6-bond-smoothing-creme-260ml.jpg",
+          "path": "images/5060565104945/revox-b77-plex-step-6-bond-smoothing-creme-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565104945"
+      ]
+    },
+    {
+      "barcode": "8886467049828",
+      "slug": "lifebuoy-antibacterial-hand-sanitiser-gel-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.91,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467049828/lifebuoy-antibacterial-hand-sanitiser-gel-50ml.jpg",
+          "path": "images/8886467049828/lifebuoy-antibacterial-hand-sanitiser-gel-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8886467049828"
+      ]
+    },
+    {
+      "barcode": "8886467049750",
+      "slug": "lifebuoy-hand-sanitiser-gel-500ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467049750/lifebuoy-hand-sanitiser-gel-500ml.jpg",
+          "path": "images/8886467049750/lifebuoy-hand-sanitiser-gel-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8886467049750"
+      ]
+    }
+  ]
+}
