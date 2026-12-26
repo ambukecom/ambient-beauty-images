@@ -62,7 +62,7 @@ BRAND_COL = {
     "Kenzo": "711403929940", "Lalique": "712025145684",
     "Mugler": "636871213396", "Lamborghini": "712126529876", "Lancôme": "714165715284", "Ralph Lauren": "636871410004",
     "Paris Hilton": "711505740116", "Sarah Jessica Parker": "714019012948", "Shakira": "738904834388", "Roberto Cavalli": "713726984532", "Porsche Design": "713727869268", "Rayhaan": "669611524436",
-    "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212", "Joop!": "711281770836", "Louis Cardin": "739099050324",
+    "Escada": "709904105812", "Fragrance World": "672819216724", "Jenny Glow": "739020112212", "Joop!": "711281770836", "Louis Cardin": "739099050324", "Lancaster": "716313854292",
     "Medicube": "716427460948", "Atralia": "715894227284",
     "Valentino": "668574122324", "Viktor & Rolf": "713807593812", "Cavalier": "739684090196", "DKNY": "709541101908", "Kate Spade": "739820962132",
     "Biotherm": "715683987796", "Baylis & Harding": "739925983572", "Brut": "739961176404", "CeraVe": "668574253396",
