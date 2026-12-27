@@ -88,6 +88,17 @@ sections such as Key ingredients / Suits / Scent / How to use / Good to know, th
 Why you'll love it, FAQ; `mf` with the relevant category metafields (age-group, product-form,
 hair type, conditioner effect, fragrance…) and `gpc` from `GPC`.
 
+**Home Fragrance** (owner decision 27/12/2026): scented candles, reed diffusers, diffusers, air fresheners and
+room / home sprays are **not** Bath & Body on the website, even though the supplier lists them in the Bath and Body
+Clean Variant tab. Build them with `add(...)` and the right `TAXON` (`candle`, `reed-diffuser`, `air-freshener`);
+`lib.py` then sets product type `Home Fragrance`, removes the `Bath & Body` tag, adds the `Home Fragrance` tag and
+keeps them out of the Bath & Body collection. The Home Fragrance collection is automatic (product type = Home
+Fragrance): never join it by hand. Also tag the kind, exactly `Scented Candle`, `Reed Diffuser`, `Room Spray` or
+`Air Freshener`, and the scent family (Woody, Citrus, Floral, Fruity, Fresh, Spicy...): the website menu uses these tags.
+Keep `cat_name="Bath & Body"` and write Bath & Body as the category in the Products, Daily Plan and tracking tabs:
+planning, photo rules and the stock and price sync stay exactly as they are. Perfume or gift sets that only include a
+candle or air freshener stay perfume / gift sets.
+
 All products: SEO title ≤ 60 chars, SEO description ≤ 160 chars ending with " Free UK delivery over £40.";
 price and quantity **exactly as the Clean Variant tab**; **no compare-at price** (owner decision 02/12/2026:
 leave compare-at empty on every listing – ignore the Clean Variant Compare-at column); barcode as text with leading zeros;

@@ -147,6 +147,20 @@ def pyramid_answer(pyr):
     if len(a) == 2: return f"{cap(a[0])} first, finishing with {a[1]}."
     return cap(a[0]) + "."
 
+# ---------------------------------------------------------------- Home Fragrance (owner, 27/12/2026)
+# Candles, reed diffusers, air fresheners, room / home sprays are Home Fragrance on the website, NOT Bath & Body.
+# The Home Fragrance collection (gid 742499975508) is automatic: it takes every product whose type is "Home Fragrance",
+# so these products are never joined to a category collection by hand.
+HOME_TYPE = "Home Fragrance"
+def is_home(p):
+    """True for anything in the taxonomy branch Home Fragrances (hg-3-40: candle, reed diffuser, air freshener...)."""
+    return p["cat"] == "hg-3-40" or p["cat"].startswith("hg-3-40-")
+
+def as_home(p):
+    """Product type and tags for a Home Fragrance product. cat_name (worksheet category) is left alone."""
+    p["type"] = HOME_TYPE
+    p["tags"] = [t for t in p["tags"] if t.strip().lower() not in ("bath & body", "home fragrance")] + [HOME_TYPE]
+
 P = []
 def add(**k):
     """Generic product. Required: cat_name, bc, title, vendor, type, gender, cat (taxonomy id), price, cmp, qty,
@@ -154,6 +168,7 @@ def add(**k):
     mf={metafield key: [labels from MO]}, gpc (Google category number). Optional: handle."""
     k.setdefault("handle", handle(k["title"]))
     k.setdefault("status", "done")
+    if is_home(k): as_home(k)
     P.append(k)
 
 def F(bc, vendor, title, gender, size, price, cmp, qty, pyr, profile, hook, intro, love, note, seo_d,
@@ -180,7 +195,7 @@ def write_outputs(path="."):
     inputs = {}
     for i, p in enumerate(P, 1):
         check_seo(p)  # listing standard 02/12/2026: SEO title <= 70, meta 140-155
-        if p["cat_name"] == "Fragrances":
+        if p["cat_name"] == "Fragrances" and not is_home(p):
             assert len(p["tags"]) == 3, p["title"]
         else:
             assert len(p["tags"]) > 4, p["title"]
@@ -237,10 +252,11 @@ def collections_and_publish(p_json, pids):
     P_ = json.load(open(p_json))
     parts = []
     for i, (p, pid) in enumerate(zip(P_, pids)):
-        cat = COL.get(p["cat_name"])
+        home = is_home(p)  # joins the automatic Home Fragrance collection through its product type
+        cat = None if home else COL.get(p["cat_name"])
         brand = BRAND_COL.get(p["vendor"])
         cols = [COL["all1"], COL["all2"], COL["new"]] + ([cat] if cat else []) + [COL[p["gender"]]] + ([brand] if brand else [])
-        if not cat: print(f"!! no category collection for {p['cat_name']}: look it up and add to COL")
+        if not cat and not home: print(f"!! no category collection for {p['cat_name']}: look it up and add to COL")
         if not brand: print(f"!! no brand collection for {p['vendor']}: look it up (or create it) and add to BRAND_COL")
         cj = ",".join(f'"gid://shopify/Collection/{c}"' for c in cols)
         parts.append(f'u{i}: productUpdate(product:{{id:"{pid}",collectionsToJoin:[{cj}]}}){{ userErrors{{ message }} }}')
