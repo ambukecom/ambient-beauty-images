@@ -1,0 +1,914 @@
+[
+ {
+  "bc": "6291105875073",
+  "pid": "16165654659412",
+  "title": "Orchid Margarita Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105875073/orchid-margarita-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Margarita Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403071123796"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3534886810363",
+  "pid": "16165650432340",
+  "title": "Orchid Modena Sicilia Eau de Parfum 85ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886810363/orchid-modena-sicilia-eau-de-parfum-85ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Modena Sicilia Eau de Parfum 85ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409055674708"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3534886810356",
+  "pid": "16165650465108",
+  "title": "Orchid Modena Venezia Eau de Parfum 85ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886810356/orchid-modena-venezia-eau-de-parfum-85ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Modena Venezia Eau de Parfum 85ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409055740244"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105875066",
+  "pid": "16165650628948",
+  "title": "Orchid Pina Colada Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105875066/orchid-pina-colada-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Orchid Pina Colada Eau de Parfum 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105875066/orchid-pina-colada-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Pina Colada Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403139019092",
+   "gid://shopify/MediaImage/76403139051860"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105874212",
+  "pid": "16165660328276",
+  "title": "Orchid Rotana Hamsat Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874212/orchid-rotana-hamsat-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Rotana Hamsat Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403086688596"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105873819",
+  "pid": "16165660787028",
+  "title": "Orchid Sunset Time The Collection Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105873819/orchid-sunset-time-the-collection-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Orchid Sunset Time The Collection Eau de Parfum 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105873819/orchid-sunset-time-the-collection-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Sunset Time The Collection Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403087671636",
+   "gid://shopify/MediaImage/76403087704404"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085715566300",
+  "pid": "16165663342932",
+  "title": "Oscar de la Renta Bella Bouquet Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715566300/oscar-de-la-renta-bella-bouquet-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Oscar de la Renta Bella Bouquet Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403117687124"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085715569103",
+  "pid": "16165663408468",
+  "title": "Oscar de la Renta Bella Tropicale Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715569103/oscar-de-la-renta-bella-tropicale-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Oscar de la Renta Bella Tropicale Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403117818196"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085715561039",
+  "pid": "16165661147476",
+  "title": "Oscar de la Renta Extraordinary Eau de Parfum 90ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715561039/oscar-de-la-renta-extraordinary-eau-de-parfum-90ml-fix20261227-with-box.jpg",
+    "alt": "Oscar de la Renta Extraordinary Eau de Parfum 90ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403088195924"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085715583161",
+  "pid": "16165662818644",
+  "title": "Oscar de la Renta Volupte Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715583161/oscar-de-la-renta-volupte-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Oscar de la Renta Volupte Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403116441940"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3349668554768",
+  "pid": "16095285969236",
+  "title": "Paco Rabanne 1 Million Shower Gel 150ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668554768/paco-rabanne-1-million-shower-gel-150ml-fix20261227-with-box.jpg",
+    "alt": "Paco Rabanne 1 Million Shower Gel 150ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76046157578580"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3349668515714",
+  "pid": "16165661278548",
+  "title": "Paco Rabanne Invictus Aftershave Lotion 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668515714/paco-rabanne-invictus-aftershave-lotion-100ml-fix20261227.jpg",
+    "alt": "Paco Rabanne Invictus Aftershave Lotion 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403098943828"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8436581947182",
+  "pid": "16165662720340",
+  "title": "Pepe Jeans Bright Eau de Parfum 80ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947182/pepe-jeans-bright-eau-de-parfum-80ml-fix20261227-with-box.jpg",
+    "alt": "Pepe Jeans Bright Eau de Parfum 80ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403115852116"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8436581947199",
+  "pid": "16165662687572",
+  "title": "Pepe Jeans Bright Eau de Parfum 80ml Refill",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947199/pepe-jeans-bright-eau-de-parfum-80ml-refill-fix20261227.jpg",
+    "alt": "Pepe Jeans Bright Eau de Parfum 80ml Refill"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409095946580"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3587925403385",
+  "pid": "16165663048020",
+  "title": "Prime Collection Habibi Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3587925403385/prime-collection-habibi-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Prime Collection Habibi Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403117064532"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3494800019022",
+  "pid": "16165661638996",
+  "title": "Princesse Marina de Bourbon Symbol Royal Eau de Parfum 50ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3494800019022/princesse-marina-de-bourbon-symbol-royal-eau-de-parfum-50ml-fix20261227.jpg",
+    "alt": "Princesse Marina de Bourbon Symbol Royal Eau de Parfum 50ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409096798548"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8436581946246",
+  "pid": "16033852948820",
+  "title": "Reebok Cool Your Body for Women Eau de Toilette 100ml Gift Set with 150ml Body Spray",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946246/reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261227.jpg",
+    "alt": "Reebok Cool Your Body Eau de Toilette 100ml Gift Set with 150ml Body Spray"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75643960852820"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8436581946253",
+  "pid": "16033852981588",
+  "title": "Reebok Inspire Your Mind Woman Eau de Toilette 100ml Gift Set with 150ml Body Spray",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581946253/reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray-fix20261227.jpg",
+    "alt": "Reebok Inspire Your Mind Eau de Toilette 100ml Gift Set with 150ml Body Spray"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75666852708692"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0679602951616",
+  "pid": "16165666521428",
+  "title": "Replay #Tank For Her Eau de Toilette 50ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602951616/replay-tank-for-her-eau-de-toilette-50ml-fix20261227-with-box.jpg",
+    "alt": "Replay #Tank For Her Eau de Toilette 50ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403131318612"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5000386147745",
+  "pid": "16165676876116",
+  "title": "Revlon Charlie Silver Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5000386147745/revlon-charlie-silver-eau-de-toilette-100ml-fix20261227.jpg",
+    "alt": "Revlon Charlie Silver Eau de Toilette 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403083379028"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3386460136754",
+  "pid": "16034726117716",
+  "title": "Rochas Man Intense Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460136754/rochas-man-intense-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Rochas Man Intense Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75643960787284"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8034097950025",
+  "pid": "16034728804692",
+  "title": "Salvatore Ferragamo F by Ferragamo Free Time Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8034097950025/salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Salvatore Ferragamo F by Ferragamo Free Time Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75643961672020"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0810912032040",
+  "pid": "16098733162836",
+  "title": "Sol de Janeiro Brazilian Bum Bum Cream 75ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912032040/sol-de-janeiro-brazilian-bum-bum-cream-75ml-fix20261227.jpg",
+    "alt": "Sol de Janeiro Brazilian Bum Bum Cream 75ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76059876655444"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6281085042275",
+  "pid": "16003381264724",
+  "title": "Surrati 1929 Collection 1 Extrait de Parfum Discovery Set 5 x 10ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6281085042275/surrati-1929-collection-1-extrait-de-parfum-discovery-set-5-x-10ml-fix20261227.jpg",
+    "alt": "Surrati 1929 Collection 1 Extrait de Parfum Discovery Set 5 x 10ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6281085042275/surrati-1929-collection-1-extrait-de-parfum-discovery-set-5-x-10ml-fix20261227-with-box.jpg",
+    "alt": "Surrati 1929 Collection 1 Extrait de Parfum Discovery Set 5 x 10ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75396060741972",
+   "gid://shopify/MediaImage/75396060774740"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060523019397",
+  "pid": "16005663654228",
+  "title": "Ted Baker Celeste Eau de Toilette 50ml Gift Set with 100ml Body Lotion",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523019397/ted-baker-celeste-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion-fix20261227-with-box.jpg",
+    "alt": "Ted Baker Celeste Eau de Toilette 50ml Gift Set with 100ml Body Lotion with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76313680249172"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060412679398",
+  "pid": "16165673828692",
+  "title": "Ted Baker Floralicious Isla Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679398/ted-baker-floralicious-isla-eau-de-toilette-100ml-fix20261227.jpg",
+    "alt": "Ted Baker Floralicious Isla Eau de Toilette 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412679398/ted-baker-floralicious-isla-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Ted Baker Floralicious Isla Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403133251924",
+   "gid://shopify/MediaImage/76403133284692"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0022548420126",
+  "pid": "16035867066708",
+  "title": "Tommy Hilfiger Impact Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548420126/tommy-hilfiger-impact-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Tommy Hilfiger Impact Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75643961573716"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0022548055373",
+  "pid": "15984912204116",
+  "title": "Tommy Hilfiger Tommy Eau de Toilette 30ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548055373/tommy-hilfiger-tommy-eau-de-toilette-30ml-fix20261227-with-box.jpg",
+    "alt": "Tommy Hilfiger Tommy Eau de Toilette 30ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75229687152980"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8011003993802",
+  "pid": "16061585260884",
+  "title": "Versace Bright Crystal Eau de Toilette 30ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003993802/versace-bright-crystal-eau-de-toilette-30ml-fix20261227-with-box.jpg",
+    "alt": "Versace Bright Crystal Eau de Toilette 30ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75864397349204"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060322952314",
+  "pid": "16162832417108",
+  "title": "Yardley Lily of the Valley Eau de Toilette 125ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952314/yardley-lily-of-the-valley-eau-de-toilette-125ml-fix20261227.jpg",
+    "alt": "Yardley Lily of the Valley Eau de Toilette 125ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76378936443220"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3423222106768",
+  "pid": "16165709971796",
+  "title": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222106768/zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml-fix20261227-with-box.jpg",
+    "alt": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403094716756"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3423222086688",
+  "pid": "16165711282516",
+  "title": "Zadig & Voltaire This Is Him! Undressed Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222086688/zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Zadig & Voltaire This Is Him! Undressed Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409098273108"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6290171074892",
+  "pid": "16142565572948",
+  "title": "Zimaya Anhaar Dune Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171074892/zimaya-anhaar-dune-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Zimaya Anhaar Dune Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76313705283924"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8414135877673",
+  "pid": "16150416425300",
+  "title": "Antonio Puig Sport Man Eau de Toilette 250ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8414135877673/antonio-puig-sport-man-eau-de-toilette-250ml-fix20261227.jpg",
+    "alt": "Antonio Puig Sport Man Eau de Toilette 250ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76313695650132"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6295199818459",
+  "pid": "16067799613780",
+  "title": "Armaf Odyssey Pink Pop Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199818459/armaf-odyssey-pink-pop-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Armaf Odyssey Pink Pop Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75864397250900"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6294015161526",
+  "pid": "15981892567380",
+  "title": "Armaf Voyage Hawaii Pour Femme Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015161526/armaf-voyage-hawaii-pour-femme-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Armaf Voyage Hawaii Pour Femme Eau de Parfum 100ml bottle"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75181344555348"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6297000324838",
+  "pid": "16152677089620",
+  "title": "Atralia Prestige Oud Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297000324838/atralia-prestige-oud-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Atralia Prestige Oud Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76354898198868"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6290360832159",
+  "pid": "16153877578068",
+  "title": "Auraa Desire Foresight Extrait de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360832159/auraa-desire-foresight-extrait-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Auraa Desire Foresight Extrait de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76314294681940"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0716170184050",
+  "pid": "16139793367380",
+  "title": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml \u2013 Almond",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170184050/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond-fix20261227.jpg",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml \u2013 Almond"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76313688015188"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3386460114332",
+  "pid": "16156697133396",
+  "title": "Boucheron Serpent Boh\u00e8me Eau de Parfum 50ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114332/boucheron-serpent-boheme-eau-de-parfum-50ml-fix20261227.jpg",
+    "alt": "Boucheron Serpent Boh\u00e8me Eau de Parfum 50ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76348411937108"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3014230021237",
+  "pid": "16163131097428",
+  "title": "Brut Original Aftershave Lotion 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3014230021237/brut-original-aftershave-lotion-100ml-fix20261227.jpg",
+    "alt": "Brut Original Aftershave Lotion 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76381757702484"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3614229829037",
+  "pid": "16037503697236",
+  "title": "Burberry My Burberry Blush Eau de Parfum 50ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614229829037/burberry-my-burberry-blush-eau-de-parfum-50ml-fix20261227.jpg",
+    "alt": "Burberry My Burberry Blush Eau de Parfum 50ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75666825019732"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3614225671371",
+  "pid": "16037506711892",
+  "title": "Calvin Klein Eternity Flame for Women Eau de Parfum 50ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614225671371/calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml-fix20261227.jpg",
+    "alt": "Calvin Klein Eternity Flame for Women Eau de Parfum 50ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75666825085268"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3380810482522",
+  "pid": "16142005469524",
+  "title": "Clarins Skin Illusion Velvet Foundation 30ml \u2013 114N Cappuccino",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482522/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino-fix20261227-with-box.jpg",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml \u2013 114N Cappuccino with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76313705775444"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3666057161537",
+  "pid": "16152677876052",
+  "title": "Clarins Tinted Oleo-Serum 30ml \u2013 02.5",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161537/clarins-tinted-oleo-serum-30ml-025-fix20261227.jpg",
+    "alt": "Clarins Tinted Oleo-Serum 30ml \u2013 02.5"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76348412264788"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0020714007058",
+  "pid": "16082697552212",
+  "title": "Clinique Antiperspirant-Deodorant Roll-On 75ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714007058/clinique-antiperspirant-deodorant-roll-on-75ml-fix20261227.jpg",
+    "alt": "Clinique Antiperspirant-Deodorant Roll-On 75ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75955446448468"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8809598452305",
+  "pid": "16119955718484",
+  "title": "COSRX Advanced Snail Hydrogel Eye Patch \u2013 60 Patches",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598452305/cosrx-advanced-snail-hydrogel-eye-patch-60-patches-fix20261227.jpg",
+    "alt": "COSRX Advanced Snail Hydrogel Eye Patch \u2013 60 Patches"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598452305/cosrx-advanced-snail-hydrogel-eye-patch-60-patches-fix20261227-with-box.jpg",
+    "alt": "COSRX Advanced Snail Hydrogel Eye Patch \u2013 60 Patches with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76193363001684",
+   "gid://shopify/MediaImage/76193363034452"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8057971184590",
+  "pid": "16160032751956",
+  "title": "Dolce & Gabbana Dolce Garden Eau de Parfum 75ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971184590/dolce-gabbana-dolce-garden-eau-de-parfum-75ml-fix20261227-with-box.jpg",
+    "alt": "Dolce & Gabbana Dolce Garden Eau de Parfum 75ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76354864251220"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0641628401789",
+  "pid": "16157555556692",
+  "title": "Elemis Dynamic Resurfacing Facial Wash 200ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628401789/elemis-dynamic-resurfacing-facial-wash-200ml-fix20261227.jpg",
+    "alt": "Elemis Dynamic Resurfacing Facial Wash 200ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76348412756308"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ }
+]
