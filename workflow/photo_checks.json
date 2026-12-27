@@ -1005,14 +1005,14 @@
  },
  "3423222108373": {
   "media": [
-   "75601864098132",
-   "75666852249940"
+   "76498133811540",
+   "75601864098132"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Main and box photos correct and clean",
-  "date": "29/11/2026",
-  "title": "Narciso Rodriguez All Of Me Eau de Parfum 30ml Gift Set with 50ml Body Lotion"
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the box erased (new main uploaded 27/12, clean)",
+  "date": "27/12/2026",
+  "title": "Narciso Rodriguez All of Me Eau de Parfum 30ml Gift Set with 50ml Body Lotion"
  },
  "3423222092528": {
   "media": [
@@ -3915,13 +3915,13 @@
  },
  "6299800203931": {
   "media": [
-   "76230439436628",
+   "76498133778772",
    "75768446288212"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Rechecked 17/12: main uploaded – correct product, clean cut-out",
-  "date": "17/12/2026",
+  "reason": "Rechecked 27/12: new main – correct product, clean cut-out; box unchanged",
+  "date": "27/12/2026",
   "title": "Louis Cardin Unique Men Eau de Parfum 100ml"
  },
  "6299800202033": {
@@ -4165,13 +4165,14 @@
  },
  "3534886898019": {
   "media": [
-   "76354898788692"
+   "76498134270292",
+   "76498134303060"
   ],
-  "date": "23/12/2026",
-  "title": "Cavalier Alor Homme Sport Eau de Parfum 100ml",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main: still a different product (Chanel Allure Homme Sport bottle), not Cavalier Alor"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main (Cavalier Alor bottle) + box – correct and clean",
+  "date": "27/12/2026",
+  "title": "Cavalier Alor Homme Sport Eau de Parfum 100ml"
  },
  "5060523017881": {
   "media": [
@@ -5163,13 +5164,13 @@
  },
  "0022548386910": {
   "media": [
-   "76230446940500",
+   "76498133582164",
    "75955446022484"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Rechecked 17/12: main uploaded – correct product, clean cut-out",
-  "date": "17/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle washed out, red mark across the bottle (new main uploaded 27/12)",
+  "date": "27/12/2026",
   "title": "DKNY Nectar Love Eau de Parfum 50ml"
  },
  "0085715950420": {
@@ -10531,13 +10532,13 @@
   "title": "Swiss Arabian Kashkha Eau de Parfum 50ml"
  },
  "3614274170429": {
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box photo in folder",
   "media": [
-   "76313684672852"
+   "76498133188948"
   ],
-  "date": "21/12/2026",
+  "verdict": "one",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main – correct product, clean cut-out",
+  "date": "27/12/2026",
   "title": "Biotherm Lait Corporel Active Recovery Body Milk 400ml"
  },
  "0085805757748": {
@@ -11153,14 +11154,14 @@
   "title": "Beauty of Joseon Glow Deep Serum Rice + Arbutin 30ml"
  },
  "8809738316986": {
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
   "media": [
    "76314295009620",
-   "76314295042388"
+   "76498133123412"
   ],
-  "date": "21/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: jar body erased – only the lid and label are left (box photo replaced 27/12, clean)",
+  "date": "27/12/2026",
   "title": "Beauty of Joseon Red Bean Refreshing Pore Mask 140ml"
  },
  "4011700907014": {
@@ -11565,12 +11566,13 @@
  },
  "0783320411946": {
   "media": [
-   "76348411576660"
+   "76498133483860",
+   "76498133516628"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "box: ghost fragment of the bottle collar beside the bottle – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main + box – correct product, clean cut-out",
+  "date": "27/12/2026",
   "title": "Bvlgari Man Glacial Essence Eau de Parfum 100ml"
  },
  "3614227748729": {
@@ -11702,12 +11704,13 @@
  },
  "3386460066075": {
   "media": [
-   "76348412133716"
+   "76498133385556",
+   "76498133418324"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "main: cap only – bottle not shown – not uploaded",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main + box – correct product, clean cut-out",
+  "date": "27/12/2026",
   "title": "Boucheron Quatre Eau de Parfum 100ml"
  },
  "3386460036405": {
@@ -12034,13 +12037,14 @@
  },
  "3616304197437": {
   "media": [
-   "76354863563092"
+   "76498134761812",
+   "76498134794580"
   ],
-  "date": "23/12/2026",
-  "title": "Davidoff Cool Water Eau de Toilette 125ml Gift Set with Aftershave Balm and Shower Gel",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main photo in folder"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main + box – correct and clean",
+  "date": "27/12/2026",
+  "title": "Davidoff Cool Water Eau de Toilette 125ml Gift Set with Aftershave Balm and Shower Gel"
  },
  "3614273924450": {
   "media": [
@@ -12055,13 +12059,14 @@
  },
  "3614273955485": {
   "media": [
-   "76354863694164"
+   "76498134991188",
+   "76498135023956"
   ],
-  "date": "23/12/2026",
-  "title": "Diesel Only The Brave Eau de Toilette 125ml Gift Set with 2 x 75ml Shower Gel",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main: cropped – only the tops of two shower-gel tubes, set not shown"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main + box – correct and clean",
+  "date": "27/12/2026",
+  "title": "Diesel Only The Brave Eau de Toilette 125ml Gift Set with 2 x 75ml Shower Gel"
  },
  "0022548427026": {
   "media": [
@@ -12195,14 +12200,14 @@
  },
  "6291106066890": {
   "media": [
-   "76354936111444",
+   "76498133713236",
    "76354936144212"
   ],
-  "date": "23/12/2026",
-  "title": "Lattafa Ana Abiyedh Eau de Parfum 60ml",
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out"
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle washed out (new main uploaded 27/12)",
+  "date": "27/12/2026",
+  "title": "Lattafa Ana Abiyedh Eau de Parfum 60ml"
  },
  "0810912031968": {
   "media": [
@@ -20473,12 +20478,13 @@
  },
  "0849017008971": {
   "media": [
+   "76498135056724",
    "76403128795476"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main – all three items, clean; box unchanged",
+  "date": "27/12/2026",
   "title": "Izod Eau de Toilette 125ml Gift Set with 15ml EDT and Body Spray"
  },
  "8052464896684": {
@@ -23006,13 +23012,13 @@
  },
  "3760294350843": {
   "media": [
-   "76409098043732",
-   "76409098076500"
+   "76498134073684",
+   "76498134106452"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "",
-  "date": "25/12/2026",
+  "reason": "Rechecked 27/12: new main + box – whole product, clean cut-out",
+  "date": "27/12/2026",
   "title": "The Woods Collection Sunrise Eau de Parfum 100ml"
  },
  "8011003996179": {
@@ -24842,11 +24848,12 @@
  },
  "0737052413174": {
   "media": [
+   "76498137121108",
    "76482797830484"
   ],
-  "verdict": "one",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Only the box photo is attached – main cut-out broken – bottle washed out, only the cap and crocodile show",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main – clean cut-out; box unchanged",
   "date": "27/12/2026",
   "title": "Lacoste Eau de Lacoste L.12.12 Blanc Eau de Toilette 100ml"
  },
@@ -25144,11 +25151,12 @@
  },
  "8436581949100": {
   "media": [
-   "76483115614548"
+   "76498135089492",
+   "76498135122260"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only one photo attached – the one attached is correct and clean",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main + box – correct and clean",
   "date": "27/12/2026",
   "title": "Pepe Jeans Celebrate For Her Eau de Parfum 80ml Gift Set with Body Lotion"
  },
@@ -25400,5 +25408,323 @@
   "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Lancôme Ô Oui Juicy Hair & Body Mist 100ml"
+ },
+ "9362014011610": {
+  "media": [
+   "76498133877076",
+   "76498133909844"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Rechecked 27/12: new main + box – whole product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Bujairami First Class Eau de Parfum 100ml"
+ },
+ "5055193553739": {
+  "media": [
+   "76498135155028",
+   "76498135187796"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Sunkissed Twist To Swirl Cleansing Balm 40g"
+ },
+ "0810876033084": {
+  "media": [
+   "76498135548244",
+   "76498135581012"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Liu Jo Classy Wild Rose Fragrance Mist 200ml"
+ },
+ "0810876033077": {
+  "media": [
+   "76498135744852",
+   "76498135777620"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Liu Jo Magnetic Peony Fragrance Mist 200ml"
+ },
+ "0810876033107": {
+  "media": [
+   "76498135908692",
+   "76498135941460"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Liu Jo Sweet Carnation Fragrance Mist 200ml"
+ },
+ "5055193542184": {
+  "media": [
+   "76498136564052",
+   "76498136596820"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: whole product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Sunkissed Hyaluronic Acid Face Serum 30ml"
+ },
+ "5055193542177": {
+  "media": [
+   "76498137416020",
+   "76498137448788"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: whole product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Sunkissed Collagen + Vitamin C Anti-Ageing Face Serum 30ml"
+ },
+ "6299800201449": {
+  "media": [
+   "76498137547092",
+   "76498137579860"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Sweet Scent Eau de Parfum 100ml"
+ },
+ "6290360598697": {
+  "media": [
+   "76498137710932"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the main photo is attached – box photo rejected: lower-left corner of the box washed out",
+  "date": "27/12/2026",
+  "title": "Maison Alhambra Vogue Rouge Eau de Parfum 100ml"
+ },
+ "6281085043678": {
+  "media": [
+   "76498137907540"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the main photo is attached – box photo rejected: bottom-right of the box washed out, ghost outlines",
+  "date": "27/12/2026",
+  "title": "Surrati Mini Collection 2 Eau de Parfum Gift Set 5 x 10ml"
+ },
+ "6291108735152": {
+  "media": [
+   "76498135286100"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Lattafa Maahir Air Freshener 300ml"
+ },
+ "6291108735169": {
+  "media": [
+   "76498135384404"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Lattafa Maahir Black Air Freshener 300ml"
+ },
+ "6291108735183": {
+  "media": [
+   "76498135449940"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Lattafa Ra'ed Luxe Air Freshener 300ml"
+ },
+ "6299800205232": {
+  "media": [
+   "76498135974228"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Chamomile Body Mist 250ml"
+ },
+ "6299800205188": {
+  "media": [
+   "76498136039764"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Cherry Blossom Body Mist 250ml"
+ },
+ "6299800201326": {
+  "media": [
+   "76498136072532"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Compassion Deodorant Roll-On 50ml"
+ },
+ "6299800201333": {
+  "media": [
+   "76498136138068"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Farrier Sports Deodorant Roll-On 50ml"
+ },
+ "6291107454399": {
+  "media": [
+   "76498136236372"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Lattafa Ana Abiyedh Air Freshener 300ml"
+ },
+ "5060565104921": {
+  "media": [
+   "76498136367444"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 4 Bond Care Shampoo 260ml"
+ },
+ "5060565105676": {
+  "media": [
+   "76498136400212"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 4B Blonde Boost Shampoo 260ml"
+ },
+ "5060565104938": {
+  "media": [
+   "76498136432980"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 5 Bond Care Conditioner 260ml"
+ },
+ "5055193544331": {
+  "media": [
+   "76498136695124"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Sunkissed Purifying Cleansing Foamer 150ml"
+ },
+ "5055193544355": {
+  "media": [
+   "76498136760660"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Sunkissed Revitalising Glow Toner 250ml"
+ },
+ "5055193550196": {
+  "media": [
+   "76498136793428"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Sunkissed Waterproof Eye Make-Up Remover 130ml"
+ },
+ "6290362348818": {
+  "media": [
+   "76498137186644"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Lattafa Fakhar Perfumed Body Mist 250ml"
+ },
+ "8809732916311": {
+  "media": [
+   "76498137219412"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Mixsoon PDRN Collagen Tinted Moisturiser 50ml – 10 Ease"
+ },
+ "5055193545659": {
+  "media": [
+   "76498137481556"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Sunkissed Under-Eye Serum 6ml"
+ },
+ "6299800201364": {
+  "media": [
+   "76498137940308"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Fickle Deodorant Roll-On 50ml"
+ },
+ "6299800204006": {
+  "media": [
+   "76498138005844"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Fressia Body Mist 250ml"
+ },
+ "9922200199913": {
+  "media": [
+   "76498138038612"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Illusion Deodorant Spray 200ml"
+ },
+ "9922200199951": {
+  "media": [
+   "76498138267988"
+  ],
+  "verdict": "one",
+  "issue": "",
+  "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
+  "date": "27/12/2026",
+  "title": "Louis Cardin Impression's Deodorant Spray 200ml"
  }
 }
