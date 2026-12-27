@@ -12111,11 +12111,11 @@
    "76354864611668",
    "76354864644436"
   ],
-  "date": "23/12/2026",
+  "date": "27/12/2026",
   "title": "Elemis Soothing Apricot Toner 200ml",
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out"
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo cut-out broken – side of the box missing"
  },
  "0849017013883": {
   "media": [
@@ -12347,11 +12347,11 @@
   "media": [
    "76354939257172"
   ],
-  "date": "23/12/2026",
+  "date": "27/12/2026",
   "title": "Elemis Superfood Glow Cleansing Butter 90ml",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main: cut-out broken – ragged white fragments on the lid"
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Photo cut-out broken – holes in the lid"
  },
  "0018084807606": {
   "media": [
@@ -12453,22 +12453,22 @@
    "76371997327700",
    "76371997360468"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – right side of the bottle erased",
   "title": "Shiseido Extra Rich Cleansing Milk 125ml",
-  "date": "23/12/2026"
+  "date": "27/12/2026"
  },
  "0729238182875": {
   "media": [
    "76371997393236",
    "76371997426004"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo cropped – bottom half of the jar and box cut off",
   "title": "Shiseido Essential Energy Hydrating Day Cream SPF20 50ml",
-  "date": "23/12/2026"
+  "date": "27/12/2026"
  },
  "8054754400595": {
   "media": [
@@ -12674,10 +12674,10 @@
    "76377049563476",
    "76377049596244"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo cut-out broken – base of the jar jagged",
+  "date": "27/12/2026",
   "title": "Elizabeth Arden Retinol + HPR Ceramide Capsules Rapid Skin Renewing Serum 30 Capsules"
  },
  "6290362162339": {
@@ -12843,30 +12843,30 @@
   "media": [
    "76377074073940"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "date": "27/12/2026",
   "title": "Isntree Aloe Soothing Gel Moisture 150ml"
  },
  "8809187049350": {
   "media": [
    "76377074106708"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – base of the bottle cut off",
+  "date": "27/12/2026",
   "title": "Isntree C-Niacin Toning Ampoule 50ml"
  },
  "8809738592236": {
   "media": [
    "76377074139476"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "date": "27/12/2026",
   "title": "Isntree Green Tea Fresh Cleanser 120ml"
  },
  "8809541190254": {
@@ -12934,20 +12934,20 @@
   "media": [
    "76377074860372"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – most of the cap missing",
+  "date": "27/12/2026",
   "title": "Isntree Green Tea Fresh Toner 200ml"
  },
  "8809686383559": {
   "media": [
    "76377074893140"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "date": "27/12/2026",
   "title": "Isntree Hyaluronic Acid Moist Cream 100ml"
  },
  "0018084037409": {
@@ -14034,10 +14034,10 @@
   "media": [
    "76377102385492"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – base of the bottle cut off",
+  "date": "27/12/2026",
   "title": "Medicube Kojic Acid Turmeric Vita Jelly Mist Serum 100ml"
  },
  "8800289467554": {
@@ -14096,10 +14096,10 @@
   "media": [
    "76377102680404"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – cap appears to be missing",
+  "date": "27/12/2026",
   "title": "Isntree Mugwort Calming Clay Mask 100ml"
  },
  "8800289474958": {
@@ -14188,10 +14188,10 @@
   "media": [
    "76377103073620"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – base of the bottle cut off",
+  "date": "27/12/2026",
   "title": "Medicube PDRN Collagen Glow Jelly Serum 30ml"
  },
  "8800289466861": {
@@ -14229,10 +14229,10 @@
    "76377103237460",
    "76377103270228"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – holes in the label",
+  "date": "27/12/2026",
   "title": "Revox B77 Just AHA Acids 30% Peeling Solution 30ml"
  },
  "5056183609306": {
@@ -14326,20 +14326,20 @@
    "76377103958356",
    "76377103991124"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – holes in the label",
+  "date": "27/12/2026",
   "title": "Revox B77 Just Salicylic Acid 2% Peeling Solution 30ml"
  },
  "5060565106949": {
   "media": [
    "76377104023892"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – holes in the label",
+  "date": "27/12/2026",
   "title": "Revox B77 Just Antioxidant Serum SPF30+ 30ml"
  },
  "8809576261226": {
@@ -14347,10 +14347,10 @@
    "76377104056660",
    "76377104089428"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main and box photos cut-out broken – pump nozzle missing",
+  "date": "27/12/2026",
   "title": "SKIN1004 Madagascar Centella Light Cleansing Oil 30ml"
  },
  "8800289478772": {
@@ -14429,10 +14429,10 @@
    "76377104580948",
    "76377104613716"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main and box photos cut-out broken – top of the lid erased",
+  "date": "27/12/2026",
   "title": "Skin Proud Face Melt Gentle Hydrating Cleansing Balm 70g"
  },
  "8809913830528": {
@@ -14533,10 +14533,10 @@
    "76377119457620",
    "76377119490388"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main and box photos cropped – base of the jar cut off",
+  "date": "27/12/2026",
   "title": "Elizabeth Arden Advanced Light Ceramide Capsules Strengthening & Refining Serum 30 Capsules"
  },
  "8906096162320": {
@@ -14663,10 +14663,10 @@
   "media": [
    "76377120375124"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "date": "27/12/2026",
   "title": "Isntree Onion Newpair Cleansing Foam 150ml"
  },
  "8800256114382": {
@@ -14703,10 +14703,10 @@
   "media": [
    "76377120506196"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – base of the bottle cut off",
+  "date": "27/12/2026",
   "title": "Isntree Onion Newpair Essence Toner 200ml"
  },
  "8806135245765": {
@@ -14723,10 +14723,10 @@
   "media": [
    "76377120670036"
   ],
-  "verdict": "one",
-  "issue": "",
-  "reason": "One good photo checked: correct product, clean cut-out (no box photo in the folder)",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – base of the jar cut off",
+  "date": "27/12/2026",
   "title": "Skin Proud Sorbet Skin Jelly Moisturiser 50ml"
  },
  "5056183609283": {
@@ -14903,10 +14903,10 @@
    "76378936705364",
    "76378936738132"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main and box photos cut-out broken – lid ragged and partly erased",
+  "date": "27/12/2026",
   "title": "Elizabeth Arden Visible Difference Refining Moisture Cream 75ml"
  },
  "6290362164449": {
@@ -16155,10 +16155,10 @@
    "76378947649876",
    "76378947682644"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – base of the bottle smeared into stripes",
+  "date": "27/12/2026",
   "title": "Revox B77 Just Argan Oil 100% 30ml"
  },
  "5060565102835": {
@@ -16340,10 +16340,10 @@
    "76378949321044",
    "76378949353812"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "23/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – base of the bottle smeared into stripes",
+  "date": "27/12/2026",
   "title": "Revox B77 Just Coenzyme Q10 Anti-Ageing Serum 30ml"
  },
  "5060565104976": {
@@ -23026,10 +23026,10 @@
   "media": [
    "76403083968852"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: single sachet shown, not 8-pad pack",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Photo cut-out broken – pads partly erased",
+  "date": "27/12/2026",
   "title": "Medicube Zero Pore Peel Pad 8 Pads"
  },
  "8809732914560": {
@@ -23056,10 +23056,10 @@
   "media": [
    "76403084132692"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – main photo rejected: bottle washed out, ghost fragments",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Photo cut-out broken – bottle ragged and partly erased",
+  "date": "27/12/2026",
   "title": "Mixsoon Galactomyces Ferment Essence 30ml"
  },
  "8809732911613": {
@@ -23106,10 +23106,10 @@
   "media": [
    "76403093799252"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – jagged side, bottom of the tube cut off",
+  "date": "27/12/2026",
   "title": "Mixsoon Bean Eye Cream 20ml"
  },
  "8435474425776": {
@@ -23352,10 +23352,10 @@
   "media": [
    "76403095765332"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "date": "27/12/2026",
   "title": "Avène Cicalfate+ Remodeling Scar Gel 40ml"
  },
  "3282770146394": {
@@ -23528,10 +23528,10 @@
   "media": [
    "76403106414932"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – box photo rejected: shows two bottles of different sizes, no box",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – top of the cap missing",
+  "date": "27/12/2026",
   "title": "Mixsoon Centella Asiatica Toner 300ml"
  },
  "8809732912214": {
@@ -23608,10 +23608,10 @@
   "media": [
    "76403106906452"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – half of the cap missing",
+  "date": "27/12/2026",
   "title": "Mixsoon Soybean Milk Serum 50ml"
  },
  "0729238143487": {
@@ -23641,10 +23641,10 @@
    "76403107135828",
    "76403107168596"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Main + with-box photos correct and clean",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – part of the cap erased",
+  "date": "27/12/2026",
   "title": "Shiseido Men Energising Moisturiser Extra Light Fluid 100ml"
  },
  "0729238143944": {
@@ -23672,10 +23672,10 @@
    "76403115458900",
    "76403115491668"
   ],
-  "verdict": "ok",
-  "issue": "",
-  "reason": "Main + with-box photos correct and clean",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo cut-out broken – part of the tube cap erased",
+  "date": "27/12/2026",
   "title": "Shiseido Men Total Revitalizer Eye Cream 15ml"
  },
  "8809732912504": {
@@ -23692,10 +23692,10 @@
   "media": [
    "76403115688276"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo cut-out broken – hole through the cap",
+  "date": "27/12/2026",
   "title": "Mixsoon Premium Centella Asiatica Serum 50ml"
  },
  "0849017016327": {
@@ -24714,10 +24714,10 @@
   "media": [
    "76420062445908"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "One good photo (main): correct product, clean cut-out; no box photo",
-  "date": "25/12/2026",
+  "verdict": "fail",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo cropped – base of the bottle cut off",
+  "date": "27/12/2026",
   "title": "St. Ives Soothing Chamomile Face Wash 200ml"
  },
  "5055193544362": {
