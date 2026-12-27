@@ -1,0 +1,908 @@
+[
+ {
+  "bc": "0085805254476",
+  "pid": "16163226812756",
+  "title": "Elizabeth Arden Green Tea Citron Freesia Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805254476/elizabeth-arden-green-tea-citron-freesia-eau-de-toilette-100ml-fix20261227.jpg",
+    "alt": "Elizabeth Arden Green Tea Citron Freesia Eau de Toilette 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76381783753044"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085805248734",
+  "pid": "16136964309332",
+  "title": "Elizabeth Arden Green Tea Lychee Lime Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml-fix20261227.jpg",
+    "alt": "Elizabeth Arden Green Tea Lychee Lime Eau de Toilette 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76226089189716"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085805199425",
+  "pid": "16136964342100",
+  "title": "Elizabeth Arden Green Tea Mimosa Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml-fix20261227.jpg",
+    "alt": "Elizabeth Arden Green Tea Mimosa Eau de Toilette 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76226089255252"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6298042001879",
+  "pid": "16040704704852",
+  "title": "French Avenue Obsidian Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "French Avenue Obsidian Eau de Parfum 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "French Avenue Obsidian Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75666853364052",
+   "gid://shopify/MediaImage/75666853396820"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085715320117",
+  "pid": "16162833957204",
+  "title": "Guess Seductive Eau de Toilette 75ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715320117/guess-seductive-eau-de-toilette-75ml-fix20261227.jpg",
+    "alt": "Guess Seductive Eau de Toilette 75ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76377050087764"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6290362163275",
+  "pid": "16040709423444",
+  "title": "Gulf Orchid Cherry Kokomo Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Gulf Orchid Cherry Kokomo Eau de Parfum 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Gulf Orchid Cherry Kokomo Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75666853429588",
+   "gid://shopify/MediaImage/75666853462356"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "8901027701036",
+  "pid": "16084616675668",
+  "title": "HRX Extreme Deodorant Body Spray 250ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701036/hrx-extreme-deodorant-body-spray-250ml-fix20261227.jpg",
+    "alt": "HRX Extreme Deodorant Body Spray 250ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75977458811220"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3355991005846",
+  "pid": "16163242574164",
+  "title": "Jacques Bogart Silver Scent Infinite Silver Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991005846/jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227.jpg",
+    "alt": "Jacques Bogart Silver Scent Infinite Silver Eau de Toilette 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991005846/jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Jacques Bogart Silver Scent Infinite Silver Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76382835507540",
+   "gid://shopify/MediaImage/76382835540308"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3355991004672",
+  "pid": "16163242672468",
+  "title": "Jacques Bogart Silver Scent Intense Eau de Toilette 200ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991004672/jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-fix20261227.jpg",
+    "alt": "Jacques Bogart Silver Scent Intense Eau de Toilette 200ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76382859788628"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6294015183061",
+  "pid": "16041537732948",
+  "title": "Jenny Glow Love Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015183061/jenny-glow-love-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Jenny Glow Love Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75700675838292"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6294015183047",
+  "pid": "16042545840468",
+  "title": "Jenny Glow Pretty Little Notes Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015183047/jenny-glow-pretty-little-notes-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Jenny Glow Pretty Little Notes Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75700676526420"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3474636476602",
+  "pid": "15981460390228",
+  "title": "L'Or\u00e9al Professionnel Infinium Pure Strong Hairspray 300ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3474636476602/loreal-professionnel-infinium-pure-strong-hairspray-300ml-fix20261227.jpg",
+    "alt": "L'Or\u00e9al Professionnel Infinium Pure Strong Hairspray 300ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75181344096596"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "7640171199719",
+  "pid": "16024140480852",
+  "title": "Lalique Soleil Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171199719/lalique-soleil-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Lalique Soleil Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75610829521236"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6299800200794",
+  "pid": "16163277242708",
+  "title": "Louis Cardin Ferocious Rosse Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200794/louis-cardin-ferocious-rosse-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Louis Cardin Ferocious Rosse Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76381780738388"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6299800202675",
+  "pid": "16049080566100",
+  "title": "Louis Cardin Reem Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Louis Cardin Reem Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75753074590036"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6299800202620",
+  "pid": "16163274981716",
+  "title": "Louis Cardin Sama Al Emarat Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202620/louis-cardin-sama-al-emarat-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Louis Cardin Sama Al Emarat Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76381781360980"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6299800202262",
+  "pid": "16049835311444",
+  "title": "Louis Cardin Signature Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Louis Cardin Signature Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75760001876308"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291108736319",
+  "pid": "15989268119892",
+  "title": "Maison Alhambra Smoky Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108736319/maison-alhambra-smoky-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Maison Alhambra Smoky Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75316360380756"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3595471024718",
+  "pid": "16027002831188",
+  "title": "Mercedes-Benz Eau de Toilette 120ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471024718/mercedes-benz-eau-de-toilette-120ml-fix20261227-with-box.jpg",
+    "alt": "Mercedes-Benz Eau de Toilette 120ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75594696065364"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5030805002621",
+  "pid": "16091602583892",
+  "title": "Molton Brown Heavenly Gingerlily Body Lotion 300ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805002621/molton-brown-heavenly-gingerlily-body-lotion-300ml-fix20261227.jpg",
+    "alt": "Molton Brown Heavenly Gingerlily Body Lotion 300ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75999825264980"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5030805003000",
+  "pid": "16092807922004",
+  "title": "Molton Brown Pink Pepperpod Nourishing Body Lotion 300ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003000/molton-brown-pink-pepperpod-nourishing-body-lotion-300ml-fix20261227.jpg",
+    "alt": "Molton Brown Pink Pepperpod Nourishing Body Lotion 300ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76046155514196"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3386460143288",
+  "pid": "16165650727252",
+  "title": "Mont Blanc Patchouli Ink Eau de Parfum 125ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460143288/mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261227.jpg",
+    "alt": "Mont Blanc Patchouli Ink Eau de Parfum 125ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409052660052"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3760260451642",
+  "pid": "16162862399828",
+  "title": "Montale Chocolate Greedy Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260451642/montale-chocolate-greedy-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Montale Chocolate Greedy Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76377078268244"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3760260451550",
+  "pid": "16165648662868",
+  "title": "Montale Rose Night Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260451550/montale-rose-night-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Montale Rose Night Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403129319764"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3760260453332",
+  "pid": "16165648728404",
+  "title": "Montale Soleil de Capri Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260453332/montale-soleil-de-capri-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Montale Soleil de Capri Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403129385300"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3760260453509",
+  "pid": "16165650334036",
+  "title": "Montale Vanilla Extasy Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260453509/montale-vanilla-extasy-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Montale Vanilla Extasy Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403130532180"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105873796",
+  "pid": "16165654593876",
+  "title": "Orchid Magnificent Night Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105873796/orchid-magnificent-night-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Magnificent Night Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403071058260"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105873802",
+  "pid": "16165650530644",
+  "title": "Orchid Oceania Aqua The Collection Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105873802/orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Oceania Aqua The Collection Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409055805780"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105874229",
+  "pid": "16165660295508",
+  "title": "Orchid Rotana Gharam Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874229/orchid-rotana-gharam-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Orchid Rotana Gharam Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76409056231764"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105874311",
+  "pid": "16165662425428",
+  "title": "Orchid Victorious Pour Femme Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874311/orchid-victorious-pour-femme-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Orchid Victorious Pour Femme Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403114836308"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6291105874328",
+  "pid": "16165662458196",
+  "title": "Orchid Victorious Pour Homme Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874328/orchid-victorious-pour-homme-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Orchid Victorious Pour Homme Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403114901844"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0085715003515",
+  "pid": "16165661081940",
+  "title": "Oscar de la Renta Esprit d'Oscar Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715003515/oscar-de-la-renta-esprit-doscar-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Oscar de la Renta Esprit d'Oscar Eau de Parfum 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403088097620"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3349668528745",
+  "pid": "16095289409876",
+  "title": "Paco Rabanne Olympea Deodorant Spray 150ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668528745/paco-rabanne-olympea-deodorant-spray-150ml-fix20261227.jpg",
+    "alt": "Paco Rabanne Olympea Deodorant Spray 150ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76046158004564"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3386469115507",
+  "pid": "16165662490964",
+  "title": "Paul Smith Women Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386469115507/paul-smith-women-eau-de-parfum-100ml-fix20261227.jpg",
+    "alt": "Paul Smith Women Eau de Parfum 100ml"
+   },
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386469115507/paul-smith-women-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Paul Smith Women Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403114967380",
+   "gid://shopify/MediaImage/76403115000148"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0679602233620",
+  "pid": "16095290786132",
+  "title": "Police Frozen Deodorant Spray 200ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602233620/police-frozen-deodorant-spray-200ml-fix20261227.jpg",
+    "alt": "Police Frozen Deodorant Spray 200ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76046158102868"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0679602503129",
+  "pid": "16095291900244",
+  "title": "Police Miss Bouquet Deodorant Spray 200ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602503129/police-miss-bouquet-deodorant-spray-200ml-fix20261227.jpg",
+    "alt": "Police Miss Bouquet Deodorant Spray 200ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76046164558164"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0679602591010",
+  "pid": "16032099270996",
+  "title": "Police Silver Allure Eau de Toilette 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602591010/police-silver-allure-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+    "alt": "Police Silver Allure Eau de Toilette 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75643961049428"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "6297001571330",
+  "pid": "16032100548948",
+  "title": "Rayhaan Aquatica Eau de Parfum 100ml",
+  "add": [
+   {
+    "kind": "box",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+    "alt": "Rayhaan Aquatica Eau de Parfum 100ml with box"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75666838258004"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "0810912039568",
+  "pid": "16165672288596",
+  "title": "Sol de Janeiro Cheirosa '40 Jelly Perfume Balm 4g",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912039568/sol-de-janeiro-cheirosa-40-jelly-perfume-balm-4g-fix20261227.jpg",
+    "alt": "Sol de Janeiro Cheirosa '40 Jelly Perfume Balm 4g"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76403132236116"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060412678865",
+  "pid": "15988611776852",
+  "title": "Ted Baker Fusion Pink Bloom Body & Hair Mist 200ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412678865/ted-baker-fusion-pink-bloom-body-hair-mist-200ml-fix20261227.jpg",
+    "alt": "Ted Baker Fusion Pink Bloom Body & Hair Mist 200ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75316381679956"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "3614273919982",
+  "pid": "16061585391956",
+  "title": "Viktor & Rolf Good Fortune Elixir Intense Eau de Parfum 90ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml-fix20261227.jpg",
+    "alt": "Viktor & Rolf Good Fortune Elixir Intense Eau de Parfum 90ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/75864414519636"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060322952260",
+  "pid": "16102947914068",
+  "title": "Yardley English Lavender Body Lotion 250ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952260/yardley-english-lavender-body-lotion-250ml-fix20261227.jpg",
+    "alt": "Yardley English Lavender Body Lotion 250ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76084837351764"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060322952291",
+  "pid": "16102947979604",
+  "title": "Yardley English Lavender Body Spray 75ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952291/yardley-english-lavender-body-spray-75ml-fix20261227.jpg",
+    "alt": "Yardley English Lavender Body Spray 75ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76084837384532"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060322954769",
+  "pid": "16102951125332",
+  "title": "Yardley English Rose Body Wash 250ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322954769/yardley-english-rose-body-wash-250ml-fix20261227.jpg",
+    "alt": "Yardley English Rose Body Wash 250ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76084837482836"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060322953908",
+  "pid": "16102951158100",
+  "title": "Yardley English Rose Fragrance Mist 200ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322953908/yardley-english-rose-fragrance-mist-200ml-fix20261227.jpg",
+    "alt": "Yardley English Rose Fragrance Mist 200ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76084837515604"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5056179303492",
+  "pid": "16136487338324",
+  "title": "Yardley Gardenia & Coconut Milk Botanical Hand Wash 500ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179303492/yardley-gardenia-coconut-milk-botanical-hand-wash-500ml-fix20261227.jpg",
+    "alt": "Yardley Gardenia & Coconut Milk Botanical Hand Wash 500ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76226089845076"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5060322952406",
+  "pid": "16136964669780",
+  "title": "Yardley Lily of the Valley Body Spray 75ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952406/yardley-lily-of-the-valley-body-spray-75ml-fix20261227.jpg",
+    "alt": "Yardley Lily of the Valley Body Spray 75ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76226089877844"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5056179305212",
+  "pid": "16139501338964",
+  "title": "Yardley Scentz 4 Me Full Of Zest Fragranced Body Mist 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305212/yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml-fix20261227.jpg",
+    "alt": "Yardley Scentz 4 Me Full Of Zest Fragranced Body Mist 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76246102212948"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ },
+ {
+  "bc": "5056179305236",
+  "pid": "16139793400148",
+  "title": "Yardley Scentz 4 Me Passionate Pear Fragranced Body Mist 100ml",
+  "add": [
+   {
+    "kind": "main",
+    "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305236/yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml-fix20261227.jpg",
+    "alt": "Yardley Scentz 4 Me Passionate Pear Fragranced Body Mist 100ml"
+   }
+  ],
+  "remove": [
+   "gid://shopify/MediaImage/76246101426516"
+  ],
+  "rej": {},
+  "missing": [],
+  "problems": []
+ }
+]
