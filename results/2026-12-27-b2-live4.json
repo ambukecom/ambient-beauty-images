@@ -1,0 +1,825 @@
+{
+  "job_id": "2026-12-27-b2-live4",
+  "items": [
+    {
+      "barcode": "0085805254476",
+      "slug": "elizabeth-arden-green-tea-citron-freesia-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805254476/elizabeth-arden-green-tea-citron-freesia-eau-de-toilette-100ml-fix20261227.jpg",
+          "path": "images/0085805254476/elizabeth-arden-green-tea-citron-freesia-eau-de-toilette-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805248734",
+      "slug": "elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml-fix20261227.jpg",
+          "path": "images/0085805248734/elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805199425",
+      "slug": "elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml-fix20261227.jpg",
+          "path": "images/0085805199425/elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298042001879",
+      "slug": "french-avenue-obsidian-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6298042001879/french-avenue-obsidian-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715320117",
+      "slug": "guess-seductive-eau-de-toilette-75ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.63,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715320117/guess-seductive-eau-de-toilette-75ml-fix20261227.jpg",
+          "path": "images/0085715320117/guess-seductive-eau-de-toilette-75ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362163275",
+      "slug": "gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6290362163275/gulf-orchid-cherry-kokomo-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8901027701036",
+      "slug": "hrx-extreme-deodorant-body-spray-250ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8901027701036/hrx-extreme-deodorant-body-spray-250ml-fix20261227.jpg",
+          "path": "images/8901027701036/hrx-extreme-deodorant-body-spray-250ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3355991005846",
+      "slug": "jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991005846/jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227.jpg",
+          "path": "images/3355991005846/jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991005846/jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/3355991005846/jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3355991004672",
+      "slug": "jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3355991004672/jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-fix20261227.jpg",
+          "path": "images/3355991004672/jacques-bogart-silver-scent-intense-eau-de-toilette-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015183061",
+      "slug": "jenny-glow-love-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015183061/jenny-glow-love-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6294015183061/jenny-glow-love-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015183047",
+      "slug": "jenny-glow-pretty-little-notes-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015183047/jenny-glow-pretty-little-notes-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6294015183047/jenny-glow-pretty-little-notes-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3474636476602",
+      "slug": "loreal-professionnel-infinium-pure-strong-hairspray-300ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3474636476602/loreal-professionnel-infinium-pure-strong-hairspray-300ml-fix20261227.jpg",
+          "path": "images/3474636476602/loreal-professionnel-infinium-pure-strong-hairspray-300ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171199719",
+      "slug": "lalique-soleil-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171199719/lalique-soleil-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/7640171199719/lalique-soleil-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800200794",
+      "slug": "louis-cardin-ferocious-rosse-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.61,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800200794/louis-cardin-ferocious-rosse-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6299800200794/louis-cardin-ferocious-rosse-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202675",
+      "slug": "louis-cardin-reem-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6299800202675/louis-cardin-reem-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202620",
+      "slug": "louis-cardin-sama-al-emarat-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202620/louis-cardin-sama-al-emarat-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6299800202620/louis-cardin-sama-al-emarat-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800202262",
+      "slug": "louis-cardin-signature-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6299800202262/louis-cardin-signature-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108736319",
+      "slug": "maison-alhambra-smoky-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108736319/maison-alhambra-smoky-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6291108736319/maison-alhambra-smoky-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3595471024718",
+      "slug": "mercedes-benz-eau-de-toilette-120ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471024718/mercedes-benz-eau-de-toilette-120ml-fix20261227-with-box.jpg",
+          "path": "images/3595471024718/mercedes-benz-eau-de-toilette-120ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5030805002621",
+      "slug": "molton-brown-heavenly-gingerlily-body-lotion-300ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805002621/molton-brown-heavenly-gingerlily-body-lotion-300ml-fix20261227.jpg",
+          "path": "images/5030805002621/molton-brown-heavenly-gingerlily-body-lotion-300ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5030805003000",
+      "slug": "molton-brown-pink-pepperpod-nourishing-body-lotion-300ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805003000/molton-brown-pink-pepperpod-nourishing-body-lotion-300ml-fix20261227.jpg",
+          "path": "images/5030805003000/molton-brown-pink-pepperpod-nourishing-body-lotion-300ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460143288",
+      "slug": "mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460143288/mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261227.jpg",
+          "path": "images/3386460143288/mont-blanc-patchouli-ink-eau-de-parfum-125ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3760260451642",
+      "slug": "montale-chocolate-greedy-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260451642/montale-chocolate-greedy-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/3760260451642/montale-chocolate-greedy-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3760260451550",
+      "slug": "montale-rose-night-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260451550/montale-rose-night-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/3760260451550/montale-rose-night-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3760260453332",
+      "slug": "montale-soleil-de-capri-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260453332/montale-soleil-de-capri-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/3760260453332/montale-soleil-de-capri-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3760260453509",
+      "slug": "montale-vanilla-extasy-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760260453509/montale-vanilla-extasy-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/3760260453509/montale-vanilla-extasy-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291105873796",
+      "slug": "orchid-magnificent-night-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105873796/orchid-magnificent-night-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6291105873796/orchid-magnificent-night-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291105873802",
+      "slug": "orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105873802/orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6291105873802/orchid-oceania-aqua-the-collection-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291105874229",
+      "slug": "orchid-rotana-gharam-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874229/orchid-rotana-gharam-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6291105874229/orchid-rotana-gharam-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291105874311",
+      "slug": "orchid-victorious-pour-femme-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874311/orchid-victorious-pour-femme-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6291105874311/orchid-victorious-pour-femme-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291105874328",
+      "slug": "orchid-victorious-pour-homme-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291105874328/orchid-victorious-pour-homme-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6291105874328/orchid-victorious-pour-homme-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715003515",
+      "slug": "oscar-de-la-renta-esprit-doscar-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715003515/oscar-de-la-renta-esprit-doscar-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/0085715003515/oscar-de-la-renta-esprit-doscar-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3349668528745",
+      "slug": "paco-rabanne-olympea-deodorant-spray-150ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668528745/paco-rabanne-olympea-deodorant-spray-150ml-fix20261227.jpg",
+          "path": "images/3349668528745/paco-rabanne-olympea-deodorant-spray-150ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386469115507",
+      "slug": "paul-smith-women-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386469115507/paul-smith-women-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/3386469115507/paul-smith-women-eau-de-parfum-100ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386469115507/paul-smith-women-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/3386469115507/paul-smith-women-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602233620",
+      "slug": "police-frozen-deodorant-spray-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602233620/police-frozen-deodorant-spray-200ml-fix20261227.jpg",
+          "path": "images/0679602233620/police-frozen-deodorant-spray-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602503129",
+      "slug": "police-miss-bouquet-deodorant-spray-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602503129/police-miss-bouquet-deodorant-spray-200ml-fix20261227.jpg",
+          "path": "images/0679602503129/police-miss-bouquet-deodorant-spray-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602591010",
+      "slug": "police-silver-allure-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602591010/police-silver-allure-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/0679602591010/police-silver-allure-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6297001571330",
+      "slug": "rayhaan-aquatica-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6297001571330/rayhaan-aquatica-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810912039568",
+      "slug": "sol-de-janeiro-cheirosa-40-jelly-perfume-balm-4g-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.88,
+          "product_share_of_source": 0.67,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912039568/sol-de-janeiro-cheirosa-40-jelly-perfume-balm-4g-fix20261227.jpg",
+          "path": "images/0810912039568/sol-de-janeiro-cheirosa-40-jelly-perfume-balm-4g-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060412678865",
+      "slug": "ted-baker-fusion-pink-bloom-body-hair-mist-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060412678865/ted-baker-fusion-pink-bloom-body-hair-mist-200ml-fix20261227.jpg",
+          "path": "images/5060412678865/ted-baker-fusion-pink-bloom-body-hair-mist-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273919982",
+      "slug": "viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml-fix20261227.jpg",
+          "path": "images/3614273919982/viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322952260",
+      "slug": "yardley-english-lavender-body-lotion-250ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952260/yardley-english-lavender-body-lotion-250ml-fix20261227.jpg",
+          "path": "images/5060322952260/yardley-english-lavender-body-lotion-250ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322952291",
+      "slug": "yardley-english-lavender-body-spray-75ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952291/yardley-english-lavender-body-spray-75ml-fix20261227.jpg",
+          "path": "images/5060322952291/yardley-english-lavender-body-spray-75ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322954769",
+      "slug": "yardley-english-rose-body-wash-250ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322954769/yardley-english-rose-body-wash-250ml-fix20261227.jpg",
+          "path": "images/5060322954769/yardley-english-rose-body-wash-250ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322953908",
+      "slug": "yardley-english-rose-fragrance-mist-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322953908/yardley-english-rose-fragrance-mist-200ml-fix20261227.jpg",
+          "path": "images/5060322953908/yardley-english-rose-fragrance-mist-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179303492",
+      "slug": "yardley-gardenia-coconut-milk-botanical-hand-wash-500ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179303492/yardley-gardenia-coconut-milk-botanical-hand-wash-500ml-fix20261227.jpg",
+          "path": "images/5056179303492/yardley-gardenia-coconut-milk-botanical-hand-wash-500ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060322952406",
+      "slug": "yardley-lily-of-the-valley-body-spray-75ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060322952406/yardley-lily-of-the-valley-body-spray-75ml-fix20261227.jpg",
+          "path": "images/5060322952406/yardley-lily-of-the-valley-body-spray-75ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179305212",
+      "slug": "yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305212/yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml-fix20261227.jpg",
+          "path": "images/5056179305212/yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5056179305236",
+      "slug": "yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179305236/yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml-fix20261227.jpg",
+          "path": "images/5056179305236/yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
