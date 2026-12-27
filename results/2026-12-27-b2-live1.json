@@ -1,0 +1,843 @@
+{
+  "job_id": "2026-12-27-b2-live1",
+  "items": [
+    {
+      "barcode": "3386460149211",
+      "slug": "lacoste-l1212-rose-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.54,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460149211/lacoste-l1212-rose-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/3386460149211/lacoste-l1212-rose-eau-de-parfum-100ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460149211/lacoste-l1212-rose-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/3386460149211/lacoste-l1212-rose-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003100033",
+      "slug": "moschino-toujours-glamour-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003100033/moschino-toujours-glamour-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/8011003100033/moschino-toujours-glamour-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370180760",
+      "slug": "nina-ricci-nina-eau-de-toilette-80ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370180760/nina-ricci-nina-eau-de-toilette-80ml-fix20261227-with-box.jpg",
+          "path": "images/3137370180760/nina-ricci-nina-eau-de-toilette-80ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370363125",
+      "slug": "nina-ricci-nina-rouge-crush-eau-de-parfum-30ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370363125/nina-ricci-nina-rouge-crush-eau-de-parfum-30ml-fix20261227-with-box.jpg",
+          "path": "images/3137370363125/nina-ricci-nina-rouge-crush-eau-de-parfum-30ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017638",
+      "slug": "ted-baker-polly-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-fix20261227.jpg",
+          "path": "images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.11,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/5060523017638/ted-baker-polly-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3587925403330",
+      "slug": "prime-collection-madawi-al-lail-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3587925403330/prime-collection-madawi-al-lail-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/3587925403330/prime-collection-madawi-al-lail-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295124047138",
+      "slug": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227.jpg",
+          "path": "images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227-with-box.jpg",
+          "path": "images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715167507",
+      "slug": "abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.7,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715167507/abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/0085715167507/abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616305447241",
+      "slug": "adidas-vibes-get-comfy-eau-de-parfum-50ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305447241/adidas-vibes-get-comfy-eau-de-parfum-50ml-fix20261227-with-box.jpg",
+          "path": "images/3616305447241/adidas-vibes-get-comfy-eau-de-parfum-50ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290360616230",
+      "slug": "ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.68,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360616230/ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml-fix20261227-with-box.jpg",
+          "path": "images/6290360616230/ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0840881132038",
+      "slug": "andrew-hilfiger-scottish-antique-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0840881132038/andrew-hilfiger-scottish-antique-eau-de-toilette-100ml-fix20261227.jpg",
+          "path": "images/0840881132038/andrew-hilfiger-scottish-antique-eau-de-toilette-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8058045426707",
+      "slug": "angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8058045426707/angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/8058045426707/angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061982105",
+      "slug": "antonio-banderas-blue-seduction-for-women-eau-de-toilette-80ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.44,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061982105/antonio-banderas-blue-seduction-for-women-eau-de-toilette-80ml-fix20261227-with-box.jpg",
+          "path": "images/8411061982105/antonio-banderas-blue-seduction-for-women-eau-de-toilette-80ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015102253",
+      "slug": "armaf-la-rosa-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.44,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015102253/armaf-la-rosa-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6294015102253/armaf-la-rosa-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0850051296019",
+      "slug": "atralia-amazonas-solstice-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.99,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850051296019/atralia-amazonas-solstice-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/0850051296019/atralia-amazonas-solstice-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084875896",
+      "slug": "aveda-light-elements-texturizing-creme-75ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.87,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084875896/aveda-light-elements-texturizing-creme-75ml-fix20261227.jpg",
+          "path": "images/0018084875896/aveda-light-elements-texturizing-creme-75ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809954941498",
+      "slug": "beauty-of-joseon-dynasty-cream-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809954941498/beauty-of-joseon-dynasty-cream-100ml-fix20261227.jpg",
+          "path": "images/8809954941498/beauty-of-joseon-dynasty-cream-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809738312728",
+      "slug": "beauty-of-joseon-glow-deep-serum-rice-arbutin-30ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738312728/beauty-of-joseon-glow-deep-serum-rice-arbutin-30ml-fix20261227.jpg",
+          "path": "images/8809738312728/beauty-of-joseon-glow-deep-serum-rice-arbutin-30ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809968130123",
+      "slug": "beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809968130123/beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml-fix20261227.jpg",
+          "path": "images/8809968130123/beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809738316986",
+      "slug": "beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738316986/beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227.jpg",
+          "path": "images/8809738316986/beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273393546",
+      "slug": "biotherm-aquasource-cica-nutri-cream-50ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273393546/biotherm-aquasource-cica-nutri-cream-50ml-fix20261227.jpg",
+          "path": "images/3614273393546/biotherm-aquasource-cica-nutri-cream-50ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3605540569542",
+      "slug": "biotherm-beurre-de-levres-lip-balm-13ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3605540569542/biotherm-beurre-de-levres-lip-balm-13ml-fix20261227.jpg",
+          "path": "images/3605540569542/biotherm-beurre-de-levres-lip-balm-13ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346630856",
+      "slug": "britney-spears-island-fantasy-body-mist-235ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346630856/britney-spears-island-fantasy-body-mist-235ml-fix20261227.jpg",
+          "path": "images/0719346630856/britney-spears-island-fantasy-body-mist-235ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614226905062",
+      "slug": "burberry-brit-for-her-eau-de-parfum-50ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.88,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905062/burberry-brit-for-her-eau-de-parfum-50ml-fix20261227-with-box.jpg",
+          "path": "images/3614226905062/burberry-brit-for-her-eau-de-parfum-50ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614226905758",
+      "slug": "burberry-for-men-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.93,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905758/burberry-for-men-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/3614226905758/burberry-for-men-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0088300606504",
+      "slug": "calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300606504/calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261227-with-box.jpg",
+          "path": "images/0088300606504/calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061746196",
+      "slug": "carolina-herrera-ch-men-sport-eau-de-toilette-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.87,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061746196/carolina-herrera-ch-men-sport-eau-de-toilette-100ml-fix20261227-with-box.jpg",
+          "path": "images/8411061746196/carolina-herrera-ch-men-sport-eau-de-toilette-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3380810378818",
+      "slug": "clarins-purifying-toning-lotion-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810378818/clarins-purifying-toning-lotion-200ml-fix20261227.jpg",
+          "path": "images/3380810378818/clarins-purifying-toning-lotion-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3666057161568",
+      "slug": "clarins-tinted-oleo-serum-30ml-05-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3666057161568/clarins-tinted-oleo-serum-30ml-05-fix20261227.jpg",
+          "path": "images/3666057161568/clarins-tinted-oleo-serum-30ml-05-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0020714170479",
+      "slug": "clinique-happy-heart-eau-de-parfum-50ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714170479/clinique-happy-heart-eau-de-parfum-50ml-fix20261227-with-box.jpg",
+          "path": "images/0020714170479/clinique-happy-heart-eau-de-parfum-50ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8809598453630",
+      "slug": "cosrx-full-fit-propolis-honey-overnight-mask-60ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809598453630/cosrx-full-fit-propolis-honey-overnight-mask-60ml-fix20261227.jpg",
+          "path": "images/8809598453630/cosrx-full-fit-propolis-honey-overnight-mask-60ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715950529",
+      "slug": "dkny-be-delicious-golden-delicious-body-mist-250ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950529/dkny-be-delicious-golden-delicious-body-mist-250ml-fix20261227.jpg",
+          "path": "images/0085715950529/dkny-be-delicious-golden-delicious-body-mist-250ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715950697",
+      "slug": "dkny-be-delicious-lime-mojito-body-mist-250ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950697/dkny-be-delicious-lime-mojito-body-mist-250ml-fix20261227.jpg",
+          "path": "images/0085715950697/dkny-be-delicious-lime-mojito-body-mist-250ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715950680",
+      "slug": "dkny-be-delicious-mai-tai-body-mist-250ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715950680/dkny-be-delicious-mai-tai-body-mist-250ml-fix20261227.jpg",
+          "path": "images/0085715950680/dkny-be-delicious-mai-tai-body-mist-250ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8054754403527",
+      "slug": "dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.87,
+          "product_share_of_source": 0.72,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8054754403527/dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261227.jpg",
+          "path": "images/8054754403527/dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8057971183579",
+      "slug": "dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-fix20261227.jpg",
+          "path": "images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-fix20261227-with-box.jpg",
+          "path": "images/8057971183579/dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423473987956",
+      "slug": "elie-saab-essence-no-4-oud-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423473987956/elie-saab-essence-no-4-oud-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/3423473987956/elie-saab-essence-no-4-oud-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640233341070",
+      "slug": "elie-saab-girl-of-now-lovely-eau-de-parfum-90ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233341070/elie-saab-girl-of-now-lovely-eau-de-parfum-90ml-fix20261227-with-box.jpg",
+          "path": "images/7640233341070/elie-saab-girl-of-now-lovely-eau-de-parfum-90ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640233342466",
+      "slug": "elie-saab-girl-of-now-rose-petal-eau-de-parfum-90ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.54,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233342466/elie-saab-girl-of-now-rose-petal-eau-de-parfum-90ml-fix20261227-with-box.jpg",
+          "path": "images/7640233342466/elie-saab-girl-of-now-rose-petal-eau-de-parfum-90ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805378622",
+      "slug": "elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805378622/elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml-fix20261227-with-box.jpg",
+          "path": "images/0085805378622/elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805055097",
+      "slug": "elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805055097/elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml-fix20261227.jpg",
+          "path": "images/0085805055097/elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805132026",
+      "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805132026/elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml-fix20261227.jpg",
+          "path": "images/0085805132026/elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805066925",
+      "slug": "elizabeth-arden-green-tea-shower-gel-500ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805066925/elizabeth-arden-green-tea-shower-gel-500ml-fix20261227.jpg",
+          "path": "images/0085805066925/elizabeth-arden-green-tea-shower-gel-500ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805255824",
+      "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261227.jpg",
+          "path": "images/0085805255824/elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015151701",
+      "slug": "flavia-blackart-rouge-intense-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015151701/flavia-blackart-rouge-intense-eau-de-parfum-100ml-fix20261227.jpg",
+          "path": "images/6294015151701/flavia-blackart-rouge-intense-eau-de-parfum-100ml-fix20261227.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0849017015566",
+      "slug": "ford-mustang-legacy-eau-de-toilette-gift-set-4-x-20ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.2,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017015566/ford-mustang-legacy-eau-de-toilette-gift-set-4-x-20ml-fix20261227-with-box.jpg",
+          "path": "images/0849017015566/ford-mustang-legacy-eau-de-toilette-gift-set-4-x-20ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516641926328",
+      "slug": "franck-olivier-one-kiss-eau-de-parfum-75ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516641926328/franck-olivier-one-kiss-eau-de-parfum-75ml-fix20261227.jpg",
+          "path": "images/3516641926328/franck-olivier-one-kiss-eau-de-parfum-75ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516641926328/franck-olivier-one-kiss-eau-de-parfum-75ml-fix20261227-with-box.jpg",
+          "path": "images/3516641926328/franck-olivier-one-kiss-eau-de-parfum-75ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3516640725328",
+      "slug": "franck-olivier-passion-extreme-eau-de-parfum-75ml-fix20261227",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516640725328/franck-olivier-passion-extreme-eau-de-parfum-75ml-fix20261227.jpg",
+          "path": "images/3516640725328/franck-olivier-passion-extreme-eau-de-parfum-75ml-fix20261227.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3516640725328/franck-olivier-passion-extreme-eau-de-parfum-75ml-fix20261227-with-box.jpg",
+          "path": "images/3516640725328/franck-olivier-passion-extreme-eau-de-parfum-75ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108322093",
+      "slug": "french-avenue-divin-aoud-eau-de-parfum-100ml-fix20261227",
+      "images": {
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108322093/french-avenue-divin-aoud-eau-de-parfum-100ml-fix20261227-with-box.jpg",
+          "path": "images/6291108322093/french-avenue-divin-aoud-eau-de-parfum-100ml-fix20261227-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
