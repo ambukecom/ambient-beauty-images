@@ -12109,13 +12109,13 @@
  "0641628401888": {
   "media": [
    "76354864611668",
-   "76354864644436"
+   "76482798518612"
   ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
-  "title": "Elemis Soothing Apricot Toner 200ml",
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo cut-out broken – side of the box missing"
+  "title": "Elemis Soothing Apricot Toner 200ml"
  },
  "0849017013883": {
   "media": [
@@ -12345,13 +12345,14 @@
  },
  "0641628601233": {
   "media": [
-   "76354939257172"
+   "76354939257172",
+   "76482798616916"
   ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
-  "title": "Elemis Superfood Glow Cleansing Butter 90ml",
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Photo cut-out broken – holes in the lid"
+  "title": "Elemis Superfood Glow Cleansing Butter 90ml"
  },
  "0018084807606": {
   "media": [
@@ -12450,25 +12451,25 @@
  },
  "0729238145306": {
   "media": [
-   "76371997327700",
-   "76371997360468"
+   "76371997360468",
+   "76482803368276"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – right side of the bottle erased",
-  "title": "Shiseido Extra Rich Cleansing Milk 125ml",
-  "date": "27/12/2026"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Shiseido Extra Rich Cleansing Milk 125ml"
  },
  "0729238182875": {
   "media": [
    "76371997393236",
-   "76371997426004"
+   "76482804056404"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Box photo cropped – bottom half of the jar and box cut off",
-  "title": "Shiseido Essential Energy Hydrating Day Cream SPF20 50ml",
-  "date": "27/12/2026"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Shiseido Essential Energy Hydrating Day Cream SPF20 50ml"
  },
  "8054754400595": {
   "media": [
@@ -12672,11 +12673,11 @@
  "0085805525262": {
   "media": [
    "76377049563476",
-   "76377049596244"
+   "76482798649684"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo cut-out broken – base of the jar jagged",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Elizabeth Arden Retinol + HPR Ceramide Capsules Rapid Skin Renewing Serum 30 Capsules"
  },
@@ -12736,12 +12737,13 @@
  },
  "5050456006076": {
   "media": [
-   "76377050284372"
+   "76377050284372",
+   "76482798092628"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "no box photo in the folder",
-  "date": "23/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
   "title": "Ghost The Fragrance Eau de Toilette 30ml Gift Set with Scented Candle"
  },
  "3274872451148": {
@@ -12841,31 +12843,31 @@
  },
  "8809236798093": {
   "media": [
-   "76377074073940"
+   "76482803761492"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Aloe Soothing Gel Moisture 150ml"
  },
  "8809187049350": {
   "media": [
-   "76377074106708"
+   "76482803794260"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – base of the bottle cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree C-Niacin Toning Ampoule 50ml"
  },
  "8809738592236": {
   "media": [
-   "76377074139476"
+   "76482803859796"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Green Tea Fresh Cleanser 120ml"
  },
@@ -12932,21 +12934,21 @@
  },
  "8809541190421": {
   "media": [
-   "76377074860372"
+   "76482798747988"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – most of the cap missing",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Green Tea Fresh Toner 200ml"
  },
  "8809686383559": {
   "media": [
-   "76377074893140"
+   "76482803892564"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Hyaluronic Acid Moist Cream 100ml"
  },
@@ -14032,11 +14034,11 @@
  },
  "8800289479458": {
   "media": [
-   "76377102385492"
+   "76482803990868"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – base of the bottle cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Medicube Kojic Acid Turmeric Vita Jelly Mist Serum 100ml"
  },
@@ -14094,11 +14096,11 @@
  },
  "8809800940200": {
   "media": [
-   "76377102680404"
+   "76482798813524"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – cap appears to be missing",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Mugwort Calming Clay Mask 100ml"
  },
@@ -14186,11 +14188,11 @@
  },
  "8800289479496": {
   "media": [
-   "76377103073620"
+   "76482804023636"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – base of the bottle cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Medicube PDRN Collagen Glow Jelly Serum 30ml"
  },
@@ -14226,12 +14228,12 @@
  },
  "5060565101333": {
   "media": [
-   "76377103237460",
-   "76377103270228"
+   "76377103270228",
+   "76482803204436"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – holes in the label",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Revox B77 Just AHA Acids 30% Peeling Solution 30ml"
  },
@@ -14323,33 +14325,33 @@
  },
  "5060565101395": {
   "media": [
-   "76377103958356",
-   "76377103991124"
+   "76377103991124",
+   "76482803335508"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – holes in the label",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Revox B77 Just Salicylic Acid 2% Peeling Solution 30ml"
  },
  "5060565106949": {
   "media": [
-   "76377104023892"
+   "76482803237204"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – holes in the label",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Revox B77 Just Antioxidant Serum SPF30+ 30ml"
  },
  "8809576261226": {
   "media": [
-   "76377104056660",
-   "76377104089428"
+   "76482803597652",
+   "76482803630420"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main and box photos cut-out broken – pump nozzle missing",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "SKIN1004 Madagascar Centella Light Cleansing Oil 30ml"
  },
@@ -14426,12 +14428,12 @@
  },
  "5056183607746": {
   "media": [
-   "76377104580948",
-   "76377104613716"
+   "76482803532116",
+   "76482803564884"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main and box photos cut-out broken – top of the lid erased",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Skin Proud Face Melt Gentle Hydrating Cleansing Balm 70g"
  },
@@ -14530,12 +14532,12 @@
  },
  "0085805211554": {
   "media": [
-   "76377119457620",
-   "76377119490388"
+   "76482803695956",
+   "76482803728724"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main and box photos cropped – base of the jar cut off",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Elizabeth Arden Advanced Light Ceramide Capsules Strengthening & Refining Serum 30 Capsules"
  },
@@ -14661,11 +14663,11 @@
  },
  "8809783322659": {
   "media": [
-   "76377120375124"
+   "76482803925332"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Onion Newpair Cleansing Foam 150ml"
  },
@@ -14701,11 +14703,11 @@
  },
  "8809783322642": {
   "media": [
-   "76377120506196"
+   "76482803958100"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – base of the bottle cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Isntree Onion Newpair Essence Toner 200ml"
  },
@@ -14721,11 +14723,11 @@
  },
  "5056183609351": {
   "media": [
-   "76377120670036"
+   "76482804253012"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – base of the jar cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Skin Proud Sorbet Skin Jelly Moisturiser 50ml"
  },
@@ -14900,12 +14902,12 @@
  },
  "0085805445942": {
   "media": [
-   "76378936705364",
-   "76378936738132"
+   "76482798682452",
+   "76482798715220"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main and box photos cut-out broken – lid ragged and partly erased",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Elizabeth Arden Visible Difference Refining Moisture Cream 75ml"
  },
@@ -16152,12 +16154,12 @@
  },
  "5060565101319": {
   "media": [
-   "76378947649876",
-   "76378947682644"
+   "76378947682644",
+   "76482803269972"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – base of the bottle smeared into stripes",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Revox B77 Just Argan Oil 100% 30ml"
  },
@@ -16337,12 +16339,12 @@
  },
  "5060565101388": {
   "media": [
-   "76378949321044",
-   "76378949353812"
+   "76378949353812",
+   "76482803302740"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – base of the bottle smeared into stripes",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Revox B77 Just Coenzyme Q10 Anti-Ageing Serum 30ml"
  },
@@ -20460,12 +20462,13 @@
  },
  "8011003900152": {
   "media": [
-   "76403128893780"
+   "76403128893780",
+   "76482798158164"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
   "title": "Moschino Toy Boy Eau de Parfum 100ml Gift Set with Bath & Shower Gel"
  },
  "3760260450386": {
@@ -23024,11 +23027,12 @@
  },
  "8800289475405": {
   "media": [
-   "76403083968852"
+   "76403083968852",
+   "76482798846292"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Photo cut-out broken – pads partly erased",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Medicube Zero Pore Peel Pad 8 Pads"
  },
@@ -23054,11 +23058,12 @@
  },
  "8809732913945": {
   "media": [
-   "76403084132692"
+   "76403084132692",
+   "76482803106132"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Photo cut-out broken – bottle ragged and partly erased",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Mixsoon Galactomyces Ferment Essence 30ml"
  },
@@ -23104,11 +23109,11 @@
  },
  "8809732912320": {
   "media": [
-   "76403093799252"
+   "76482798879060"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – jagged side, bottom of the tube cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Mixsoon Bean Eye Cream 20ml"
  },
@@ -23350,11 +23355,11 @@
  },
  "3282771000985": {
   "media": [
-   "76403095765332"
+   "76482803663188"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – bottom of the tube and cap cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Avène Cicalfate+ Remodeling Scar Gel 40ml"
  },
@@ -23526,11 +23531,12 @@
  },
  "8809732910111": {
   "media": [
-   "76403106414932"
+   "76482803007828",
+   "76482803040596"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – top of the cap missing",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Mixsoon Centella Asiatica Toner 300ml"
  },
@@ -23606,11 +23612,11 @@
  },
  "8809732912528": {
   "media": [
-   "76403106906452"
+   "76482803171668"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – half of the cap missing",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Mixsoon Soybean Milk Serum 50ml"
  },
@@ -23638,12 +23644,12 @@
  },
  "0729238171541": {
   "media": [
-   "76403107135828",
-   "76403107168596"
+   "76403107168596",
+   "76482803433812"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – part of the cap erased",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Shiseido Men Energising Moisturiser Extra Light Fluid 100ml"
  },
@@ -23670,11 +23676,11 @@
  "0729238184107": {
   "media": [
    "76403115458900",
-   "76403115491668"
+   "76482803466580"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Box photo cut-out broken – part of the tube cap erased",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
   "date": "27/12/2026",
   "title": "Shiseido Men Total Revitalizer Eye Cream 15ml"
  },
@@ -23690,11 +23696,11 @@
  },
  "8809732912580": {
   "media": [
-   "76403115688276"
+   "76482803138900"
   ],
-  "verdict": "fail",
-  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
-  "reason": "Main photo cut-out broken – hole through the cap",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "Mixsoon Premium Centella Asiatica Serum 50ml"
  },
@@ -23984,8 +23990,8 @@
   ],
   "verdict": "one",
   "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "reason": "Only the main photo is attached – box photo shows the set items without the gift box",
+  "date": "27/12/2026",
   "title": "Mont Blanc Explorer Platinum Eau de Parfum 100ml Gift Set with 100ml Shower Gel and 7.5ml Eau de Parfum"
  },
  "3137370209133": {
@@ -24261,12 +24267,13 @@
  },
  "3423222048532": {
   "media": [
-   "76409154896212"
+   "76409154896212",
+   "76482798190932"
   ],
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the main photo is attached – no box.jpg in folder",
-  "date": "25/12/2026",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
   "title": "Zadig & Voltaire This Is Her! Vibes of Freedom Eau de Parfum 50ml Gift Set with Body Lotion"
  },
  "3282779003131": {
@@ -24712,11 +24719,11 @@
  },
  "8801619051825": {
   "media": [
-   "76420062445908"
+   "76482804351316"
   ],
-  "verdict": "fail",
-  "issue": "Product too small or cropped",
-  "reason": "Main photo cropped – base of the bottle cut off",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
   "date": "27/12/2026",
   "title": "St. Ives Soothing Chamomile Face Wash 200ml"
  },
@@ -24770,5 +24777,596 @@
   "reason": "One good photo (main): correct product, clean cut-out; box photo rejected – second tube shot, not with box, washed-out cap and ragged edges",
   "date": "25/12/2026",
   "title": "Iceberg Since 1974 Body Lotion 200ml"
+ },
+ "5056183612092": {
+  "media": [
+   "76482797732180"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Body Proud The Hot Yoga Firming Body Cream 120ml"
+ },
+ "5056183609849": {
+  "media": [
+   "76482797764948"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Body Proud Thirst Quencher Body Cleanser 60ml"
+ },
+ "5056183611088": {
+  "media": [
+   "76482797797716"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Hair Proud Smooth & Shine Hair Mask 200ml"
+ },
+ "0737052413174": {
+  "media": [
+   "76482797830484"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the box photo is attached – main cut-out broken – bottle washed out, only the cap and crocodile show",
+  "date": "27/12/2026",
+  "title": "Lacoste Eau de Lacoste L.12.12 Blanc Eau de Toilette 100ml"
+ },
+ "3614220783673": {
+  "media": [
+   "76482797863252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lancaster Le Parfum Solaire Hydrating Sunny Body Lotion 150ml"
+ },
+ "5060565105294": {
+  "media": [
+   "76482797896020"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Revox B77 Just Multi Peptides Hair Density Serum 30ml"
+ },
+ "5055193549282": {
+  "media": [
+   "76482797961556"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Sunkissed Flawless Grip Face Primer 24ml"
+ },
+ "5055193553753": {
+  "media": [
+   "76482798027092"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Sunkissed Hydrating Cerapeptide Toning Milk 250ml"
+ },
+ "8809686383566": {
+  "media": [
+   "76482798223700"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Isntree Hyaluronic Acid Aqua Gel Cream 100ml"
+ },
+ "8886467049750": {
+  "media": [
+   "76482798256468"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lifebuoy Hand Sanitiser Gel 500ml"
+ },
+ "8809732910739": {
+  "media": [
+   "76482798289236",
+   "76482798322004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Mixsoon Bifida Face Mask 5 Sheets"
+ },
+ "8886467049828": {
+  "media": [
+   "76482798354772"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lifebuoy Antibacterial Hand Sanitiser Gel 50ml"
+ },
+ "5060565105911": {
+  "media": [
+   "76482798420308"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 2 Bond Perfect Formula 260ml"
+ },
+ "5060565104914": {
+  "media": [
+   "76482798453076"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 3 Hair Perfecting Treatment 260ml"
+ },
+ "5060565104945": {
+  "media": [
+   "76482798485844"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 6 Bond Smoothing Crème 260ml"
+ },
+ "5055193550158": {
+  "media": [
+   "76483114238292"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Sunkissed Vitamin C Energising Face Mist 100ml"
+ },
+ "5055193544263": {
+  "media": [
+   "76483114271060",
+   "76483114303828"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Sunkissed Night Repair Serum 30ml"
+ },
+ "7640163970302": {
+  "media": [
+   "76483114336596",
+   "76483114369364"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Yuzu Shikoku Scented Candle 190g"
+ },
+ "7640111497400": {
+  "media": [
+   "76483114402132",
+   "76483114434900"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Vetiver Bali Scented Candle 190g"
+ },
+ "7640111497455": {
+  "media": [
+   "76483114631508",
+   "76483114664276"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Santal Goa Scented Candle 190g"
+ },
+ "7640163971071": {
+  "media": [
+   "76483114697044",
+   "76483114729812"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Safran Mashhad Scented Candle 190g"
+ },
+ "7640111505938": {
+  "media": [
+   "76483114762580",
+   "76483114795348"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Peuplier Aspen Scented Candle 190g"
+ },
+ "7640163971729": {
+  "media": [
+   "76483114828116",
+   "76483114860884"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Osmanthus Himalaya Scented Candle 190g"
+ },
+ "5055193553746": {
+  "media": [
+   "76483114991956",
+   "76483115024724"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Sunkissed Collagen Boosting PDRN Rose & Peptide Serum 30ml"
+ },
+ "7640111497424": {
+  "media": [
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Néroli Casablanca Scented Candle 190g"
+ },
+ "7640111497431": {
+  "media": [
+   "76483115123028",
+   "76483115155796"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Figuier Amalfi Scented Candle 190g"
+ },
+ "7640171190105": {
+  "media": [
+   "76483115188564",
+   "76483115221332"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lalique Chili La Paz Scented Candle 190g"
+ },
+ "3414202772219": {
+  "media": [
+   "76483115254100"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Joop! Homme Shower Gel 150ml"
+ },
+ "3414206000714": {
+  "media": [
+   "76483115417940"
+  ],
+  "verdict": "one",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the box photo is attached – main cut-out broken – bottle body washed out, only cap and base show",
+  "date": "27/12/2026",
+  "title": "Joop! Homme Deodorant Spray 75ml"
+ },
+ "5056183609023": {
+  "media": [
+   "76483115516244"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Body Proud Thirst Quencher Body Moisturiser 360ml"
+ },
+ "5060565105669": {
+  "media": [
+   "76483115549012"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Hair Rebuilding System 5 Piece Set"
+ },
+ "8056860213670": {
+  "media": [
+   "76483115581780"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Roberto Cavalli Signature Eau de Parfum 100ml Gift Set with 100ml Body Lotion"
+ },
+ "8436581949100": {
+  "media": [
+   "76483115614548"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Pepe Jeans Celebrate For Her Eau de Parfum 80ml Gift Set with Body Lotion"
+ },
+ "0810876033091": {
+  "media": [
+   "76483115647316",
+   "76483115680084"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Liu Jo Fabulous Orchid Fragrance Mist 200ml"
+ },
+ "6291108735190": {
+  "media": [
+   "76483115876692"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Ramz Gold Air Freshener 300ml"
+ },
+ "6291107456331": {
+  "media": [
+   "76483115942228"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Mahasin Crystal Air Freshener 300ml"
+ },
+ "6291108735145": {
+  "media": [
+   "76483122200916"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Fakhar Men Air Freshener 300ml"
+ },
+ "6298043161442": {
+  "media": [
+   "76483122266452"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Al Qiam Gold Air Freshener 300ml"
+ },
+ "6291106069037": {
+  "media": [
+   "76483122430292",
+   "76483122463060"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lattafa Ekhtiari Eau de Parfum 100ml"
+ },
+ "6290362341031": {
+  "media": [
+   "76483122528596"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Asad Room Spray 300ml"
+ },
+ "6291106063998": {
+  "media": [
+   "76483122561364",
+   "76483122594132"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Lattafa 24 Carat Pure Gold Eau de Parfum 100ml"
+ },
+ "6294015189582": {
+  "media": [
+   "76483122626900",
+   "76483122659668"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Armaf Odyssey Mega Eau de Parfum 60ml"
+ },
+ "6298043161435": {
+  "media": [
+   "76483122725204"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Affection Air Freshener 300ml"
+ },
+ "6290171060192": {
+  "media": [
+   "76483123642708"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Bait Al Bakhoor Khashab Al Oud Deodorant Spray 200ml"
+ },
+ "6294015173086": {
+  "media": [
+   "76483123937620",
+   "76483123970388"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Armaf Club de Nuit Woman Shower Gel 360ml"
+ },
+ "6290171070146": {
+  "media": [
+   "76483124003156"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Bait Al Bakhoor Riwayat Oud Deodorant Spray 200ml"
+ },
+ "6294015189575": {
+  "media": [
+   "76483124068692",
+   "76483124101460"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Armaf Odyssey Mandarin Sky Eau de Parfum 60ml"
+ },
+ "6295199810385": {
+  "media": [
+   "76483124134228",
+   "76483124166996"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Armaf Cloud 9 Eau de Parfum 100ml"
+ },
+ "6290171076698": {
+  "media": [
+   "76483124199764",
+   "76483124232532"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Afnan Historic Sahara Extrait de Parfum 100ml"
+ },
+ "8886467015571": {
+  "media": [
+   "76483124265300"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lifebuoy Professional Antibacterial Hand Wipes 75 Sheets"
+ },
+ "8031447231131": {
+  "media": [
+   "76483124298068"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lifebuoy Antibacterial Hand Sanitiser Gel 500ml with Pump"
+ },
+ "8886467049811": {
+  "media": [
+   "76483124330836"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lifebuoy Antibacterial Hand Sanitiser Gel 100ml"
+ },
+ "5060565104952": {
+  "media": [
+   "76483124363604",
+   "76483124396372"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 27/12: correct product, clean cut-out",
+  "date": "27/12/2026",
+  "title": "Revox B77 Plex Step 7 Bond Repairing Oil 30ml"
+ },
+ "6290362348764": {
+  "media": [
+   "76483124429140"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Yara Tous Perfumed Body Mist 250ml"
+ },
+ "6290362348856": {
+  "media": [
+   "76483124527444"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Sehr Perfumed Body Mist 250ml"
+ },
+ "6290362348788": {
+  "media": [
+   "76483124560212"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lattafa Mayar Cherry Intense Perfumed Body Mist 250ml"
+ },
+ "3614274708448": {
+  "media": [
+   "76483124592980"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "27/12/2026",
+  "title": "Lancôme Ô Oui Juicy Hair & Body Mist 100ml"
  }
 }

@@ -1,0 +1,707 @@
+[
+{
+"bc": "5055193550158",
+"pid": "gid://shopify/Product/16185472155988",
+"title": "Sunkissed Vitamin C Energising Face Mist 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193550158/sunkissed-vitamin-c-energising-face-mist-100ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "5055193544263",
+"pid": "gid://shopify/Product/16185471500628",
+"title": "Sunkissed Night Repair Serum 30ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544263/sunkissed-night-repair-serum-30ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544263/sunkissed-night-repair-serum-30ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640163970302",
+"pid": "gid://shopify/Product/16179746767188",
+"title": "Lalique Yuzu Shikoku Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163970302/lalique-yuzu-shikoku-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163970302/lalique-yuzu-shikoku-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640111497400",
+"pid": "gid://shopify/Product/16179746734420",
+"title": "Lalique Vetiver Bali Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497400/lalique-vetiver-bali-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497400/lalique-vetiver-bali-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640111497455",
+"pid": "gid://shopify/Product/16179746668884",
+"title": "Lalique Santal Goa Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497455/lalique-santal-goa-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497455/lalique-santal-goa-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640163971071",
+"pid": "gid://shopify/Product/16179746636116",
+"title": "Lalique Safran Mashhad Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971071/lalique-safran-mashhad-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971071/lalique-safran-mashhad-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640111505938",
+"pid": "gid://shopify/Product/16179746570580",
+"title": "Lalique Peuplier Aspen Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111505938/lalique-peuplier-aspen-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111505938/lalique-peuplier-aspen-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640163971729",
+"pid": "gid://shopify/Product/16179745259860",
+"title": "Lalique Osmanthus Himalaya Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971729/lalique-osmanthus-himalaya-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971729/lalique-osmanthus-himalaya-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "5060565104938",
+"pid": "gid://shopify/Product/16179745161556",
+"title": "Revox B77 Plex Step 5 Bond Care Conditioner 260ml",
+"add": [],
+"rej": [
+"main cropped \u2013 top and bottom of the bottle cut off"
+]
+},
+{
+"bc": "5055193542184",
+"pid": "gid://shopify/Product/16179745096020",
+"title": "Sunkissed Hyaluronic Acid Face Serum 30ml",
+"add": [],
+"rej": [
+"main cropped \u2013 bottom of the bottle cut off",
+"box photo cropped \u2013 box and bottle cut off at the edge"
+]
+},
+{
+"bc": "5055193553746",
+"pid": "gid://shopify/Product/16179744997716",
+"title": "Sunkissed Collagen Boosting PDRN Rose & Peptide Serum 30ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193553746/sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193553746/sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640111497424",
+"pid": "gid://shopify/Product/16179414008148",
+"title": "Lalique N\u00e9roli Casablanca Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497424/lalique-neroli-casablanca-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497424/lalique-neroli-casablanca-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640111497431",
+"pid": "gid://shopify/Product/16179413975380",
+"title": "Lalique Figuier Amalfi Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497431/lalique-figuier-amalfi-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497431/lalique-figuier-amalfi-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "7640171190105",
+"pid": "gid://shopify/Product/16179413942612",
+"title": "Lalique Chili La Paz Scented Candle 190g",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171190105/lalique-chili-la-paz-scented-candle-190g.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171190105/lalique-chili-la-paz-scented-candle-190g-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "3414202772219",
+"pid": "gid://shopify/Product/16179413909844",
+"title": "Joop! Homme Shower Gel 150ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414202772219/joop-homme-shower-gel-150ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "3414206000714",
+"pid": "gid://shopify/Product/16179413877076",
+"title": "Joop! Homme Deodorant Spray 75ml",
+"add": [
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414206000714/joop-homme-deodorant-spray-75ml-with-box.jpg"
+]
+],
+"rej": [
+"main cut-out broken \u2013 bottle body washed out, only cap and base show"
+]
+},
+{
+"bc": "5060565105676",
+"pid": "gid://shopify/Product/16179413778772",
+"title": "Revox B77 Plex Step 4B Blonde Boost Shampoo 260ml",
+"add": [],
+"rej": [
+"main cropped \u2013 bottom of the bottle cut off"
+]
+},
+{
+"bc": "5060565104921",
+"pid": "gid://shopify/Product/16179413746004",
+"title": "Revox B77 Plex Step 4 Bond Care Shampoo 260ml",
+"add": [],
+"rej": [
+"main cropped \u2013 top and bottom of the bottle cut off"
+]
+},
+{
+"bc": "5055193542177",
+"pid": "gid://shopify/Product/16179413713236",
+"title": "Sunkissed Collagen + Vitamin C Anti-Ageing Face Serum 30ml",
+"add": [],
+"rej": [
+"main cropped \u2013 bottom of the bottle cut off",
+"box photo cut-out broken \u2013 bottle washed out, only the cap shows"
+]
+},
+{
+"bc": "5055193544355",
+"pid": "gid://shopify/Product/16179413680468",
+"title": "Sunkissed Revitalising Glow Toner 250ml",
+"add": [],
+"rej": [
+"main cropped \u2013 cap only"
+]
+},
+{
+"bc": "5055193544331",
+"pid": "gid://shopify/Product/16179413647700",
+"title": "Sunkissed Purifying Cleansing Foamer 150ml",
+"add": [],
+"rej": [
+"main cropped \u2013 cap only"
+]
+},
+{
+"bc": "5056183609023",
+"pid": "gid://shopify/Product/16166667387220",
+"title": "Body Proud Thirst Quencher Body Moisturiser 360ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609023/body-proud-thirst-quencher-body-moisturiser-360ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "5060565105669",
+"pid": "gid://shopify/Product/16166667321684",
+"title": "Revox B77 Plex Hair Rebuilding System 5 Piece Set",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565105669/revox-b77-plex-hair-rebuilding-system-5-piece-set.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "8056860213670",
+"pid": "gid://shopify/Product/16165726290260",
+"title": "Roberto Cavalli Signature Eau de Parfum 100ml Gift Set with 100ml Body Lotion",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860213670/roberto-cavalli-signature-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "8436581949100",
+"pid": "gid://shopify/Product/16165663474004",
+"title": "Pepe Jeans Celebrate For Her Eau de Parfum 80ml Gift Set with Body Lotion",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "8809732916311",
+"pid": "gid://shopify/Product/16165731041620",
+"title": "Mixsoon PDRN Collagen Tinted Moisturiser 50ml \u2013 10 Ease",
+"add": [],
+"rej": [
+"main cut-out broken \u2013 left side of the tube lost, ghost text behind"
+]
+},
+{
+"bc": "0810876033091",
+"pid": "gid://shopify/Product/16199709819220",
+"title": "Liu Jo Fabulous Orchid Fragrance Mist 200ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033091/liu-jo-fabulous-orchid-fragrance-mist-200ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033091/liu-jo-fabulous-orchid-fragrance-mist-200ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6291108735190",
+"pid": "gid://shopify/Product/16199709786452",
+"title": "Lattafa Ramz Gold Air Freshener 300ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735190/lattafa-ramz-gold-air-freshener-300ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6291107456331",
+"pid": "gid://shopify/Product/16199709720916",
+"title": "Lattafa Mahasin Crystal Air Freshener 300ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107456331/lattafa-mahasin-crystal-air-freshener-300ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6291108735145",
+"pid": "gid://shopify/Product/16199709655380",
+"title": "Lattafa Fakhar Men Air Freshener 300ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735145/lattafa-fakhar-men-air-freshener-300ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6291107454399",
+"pid": "gid://shopify/Product/16199709622612",
+"title": "Lattafa Ana Abiyedh Air Freshener 300ml",
+"add": [],
+"rej": [
+"main cropped \u2013 bottom of the can cut off"
+]
+},
+{
+"bc": "6298043161442",
+"pid": "gid://shopify/Product/16199708574036",
+"title": "Lattafa Al Qiam Gold Air Freshener 300ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043161442/lattafa-al-qiam-gold-air-freshener-300ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6291106069037",
+"pid": "gid://shopify/Product/16199708475732",
+"title": "Lattafa Ekhtiari Eau de Parfum 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106069037/lattafa-ekhtiari-eau-de-parfum-100ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106069037/lattafa-ekhtiari-eau-de-parfum-100ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290362341031",
+"pid": "gid://shopify/Product/16199708508500",
+"title": "Lattafa Asad Room Spray 300ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362341031/lattafa-asad-room-spray-300ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6291106063998",
+"pid": "gid://shopify/Product/16199708442964",
+"title": "Lattafa 24 Carat Pure Gold Eau de Parfum 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106063998/lattafa-24-carat-pure-gold-eau-de-parfum-100ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106063998/lattafa-24-carat-pure-gold-eau-de-parfum-100ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6294015189582",
+"pid": "gid://shopify/Product/16199708410196",
+"title": "Armaf Odyssey Mega Eau de Parfum 60ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189582/armaf-odyssey-mega-eau-de-parfum-60ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189582/armaf-odyssey-mega-eau-de-parfum-60ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6298043161435",
+"pid": "gid://shopify/Product/16199144178004",
+"title": "Lattafa Affection Air Freshener 300ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043161435/lattafa-affection-air-freshener-300ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290171060192",
+"pid": "gid://shopify/Product/16199144145236",
+"title": "Bait Al Bakhoor Khashab Al Oud Deodorant Spray 200ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171060192/bait-al-bakhoor-khashab-al-oud-deodorant-spray-200ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6294015173086",
+"pid": "gid://shopify/Product/16199144112468",
+"title": "Armaf Club de Nuit Woman Shower Gel 360ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015173086/armaf-club-de-nuit-woman-shower-gel-360ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015173086/armaf-club-de-nuit-woman-shower-gel-360ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290171070146",
+"pid": "gid://shopify/Product/16199144079700",
+"title": "Bait Al Bakhoor Riwayat Oud Deodorant Spray 200ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171070146/bait-al-bakhoor-riwayat-oud-deodorant-spray-200ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6294015189575",
+"pid": "gid://shopify/Product/16199142605140",
+"title": "Armaf Odyssey Mandarin Sky Eau de Parfum 60ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189575/armaf-odyssey-mandarin-sky-eau-de-parfum-60ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189575/armaf-odyssey-mandarin-sky-eau-de-parfum-60ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6295199810385",
+"pid": "gid://shopify/Product/16199142572372",
+"title": "Armaf Cloud 9 Eau de Parfum 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199810385/armaf-cloud-9-eau-de-parfum-100ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199810385/armaf-cloud-9-eau-de-parfum-100ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290171076698",
+"pid": "gid://shopify/Product/16199142474068",
+"title": "Afnan Historic Sahara Extrait de Parfum 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171076698/afnan-historic-sahara-extrait-de-parfum-100ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171076698/afnan-historic-sahara-extrait-de-parfum-100ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "0810876033060",
+"pid": "gid://shopify/Product/16192939295060",
+"title": "Liu Jo Divine Poppy Fragrance Mist 200ml",
+"add": [],
+"rej": [
+"main cut-out broken \u2013 part of the label erased"
+]
+},
+{
+"bc": "8886467015571",
+"pid": "gid://shopify/Product/16192939262292",
+"title": "Lifebuoy Professional Antibacterial Hand Wipes 75 Sheets",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467015571/lifebuoy-professional-antibacterial-hand-wipes-75-sheets.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "8031447231131",
+"pid": "gid://shopify/Product/16192938738004",
+"title": "Lifebuoy Antibacterial Hand Sanitiser Gel 500ml with Pump",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8031447231131/lifebuoy-antibacterial-hand-sanitiser-gel-500ml-with-pump.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "8886467049811",
+"pid": "gid://shopify/Product/16192938705236",
+"title": "Lifebuoy Antibacterial Hand Sanitiser Gel 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467049811/lifebuoy-antibacterial-hand-sanitiser-gel-100ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "5060565104952",
+"pid": "gid://shopify/Product/16192938672468",
+"title": "Revox B77 Plex Step 7 Bond Repairing Oil 30ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104952/revox-b77-plex-step-7-bond-repairing-oil-30ml.jpg"
+],
+[
+"box",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104952/revox-b77-plex-step-7-bond-repairing-oil-30ml-with-box.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "5055193545659",
+"pid": "gid://shopify/Product/16192938639700",
+"title": "Sunkissed Under-Eye Serum 6ml",
+"add": [],
+"rej": [
+"main cut-out broken \u2013 bottle edges washed out"
+]
+},
+{
+"bc": "5055193550196",
+"pid": "gid://shopify/Product/16192938606932",
+"title": "Sunkissed Waterproof Eye Make-Up Remover 130ml",
+"add": [],
+"rej": [
+"main cropped \u2013 bottom of the bottle cut off"
+]
+},
+{
+"bc": "6290362348764",
+"pid": "gid://shopify/Product/16185493815636",
+"title": "Lattafa Yara Tous Perfumed Body Mist 250ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348764/lattafa-yara-tous-perfumed-body-mist-250ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290362348856",
+"pid": "gid://shopify/Product/16185493520724",
+"title": "Lattafa Sehr Perfumed Body Mist 250ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348856/lattafa-sehr-perfumed-body-mist-250ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290362348788",
+"pid": "gid://shopify/Product/16185493094740",
+"title": "Lattafa Mayar Cherry Intense Perfumed Body Mist 250ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348788/lattafa-mayar-cherry-intense-perfumed-body-mist-250ml.jpg"
+]
+],
+"rej": []
+},
+{
+"bc": "6290362348818",
+"pid": "gid://shopify/Product/16185492996436",
+"title": "Lattafa Fakhar Perfumed Body Mist 250ml",
+"add": [],
+"rej": [
+"main cropped \u2013 only a thin fragment of the bottle shows"
+]
+},
+{
+"bc": "3614274708448",
+"pid": "gid://shopify/Product/16185492668756",
+"title": "Lanc\u00f4me \u00d4 Oui Juicy Hair & Body Mist 100ml",
+"add": [
+[
+"main",
+"https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274708448/lancome-o-oui-juicy-hair-body-mist-100ml.jpg"
+]
+],
+"rej": []
+}
+]

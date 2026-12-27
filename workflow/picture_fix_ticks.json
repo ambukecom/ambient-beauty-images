@@ -2129,13 +2129,13 @@
   "title": "Elemis Sensitive Cleansing Wash 200ml"
  },
  "0641628401888": {
-  "issue": "Photo missing",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
   "count": 1,
   "runs": [
-   "2026-12-23-b2"
+   "2026-12-27-b2"
   ],
   "dates": [
-   "23/12/2026"
+   "27/12/2026"
   ],
   "title": "Elemis Soothing Apricot Toner 200ml"
  },
@@ -2649,12 +2649,14 @@
  },
  "0008080149992": {
   "issue": "File named wrongly",
-  "count": 1,
+  "count": 2,
   "runs": [
-   "2026-12-23-b2"
+   "2026-12-23-b2",
+   "2026-12-27-b2"
   ],
   "dates": [
-   "23/12/2026"
+   "23/12/2026",
+   "27/12/2026"
   ],
   "title": "Molton Brown Blissful Templetree Body Lotion 300ml"
  },
@@ -4212,14 +4214,10 @@
   "title": "Swiss Arabian Amaali Concentrated Perfume Oil 15ml"
  },
  "6295124047138": {
-  "issue": "Only one photo attached",
-  "count": 1,
-  "runs": [
-   "2026-12-25-b2"
-  ],
-  "dates": [
-   "25/12/2026"
-  ],
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 0,
+  "runs": [],
+  "dates": [],
   "title": "Swiss Arabian Gharaam Concentrated Perfume Oil 12ml"
  },
  "6295124044489": {
@@ -4575,13 +4573,13 @@
   "title": "Mixsoon PDRN Collagen Gel Cleanser 100ml"
  },
  "3386460139182": {
-  "issue": "Photo missing",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-25-b2"
+   "2026-12-27-b2"
   ],
   "dates": [
-   "25/12/2026"
+   "27/12/2026"
   ],
   "title": "Mont Blanc Explorer Platinum Eau de Parfum 100ml Gift Set with 100ml Shower Gel and 7.5ml Eau de Parfum"
  },
@@ -4652,13 +4650,13 @@
   "title": "Pepe Jeans For Her Eau de Parfum 80ml Gift Set with Body Lotion"
  },
  "8436581947441": {
-  "issue": "Photo missing",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
   "count": 1,
   "runs": [
-   "2026-12-25-b2"
+   "2026-12-27-b2"
   ],
   "dates": [
-   "25/12/2026"
+   "27/12/2026"
   ],
   "title": "Pepe Jeans For Him Cocktail Edition Eau de Toilette 30ml Gift Set with Shower Gel and Aftershave Balm"
  },
@@ -4894,13 +4892,13 @@
   "title": "The Woods Collection Twilight Eau de Parfum 100ml"
  },
  "3423222048532": {
-  "issue": "Photo missing",
+  "issue": "Only one photo attached",
   "count": 1,
   "runs": [
-   "2026-12-25-b2"
+   "2026-12-27-b2"
   ],
   "dates": [
-   "25/12/2026"
+   "27/12/2026"
   ],
   "title": "Zadig & Voltaire This Is Her! Vibes of Freedom Eau de Parfum 50ml Gift Set with Body Lotion"
  },
@@ -5169,14 +5167,599 @@
   "title": "Victoria's Secret Tease Rebel Eau de Parfum 50ml"
  },
  "8809732910739": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Mixsoon Bifida Face Mask 5 Sheets"
+ },
+ "5056183612092": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Body Proud The Hot Yoga Firming Body Cream 120ml"
+ },
+ "5056183609849": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Body Proud Thirst Quencher Body Cleanser 60ml"
+ },
+ "5056183611088": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Hair Proud Smooth & Shine Hair Mask 200ml"
+ },
+ "0737052413174": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Lacoste Eau de Lacoste L.12.12 Blanc Eau de Toilette 100ml"
+ },
+ "3614220783673": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Lancaster Le Parfum Solaire Hydrating Sunny Body Lotion 150ml"
+ },
+ "5060565105294": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Just Multi Peptides Hair Density Serum 30ml"
+ },
+ "5055193549282": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Sunkissed Flawless Grip Face Primer 24ml"
+ },
+ "5055193553753": {
+  "issue": "Photo missing",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Sunkissed Hydrating Cerapeptide Toning Milk 250ml"
+ },
+ "5050456006076": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Ghost The Fragrance Eau de Toilette 30ml Gift Set with Scented Candle"
+ },
+ "3386460149211": {
+  "issue": "Only one photo attached",
+  "count": 0,
+  "runs": [],
+  "dates": [],
+  "title": "Lacoste L.12.12 Rose Eau de Parfum 100ml"
+ },
+ "8011003900152": {
+  "issue": "Only one photo attached",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Moschino Toy Boy Eau de Parfum 100ml Gift Set with Bath & Shower Gel"
+ },
+ "3137370180760": {
+  "issue": "Only one photo attached",
+  "count": 0,
+  "runs": [],
+  "dates": [],
+  "title": "Nina Ricci Nina Eau de Toilette 80ml"
+ },
+ "3137370363125": {
+  "issue": "Only one photo attached",
+  "count": 0,
+  "runs": [],
+  "dates": [],
+  "title": "Nina Ricci Nina Rouge Crush Eau de Parfum 30ml"
+ },
+ "5060523017638": {
+  "issue": "Only one photo attached",
+  "count": 0,
+  "runs": [],
+  "dates": [],
+  "title": "Ted Baker Polly Eau de Toilette 100ml"
+ },
+ "8809686383566": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Hyaluronic Acid Aqua Gel Cream 100ml"
+ },
+ "8886467049750": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Lifebuoy Hand Sanitiser Gel 500ml"
+ },
+ "3587925403330": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 0,
+  "runs": [],
+  "dates": [],
+  "title": "Prime Collection Madawi Al Lail Eau de Parfum 100ml"
+ },
+ "8886467049828": {
   "issue": "Product too small or cropped",
   "count": 1,
   "runs": [
-   "2026-12-25-b2"
+   "2026-12-27-b2"
   ],
   "dates": [
-   "25/12/2026"
+   "27/12/2026"
   ],
-  "title": "Mixsoon Bifida Face Mask 5 Sheets"
+  "title": "Lifebuoy Antibacterial Hand Sanitiser Gel 50ml"
+ },
+ "5060565105911": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Plex Step 2 Bond Perfect Formula 260ml"
+ },
+ "5060565104914": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Plex Step 3 Hair Perfecting Treatment 260ml"
+ },
+ "5060565104945": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Plex Step 6 Bond Smoothing Crème 260ml"
+ },
+ "0641628601233": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Elemis Superfood Glow Cleansing Butter 90ml"
+ },
+ "0085805525262": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Elizabeth Arden Retinol + HPR Ceramide Capsules Rapid Skin Renewing Serum 30 Capsules"
+ },
+ "0085805445942": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Elizabeth Arden Visible Difference Refining Moisture Cream 75ml"
+ },
+ "8809541190421": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Green Tea Fresh Toner 200ml"
+ },
+ "8809800940200": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Mugwort Calming Clay Mask 100ml"
+ },
+ "8800289475405": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Medicube Zero Pore Peel Pad 8 Pads"
+ },
+ "8809732912320": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Mixsoon Bean Eye Cream 20ml"
+ },
+ "8809732910111": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Mixsoon Centella Asiatica Toner 300ml"
+ },
+ "8809732913945": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Mixsoon Galactomyces Ferment Essence 30ml"
+ },
+ "8809732912580": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Mixsoon Premium Centella Asiatica Serum 50ml"
+ },
+ "8809732912528": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Mixsoon Soybean Milk Serum 50ml"
+ },
+ "5060565101333": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Just AHA Acids 30% Peeling Solution 30ml"
+ },
+ "5060565106949": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Just Antioxidant Serum SPF30+ 30ml"
+ },
+ "5060565101319": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Just Argan Oil 100% 30ml"
+ },
+ "5060565101388": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Just Coenzyme Q10 Anti-Ageing Serum 30ml"
+ },
+ "5060565101395": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Revox B77 Just Salicylic Acid 2% Peeling Solution 30ml"
+ },
+ "0729238145306": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Shiseido Extra Rich Cleansing Milk 125ml"
+ },
+ "0729238171541": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Shiseido Men Energising Moisturiser Extra Light Fluid 100ml"
+ },
+ "0729238184107": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Shiseido Men Total Revitalizer Eye Cream 15ml"
+ },
+ "5056183607746": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Skin Proud Face Melt Gentle Hydrating Cleansing Balm 70g"
+ },
+ "8809576261226": {
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "SKIN1004 Madagascar Centella Light Cleansing Oil 30ml"
+ },
+ "3282771000985": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Avène Cicalfate+ Remodeling Scar Gel 40ml"
+ },
+ "0085805211554": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Elizabeth Arden Advanced Light Ceramide Capsules Strengthening & Refining Serum 30 Capsules"
+ },
+ "8809236798093": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Aloe Soothing Gel Moisture 150ml"
+ },
+ "8809187049350": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree C-Niacin Toning Ampoule 50ml"
+ },
+ "8809738592236": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Green Tea Fresh Cleanser 120ml"
+ },
+ "8809686383559": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Hyaluronic Acid Moist Cream 100ml"
+ },
+ "8809783322659": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Onion Newpair Cleansing Foam 150ml"
+ },
+ "8809783322642": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Isntree Onion Newpair Essence Toner 200ml"
+ },
+ "8800289479458": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Medicube Kojic Acid Turmeric Vita Jelly Mist Serum 100ml"
+ },
+ "8800289479496": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Medicube PDRN Collagen Glow Jelly Serum 30ml"
+ },
+ "0729238182875": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Shiseido Essential Energy Hydrating Day Cream SPF20 50ml"
+ },
+ "5056183609351": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "Skin Proud Sorbet Skin Jelly Moisturiser 50ml"
+ },
+ "8801619051825": {
+  "issue": "Product too small or cropped",
+  "count": 1,
+  "runs": [
+   "2026-12-27-b2"
+  ],
+  "dates": [
+   "27/12/2026"
+  ],
+  "title": "St. Ives Soothing Chamomile Face Wash 200ml"
  }
 }
