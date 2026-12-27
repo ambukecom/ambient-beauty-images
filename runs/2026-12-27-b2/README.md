@@ -23,7 +23,7 @@ Photos
 ## Live picture fixes (owner request, 27/12 after the run)
 - 199 ticked Picture Fixes rows for ACTIVE products. 58 Drive folders renamed to the barcode only.
 - Robot jobs 2026-12-27-b2-live1..4 (196 products, only the replaced main/box per folder).
-- Every photo reviewed on contact sheets. 214 photos attached to live products, old main/box detached (not deleted), media reordered main, box, extras.
+- Every photo reviewed on contact sheets. 216 photos attached to live products, old main/box detached (not deleted), media reordered main, box, extras.
 - Rejected: Swiss Arabian Gharaam box (chunk of box erased; new main used), Beauty of Joseon Red Bean Pore Mask main (jar body erased).
 - No new file in folder: Boucheron Quatre, Bvlgari Man Glacial Essence, Bobbi Brown Extra Lip Tint Bare Raspberry.
 - 194 rows moved to Picture Fixes Verified (rows 1725-1918); 5 rows stay unticked with the new reason in K.
