@@ -1,0 +1,2605 @@
+[
+ {
+  "bc": "3386460149211",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached \u2013 no box photo on the product",
+  "title": "Lacoste L.12.12 Rose Eau de Parfum 100ml",
+  "folder": "13j_XobY2TX36n0HAY_It0FTxybUZq5JW",
+  "pid": "16022971122004",
+  "status": "Unlisted",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "lacoste-l1212-rose-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "8011003100033",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached \u2013 box photo rejected: box photo shows the bottle only \u2013 no box in the picture",
+  "title": "Moschino Toujours Glamour Eau de Toilette 100ml",
+  "folder": "1p8pzAs3btitTtAYkz15BMa2NvodnAF5O",
+  "pid": "16165651317076",
+  "status": "Draft",
+  "new": [
+   "box"
+  ],
+  "handle": "moschino-toujours-glamour-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3137370180760",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached \u2013 no box.jpg in folder",
+  "title": "Nina Ricci Nina Eau de Toilette 80ml",
+  "folder": "1LAOILKuO7xiAGB4QF1HJzFE_w2FQP4Qj",
+  "pid": "16165655511380",
+  "status": "Draft",
+  "new": [
+   "box"
+  ],
+  "handle": "nina-ricci-nina-eau-de-toilette-80ml"
+ },
+ {
+  "bc": "3137370363125",
+  "issue": "Only one photo attached",
+  "reason": "Only the main photo is attached \u2013 no box.jpg in folder",
+  "title": "Nina Ricci Nina Rouge Crush Eau de Parfum 30ml",
+  "folder": "13itXed91i3Et5XncBVC6zRRED6SrztLB",
+  "pid": "16165649449300",
+  "status": "Draft",
+  "new": [
+   "box"
+  ],
+  "handle": "nina-ricci-nina-rouge-crush-eau-de-parfum-30ml"
+ },
+ {
+  "bc": "5060523017638",
+  "issue": "Only one photo attached",
+  "reason": "Only the box photo is attached \u2013 new main.jpg (10/12) shows the bottle with its box again, not the bottle on its own (owner gallery images added, robot photos unchanged)",
+  "title": "Ted Baker Polly Eau de Toilette 100ml",
+  "folder": "1jBCSeqFVDL8znkS9v2a7JcWimmF-0leZ",
+  "pid": "16054412869972",
+  "status": "Unlisted",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "ted-baker-polly-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3587925403330",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the box photo is attached \u2013 main photo rejected: main cut-out broken \u2013 glass bottle lost, only the cap and the label remain",
+  "title": "Prime Collection Madawi Al Lail Eau de Parfum 100ml",
+  "folder": "1mFFTX5dUzZTk8MpFLS_78-TazjIezEVX",
+  "pid": "16165663080788",
+  "status": "Draft",
+  "new": [
+   "main"
+  ],
+  "handle": "prime-collection-madawi-al-lail-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6295124047138",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Only the main photo is attached \u2013 box photo rejected: box cut-out broken \u2013 right side of the box torn away, text cut off",
+  "title": "Swiss Arabian Gharaam Concentrated Perfume Oil 12ml",
+  "folder": "1SRlTNzSEqaJUqC9ihwOOaZ5Xlsc3S1Mb",
+  "pid": "16165669667156",
+  "status": "Draft",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml"
+ },
+ {
+  "bc": "0085715167507",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: part of the box erased",
+  "title": "Abercrombie & Fitch First Instinct Extreme Eau de Parfum 100ml",
+  "folder": "18jn9vtKiIOlu0Y0VdPtxpg1a6xvOnbpL",
+  "pid": "15991623254356",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3616305447241",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: hole in the box",
+  "title": "Adidas Vibes Get Comfy Eau de Parfum 50ml",
+  "folder": "1rvwsX5UjMhtLP8WKfmJvx7FIMYEJWPqO",
+  "pid": "15991623090516",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "adidas-vibes-get-comfy-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "6290360616230",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottom corner of the box eaten away",
+  "title": "Ahmed Al Maghribi Musk & Roses Eau de Parfum 75ml",
+  "folder": "1r6Vbhos3qBnhtKdOsbXlAxcv-ZsgHmA8",
+  "pid": "16106116677972",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml"
+ },
+ {
+  "bc": "0840881132038",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base ragged and partly erased",
+  "title": "Andrew Hilfiger Scottish Antique Eau de Toilette 100ml",
+  "folder": "1hbgHmVzXnT3Gcjk2esknIBfRPGRYxjCs",
+  "pid": "16108142952788",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "andrew-hilfiger-scottish-antique-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "8058045426707",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: box washed out, side partly erased",
+  "title": "Angel Schlesser Intimate White Flowers Eau de Toilette 100ml",
+  "folder": "1YK8fo_hnYAbzikJ1aZ25E7x-FcjMezkA",
+  "pid": "16150080848212",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "8411061982105",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Antonio Banderas Blue Seduction for Women Eau de Toilette 80ml",
+  "folder": "1M6lxSPBDjaigYurB1hHGQr28ZB5Xbacw",
+  "pid": "15992797823316",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "antonio-banderas-blue-seduction-for-women-eau-de-toilette-80ml"
+ },
+ {
+  "bc": "6294015102253",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: box washed out into the white background",
+  "title": "Armaf La Rosa Eau de Parfum 100ml",
+  "folder": "1zlb1pMNYhcgwkgp-9P6_e8MzIv5BHJVI",
+  "pid": "15981460193620",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "armaf-la-rosa-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0850051296019",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: side of the bottle ragged and eaten away",
+  "title": "Atralia Amazonas Solstice Eau de Parfum 100ml",
+  "folder": "1QD3CfC-4mCgtNs6AkdnBRYNt9cCBs4c8",
+  "pid": "16150416523604",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "atralia-amazonas-solstice-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0018084875896",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: rim of the tub ragged and partly erased",
+  "title": "Aveda Light Elements Texturizing Cr\u00e8me 75ml",
+  "folder": "15hx1pXcl6W1WNUDFccummHaDmXDvFTg4",
+  "pid": "16158959894868",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "aveda-light-elements-texturizing-creme-75ml"
+ },
+ {
+  "bc": "8809954941498",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "Beauty of Joseon Dynasty Cream 100ml",
+  "folder": "1aJ9grAYodIOIRQ-6GHXekA3BPIpebde0",
+  "pid": "16107107975508",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "beauty-of-joseon-dynasty-cream-100ml"
+ },
+ {
+  "bc": "8809738312728",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: side of the collar erased",
+  "title": "Beauty of Joseon Glow Deep Serum Rice + Arbutin 30ml",
+  "folder": "1TDQ948A4_uIUPYK2O3cQrMsg1_gGfZUf",
+  "pid": "16153879052628",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "beauty-of-joseon-glow-deep-serum-rice-arbutin-30ml"
+ },
+ {
+  "bc": "8809968130123",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap washed out and partly erased",
+  "title": "Beauty of Joseon Green Plum Refreshing Toner AHA + BHA 150ml",
+  "folder": "1Gs6l2OOhY5Qc544rCTqmGdmGeVHxI4jJ",
+  "pid": "16109191954772",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml"
+ },
+ {
+  "bc": "8809738316986",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: lid washed out and partly erased",
+  "title": "Beauty of Joseon Red Bean Refreshing Pore Mask 140ml",
+  "folder": "1xIA0UUV3UsOeTXb9GY0TUj_UsYsn4JCQ",
+  "pid": "16153879085396",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "beauty-of-joseon-red-bean-refreshing-pore-mask-140ml"
+ },
+ {
+  "bc": "3614273393546",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: part of the lid erased",
+  "title": "Biotherm Aquasource Cica Nutri Cream 50ml",
+  "folder": "1h2lLxDAGDoGc-JJ8gsLuJWewpv8r63RC",
+  "pid": "16114525667668",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "biotherm-aquasource-cica-nutri-cream-50ml"
+ },
+ {
+  "bc": "3605540569542",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: side of the tube ragged and partly erased",
+  "title": "Biotherm Beurre de L\u00e8vres Lip Balm 13ml",
+  "folder": "1mdoPQtAItzIUWc3z-v_4pFespZ85lnW9",
+  "pid": "15946745315668",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "biotherm-beurre-de-levres-lip-balm-13ml"
+ },
+ {
+  "bc": "3386460066075",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: top of the box ragged and partly erased",
+  "title": "Boucheron Quatre Eau de Parfum 100ml",
+  "folder": "1XG2P3PXmdsjPd66RKudIBGDPzC_bKBXe",
+  "pid": "16155921514836",
+  "status": "Active",
+  "new": [],
+  "handle": "boucheron-quatre-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0719346630856",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "Britney Spears Island Fantasy Body Mist 235ml",
+  "folder": "1y8VlcbMp4zK9KAauI6xphlpEuvbuMXVV",
+  "pid": "16080943055188",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "britney-spears-island-fantasy-body-mist-235ml"
+ },
+ {
+  "bc": "3614226905062",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottle edges ragged and partly erased",
+  "title": "Burberry Brit for Her Eau de Parfum 50ml",
+  "folder": "1aZgQmU_UgADXLRxXKJQFXIaohHIcBkUd",
+  "pid": "16037503402324",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "burberry-brit-for-her-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "3614226905758",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass sides and base of the bottle broken",
+  "title": "Burberry for Men Eau de Toilette 100ml",
+  "folder": "11ea-OSjFnL7iZLR6F2llWq0-Woyl7SSh",
+  "pid": "15994307215700",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "burberry-for-men-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "0783320411946",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: metal collar ragged and partly erased",
+  "title": "Bvlgari Man Glacial Essence Eau de Parfum 100ml",
+  "folder": "1iuGC3Fy3diN8yfZLaCA9bu1CcK4M-t44",
+  "pid": "16157549560148",
+  "status": "Active",
+  "new": [],
+  "handle": "bvlgari-man-glacial-essence-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0088300606504",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: corner of the box eaten away",
+  "title": "Calvin Klein Obsession for Men Eau de Toilette 75ml",
+  "folder": "1RrpiQaFbu1HatSXHhCNNMj-vdwXvPOpZ",
+  "pid": "16037506744660",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "calvin-klein-obsession-for-men-eau-de-toilette-75ml"
+ },
+ {
+  "bc": "8411061746196",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: top of the box washed out and partly erased",
+  "title": "Carolina Herrera CH Men Sport Eau de Toilette 100ml",
+  "folder": "18V498Ab7nUoMlq-8jKMN6sVRkhXdr1Ir",
+  "pid": "16157555392852",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "carolina-herrera-ch-men-sport-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3380810378818",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "Clarins Purifying Toning Lotion 200ml",
+  "folder": "1pyJqaKj5fcckliq_KbEJ5XsZj21biiyt",
+  "pid": "16115935281492",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "clarins-purifying-toning-lotion-200ml"
+ },
+ {
+  "bc": "3666057161568",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass bottle partly erased",
+  "title": "Clarins Tinted Oleo-Serum 30ml \u2013 05",
+  "folder": "1uTH8ASpms9HmSuaRZCdRv4zFFSA-qHd_",
+  "pid": "16153111527764",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "clarins-tinted-oleo-serum-30ml-05"
+ },
+ {
+  "bc": "0020714170479",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the bottle eaten away",
+  "title": "Clinique Happy Heart Eau de Parfum 50ml",
+  "folder": "1uEMwNBZ37vvh7dIMD-9v87Lzks_DlXzD",
+  "pid": "16015298560340",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "clinique-happy-heart-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "8809598453630",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: side of the tube eaten away",
+  "title": "COSRX Full Fit Propolis Honey Overnight Mask 60ml",
+  "folder": "17GuRgB_1An4e3thGV8DvLc6icp1oqYMU",
+  "pid": "16131010396500",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "cosrx-full-fit-propolis-honey-overnight-mask-60ml"
+ },
+ {
+  "bc": "0085715950529",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "DKNY Be Delicious Golden Delicious Body Mist 250ml",
+  "folder": "1c2g0M_UYjVh0HQ1p4AxoROqdD8JUhBec",
+  "pid": "16083431227732",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "dkny-be-delicious-golden-delicious-body-mist-250ml"
+ },
+ {
+  "bc": "0085715950697",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "DKNY Be Delicious Lime Mojito Body Mist 250ml",
+  "folder": "1c5DqXoFVRFDOtw-vYuaeMpMWUDjpuTHZ",
+  "pid": "16083430080852",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "dkny-be-delicious-lime-mojito-body-mist-250ml"
+ },
+ {
+  "bc": "0085715950680",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "DKNY Be Delicious Mai Tai Body Mist 250ml",
+  "folder": "1z7uMH3y-WQ1FmYJiV1ZBHzAxGj2vAmj5",
+  "pid": "16083431129428",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "dkny-be-delicious-mai-tai-body-mist-250ml"
+ },
+ {
+  "bc": "8054754403527",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: side of the box eaten away",
+  "title": "Dolce & Gabbana Devotion Pour Homme Eau de Parfum 100ml Gift Set with 10ml Eau de Parfum",
+  "folder": "1oq3x3e_w4D9v8Q8e7zyGd0B1GO5nG7uv",
+  "pid": "16038691275092",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum"
+ },
+ {
+  "bc": "8057971183579",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: spray top and shoulder partly erased",
+  "title": "Dolce & Gabbana Light Blue Pour Homme Summer Vibes Eau de Toilette 125ml",
+  "folder": "1qbi3ID9ncBRFzxKeuvCCWlooCNs-kY1w",
+  "pid": "16161098760532",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml"
+ },
+ {
+  "bc": "3423473987956",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base partly erased",
+  "title": "Elie Saab Essence No. 4 Oud Eau de Parfum 100ml",
+  "folder": "1isY-D9Lz2f2gcmj-7ryvF2vkW4X2bzWN",
+  "pid": "15982027309396",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "elie-saab-essence-no-4-oud-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "7640233341070",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Elie Saab Girl of Now Lovely Eau de Parfum 90ml",
+  "folder": "14tYDyNxccx5lgZTPHKLseI6KxIg_D_jL",
+  "pid": "16015641444692",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "elie-saab-girl-of-now-lovely-eau-de-parfum-90ml"
+ },
+ {
+  "bc": "7640233342466",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottom of the box erased",
+  "title": "Elie Saab Girl of Now Rose Petal Eau de Parfum 90ml",
+  "folder": "1snT7Hk3Nph5zG7lX_LfKWb5JosZB5fq8",
+  "pid": "16016818307412",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "elie-saab-girl-of-now-rose-petal-eau-de-parfum-90ml"
+ },
+ {
+  "bc": "0085805378622",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle ragged",
+  "title": "Elizabeth Arden 5th Avenue NYC Vibe Eau de Parfum 125ml",
+  "folder": "1it0sATSyRvCgDpXKnfTmEas_1xS7RlUh",
+  "pid": "16136149729620",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml"
+ },
+ {
+  "bc": "0085805055097",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: tube washed out with ragged edges",
+  "title": "Elizabeth Arden Eight Hour Cream Intensive Moisturising Body Treatment 200ml",
+  "folder": "15lp5h7WjlWRwGyznrM4mFN1Fua-WqhbT",
+  "pid": "16083989135700",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml"
+ },
+ {
+  "bc": "0085805132026",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: tube washed out with ragged edges",
+  "title": "Elizabeth Arden Eight Hour Cream Skin Protectant Lightly Scented 50ml",
+  "folder": "1WmUW2GKm8VjBeQLF2v0HGF6mONgCAKXL",
+  "pid": "16072980234580",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml"
+ },
+ {
+  "bc": "0085805066925",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: pump washed out and partly erased",
+  "title": "Elizabeth Arden Green Tea Shower Gel 500ml",
+  "folder": "19brEFrzinB5sUd6FSH5IEIo7hYgARwFr",
+  "pid": "15960166531412",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-green-tea-shower-gel-500ml"
+ },
+ {
+  "bc": "0085805255824",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: tube and cap eaten away",
+  "title": "Elizabeth Arden Sunflowers Eau de Toilette 100ml Gift Set with 100ml Body Lotion",
+  "folder": "1hll_gc0hYsVWYGQSrt5IMF107PioB1RU",
+  "pid": "15995842658644",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion"
+ },
+ {
+  "bc": "6294015151701",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base washed out",
+  "title": "Flavia Blackart Rouge Intense Eau de Parfum 100ml",
+  "folder": "1i22HfdMIw0LggW2-pA41BGuuh7k1VWL1",
+  "pid": "16163222094164",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "flavia-blackart-rouge-intense-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0849017015566",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottles ragged with leftover blue background",
+  "title": "Ford Mustang Legacy Eau de Toilette Gift Set 4 x 20ml",
+  "folder": "13lFCtrBv9FCEd5AON-cfvTGYHDvs1vDK",
+  "pid": "16000929366356",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "ford-mustang-legacy-eau-de-toilette-gift-set-4-x-20ml"
+ },
+ {
+  "bc": "3516641926328",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: glass base ragged and partly erased",
+  "title": "Franck Olivier One Kiss Eau de Parfum 75ml",
+  "folder": "11Dur4RGNBJFT_-aLctgfKBKzmh3718Nq",
+  "pid": "16018216583508",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "franck-olivier-one-kiss-eau-de-parfum-75ml"
+ },
+ {
+  "bc": "3516640725328",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: cap washed out and nearly erased",
+  "title": "Franck Olivier Passion Extreme Eau de Parfum 75ml",
+  "folder": "1cl8GEN1Hj1FEDk6LbbHNc_xEmyNEkKe4",
+  "pid": "16163224355156",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "franck-olivier-passion-extreme-eau-de-parfum-75ml"
+ },
+ {
+  "bc": "6291108322093",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle broken",
+  "title": "French Avenue Divin Aoud Eau de Parfum 100ml",
+  "folder": "1J0ld2KO3jFaamAPDr5ZlALmkHBUUtOou",
+  "pid": "15987929874772",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "french-avenue-divin-aoud-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0809280158483",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: jar ragged and partly erased",
+  "title": "Fresh Black Tea Instant Perfecting Mask 100ml",
+  "folder": "1gAkGLGkqhMUTN3p45cvdkFbALVOcUAIM",
+  "pid": "16115344408916",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "fresh-black-tea-instant-perfecting-mask-100ml"
+ },
+ {
+  "bc": "0809280138720",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottom of the jar ragged and partly erased",
+  "title": "Fresh Black Tea Instant Perfecting Mask 30ml",
+  "folder": "1mXK152HH-FRWozOxuRkXVacUFJ0FcsS9",
+  "pid": "16115344834900",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "fresh-black-tea-instant-perfecting-mask-30ml"
+ },
+ {
+  "bc": "0719346536349",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle jagged",
+  "title": "Giorgio Beverly Hills Red for Men Eau de Toilette 100ml",
+  "folder": "103qHKAqEcsdFyhNkYpCu8tp35FZ5phE2",
+  "pid": "16163226419540",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "giorgio-beverly-hills-red-for-men-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3274872451186",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass bottle ragged and washed out",
+  "title": "Givenchy Irresistible Hair Mist 35ml",
+  "folder": "194uFQcPeKMsKMLb2htjDbBUJPFh09pU5",
+  "pid": "15960166400340",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "givenchy-irresistible-hair-mist-35ml"
+ },
+ {
+  "bc": "0085715333001",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: outer ring of the bottle broken",
+  "title": "Guess Bella Vita Eau de Parfum 100ml",
+  "folder": "1GdV5QswQ2T8X4AfdPMG4UHN8g31yJxm4",
+  "pid": "16162833138004",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "guess-bella-vita-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0085715331502",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap washed out and partly erased",
+  "title": "Guess Seductive Charm Eau de Toilette 75ml",
+  "folder": "1PTbm8tlxVgkUVW7rUUKSyoY1BYbGtizn",
+  "pid": "16162834022740",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "guess-seductive-charm-eau-de-toilette-75ml"
+ },
+ {
+  "bc": "0085715323491",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "Guess Seductive Noir Women Body Mist 125ml",
+  "folder": "1pPCSUSrYeGW2kEcFqrfue7oaK1ETLkIC",
+  "pid": "16084613955924",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "guess-seductive-noir-women-body-mist-125ml"
+ },
+ {
+  "bc": "6294015156096",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the box eaten away",
+  "title": "Hamidi Maison Luxe Patchouli Imperial Parfum 110ml",
+  "folder": "1sC4v2DRVCtl6q7zb1xuw2huZRXLTDHI6",
+  "pid": "15984668016980",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "hamidi-maison-luxe-patchouli-imperial-parfum-110ml"
+ },
+ {
+  "bc": "3423222047955",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: hand cream tube ragged and partly erased",
+  "title": "Issey Miyake A Drop d'Issey Eau de Parfum 50ml Gift Set with 2 x 50ml Hand Cream",
+  "folder": "15giT1sa3K7J5sNLNAY0b4iI79Hq-cfeP",
+  "pid": "15998132945236",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "issey-miyake-a-drop-dissey-eau-de-parfum-50ml-gift-set-with-2-x-50ml-hand-cream"
+ },
+ {
+  "bc": "3423222090715",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: top of the box erased",
+  "title": "Issey Miyake L'Eau d'Issey Pour Homme V\u00e9tiver Eau de Toilette Intense 50ml",
+  "folder": "1Y0qQ6tnZ63W7mnd03oaDx-yH0WUxEOnG",
+  "pid": "16018699157844",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "issey-miyake-leau-dissey-pour-homme-vetiver-eau-de-toilette-intense-50ml"
+ },
+ {
+  "bc": "3423478515857",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: upper part of the glass bottle erased",
+  "title": "Issey Miyake L'Eau d'Issey Rose & Rose Eau de Parfum Intense 50ml",
+  "folder": "1pkqLdHwqxKTAPHnfQGNNJG6KZLRsdTkw",
+  "pid": "16018699092308",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "issey-miyake-leau-dissey-rose-rose-eau-de-parfum-intense-50ml"
+ },
+ {
+  "bc": "3423222105860",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: upper part of the glass bottle erased",
+  "title": "Issey Miyake L'Eau d'Issey Solar Violet Eau de Toilette Intense 50ml",
+  "folder": "1_7uzhbQL_-rhdyQiGd86j9G5N8gDgMQN",
+  "pid": "16018699125076",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "issey-miyake-leau-dissey-solar-violet-eau-de-toilette-intense-50ml"
+ },
+ {
+  "bc": "3423473131359",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: box washed out with ragged top",
+  "title": "Issey Miyake L'Eau Super Majeure d'Issey Eau de Toilette Intense 50ml Gift Set with 100ml Shower Gel",
+  "folder": "1wL4AaB4XpMPlYAwrPED3R_NSttKS_Gz6",
+  "pid": "15998135992660",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "issey-miyake-leau-super-majeure-dissey-eau-de-toilette-intense-50ml-gift-set-with-100ml-shower-gel"
+ },
+ {
+  "bc": "3386460082174",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap ragged and partly erased",
+  "title": "Jimmy Choo Man Ice Eau de Toilette 100ml",
+  "folder": "1mMH791YotpOjpN8EVTZgXQGDdGvkFYbH",
+  "pid": "16162858467668",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "jimmy-choo-man-ice-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3386460133814",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: cap and base of the bottle ragged",
+  "title": "Karl Lagerfeld Fleur de Pivoine Eau de Parfum 100ml",
+  "folder": "1VBs_2RsWFEa1bTaCGJ0vwMv5ZyCRxRHV",
+  "pid": "16021023850836",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "karl-lagerfeld-fleur-de-pivoine-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3386460115551",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle ragged",
+  "title": "Karl Lagerfeld Karl New York Mercer Street Eau de Toilette 100ml",
+  "folder": "1ZisLu0Mit7kmWCrG79G47tgphS-pLwRg",
+  "pid": "16021031453012",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "karl-lagerfeld-karl-new-york-mercer-street-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3274872423398",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: white side of the box ragged and partly erased",
+  "title": "Kenzo Homme Eau de Parfum 110ml",
+  "folder": "1DwRxwAgmMDkqeRShI2Gfphj2faPRTcsW",
+  "pid": "16021031878996",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "kenzo-homme-eau-de-parfum-110ml"
+ },
+ {
+  "bc": "3274872421554",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: white side of the box ragged and partly erased",
+  "title": "Kenzo Homme Eau de Toilette Intense 110ml",
+  "folder": "1Nt7E9CsUMyp1ypi6IJ3y6kIsdrustASj",
+  "pid": "16021031977300",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "kenzo-homme-eau-de-toilette-intense-110ml"
+ },
+ {
+  "bc": "3274872421547",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: white side of the box ragged and partly erased",
+  "title": "Kenzo Homme Eau de Toilette Intense 60ml",
+  "folder": "1ErJYq2h9fSWbHnLNEYEND9U3qjrN_z7C",
+  "pid": "16043596251476",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "kenzo-homme-eau-de-toilette-intense-60ml"
+ },
+ {
+  "bc": "3474636977307",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: side of the label erased",
+  "title": "L'Or\u00e9al Professionnel Serie Expert Pro Longer 10-in-1 Cream 150ml",
+  "folder": "1gnh5Q047oxJK_3Np5xXHFuunJSImriTK",
+  "pid": "15981460422996",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "loreal-professionnel-serie-expert-pro-longer-10-in-1-cream-150ml"
+ },
+ {
+  "bc": "3614228228749",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap partly erased",
+  "title": "Lacoste Eau de Lacoste L.12.12 Pour Lui French Panache Eau de Toilette 100ml",
+  "folder": "1gguAH6qlBshWZvKIoP0E-L2FSuDikOA2",
+  "pid": "16022971089236",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "lacoste-eau-de-lacoste-l1212-pour-lui-french-panache-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "7640111501466",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle ragged",
+  "title": "Lalique Amethyst \u00c9clat Eau de Parfum 100ml",
+  "folder": "1mA7e6hR6b6O_zACsTDYnhzfy8R1Ojt7O",
+  "pid": "16022974562644",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "lalique-amethyst-eclat-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3454960020917",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base ragged and partly erased",
+  "title": "Lalique Le Parfum Eau de Parfum 100ml",
+  "folder": "1lxkaBanIi2xXqSMKLv4yQpzmMFkryL5X",
+  "pid": "16022977347924",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "lalique-le-parfum-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3605530931663",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: washed out and blurry",
+  "title": "Lanc\u00f4me Bocage Deodorant Roll-On 50ml",
+  "folder": "1KresZodejAcaUCuFZ_QcKvVXPJRmZ3Md",
+  "pid": "16086910894420",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "lancome-bocage-deodorant-roll-on-50ml"
+ },
+ {
+  "bc": "3614274380392",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap ragged and partly erased; Box photo: side of the box partly erased",
+  "title": "Lanc\u00f4me \u00d4 Zenith Eau de Toilette 100ml",
+  "folder": "1aOi1-TTYaeJWfWbRItzrNABSP1zDSHUO",
+  "pid": "16024141988180",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "lancome-o-zenith-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "6290362348108",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: white bottle in the set broken and partly erased",
+  "title": "Lattafa Pride Gift Set Collection No.1 Eau de Parfum 5 x 20ml",
+  "folder": "11_CvpNb-YbSKwHbEB-kuxOz6Ua8iKr7w",
+  "pid": "15988613218644",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "lattafa-pride-gift-set-collection-no1-eau-de-parfum-5-x-20ml"
+ },
+ {
+  "bc": "6290362348078",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: box edges ragged and washed out",
+  "title": "Lattafa Pride Gift Set Collection No.2 Eau de Parfum 5 x 20ml",
+  "folder": "12zjPXy-rfGz2Jbh0GRkxJrFrYTVghRNu",
+  "pid": "15988613316948",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "lattafa-pride-gift-set-collection-no2-eau-de-parfum-5-x-20ml"
+ },
+ {
+  "bc": "6299800200312",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base erased",
+  "title": "Louis Cardin Compassion Eau de Parfum 90ml",
+  "folder": "1AdCS7UDPMTi2hVqf8MmJ5PYt9xdLf_Rc",
+  "pid": "16045372342612",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "louis-cardin-compassion-eau-de-parfum-90ml"
+ },
+ {
+  "bc": "6299800204334",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base ragged and partly erased",
+  "title": "Louis Cardin Credible Musk Eau de Parfum 100ml",
+  "folder": "1NT9ZpyDaAipoDVxi2rGaYLfgQt87exr_",
+  "pid": "16045372604756",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "louis-cardin-credible-musk-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800203184",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base erased",
+  "title": "Louis Cardin Endless Eau de Parfum 50ml",
+  "folder": "1SsJTjjbsw7Q9WX9tsPwKOusPPtfBr7fc",
+  "pid": "16045280231764",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "louis-cardin-endless-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "6299800200985",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass edges of the bottle ragged",
+  "title": "Louis Cardin La Viola Homme Eau de Parfum 100ml",
+  "folder": "113tDRd7oN9Eo0AfuItPyFbNplCJ_BJBk",
+  "pid": "16048596451668",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "louis-cardin-la-viola-homme-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800201470",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: edge of the box ragged",
+  "title": "Louis Cardin Lumination Eau de Parfum 100ml",
+  "folder": "1_9wquBEnpvYVUH9sZxkvFPdCXXpOAt24",
+  "pid": "16048596517204",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "louis-cardin-lumination-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800202590",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: cap ragged and partly erased",
+  "title": "Louis Cardin White Gold Eau de Parfum 100ml",
+  "folder": "1CYQcdHbt6SsURvsKHB4AHGNp7Mn8Ir4h",
+  "pid": "16050890441044",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "louis-cardin-white-gold-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6290362343196",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: upper part of the bottle erased",
+  "title": "Maison Alhambra Pacific Blue Eau de Parfum 100ml",
+  "folder": "1oKhJYOYEl3BzljDrjwjcpJFr3j6tAe24",
+  "pid": "16026038174036",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "maison-alhambra-pacific-blue-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6290362349167",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle washed out",
+  "title": "Maison Alhambra Sugar Me Cr\u00e8me Br\u00fbl\u00e9e Eau de Parfum 100ml",
+  "folder": "1Zj-DzHhDjqxSCLmiZmjAhm95wapy90Ls",
+  "pid": "16054407463252",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6290362340584",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: white cap washed out and partly erased",
+  "title": "Maison Alhambra Victorioso Heroic Eau de Parfum 100ml",
+  "folder": "1uPEwxJwnjJGLBKzE9sOqQz1M5Nnk6-j1",
+  "pid": "16162859581780",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "maison-alhambra-victorioso-heroic-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0850050174301",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: grey patches and holes on the box",
+  "title": "Michael Kors Gorgeous! Eau de Parfum 100ml Gift Set with Body Lotion, Shower Gel and 10ml Spray",
+  "folder": "1CS1C9I6-pg3Yxc7zTq8xZZjZrY5RB9tO",
+  "pid": "16000928022868",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "michael-kors-gorgeous-eau-de-parfum-100ml-gift-set-with-body-lotion-shower-gel-and-10ml-spray"
+ },
+ {
+  "bc": "3386460146081",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: part of the box erased",
+  "title": "Mont Blanc Explorer Platinum Eau de Parfum 200ml",
+  "folder": "1OglpVe0j6sAEsBMlx6_FcgwbGu-1exTM",
+  "pid": "16029428580692",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "mont-blanc-explorer-platinum-eau-de-parfum-200ml"
+ },
+ {
+  "bc": "8011003826711",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: spray head washed out and partly erased",
+  "title": "Moschino Fresh Couture Eau de Toilette 100ml",
+  "folder": "18v0J3QEb0ac9d-YKTESYHcoIR31SQuYt",
+  "pid": "16165649908052",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "moschino-fresh-couture-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3423478925557",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: glass edges of the bottle erased",
+  "title": "Narciso Rodriguez for Her Eau de Toilette 30ml",
+  "folder": "10z0zdz4QUoI-iljyhkxMxNcFW3dcL-V7",
+  "pid": "16030950621524",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "narciso-rodriguez-for-her-eau-de-toilette-30ml"
+ },
+ {
+  "bc": "3423222121976",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass edges of the bottle washed out",
+  "title": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml",
+  "folder": "1fNvJV2u8j53Kc_RVLacJWQOVSKJsdtEo",
+  "pid": "16165654430036",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml"
+ },
+ {
+  "bc": "3137370207016",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: white dove cap partly erased",
+  "title": "Nina Ricci L'Air du Temps Eau de Toilette 100ml",
+  "folder": "1WuXjIlIis--FwufvCz-YCBoQNGJIaADN",
+  "pid": "16165655413076",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "nina-ricci-lair-du-temps-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3137370352914",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: edge of the bow ragged and partly erased",
+  "title": "Nina Ricci Nina Rose Garden Eau de Toilette 50ml",
+  "folder": "1lhMA_OMTvQVEgxywYs1drswqAfqmMUMX",
+  "pid": "16165649416532",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "nina-ricci-nina-rose-garden-eau-de-toilette-50ml"
+ },
+ {
+  "bc": "6291105875080",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle cut off; Box photo: glass base washed out and ragged",
+  "title": "Orchid Aperol Spritz Eau de Parfum 100ml",
+  "folder": "1UqSDJK6NaEcLBJCw8gjc79dOGn5hN4m2",
+  "pid": "16165650923860",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "orchid-aperol-spritz-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874441",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo and Box photo: glass base ragged and partly erased",
+  "title": "Orchid Black & White Collection Element N.06 Eau de Parfum 100ml",
+  "folder": "1SGjB1D1wHNcRmDJyX3uhdBbfyxEpS5cA",
+  "pid": "16165650989396",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "orchid-black-white-collection-element-n06-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874427",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Orchid Black and White Collection Element No. 03 Eau de Parfum 100ml",
+  "folder": "1OG9hb8YHZN7FZCNJQiWoFwHH0DvrrAOX",
+  "pid": "16165651054932",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874458",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Orchid Black and White Collection Element No. 09 Eau de Parfum 100ml",
+  "folder": "1kDK5TOCq2bi9bOEREDBealMCSJFiZKV9",
+  "pid": "16165651153236",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874434",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Orchid Black and White Collection Element No.04 Eau de Parfum 100ml",
+  "folder": "1NsqKh19ONFW51eoFK6SDXydI2VzVRcpq",
+  "pid": "16165654069588",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874472",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: white bottle ragged",
+  "title": "Orchid Dreamy Day Eau de Parfum 100ml",
+  "folder": "1jKTQDsk2ADIhgl7WZn0qL_njEQubNPyQ",
+  "pid": "16165654233428",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-dreamy-day-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105875073",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base washed out and ragged",
+  "title": "Orchid Margarita Eau de Parfum 100ml",
+  "folder": "1Ml5GjO4UMrB-srL4T2puR-O-71y78KqT",
+  "pid": "16165654659412",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-margarita-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3534886810363",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Orchid Modena Sicilia Eau de Parfum 85ml",
+  "folder": "1jZQA8OBteZKTCcM1lvV6wR80Z8_unVQN",
+  "pid": "16165650432340",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-modena-sicilia-eau-de-parfum-85ml"
+ },
+ {
+  "bc": "3534886810356",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass base ragged and partly erased",
+  "title": "Orchid Modena Venezia Eau de Parfum 85ml",
+  "folder": "19P-cVdCzEqHhzJc5v2ZIHFvhzck-7GiN",
+  "pid": "16165650465108",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-modena-venezia-eau-de-parfum-85ml"
+ },
+ {
+  "bc": "6291105875066",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle cut off; Box photo: glass base washed out and ragged",
+  "title": "Orchid Pina Colada Eau de Parfum 100ml",
+  "folder": "1hmfDFdt6YTLUbhjywfTU_A3BMQHuLSIh",
+  "pid": "16165650628948",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "orchid-pina-colada-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874212",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: shoulder of the bottle erased",
+  "title": "Orchid Rotana Hamsat Eau de Parfum 100ml",
+  "folder": "1_KcANpaNB6vWLWLpPrltqyWZOGDGZLp4",
+  "pid": "16165660328276",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-rotana-hamsat-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105873819",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle cut off; Box photo: glass base ragged and partly erased",
+  "title": "Orchid Sunset Time The Collection Eau de Parfum 100ml",
+  "folder": "1A5E1ehkltg_mx_DA2g2Xsdjf_A3yVnHg",
+  "pid": "16165660787028",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "orchid-sunset-time-the-collection-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0085715566300",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the box ragged",
+  "title": "Oscar de la Renta Bella Bouquet Eau de Parfum 100ml",
+  "folder": "1CiAsBRKhACwHqZ6FitYhnoXK3ZlLOv_F",
+  "pid": "16165663342932",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "oscar-de-la-renta-bella-bouquet-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0085715569103",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottom of the box ragged and partly erased",
+  "title": "Oscar de la Renta Bella Tropicale Eau de Parfum 100ml",
+  "folder": "1CKtQNbjxV86MQHvKnwFoQdQMpT0-fSoi",
+  "pid": "16165663408468",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "oscar-de-la-renta-bella-tropicale-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0085715561039",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the bottle partly erased",
+  "title": "Oscar de la Renta Extraordinary Eau de Parfum 90ml",
+  "folder": "1IO6IfoVEcnYHpT-Sd7ib60M5JzxMpTDa",
+  "pid": "16165661147476",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "oscar-de-la-renta-extraordinary-eau-de-parfum-90ml"
+ },
+ {
+  "bc": "0085715583161",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the box ragged",
+  "title": "Oscar de la Renta Volupte Eau de Toilette 100ml",
+  "folder": "1VgsRIDVTW2DTdlbc53j1yLDrny7ScL6O",
+  "pid": "16165662818644",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "oscar-de-la-renta-volupte-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3349668554768",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the box erased",
+  "title": "Paco Rabanne 1 Million Shower Gel 150ml",
+  "folder": "1ogqgrO3lo6sh8dWPmCCNG_j7FuAQmD0L",
+  "pid": "16095285969236",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "paco-rabanne-1-million-shower-gel-150ml"
+ },
+ {
+  "bc": "3349668515714",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: top of the cap partly erased",
+  "title": "Paco Rabanne Invictus Aftershave Lotion 100ml",
+  "folder": "1vmz41f7C0thsEpwOJrac7gP9mBty8DXC",
+  "pid": "16165661278548",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "paco-rabanne-invictus-aftershave-lotion-100ml"
+ },
+ {
+  "bc": "8436581947182",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the box erased",
+  "title": "Pepe Jeans Bright Eau de Parfum 80ml",
+  "folder": "1rvniDfjVVe9RpV-OS6VD8nhY_L3y_qbp",
+  "pid": "16165662720340",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "pepe-jeans-bright-eau-de-parfum-80ml"
+ },
+ {
+  "bc": "8436581947199",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base partly erased",
+  "title": "Pepe Jeans Bright Eau de Parfum 80ml Refill",
+  "folder": "1uj-OsVerGIEYjyXuw6vUSUPvyAiUzDEn",
+  "pid": "16165662687572",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "pepe-jeans-bright-eau-de-parfum-80ml-refill"
+ },
+ {
+  "bc": "3587925403385",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: base of the box ragged and washed out",
+  "title": "Prime Collection Habibi Eau de Parfum 100ml",
+  "folder": "1a0SRKykljbpBFmAu2_YVMLfYJ-M2qSTa",
+  "pid": "16165663048020",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "prime-collection-habibi-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3494800019022",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass edges of the bottle erased",
+  "title": "Princesse Marina de Bourbon Symbol Royal Eau de Parfum 50ml",
+  "folder": "1fbqKCWEHpTGq6QPSUIQKHOqI674Ehcph",
+  "pid": "16165661638996",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "princesse-marina-de-bourbon-symbol-royal-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "8436581946246",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: spray cap ragged and partly erased",
+  "title": "Reebok Cool Your Body for Women Eau de Toilette 100ml Gift Set with 150ml Body Spray",
+  "folder": "1gdtBTonSlAp6nf_ZHPpFvf-zYpfjcuvS",
+  "pid": "16033852948820",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "reebok-cool-your-body-eau-de-toilette-100ml-gift-set-with-150ml-body-spray"
+ },
+ {
+  "bc": "8436581946253",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: spray cap ragged and partly erased",
+  "title": "Reebok Inspire Your Mind Woman Eau de Toilette 100ml Gift Set with 150ml Body Spray",
+  "folder": "1T3yFh304Z_vakT2YngtUnktyMmmX1cDW",
+  "pid": "16033852981588",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "reebok-inspire-your-mind-eau-de-toilette-100ml-gift-set-with-150ml-body-spray"
+ },
+ {
+  "bc": "0679602951616",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the bottle partly erased",
+  "title": "Replay #Tank For Her Eau de Toilette 50ml",
+  "folder": "1Dl_21Inbgi67htXisX_xL56g9hoKIBTa",
+  "pid": "16165666521428",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "replay-tank-for-her-eau-de-toilette-50ml"
+ },
+ {
+  "bc": "5000386147745",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base ragged and partly erased",
+  "title": "Revlon Charlie Silver Eau de Toilette 100ml",
+  "folder": "1mvQNx1g512AgqzTP4w0SOftJ92OoIZrT",
+  "pid": "16165676876116",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "revlon-charlie-silver-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3386460136754",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle jagged",
+  "title": "Rochas Man Intense Eau de Parfum 100ml",
+  "folder": "1k1dVKQvrIGtnw1GhNoLUFLDefkuFVTOd",
+  "pid": "16034726117716",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "rochas-man-intense-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "8034097950025",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: box ragged and grainy",
+  "title": "Salvatore Ferragamo F by Ferragamo Free Time Eau de Toilette 100ml",
+  "folder": "1S087H8EXKTZBauJTCFXK3uHxM4bhgcIi",
+  "pid": "16034728804692",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "salvatore-ferragamo-f-by-ferragamo-free-time-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "0810912032040",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: lid ragged and partly erased",
+  "title": "Sol de Janeiro Brazilian Bum Bum Cream 75ml",
+  "folder": "1kQwfyMiGNLWuCwbCNsJjGecs6xU8reHJ",
+  "pid": "16098733162836",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "sol-de-janeiro-brazilian-bum-bum-cream-75ml"
+ },
+ {
+  "bc": "6281085042275",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: white caps partly erased; Box photo: white cap and box partly erased",
+  "title": "Surrati 1929 Collection 1 Extrait de Parfum Discovery Set 5 x 10ml",
+  "folder": "17ojBGexhcWA-IwS-CMiXpRNoGISRf3sV",
+  "pid": "16003381264724",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "surrati-1929-collection-1-extrait-de-parfum-discovery-set-5-x-10ml"
+ },
+ {
+  "bc": "5060523019397",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: smeared text and fragments under the box",
+  "title": "Ted Baker Celeste Eau de Toilette 50ml Gift Set with 100ml Body Lotion",
+  "folder": "1MhNmshIvEnWiUVm6vnbdhOTgERPuQCEj",
+  "pid": "16005663654228",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "ted-baker-celeste-eau-de-toilette-50ml-gift-set-with-100ml-body-lotion"
+ },
+ {
+  "bc": "5060412679398",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: base of the bottle cut off; Box photo: side of the box erased",
+  "title": "Ted Baker Floralicious Isla Eau de Toilette 100ml",
+  "folder": "1FBEC5ystzHOcIXQt-QQPFNdEMsfxbJfg",
+  "pid": "16165673828692",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "ted-baker-floralicious-isla-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "0022548420126",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: white part of the box erased",
+  "title": "Tommy Hilfiger Impact Eau de Toilette 100ml",
+  "folder": "1UP_MMgHOK2WWdWJDYCKMDTOhlnEQzntW",
+  "pid": "16035867066708",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "tommy-hilfiger-impact-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "0022548055373",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: box broken and washed out",
+  "title": "Tommy Hilfiger Tommy Eau de Toilette 30ml",
+  "folder": "1x5k65B46YssTlJ1qPYojD6LZOiORy-n8",
+  "pid": "15984912204116",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "tommy-hilfiger-tommy-eau-de-toilette-30ml"
+ },
+ {
+  "bc": "8011003993802",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: bottom of the box ragged and partly erased",
+  "title": "Versace Bright Crystal Eau de Toilette 30ml",
+  "folder": "1XVAZEoEwix3DkVL6Xyli9-IF_iT5XV5M",
+  "pid": "16061585260884",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "versace-bright-crystal-eau-de-toilette-30ml"
+ },
+ {
+  "bc": "5060322952314",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Main photo: glass base partly erased",
+  "title": "Yardley Lily of the Valley Eau de Toilette 125ml",
+  "folder": "1I49nhSJyu8vubA5RvQbgyUbV8eDXvW7W",
+  "pid": "16162832417108",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-lily-of-the-valley-eau-de-toilette-125ml"
+ },
+ {
+  "bc": "3423222106768",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass edges and base of the bottle ragged",
+  "title": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml",
+  "folder": "1cTNOm6XBYD4e7vGXA5BfulYXsnwzC9U0",
+  "pid": "16165709971796",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "3423222086688",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: glass edges and label partly erased",
+  "title": "Zadig & Voltaire This Is Him! Undressed Eau de Toilette 100ml",
+  "folder": "12IMs9DWaVa5Y68jH_O7SLu_w5YwqWNNa",
+  "pid": "16165711282516",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "zadig-voltaire-this-is-him-undressed-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "6290171074892",
+  "issue": "Cut-out broken (bottle lost, washed out or ragged)",
+  "reason": "Box photo: side of the box partly erased",
+  "title": "Zimaya Anhaar Dune Eau de Parfum 100ml",
+  "folder": "1QkTMXDKRgmm8ISq5Ygnd7lIvNbtMJWAo",
+  "pid": "16142565572948",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "zimaya-anhaar-dune-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "8414135877673",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Antonio Puig Sport Man Eau de Toilette 250ml",
+  "folder": "1COqs77d7V-FdonypBshsYyM4ja4LhikY",
+  "pid": "16150416425300",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "antonio-puig-sport-man-eau-de-toilette-250ml"
+ },
+ {
+  "bc": "6295199818459",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Armaf Odyssey Pink Pop Eau de Parfum 100ml",
+  "folder": "1YVrCqvRDoAVA0t8vdzNfZkhZ3X1AkpHb",
+  "pid": "16067799613780",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "armaf-odyssey-pink-pop-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6294015161526",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: top of the bottle cut off",
+  "title": "Armaf Voyage Hawaii Pour Femme Eau de Parfum 100ml",
+  "folder": "1sg6-iY5qDQl-TJSkK52_NMjpDoMaFY3P",
+  "pid": "15981892567380",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "armaf-voyage-hawaii-pour-femme-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6297000324838",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: base of the bottle cut off",
+  "title": "Atralia Prestige Oud Eau de Parfum 100ml",
+  "folder": "16DEsO2xJAl14YaQINWTk38RxNwjn-Ms-",
+  "pid": "16152677089620",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "atralia-prestige-oud-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6290360832159",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Auraa Desire Foresight Extrait de Parfum 100ml",
+  "folder": "13ORCXQTaLCyVWBj6mTZpOeYzTFlvDnSe",
+  "pid": "16153877578068",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "auraa-desire-foresight-extrait-de-parfum-100ml"
+ },
+ {
+  "bc": "0716170192888",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: right side of the lipstick cut off",
+  "title": "Bobbi Brown Extra Lip Tint 2.3g \u2013 Bare Raspberry",
+  "folder": "1nrLecX-pj6lct_PnHDp9YhUDGqMvszNl",
+  "pid": "16131010888020",
+  "status": "Active",
+  "new": [],
+  "handle": "bobbi-brown-extra-lip-tint-23g-bare-raspberry"
+ },
+ {
+  "bc": "0716170184050",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml \u2013 Almond",
+  "folder": "145vyUllAynltl2TdPtt36BCfFfHIHSHZ",
+  "pid": "16139793367380",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond"
+ },
+ {
+  "bc": "3386460114332",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Boucheron Serpent Boh\u00e8me Eau de Parfum 50ml",
+  "folder": "1eQA8TCo6JPk7vHO9cdgbW7e54VTRWZkP",
+  "pid": "16156697133396",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "boucheron-serpent-boheme-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "3014230021237",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Brut Original Aftershave Lotion 100ml",
+  "folder": "1YgNferMLn3QTjUhvv7PWxLFVL0PDFuVm",
+  "pid": "16163131097428",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "brut-original-aftershave-lotion-100ml"
+ },
+ {
+  "bc": "3614229829037",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Burberry My Burberry Blush Eau de Parfum 50ml",
+  "folder": "1dEp-CWPiDyqUVmc-giwDvdZvNEgwLsiL",
+  "pid": "16037503697236",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "burberry-my-burberry-blush-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "3614225671371",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Calvin Klein Eternity Flame for Women Eau de Parfum 50ml",
+  "folder": "1Kui8wBuLHhdbASK00V2eRHg3d5HODqBU",
+  "pid": "16037506711892",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "calvin-klein-eternity-flame-for-women-eau-de-parfum-50ml"
+ },
+ {
+  "bc": "3380810482522",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the bottle and box cut off",
+  "title": "Clarins Skin Illusion Velvet Foundation 30ml \u2013 114N Cappuccino",
+  "folder": "1jE6PHb8vjjooOTq5gfhwjju2ds7mDszd",
+  "pid": "16142005469524",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino"
+ },
+ {
+  "bc": "3666057161537",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Clarins Tinted Oleo-Serum 30ml \u2013 02.5",
+  "folder": "1KvPeyp-42JN8FXyLJvYM2kDQsmKlCVum",
+  "pid": "16152677876052",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "clarins-tinted-oleo-serum-30ml-025"
+ },
+ {
+  "bc": "0020714007058",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the stick cut off",
+  "title": "Clinique Antiperspirant-Deodorant Roll-On 75ml",
+  "folder": "1XZQZu3C7yi9dqa800UuUgbxNovBNLSti",
+  "pid": "16082697552212",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "clinique-antiperspirant-deodorant-roll-on-75ml"
+ },
+ {
+  "bc": "8809598452305",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the jar cut off; Box photo: bottom of the jar cut off, box partly erased",
+  "title": "COSRX Advanced Snail Hydrogel Eye Patch \u2013 60 Patches",
+  "folder": "1Z9TiCznymtbLZ92M_RGkpsuR7bM-Hdqk",
+  "pid": "16119955718484",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "cosrx-advanced-snail-hydrogel-eye-patch-60-patches"
+ },
+ {
+  "bc": "8057971184590",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: base of the bottle cut off",
+  "title": "Dolce & Gabbana Dolce Garden Eau de Parfum 75ml",
+  "folder": "1cwrmTppXCX9Kq__UMmxpxvSFN_4WfLYU",
+  "pid": "16160032751956",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "dolce-gabbana-dolce-garden-eau-de-parfum-75ml"
+ },
+ {
+  "bc": "0641628401789",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Elemis Dynamic Resurfacing Facial Wash 200ml",
+  "folder": "1dJCqLHl7urtBN6qoKNwhUjRVbhQGQA0Y",
+  "pid": "16157555556692",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elemis-dynamic-resurfacing-facial-wash-200ml"
+ },
+ {
+  "bc": "0085805254476",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Elizabeth Arden Green Tea Citron Freesia Eau de Toilette 100ml",
+  "folder": "12wua91jYPkvNeOYbUcXZuqOsTX8SZhWV",
+  "pid": "16163226812756",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-green-tea-citron-freesia-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "0085805248734",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Elizabeth Arden Green Tea Lychee Lime Eau de Toilette 100ml",
+  "folder": "1fM0HCbDHDViduPOpSLzhqLmJmF1WXmNP",
+  "pid": "16136964309332",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-green-tea-lychee-lime-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "0085805199425",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Elizabeth Arden Green Tea Mimosa Eau de Toilette 100ml",
+  "folder": "1TZtw27DCSdhrBypZo5xR48V_V8GaKICk",
+  "pid": "16136964342100",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "elizabeth-arden-green-tea-mimosa-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "6298042001879",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo and Box photo: base of the bottle cut off",
+  "title": "French Avenue Obsidian Eau de Parfum 100ml",
+  "folder": "1yg6lgQSKAf0or1LFZp5Qgk8Ig4DJ9Ks8",
+  "pid": "16040704704852",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "french-avenue-obsidian-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0085715320117",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Guess Seductive Eau de Toilette 75ml",
+  "folder": "1lygWu4XmPU2iETjyc3rs33Dy-McNsv0t",
+  "pid": "16162833957204",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "guess-seductive-eau-de-toilette-75ml"
+ },
+ {
+  "bc": "6290362163275",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off; Box photo: bottom of the bottle and box cut off",
+  "title": "Gulf Orchid Cherry Kokomo Eau de Parfum 100ml",
+  "folder": "1QhdB6IhsW6NQcIGSleEwt8Bpyl0cgfHj",
+  "pid": "16040709423444",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "gulf-orchid-cherry-kokomo-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "8901027701036",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "HRX Extreme Deodorant Body Spray 250ml",
+  "folder": "1_zemhFhDlOGRoeSNWov5Y3rLju7BkWr7",
+  "pid": "16084616675668",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "hrx-extreme-deodorant-body-spray-250ml"
+ },
+ {
+  "bc": "3355991005846",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo and Box photo: top of the cap cut off",
+  "title": "Jacques Bogart Silver Scent Infinite Silver Eau de Toilette 100ml",
+  "folder": "1clsFA7U3PBKxIrBTK8gD7f-dhwhbQvpd",
+  "pid": "16163242574164",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "jacques-bogart-silver-scent-infinite-silver-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "3355991004672",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: top of the cap cut off",
+  "title": "Jacques Bogart Silver Scent Intense Eau de Toilette 200ml",
+  "folder": "126bF2trAPbsGZFm1jhnp-0BSWuOW87xr",
+  "pid": "16163242672468",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "jacques-bogart-silver-scent-intense-eau-de-toilette-200ml"
+ },
+ {
+  "bc": "6294015183061",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Jenny Glow Love Eau de Parfum 100ml",
+  "folder": "19AtRdcMuZmSM6_lcnl-0IjEoqohdZJAu",
+  "pid": "16041537732948",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "jenny-glow-love-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6294015183047",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Jenny Glow Pretty Little Notes Eau de Parfum 100ml",
+  "folder": "1bLU1G6WoA8SHAzWXMUER6vvjW7hXkppS",
+  "pid": "16042545840468",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "jenny-glow-pretty-little-notes-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3474636476602",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "L'Or\u00e9al Professionnel Infinium Pure Strong Hairspray 300ml",
+  "folder": "1KK-Syp_hc3JEeX0akSnVk-7oumQWoQKv",
+  "pid": "15981460390228",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "loreal-professionnel-infinium-pure-strong-hairspray-300ml"
+ },
+ {
+  "bc": "7640171199719",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the bottle cut off",
+  "title": "Lalique Soleil Eau de Parfum 100ml",
+  "folder": "1XihsfQ6vaQZ-cniN87Nn3Ona9LIWDIse",
+  "pid": "16024140480852",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "lalique-soleil-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800200794",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: left side of the bottle cut off",
+  "title": "Louis Cardin Ferocious Rosse Eau de Parfum 100ml",
+  "folder": "1by3q3DehTxI62ZiTOay8rYWD4NBKAxOv",
+  "pid": "16163277242708",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "louis-cardin-ferocious-rosse-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800202675",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Louis Cardin Reem Eau de Parfum 100ml",
+  "folder": "19i5EzsgC86Elkyf8SThwi6H9BV-JusXK",
+  "pid": "16049080566100",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "louis-cardin-reem-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800202620",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Louis Cardin Sama Al Emarat Eau de Parfum 100ml",
+  "folder": "1ryRIUQWUgCXSZAK7bE1EsJT2FzIjQCR4",
+  "pid": "16163274981716",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "louis-cardin-sama-al-emarat-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6299800202262",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the box cut off",
+  "title": "Louis Cardin Signature Eau de Parfum 100ml",
+  "folder": "150JDteCyRvxTptFF6TUll3KHt-D2qSmQ",
+  "pid": "16049835311444",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "louis-cardin-signature-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291108736319",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the bottle and box cut off",
+  "title": "Maison Alhambra Smoky Eau de Parfum 100ml",
+  "folder": "1fIqEuWxscZLtbDxnPGFqyvUICHAHpz1s",
+  "pid": "15989268119892",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "maison-alhambra-smoky-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3595471024718",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the bottle and box cut off",
+  "title": "Mercedes-Benz Eau de Toilette 120ml",
+  "folder": "1Fb6P3_JiYOgydWTlGYYtSVxRCLzf3-Mq",
+  "pid": "16027002831188",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "mercedes-benz-eau-de-toilette-120ml"
+ },
+ {
+  "bc": "5030805002621",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Molton Brown Heavenly Gingerlily Body Lotion 300ml",
+  "folder": "1NpZzip_k39OCrH_Zs9zU9ghhl5ZjRaE1",
+  "pid": "16091602583892",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "molton-brown-heavenly-gingerlily-body-lotion-300ml"
+ },
+ {
+  "bc": "5030805003000",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Molton Brown Pink Pepperpod Nourishing Body Lotion 300ml",
+  "folder": "1WKr7L_r3L5-MQtsvfs4d4_p8uGnLmQkR",
+  "pid": "16092807922004",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "molton-brown-pink-pepperpod-nourishing-body-lotion-300ml"
+ },
+ {
+  "bc": "3386460143288",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Mont Blanc Patchouli Ink Eau de Parfum 125ml",
+  "folder": "1b7mAoioc5WAt9EL08TeCsViM_FwbU-_L",
+  "pid": "16165650727252",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "mont-blanc-patchouli-ink-eau-de-parfum-125ml"
+ },
+ {
+  "bc": "3760260451642",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: base of the bottle cut off",
+  "title": "Montale Chocolate Greedy Eau de Parfum 100ml",
+  "folder": "1jShdATMpw3-0Nscd44avkuW_BfQ_XboO",
+  "pid": "16162862399828",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "montale-chocolate-greedy-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3760260451550",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: base of the bottle cut off",
+  "title": "Montale Rose Night Eau de Parfum 100ml",
+  "folder": "1Vmz8sXS0Z3xgJHqxwaN9eRAKcjIxZZRU",
+  "pid": "16165648662868",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "montale-rose-night-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3760260453332",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Montale Soleil de Capri Eau de Parfum 100ml",
+  "folder": "1KOVB7QS12Nr6yVZViyiucqSr1dpIFZfh",
+  "pid": "16165648728404",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "montale-soleil-de-capri-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3760260453509",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Montale Vanilla Extasy Eau de Parfum 100ml",
+  "folder": "1c_uiMAsuaRnN4DlPIFIfq9iLv77my_1O",
+  "pid": "16165650334036",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "montale-vanilla-extasy-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105873796",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom half of the bottle cut off",
+  "title": "Orchid Magnificent Night Eau de Parfum 100ml",
+  "folder": "1pMJa6QOqPtcsQrYCSfzBFmSntXgCXQWd",
+  "pid": "16165654593876",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-magnificent-night-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105873802",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: base of the bottle cut off",
+  "title": "Orchid Oceania Aqua The Collection Eau de Parfum 100ml",
+  "folder": "1qXrp1lRG64fwwxrTZnSRIls3XZ5gH9nl",
+  "pid": "16165650530644",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-oceania-aqua-the-collection-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874229",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: base of the bottle cut off",
+  "title": "Orchid Rotana Gharam Eau de Parfum 100ml",
+  "folder": "1P8FEEfjCOtpA8kKC7v241upj-6Q-wggS",
+  "pid": "16165660295508",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "orchid-rotana-gharam-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874311",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Orchid Victorious Pour Femme Eau de Parfum 100ml",
+  "folder": "1hBaAGiCPCuwPoJFq9-u0uRsdYEOLcGtU",
+  "pid": "16165662425428",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "orchid-victorious-pour-femme-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "6291105874328",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Orchid Victorious Pour Homme Eau de Parfum 100ml",
+  "folder": "14ucuZMr9j1az2vX20rLZr9dZ6R-8p-Ho",
+  "pid": "16165662458196",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "orchid-victorious-pour-homme-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0085715003515",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Oscar de la Renta Esprit d'Oscar Eau de Parfum 100ml",
+  "folder": "1lvIAvjMEQQ2jnRG0QFl7bcTLLdh2H5Vw",
+  "pid": "16165661081940",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "oscar-de-la-renta-esprit-doscar-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "3349668528745",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "Paco Rabanne Olympea Deodorant Spray 150ml",
+  "folder": "1l7nvF5rsAmmCsRvV7Yw8ysqMCE7n_6z7",
+  "pid": "16095289409876",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "paco-rabanne-olympea-deodorant-spray-150ml"
+ },
+ {
+  "bc": "3386469115507",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo and Box photo: side and base of the bottle cut off",
+  "title": "Paul Smith Women Eau de Parfum 100ml",
+  "folder": "1HuLOKpsFjsjIKCxd0AKXVQmmbKjICDWI",
+  "pid": "16165662490964",
+  "status": "Active",
+  "new": [
+   "main",
+   "box"
+  ],
+  "handle": "paul-smith-women-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0679602233620",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "Police Frozen Deodorant Spray 200ml",
+  "folder": "1F6ka46KZubH0gW9W-wwajgYPrfGExs3K",
+  "pid": "16095290786132",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "police-frozen-deodorant-spray-200ml"
+ },
+ {
+  "bc": "0679602503129",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "Police Miss Bouquet Deodorant Spray 200ml",
+  "folder": "1jCEvC9V4zkm7McMV8zCqNKDhvHRuNRIU",
+  "pid": "16095291900244",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "police-miss-bouquet-deodorant-spray-200ml"
+ },
+ {
+  "bc": "0679602591010",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the bottle cut off",
+  "title": "Police Silver Allure Eau de Toilette 100ml",
+  "folder": "1b-52Vm2jN4yaakL02dMuSUUqlqmnDCy-",
+  "pid": "16032099270996",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "police-silver-allure-eau-de-toilette-100ml"
+ },
+ {
+  "bc": "6297001571330",
+  "issue": "Product too small or cropped",
+  "reason": "Box photo: bottom of the bottle and box cut off",
+  "title": "Rayhaan Aquatica Eau de Parfum 100ml",
+  "folder": "1pCaixuoQ3Xr90fVcxswlKabNlLkScfUi",
+  "pid": "16032100548948",
+  "status": "Active",
+  "new": [
+   "box"
+  ],
+  "handle": "rayhaan-aquatica-eau-de-parfum-100ml"
+ },
+ {
+  "bc": "0810912039568",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: bottom of the product cut off",
+  "title": "Sol de Janeiro Cheirosa '40 Jelly Perfume Balm 4g",
+  "folder": "1F7FX2vwoEhTdl4e3HRrjPgpvwDroBa9z",
+  "pid": "16165672288596",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "sol-de-janeiro-cheirosa-40-jelly-perfume-balm-4g"
+ },
+ {
+  "bc": "5060412678865",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Ted Baker Fusion Pink Bloom Body & Hair Mist 200ml",
+  "folder": "10oiPYs9OoSCqh3z262-Pu73M2DcoXZfe",
+  "pid": "15988611776852",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "ted-baker-fusion-pink-bloom-body-hair-mist-200ml"
+ },
+ {
+  "bc": "3614273919982",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Viktor & Rolf Good Fortune Elixir Intense Eau de Parfum 90ml",
+  "folder": "1N--Y0BVMTlnLkDywa82Anpjx9q3ZcelS",
+  "pid": "16061585391956",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "viktor-rolf-good-fortune-elixir-intense-eau-de-parfum-90ml"
+ },
+ {
+  "bc": "5060322952260",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Yardley English Lavender Body Lotion 250ml",
+  "folder": "1FR-gckSjfEHg8GC9cESq6cL41vosKp7R",
+  "pid": "16102947914068",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-english-lavender-body-lotion-250ml"
+ },
+ {
+  "bc": "5060322952291",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "Yardley English Lavender Body Spray 75ml",
+  "folder": "1EEHswacAMH9LkdEYW-oYcCjCSDpPd-yy",
+  "pid": "16102947979604",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-english-lavender-body-spray-75ml"
+ },
+ {
+  "bc": "5060322954769",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Yardley English Rose Body Wash 250ml",
+  "folder": "1tSTRxygipx5vmE9BDnkoe1sAIdCHvFxS",
+  "pid": "16102951125332",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-english-rose-body-wash-250ml"
+ },
+ {
+  "bc": "5060322953908",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Yardley English Rose Fragrance Mist 200ml",
+  "folder": "1UQXBtlDiMCNILvJd0kVxQFLAYy1xMajU",
+  "pid": "16102951158100",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-english-rose-fragrance-mist-200ml"
+ },
+ {
+  "bc": "5056179303492",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Yardley Gardenia & Coconut Milk Botanical Hand Wash 500ml",
+  "folder": "1dhunbC5lt2XQv_1gOrcvOmkgj0w_4QYB",
+  "pid": "16136487338324",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-gardenia-coconut-milk-botanical-hand-wash-500ml"
+ },
+ {
+  "bc": "5060322952406",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the can cut off",
+  "title": "Yardley Lily of the Valley Body Spray 75ml",
+  "folder": "10B0ke2JMqajPQ1bMvCOFK22nZKvDcfn2",
+  "pid": "16136964669780",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-lily-of-the-valley-body-spray-75ml"
+ },
+ {
+  "bc": "5056179305212",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Yardley Scentz 4 Me Full Of Zest Fragranced Body Mist 100ml",
+  "folder": "12QV0yF7MNshx4mJ7VrVAPMHvifs-7zF1",
+  "pid": "16139501338964",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-scentz-4-me-full-of-zest-fragranced-body-mist-100ml"
+ },
+ {
+  "bc": "5056179305236",
+  "issue": "Product too small or cropped",
+  "reason": "Main photo: base of the bottle cut off",
+  "title": "Yardley Scentz 4 Me Passionate Pear Fragranced Body Mist 100ml",
+  "folder": "1UTE8QCYzAKnlWyeh61TZhatC_26qcseg",
+  "pid": "16139793400148",
+  "status": "Active",
+  "new": [
+   "main"
+  ],
+  "handle": "yardley-scentz-4-me-passionate-pear-fragranced-body-mist-100ml"
+ }
+]
