@@ -1,0 +1,892 @@
+{
+  "job_id": "2026-12-27-b4-fixes",
+  "items": [
+    {
+      "barcode": "8809738316986",
+      "slug": "beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.91,
+          "product_share_of_source": 0.62,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738316986/beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227b4.jpg",
+          "path": "images/8809738316986/beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.35,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809738316986/beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227b4-with-box.jpg",
+          "path": "images/8809738316986/beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274170429",
+      "slug": "biotherm-lait-corporel-active-recovery-body-milk-400ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274170429/biotherm-lait-corporel-active-recovery-body-milk-400ml-fix20261227b4.jpg",
+          "path": "images/3614274170429/biotherm-lait-corporel-active-recovery-body-milk-400ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614274170429"
+      ]
+    },
+    {
+      "barcode": "3386460066075",
+      "slug": "boucheron-quatre-eau-de-parfum-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066075/boucheron-quatre-eau-de-parfum-100ml-fix20261227b4.jpg",
+          "path": "images/3386460066075/boucheron-quatre-eau-de-parfum-100ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066075/boucheron-quatre-eau-de-parfum-100ml-fix20261227b4-with-box.jpg",
+          "path": "images/3386460066075/boucheron-quatre-eau-de-parfum-100ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0783320411946",
+      "slug": "bvlgari-man-glacial-essence-eau-de-parfum-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml-fix20261227b4.jpg",
+          "path": "images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml-fix20261227b4-with-box.jpg",
+          "path": "images/0783320411946/bvlgari-man-glacial-essence-eau-de-parfum-100ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548386910",
+      "slug": "dkny-nectar-love-eau-de-parfum-50ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.6,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml-fix20261227b4.jpg",
+          "path": "images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml-fix20261227b4-with-box.jpg",
+          "path": "images/0022548386910/dkny-nectar-love-eau-de-parfum-50ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": [
+        "2 main photos found, used main.jpg"
+      ]
+    },
+    {
+      "barcode": "6291106066890",
+      "slug": "lattafa-ana-abiyedh-eau-de-parfum-60ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml-fix20261227b4.jpg",
+          "path": "images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.96,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml-fix20261227b4-with-box.jpg",
+          "path": "images/6291106066890/lattafa-ana-abiyedh-eau-de-parfum-60ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800203931",
+      "slug": "louis-cardin-unique-men-eau-de-parfum-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800203931/louis-cardin-unique-men-eau-de-parfum-100ml-fix20261227b4.jpg",
+          "path": "images/6299800203931/louis-cardin-unique-men-eau-de-parfum-100ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "2 main photos found, used main.jpg",
+        "no box photo in folder 6299800203931"
+      ]
+    },
+    {
+      "barcode": "3423222108373",
+      "slug": "narciso-rodriguez-all-of-me-eau-de-parfum-30ml-gift-set-with-50ml-body-lotion-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222108373/narciso-rodriguez-all-of-me-eau-de-parfum-30ml-gift-set-with-50ml-body-lotion-fix20261227b4.jpg",
+          "path": "images/3423222108373/narciso-rodriguez-all-of-me-eau-de-parfum-30ml-gift-set-with-50ml-body-lotion-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "2 main photos found, used main.jpg",
+        "no box photo in folder 3423222108373"
+      ]
+    },
+    {
+      "barcode": "6295124047138",
+      "slug": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227b4.jpg",
+          "path": "images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227b4-with-box.jpg",
+          "path": "images/6295124047138/swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "9362014011610",
+      "slug": "bujairami-first-class-eau-de-parfum-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9362014011610/bujairami-first-class-eau-de-parfum-100ml-fix20261227b4.jpg",
+          "path": "images/9362014011610/bujairami-first-class-eau-de-parfum-100ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.89,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/9362014011610/bujairami-first-class-eau-de-parfum-100ml-fix20261227b4-with-box.jpg",
+          "path": "images/9362014011610/bujairami-first-class-eau-de-parfum-100ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": [
+        "2 main photos found, used main.jpg",
+        "2 box photos found, used box.jpg"
+      ]
+    },
+    {
+      "barcode": "3760294350843",
+      "slug": "the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.34,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760294350843/the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261227b4.jpg",
+          "path": "images/3760294350843/the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3760294350843/the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261227b4-with-box.jpg",
+          "path": "images/3760294350843/the-woods-collection-sunrise-eau-de-parfum-100ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3534886898019",
+      "slug": "cavalier-alor-homme-sport-eau-de-parfum-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.53,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml-fix20261227b4.jpg",
+          "path": "images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.18,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml-fix20261227b4-with-box.jpg",
+          "path": "images/3534886898019/cavalier-alor-homme-sport-eau-de-parfum-100ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": [
+        "2 main photos found, used main.jpg"
+      ]
+    },
+    {
+      "barcode": "3616304197437",
+      "slug": "davidoff-cool-water-eau-de-toilette-125ml-gift-set-with-aftershave-balm-and-shower-gel-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304197437/davidoff-cool-water-eau-de-toilette-125ml-gift-set-with-aftershave-balm-and-shower-gel-fix20261227b4.jpg",
+          "path": "images/3616304197437/davidoff-cool-water-eau-de-toilette-125ml-gift-set-with-aftershave-balm-and-shower-gel-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616304197437/davidoff-cool-water-eau-de-toilette-125ml-gift-set-with-aftershave-balm-and-shower-gel-fix20261227b4-with-box.jpg",
+          "path": "images/3616304197437/davidoff-cool-water-eau-de-toilette-125ml-gift-set-with-aftershave-balm-and-shower-gel-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614273955485",
+      "slug": "diesel-only-the-brave-eau-de-toilette-125ml-gift-set-with-2-x-75ml-shower-gel-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.59,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273955485/diesel-only-the-brave-eau-de-toilette-125ml-gift-set-with-2-x-75ml-shower-gel-fix20261227b4.jpg",
+          "path": "images/3614273955485/diesel-only-the-brave-eau-de-toilette-125ml-gift-set-with-2-x-75ml-shower-gel-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.34,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614273955485/diesel-only-the-brave-eau-de-toilette-125ml-gift-set-with-2-x-75ml-shower-gel-fix20261227b4-with-box.jpg",
+          "path": "images/3614273955485/diesel-only-the-brave-eau-de-toilette-125ml-gift-set-with-2-x-75ml-shower-gel-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0849017008971",
+      "slug": "izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.9,
+          "product_share_of_source": 0.71,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017008971/izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray-fix20261227b4.jpg",
+          "path": "images/0849017008971/izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.2,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0849017008971/izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray-fix20261227b4-with-box.jpg",
+          "path": "images/0849017008971/izod-eau-de-toilette-125ml-gift-set-with-15ml-edt-and-body-spray-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8436581949100",
+      "slug": "pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261227b4.jpg",
+          "path": "images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.0,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261227b4-with-box.jpg",
+          "path": "images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055193553739",
+      "slug": "sunkissed-twist-to-swirl-cleansing-balm-40g-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.49,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193553739/sunkissed-twist-to-swirl-cleansing-balm-40g-fix20261227b4.jpg",
+          "path": "images/5055193553739/sunkissed-twist-to-swirl-cleansing-balm-40g-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.94,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193553739/sunkissed-twist-to-swirl-cleansing-balm-40g-fix20261227b4-with-box.jpg",
+          "path": "images/5055193553739/sunkissed-twist-to-swirl-cleansing-balm-40g-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108735152",
+      "slug": "lattafa-maahir-air-freshener-300ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735152/lattafa-maahir-air-freshener-300ml-fix20261227b4.jpg",
+          "path": "images/6291108735152/lattafa-maahir-air-freshener-300ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291108735152"
+      ]
+    },
+    {
+      "barcode": "6291108735169",
+      "slug": "lattafa-maahir-black-air-freshener-300ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735169/lattafa-maahir-black-air-freshener-300ml-fix20261227b4.jpg",
+          "path": "images/6291108735169/lattafa-maahir-black-air-freshener-300ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291108735169"
+      ]
+    },
+    {
+      "barcode": "6291108735183",
+      "slug": "lattafa-raed-luxe-air-freshener-300ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735183/lattafa-raed-luxe-air-freshener-300ml-fix20261227b4.jpg",
+          "path": "images/6291108735183/lattafa-raed-luxe-air-freshener-300ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291108735183"
+      ]
+    },
+    {
+      "barcode": "0810876033084",
+      "slug": "liu-jo-classy-wild-rose-fragrance-mist-200ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033084/liu-jo-classy-wild-rose-fragrance-mist-200ml-fix20261227b4.jpg",
+          "path": "images/0810876033084/liu-jo-classy-wild-rose-fragrance-mist-200ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033084/liu-jo-classy-wild-rose-fragrance-mist-200ml-fix20261227b4-with-box.jpg",
+          "path": "images/0810876033084/liu-jo-classy-wild-rose-fragrance-mist-200ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810876033077",
+      "slug": "liu-jo-magnetic-peony-fragrance-mist-200ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033077/liu-jo-magnetic-peony-fragrance-mist-200ml-fix20261227b4.jpg",
+          "path": "images/0810876033077/liu-jo-magnetic-peony-fragrance-mist-200ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.37,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033077/liu-jo-magnetic-peony-fragrance-mist-200ml-fix20261227b4-with-box.jpg",
+          "path": "images/0810876033077/liu-jo-magnetic-peony-fragrance-mist-200ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810876033107",
+      "slug": "liu-jo-sweet-carnation-fragrance-mist-200ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033107/liu-jo-sweet-carnation-fragrance-mist-200ml-fix20261227b4.jpg",
+          "path": "images/0810876033107/liu-jo-sweet-carnation-fragrance-mist-200ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033107/liu-jo-sweet-carnation-fragrance-mist-200ml-fix20261227b4-with-box.jpg",
+          "path": "images/0810876033107/liu-jo-sweet-carnation-fragrance-mist-200ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6299800205232",
+      "slug": "louis-cardin-chamomile-body-mist-250ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205232/louis-cardin-chamomile-body-mist-250ml-fix20261227b4.jpg",
+          "path": "images/6299800205232/louis-cardin-chamomile-body-mist-250ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800205232"
+      ]
+    },
+    {
+      "barcode": "6299800205188",
+      "slug": "louis-cardin-cherry-blossom-body-mist-250ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205188/louis-cardin-cherry-blossom-body-mist-250ml-fix20261227b4.jpg",
+          "path": "images/6299800205188/louis-cardin-cherry-blossom-body-mist-250ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800205188"
+      ]
+    },
+    {
+      "barcode": "6299800201326",
+      "slug": "louis-cardin-compassion-deodorant-roll-on-50ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201326/louis-cardin-compassion-deodorant-roll-on-50ml-fix20261227b4.jpg",
+          "path": "images/6299800201326/louis-cardin-compassion-deodorant-roll-on-50ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800201326"
+      ]
+    },
+    {
+      "barcode": "6299800201333",
+      "slug": "louis-cardin-farrier-sports-deodorant-roll-on-50ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800201333/louis-cardin-farrier-sports-deodorant-roll-on-50ml-fix20261227b4.jpg",
+          "path": "images/6299800201333/louis-cardin-farrier-sports-deodorant-roll-on-50ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800201333"
+      ]
+    },
+    {
+      "barcode": "6291107454399",
+      "slug": "lattafa-ana-abiyedh-air-freshener-300ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107454399/lattafa-ana-abiyedh-air-freshener-300ml-fix20261227b4.jpg",
+          "path": "images/6291107454399/lattafa-ana-abiyedh-air-freshener-300ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291107454399"
+      ]
+    },
+    {
+      "barcode": "5060565104921",
+      "slug": "revox-b77-plex-step-4-bond-care-shampoo-260ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104921/revox-b77-plex-step-4-bond-care-shampoo-260ml-fix20261227b4.jpg",
+          "path": "images/5060565104921/revox-b77-plex-step-4-bond-care-shampoo-260ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565104921"
+      ]
+    },
+    {
+      "barcode": "5060565105676",
+      "slug": "revox-b77-plex-step-4b-blonde-boost-shampoo-260ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565105676/revox-b77-plex-step-4b-blonde-boost-shampoo-260ml-fix20261227b4.jpg",
+          "path": "images/5060565105676/revox-b77-plex-step-4b-blonde-boost-shampoo-260ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565105676"
+      ]
+    },
+    {
+      "barcode": "5060565104938",
+      "slug": "revox-b77-plex-step-5-bond-care-conditioner-260ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104938/revox-b77-plex-step-5-bond-care-conditioner-260ml-fix20261227b4.jpg",
+          "path": "images/5060565104938/revox-b77-plex-step-5-bond-care-conditioner-260ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565104938"
+      ]
+    },
+    {
+      "barcode": "5055193542184",
+      "slug": "sunkissed-hyaluronic-acid-face-serum-30ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml-fix20261227b4.jpg",
+          "path": "images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml-fix20261227b4-with-box.jpg",
+          "path": "images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055193544331",
+      "slug": "sunkissed-purifying-cleansing-foamer-150ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544331/sunkissed-purifying-cleansing-foamer-150ml-fix20261227b4.jpg",
+          "path": "images/5055193544331/sunkissed-purifying-cleansing-foamer-150ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193544331"
+      ]
+    },
+    {
+      "barcode": "5055193544355",
+      "slug": "sunkissed-revitalising-glow-toner-250ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544355/sunkissed-revitalising-glow-toner-250ml-fix20261227b4.jpg",
+          "path": "images/5055193544355/sunkissed-revitalising-glow-toner-250ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193544355"
+      ]
+    },
+    {
+      "barcode": "5055193550196",
+      "slug": "sunkissed-waterproof-eye-make-up-remover-130ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193550196/sunkissed-waterproof-eye-make-up-remover-130ml-fix20261227b4.jpg",
+          "path": "images/5055193550196/sunkissed-waterproof-eye-make-up-remover-130ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193550196"
+      ]
+    },
+    {
+      "barcode": "0737052413174",
+      "slug": "lacoste-eau-de-lacoste-l1212-blanc-eau-de-toilette-100ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.55,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052413174/lacoste-eau-de-lacoste-l1212-blanc-eau-de-toilette-100ml-fix20261227b4.jpg",
+          "path": "images/0737052413174/lacoste-eau-de-lacoste-l1212-blanc-eau-de-toilette-100ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.92,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052413174/lacoste-eau-de-lacoste-l1212-blanc-eau-de-toilette-100ml-fix20261227b4-with-box.jpg",
+          "path": "images/0737052413174/lacoste-eau-de-lacoste-l1212-blanc-eau-de-toilette-100ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362348818",
+      "slug": "lattafa-fakhar-perfumed-body-mist-250ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348818/lattafa-fakhar-perfumed-body-mist-250ml-fix20261227b4.jpg",
+          "path": "images/6290362348818/lattafa-fakhar-perfumed-body-mist-250ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348818"
+      ]
+    },
+    {
+      "barcode": "0810876033060",
+      "slug": "liu-jo-divine-poppy-fragrance-mist-200ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033060/liu-jo-divine-poppy-fragrance-mist-200ml-fix20261227b4.jpg",
+          "path": "images/0810876033060/liu-jo-divine-poppy-fragrance-mist-200ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810876033060"
+      ]
+    },
+    {
+      "barcode": "8809732916311",
+      "slug": "mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809732916311/mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease-fix20261227b4.jpg",
+          "path": "images/8809732916311/mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809732916311"
+      ]
+    },
+    {
+      "barcode": "5055193542177",
+      "slug": "sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-fix20261227b4.jpg",
+          "path": "images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-fix20261227b4.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-fix20261227b4-with-box.jpg",
+          "path": "images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-fix20261227b4-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055193545659",
+      "slug": "sunkissed-under-eye-serum-6ml-fix20261227b4",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 0.98,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193545659/sunkissed-under-eye-serum-6ml-fix20261227b4.jpg",
+          "path": "images/5055193545659/sunkissed-under-eye-serum-6ml-fix20261227b4.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193545659"
+      ]
+    }
+  ]
+}
