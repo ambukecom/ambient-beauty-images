@@ -81,6 +81,8 @@ BRAND_COL = {
     "Hair Proud": "742277185876", "Body Proud": "742277218644", "Lifebuoy": "742453346644", "Liu Jo": "742453379412", "Bait Al Bakhoor": "715894751572",
 }
 
+EMIR_COL = "719543861588"  # Emir brand page (vendor stays Paris Corner)
+
 # ---- taxonomy + Google product category ----
 TAXON = {"perfume": "hb-3-2-8", "hair-perfume": "hb-3-2-8-6", "body-wash": "hb-3-2-1-5",
          "shampoo": "hb-3-10-13-3", "conditioner": "hb-3-10-13-1", "hair-treatment": "hb-3-10-14",
@@ -194,7 +196,7 @@ def write_outputs(path="."):
     # Owner decision 02/12/2026: no compare-at price on any listing (compareAtPrice is always None).
     inputs = {}
     for i, p in enumerate(P, 1):
-        check_seo(p)  # listing standard 02/12/2026: SEO title <= 70, meta 140-155
+        check_seo(p)  # listing standard 02/12/2026 (SEO title <= 60 from 27/12/2026), meta 140-155
         if p["cat_name"] == "Fragrances" and not is_home(p):
             assert len(p["tags"]) == 3, p["title"]
         else:
@@ -258,6 +260,8 @@ def collections_and_publish(p_json, pids):
         cols = [COL["all1"], COL["all2"], COL["new"]] + ([cat] if cat else []) + [COL[p["gender"]]] + ([brand] if brand else [])
         if not cat and not home: print(f"!! no category collection for {p['cat_name']}: look it up and add to COL")
         if not brand: print(f"!! no brand collection for {p['vendor']}: look it up (or create it) and add to BRAND_COL")
+        if p["vendor"] == "Paris Corner" and "emir" in p["title"].lower():
+            cols.append(EMIR_COL)  # owner 27/12/2026: Emir perfumes keep vendor Paris Corner and join BOTH Paris Corner + Emir collections
         cj = ",".join(f'"gid://shopify/Collection/{c}"' for c in cols)
         parts.append(f'u{i}: productUpdate(product:{{id:"{pid}",collectionsToJoin:[{cj}]}}){{ userErrors{{ message }} }}')
         pubs = ",".join(f'{{publicationId:"gid://shopify/Publication/{x}"}}' for x in PUBLICATIONS)
@@ -285,7 +289,7 @@ def std_body(hook, opening, blocks, specs, love, faqs):
 
 def check_seo(p):
     t, d = p["seo"]
-    assert len(t) <= 70, (p["title"], "seo title", len(t))
+    assert len(t) <= 60, (p["title"], "seo title", len(t))  # owner 27/12/2026: SEO title <= 60 so Google shows it in full
     assert 140 <= len(d) <= 155, (p["title"], "meta", len(d), d)
 
 def FS(bc, vendor, title, gender, size, price, qty, pyr, family, best_for, hook, opening, love, faqs, note,
