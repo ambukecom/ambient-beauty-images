@@ -1,0 +1,1158 @@
+{
+  "job_id": "2026-12-27-b2-photos",
+  "items": [
+    {
+      "barcode": "5055193550158",
+      "slug": "sunkissed-vitamin-c-energising-face-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.02,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193550158/sunkissed-vitamin-c-energising-face-mist-100ml.jpg",
+          "path": "images/5055193550158/sunkissed-vitamin-c-energising-face-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193550158"
+      ]
+    },
+    {
+      "barcode": "5055193544263",
+      "slug": "sunkissed-night-repair-serum-30ml",
+      "images": {
+        "main": {
+          "source_px": "1900x1900",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544263/sunkissed-night-repair-serum-30ml.jpg",
+          "path": "images/5055193544263/sunkissed-night-repair-serum-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544263/sunkissed-night-repair-serum-30ml-with-box.jpg",
+          "path": "images/5055193544263/sunkissed-night-repair-serum-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640163970302",
+      "slug": "lalique-yuzu-shikoku-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.65,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163970302/lalique-yuzu-shikoku-scented-candle-190g.jpg",
+          "path": "images/7640163970302/lalique-yuzu-shikoku-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.55,
+          "product_share_of_source": 0.94,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163970302/lalique-yuzu-shikoku-scented-candle-190g-with-box.jpg",
+          "path": "images/7640163970302/lalique-yuzu-shikoku-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640111497400",
+      "slug": "lalique-vetiver-bali-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497400/lalique-vetiver-bali-scented-candle-190g.jpg",
+          "path": "images/7640111497400/lalique-vetiver-bali-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.55,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497400/lalique-vetiver-bali-scented-candle-190g-with-box.jpg",
+          "path": "images/7640111497400/lalique-vetiver-bali-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640111497455",
+      "slug": "lalique-santal-goa-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.48,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497455/lalique-santal-goa-scented-candle-190g.jpg",
+          "path": "images/7640111497455/lalique-santal-goa-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.42,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497455/lalique-santal-goa-scented-candle-190g-with-box.jpg",
+          "path": "images/7640111497455/lalique-santal-goa-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640163971071",
+      "slug": "lalique-safran-mashhad-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971071/lalique-safran-mashhad-scented-candle-190g.jpg",
+          "path": "images/7640163971071/lalique-safran-mashhad-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.14,
+          "product_share_of_source": 0.33,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971071/lalique-safran-mashhad-scented-candle-190g-with-box.jpg",
+          "path": "images/7640163971071/lalique-safran-mashhad-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640111505938",
+      "slug": "lalique-peuplier-aspen-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111505938/lalique-peuplier-aspen-scented-candle-190g.jpg",
+          "path": "images/7640111505938/lalique-peuplier-aspen-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1164x1164",
+          "method": "white-background cut-out",
+          "upscale": 1.58,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111505938/lalique-peuplier-aspen-scented-candle-190g-with-box.jpg",
+          "path": "images/7640111505938/lalique-peuplier-aspen-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640163971729",
+      "slug": "lalique-osmanthus-himalaya-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1920x1920",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.7,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971729/lalique-osmanthus-himalaya-scented-candle-190g.jpg",
+          "path": "images/7640163971729/lalique-osmanthus-himalaya-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.55,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640163971729/lalique-osmanthus-himalaya-scented-candle-190g-with-box.jpg",
+          "path": "images/7640163971729/lalique-osmanthus-himalaya-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060565104938",
+      "slug": "revox-b77-plex-step-5-bond-care-conditioner-260ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.16,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104938/revox-b77-plex-step-5-bond-care-conditioner-260ml.jpg",
+          "path": "images/5060565104938/revox-b77-plex-step-5-bond-care-conditioner-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565104938"
+      ]
+    },
+    {
+      "barcode": "5055193542184",
+      "slug": "sunkissed-hyaluronic-acid-face-serum-30ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.33,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml.jpg",
+          "path": "images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.37,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml-with-box.jpg",
+          "path": "images/5055193542184/sunkissed-hyaluronic-acid-face-serum-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055193553746",
+      "slug": "sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml",
+      "images": {
+        "main": {
+          "source_px": "1155x1155",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193553746/sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml.jpg",
+          "path": "images/5055193553746/sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.54,
+          "product_share_of_source": 0.41,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193553746/sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml-with-box.jpg",
+          "path": "images/5055193553746/sunkissed-collagen-boosting-pdrn-rose-peptide-serum-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640111497424",
+      "slug": "lalique-neroli-casablanca-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497424/lalique-neroli-casablanca-scented-candle-190g.jpg",
+          "path": "images/7640111497424/lalique-neroli-casablanca-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.4,
+          "product_share_of_source": 0.4,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497424/lalique-neroli-casablanca-scented-candle-190g-with-box.jpg",
+          "path": "images/7640111497424/lalique-neroli-casablanca-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640111497431",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.64,
+          "product_share_of_source": 0.52,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497431/lalique-figuier-amalfi-scented-candle-190g.jpg",
+          "path": "images/7640111497431/lalique-figuier-amalfi-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1680x1680",
+          "method": "white-background cut-out",
+          "upscale": 1.41,
+          "product_share_of_source": 0.41,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640111497431/lalique-figuier-amalfi-scented-candle-190g-with-box.jpg",
+          "path": "images/7640111497431/lalique-figuier-amalfi-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171190105",
+      "slug": "lalique-chili-la-paz-scented-candle-190g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171190105/lalique-chili-la-paz-scented-candle-190g.jpg",
+          "path": "images/7640171190105/lalique-chili-la-paz-scented-candle-190g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.31,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171190105/lalique-chili-la-paz-scented-candle-190g-with-box.jpg",
+          "path": "images/7640171190105/lalique-chili-la-paz-scented-candle-190g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3414202772219",
+      "slug": "joop-homme-shower-gel-150ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414202772219/joop-homme-shower-gel-150ml.jpg",
+          "path": "images/3414202772219/joop-homme-shower-gel-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3414202772219"
+      ]
+    },
+    {
+      "barcode": "3414206000714",
+      "slug": "joop-homme-deodorant-spray-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.7,
+          "product_share_of_source": 0.13,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414206000714/joop-homme-deodorant-spray-75ml.jpg",
+          "path": "images/3414206000714/joop-homme-deodorant-spray-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1228x1228",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.85,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414206000714/joop-homme-deodorant-spray-75ml-with-box.jpg",
+          "path": "images/3414206000714/joop-homme-deodorant-spray-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060565105676",
+      "slug": "revox-b77-plex-step-4b-blonde-boost-shampoo-260ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.54,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565105676/revox-b77-plex-step-4b-blonde-boost-shampoo-260ml.jpg",
+          "path": "images/5060565105676/revox-b77-plex-step-4b-blonde-boost-shampoo-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565105676"
+      ]
+    },
+    {
+      "barcode": "5060565104921",
+      "slug": "revox-b77-plex-step-4-bond-care-shampoo-260ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.93,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104921/revox-b77-plex-step-4-bond-care-shampoo-260ml.jpg",
+          "path": "images/5060565104921/revox-b77-plex-step-4-bond-care-shampoo-260ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565104921"
+      ]
+    },
+    {
+      "barcode": "5055193542177",
+      "slug": "sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml",
+      "images": {
+        "main": {
+          "source_px": "920x920",
+          "method": "white-background cut-out",
+          "upscale": 2.98,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml.jpg",
+          "path": "images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.48,
+          "product_share_of_source": 0.31,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-with-box.jpg",
+          "path": "images/5055193542177/sunkissed-collagen-vitamin-c-anti-ageing-face-serum-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055193544355",
+      "slug": "sunkissed-revitalising-glow-toner-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 4.69,
+          "product_share_of_source": 0.02,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544355/sunkissed-revitalising-glow-toner-250ml.jpg",
+          "path": "images/5055193544355/sunkissed-revitalising-glow-toner-250ml.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result",
+        "no box photo in folder 5055193544355"
+      ]
+    },
+    {
+      "barcode": "5055193544331",
+      "slug": "sunkissed-purifying-cleansing-foamer-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 2.97,
+          "product_share_of_source": 0.06,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193544331/sunkissed-purifying-cleansing-foamer-150ml.jpg",
+          "path": "images/5055193544331/sunkissed-purifying-cleansing-foamer-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193544331"
+      ]
+    },
+    {
+      "barcode": "5056183609023",
+      "slug": "body-proud-thirst-quencher-body-moisturiser-360ml",
+      "images": {
+        "main": {
+          "source_px": "1195x1195",
+          "method": "white-background cut-out",
+          "upscale": 1.48,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056183609023/body-proud-thirst-quencher-body-moisturiser-360ml.jpg",
+          "path": "images/5056183609023/body-proud-thirst-quencher-body-moisturiser-360ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056183609023"
+      ]
+    },
+    {
+      "barcode": "5060565105669",
+      "slug": "revox-b77-plex-hair-rebuilding-system-5-piece-set",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565105669/revox-b77-plex-hair-rebuilding-system-5-piece-set.jpg",
+          "path": "images/5060565105669/revox-b77-plex-hair-rebuilding-system-5-piece-set.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060565105669"
+      ]
+    },
+    {
+      "barcode": "8056860213670",
+      "slug": "roberto-cavalli-signature-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.38,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860213670/roberto-cavalli-signature-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg",
+          "path": "images/8056860213670/roberto-cavalli-signature-eau-de-parfum-100ml-gift-set-with-100ml-body-lotion.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8056860213670"
+      ]
+    },
+    {
+      "barcode": "8436581949100",
+      "slug": "pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.5,
+          "product_share_of_source": 0.73,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion.jpg",
+          "path": "images/8436581949100/pepe-jeans-celebrate-for-her-eau-de-parfum-80ml-gift-set-with-body-lotion.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8436581949100"
+      ]
+    },
+    {
+      "barcode": "8809732916311",
+      "slug": "mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8809732916311/mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease.jpg",
+          "path": "images/8809732916311/mixsoon-pdrn-collagen-tinted-moisturiser-50ml-10-ease.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8809732916311"
+      ]
+    },
+    {
+      "barcode": "0810876033091",
+      "slug": "liu-jo-fabulous-orchid-fragrance-mist-200ml",
+      "images": {
+        "main": {
+          "source_px": "1305x1305",
+          "method": "white-background cut-out",
+          "upscale": 1.34,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033091/liu-jo-fabulous-orchid-fragrance-mist-200ml.jpg",
+          "path": "images/0810876033091/liu-jo-fabulous-orchid-fragrance-mist-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.29,
+          "product_share_of_source": 0.46,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033091/liu-jo-fabulous-orchid-fragrance-mist-200ml-with-box.jpg",
+          "path": "images/0810876033091/liu-jo-fabulous-orchid-fragrance-mist-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6291108735190",
+      "slug": "lattafa-ramz-gold-air-freshener-300ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.52,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735190/lattafa-ramz-gold-air-freshener-300ml.jpg",
+          "path": "images/6291108735190/lattafa-ramz-gold-air-freshener-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291108735190"
+      ]
+    },
+    {
+      "barcode": "6291107456331",
+      "slug": "lattafa-mahasin-crystal-air-freshener-300ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.94,
+          "product_share_of_source": 0.07,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107456331/lattafa-mahasin-crystal-air-freshener-300ml.jpg",
+          "path": "images/6291107456331/lattafa-mahasin-crystal-air-freshener-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291107456331"
+      ]
+    },
+    {
+      "barcode": "6291108735145",
+      "slug": "lattafa-fakhar-men-air-freshener-300ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.31,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291108735145/lattafa-fakhar-men-air-freshener-300ml.jpg",
+          "path": "images/6291108735145/lattafa-fakhar-men-air-freshener-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291108735145"
+      ]
+    },
+    {
+      "barcode": "6291107454399",
+      "slug": "lattafa-ana-abiyedh-air-freshener-300ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291107454399/lattafa-ana-abiyedh-air-freshener-300ml.jpg",
+          "path": "images/6291107454399/lattafa-ana-abiyedh-air-freshener-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6291107454399"
+      ]
+    },
+    {
+      "barcode": "6298043161442",
+      "slug": "lattafa-al-qiam-gold-air-freshener-300ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043161442/lattafa-al-qiam-gold-air-freshener-300ml.jpg",
+          "path": "images/6298043161442/lattafa-al-qiam-gold-air-freshener-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6298043161442"
+      ]
+    },
+    {
+      "barcode": "6291106069037",
+      "slug": "lattafa-ekhtiari-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106069037/lattafa-ekhtiari-eau-de-parfum-100ml.jpg",
+          "path": "images/6291106069037/lattafa-ekhtiari-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106069037/lattafa-ekhtiari-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291106069037/lattafa-ekhtiari-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290362341031",
+      "slug": "lattafa-asad-room-spray-300ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362341031/lattafa-asad-room-spray-300ml.jpg",
+          "path": "images/6290362341031/lattafa-asad-room-spray-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362341031"
+      ]
+    },
+    {
+      "barcode": "6291106063998",
+      "slug": "lattafa-24-carat-pure-gold-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 2.25,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106063998/lattafa-24-carat-pure-gold-eau-de-parfum-100ml.jpg",
+          "path": "images/6291106063998/lattafa-24-carat-pure-gold-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6291106063998/lattafa-24-carat-pure-gold-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6291106063998/lattafa-24-carat-pure-gold-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015189582",
+      "slug": "armaf-odyssey-mega-eau-de-parfum-60ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.56,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189582/armaf-odyssey-mega-eau-de-parfum-60ml.jpg",
+          "path": "images/6294015189582/armaf-odyssey-mega-eau-de-parfum-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.27,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189582/armaf-odyssey-mega-eau-de-parfum-60ml-with-box.jpg",
+          "path": "images/6294015189582/armaf-odyssey-mega-eau-de-parfum-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6298043161435",
+      "slug": "lattafa-affection-air-freshener-300ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6298043161435/lattafa-affection-air-freshener-300ml.jpg",
+          "path": "images/6298043161435/lattafa-affection-air-freshener-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6298043161435"
+      ]
+    },
+    {
+      "barcode": "6290171060192",
+      "slug": "bait-al-bakhoor-khashab-al-oud-deodorant-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171060192/bait-al-bakhoor-khashab-al-oud-deodorant-spray-200ml.jpg",
+          "path": "images/6290171060192/bait-al-bakhoor-khashab-al-oud-deodorant-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290171060192"
+      ]
+    },
+    {
+      "barcode": "6294015173086",
+      "slug": "armaf-club-de-nuit-woman-shower-gel-360ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015173086/armaf-club-de-nuit-woman-shower-gel-360ml.jpg",
+          "path": "images/6294015173086/armaf-club-de-nuit-woman-shower-gel-360ml.jpg"
+        },
+        "box": {
+          "source_px": "974x974",
+          "method": "white-background cut-out",
+          "upscale": 1.7,
+          "product_share_of_source": 0.92,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015173086/armaf-club-de-nuit-woman-shower-gel-360ml-with-box.jpg",
+          "path": "images/6294015173086/armaf-club-de-nuit-woman-shower-gel-360ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171070146",
+      "slug": "bait-al-bakhoor-riwayat-oud-deodorant-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.03,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171070146/bait-al-bakhoor-riwayat-oud-deodorant-spray-200ml.jpg",
+          "path": "images/6290171070146/bait-al-bakhoor-riwayat-oud-deodorant-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290171070146"
+      ]
+    },
+    {
+      "barcode": "6294015189575",
+      "slug": "armaf-odyssey-mandarin-sky-eau-de-parfum-60ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.56,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189575/armaf-odyssey-mandarin-sky-eau-de-parfum-60ml.jpg",
+          "path": "images/6294015189575/armaf-odyssey-mandarin-sky-eau-de-parfum-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.27,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015189575/armaf-odyssey-mandarin-sky-eau-de-parfum-60ml-with-box.jpg",
+          "path": "images/6294015189575/armaf-odyssey-mandarin-sky-eau-de-parfum-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6295199810385",
+      "slug": "armaf-cloud-9-eau-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.64,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199810385/armaf-cloud-9-eau-de-parfum-100ml.jpg",
+          "path": "images/6295199810385/armaf-cloud-9-eau-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.28,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6295199810385/armaf-cloud-9-eau-de-parfum-100ml-with-box.jpg",
+          "path": "images/6295199810385/armaf-cloud-9-eau-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6290171076698",
+      "slug": "afnan-historic-sahara-extrait-de-parfum-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.11,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171076698/afnan-historic-sahara-extrait-de-parfum-100ml.jpg",
+          "path": "images/6290171076698/afnan-historic-sahara-extrait-de-parfum-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.77,
+          "product_share_of_source": 0.95,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290171076698/afnan-historic-sahara-extrait-de-parfum-100ml-with-box.jpg",
+          "path": "images/6290171076698/afnan-historic-sahara-extrait-de-parfum-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810876033060",
+      "slug": "liu-jo-divine-poppy-fragrance-mist-200ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810876033060/liu-jo-divine-poppy-fragrance-mist-200ml.jpg",
+          "path": "images/0810876033060/liu-jo-divine-poppy-fragrance-mist-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810876033060"
+      ]
+    },
+    {
+      "barcode": "8886467015571",
+      "slug": "lifebuoy-professional-antibacterial-hand-wipes-75-sheets",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.34,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467015571/lifebuoy-professional-antibacterial-hand-wipes-75-sheets.jpg",
+          "path": "images/8886467015571/lifebuoy-professional-antibacterial-hand-wipes-75-sheets.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8886467015571"
+      ]
+    },
+    {
+      "barcode": "8031447231131",
+      "slug": "lifebuoy-antibacterial-hand-sanitiser-gel-500ml-with-pump",
+      "images": {
+        "main": {
+          "source_px": "1124x1124",
+          "method": "white-background cut-out",
+          "upscale": 2.14,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8031447231131/lifebuoy-antibacterial-hand-sanitiser-gel-500ml-with-pump.jpg",
+          "path": "images/8031447231131/lifebuoy-antibacterial-hand-sanitiser-gel-500ml-with-pump.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8031447231131"
+      ]
+    },
+    {
+      "barcode": "8886467049811",
+      "slug": "lifebuoy-antibacterial-hand-sanitiser-gel-100ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467049811/lifebuoy-antibacterial-hand-sanitiser-gel-100ml.jpg",
+          "path": "images/8886467049811/lifebuoy-antibacterial-hand-sanitiser-gel-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8886467049811"
+      ]
+    },
+    {
+      "barcode": "5060565104952",
+      "slug": "revox-b77-plex-step-7-bond-repairing-oil-30ml",
+      "images": {
+        "main": {
+          "source_px": "1557x1557",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104952/revox-b77-plex-step-7-bond-repairing-oil-30ml.jpg",
+          "path": "images/5060565104952/revox-b77-plex-step-7-bond-repairing-oil-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.3,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060565104952/revox-b77-plex-step-7-bond-repairing-oil-30ml-with-box.jpg",
+          "path": "images/5060565104952/revox-b77-plex-step-7-bond-repairing-oil-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055193545659",
+      "slug": "sunkissed-under-eye-serum-6ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193545659/sunkissed-under-eye-serum-6ml.jpg",
+          "path": "images/5055193545659/sunkissed-under-eye-serum-6ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193545659"
+      ]
+    },
+    {
+      "barcode": "5055193550196",
+      "slug": "sunkissed-waterproof-eye-make-up-remover-130ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.28,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193550196/sunkissed-waterproof-eye-make-up-remover-130ml.jpg",
+          "path": "images/5055193550196/sunkissed-waterproof-eye-make-up-remover-130ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055193550196"
+      ]
+    },
+    {
+      "barcode": "6290362348764",
+      "slug": "lattafa-yara-tous-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 2.13,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348764/lattafa-yara-tous-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348764/lattafa-yara-tous-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348764"
+      ]
+    },
+    {
+      "barcode": "6290362348856",
+      "slug": "lattafa-sehr-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.82,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348856/lattafa-sehr-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348856/lattafa-sehr-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348856"
+      ]
+    },
+    {
+      "barcode": "6290362348788",
+      "slug": "lattafa-mayar-cherry-intense-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1536x1536",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348788/lattafa-mayar-cherry-intense-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348788/lattafa-mayar-cherry-intense-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6290362348788"
+      ]
+    },
+    {
+      "barcode": "6290362348818",
+      "slug": "lattafa-fakhar-perfumed-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 4.07,
+          "product_share_of_source": 0.0,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290362348818/lattafa-fakhar-perfumed-body-mist-250ml.jpg",
+          "path": "images/6290362348818/lattafa-fakhar-perfumed-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result",
+        "no box photo in folder 6290362348818"
+      ]
+    },
+    {
+      "barcode": "3614274708448",
+      "slug": "lancome-o-oui-juicy-hair-body-mist-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274708448/lancome-o-oui-juicy-hair-body-mist-100ml.jpg",
+          "path": "images/3614274708448/lancome-o-oui-juicy-hair-body-mist-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614274708448"
+      ]
+    }
+  ]
+}
