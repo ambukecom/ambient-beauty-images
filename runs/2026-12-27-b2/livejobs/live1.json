@@ -1,0 +1,355 @@
+{
+ "job_id": "2026-12-27-b2-live1",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "3386460149211",
+   "slug": "lacoste-l1212-rose-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "8011003100033",
+   "slug": "moschino-toujours-glamour-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3137370180760",
+   "slug": "nina-ricci-nina-eau-de-toilette-80ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3137370363125",
+   "slug": "nina-ricci-nina-rouge-crush-eau-de-parfum-30ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "5060523017638",
+   "slug": "ted-baker-polly-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3587925403330",
+   "slug": "prime-collection-madawi-al-lail-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6295124047138",
+   "slug": "swiss-arabian-gharaam-concentrated-perfume-oil-12ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715167507",
+   "slug": "abercrombie-fitch-first-instinct-extreme-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3616305447241",
+   "slug": "adidas-vibes-get-comfy-eau-de-parfum-50ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290360616230",
+   "slug": "ahmed-al-maghribi-musk-roses-eau-de-parfum-75ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0840881132038",
+   "slug": "andrew-hilfiger-scottish-antique-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8058045426707",
+   "slug": "angel-schlesser-intimate-white-flowers-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8411061982105",
+   "slug": "antonio-banderas-blue-seduction-for-women-eau-de-toilette-80ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6294015102253",
+   "slug": "armaf-la-rosa-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0850051296019",
+   "slug": "atralia-amazonas-solstice-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0018084875896",
+   "slug": "aveda-light-elements-texturizing-creme-75ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809954941498",
+   "slug": "beauty-of-joseon-dynasty-cream-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809738312728",
+   "slug": "beauty-of-joseon-glow-deep-serum-rice-arbutin-30ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809968130123",
+   "slug": "beauty-of-joseon-green-plum-refreshing-toner-aha-bha-150ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8809738316986",
+   "slug": "beauty-of-joseon-red-bean-refreshing-pore-mask-140ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3614273393546",
+   "slug": "biotherm-aquasource-cica-nutri-cream-50ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3605540569542",
+   "slug": "biotherm-beurre-de-levres-lip-balm-13ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0719346630856",
+   "slug": "britney-spears-island-fantasy-body-mist-235ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3614226905062",
+   "slug": "burberry-brit-for-her-eau-de-parfum-50ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3614226905758",
+   "slug": "burberry-for-men-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0088300606504",
+   "slug": "calvin-klein-obsession-for-men-eau-de-toilette-75ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8411061746196",
+   "slug": "carolina-herrera-ch-men-sport-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3380810378818",
+   "slug": "clarins-purifying-toning-lotion-200ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3666057161568",
+   "slug": "clarins-tinted-oleo-serum-30ml-05-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0020714170479",
+   "slug": "clinique-happy-heart-eau-de-parfum-50ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8809598453630",
+   "slug": "cosrx-full-fit-propolis-honey-overnight-mask-60ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715950529",
+   "slug": "dkny-be-delicious-golden-delicious-body-mist-250ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715950697",
+   "slug": "dkny-be-delicious-lime-mojito-body-mist-250ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715950680",
+   "slug": "dkny-be-delicious-mai-tai-body-mist-250ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8054754403527",
+   "slug": "dolce-gabbana-devotion-pour-homme-eau-de-parfum-100ml-gift-set-with-10ml-eau-de-parfum-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "8057971183579",
+   "slug": "dolce-gabbana-light-blue-pour-homme-summer-vibes-eau-de-toilette-125ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423473987956",
+   "slug": "elie-saab-essence-no-4-oud-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7640233341070",
+   "slug": "elie-saab-girl-of-now-lovely-eau-de-parfum-90ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "7640233342466",
+   "slug": "elie-saab-girl-of-now-rose-petal-eau-de-parfum-90ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085805378622",
+   "slug": "elizabeth-arden-5th-avenue-nyc-vibe-eau-de-parfum-125ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085805055097",
+   "slug": "elizabeth-arden-eight-hour-cream-intensive-moisturising-body-treatment-200ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805132026",
+   "slug": "elizabeth-arden-eight-hour-cream-skin-protectant-lightly-scented-50ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805066925",
+   "slug": "elizabeth-arden-green-tea-shower-gel-500ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085805255824",
+   "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-gift-set-with-100ml-body-lotion-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294015151701",
+   "slug": "flavia-blackart-rouge-intense-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0849017015566",
+   "slug": "ford-mustang-legacy-eau-de-toilette-gift-set-4-x-20ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3516641926328",
+   "slug": "franck-olivier-one-kiss-eau-de-parfum-75ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3516640725328",
+   "slug": "franck-olivier-passion-extreme-eau-de-parfum-75ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291108322093",
+   "slug": "french-avenue-divin-aoud-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  }
+ ]
+}

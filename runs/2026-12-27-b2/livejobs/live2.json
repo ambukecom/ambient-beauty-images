@@ -1,0 +1,356 @@
+{
+ "job_id": "2026-12-27-b2-live2",
+ "drive_root": "18basmN8GWnhplngT_Sb5gIvNp4v3lfCJ",
+ "items": [
+  {
+   "barcode": "0809280158483",
+   "slug": "fresh-black-tea-instant-perfecting-mask-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0809280138720",
+   "slug": "fresh-black-tea-instant-perfecting-mask-30ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0719346536349",
+   "slug": "giorgio-beverly-hills-red-for-men-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3274872451186",
+   "slug": "givenchy-irresistible-hair-mist-35ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715333001",
+   "slug": "guess-bella-vita-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "0085715331502",
+   "slug": "guess-seductive-charm-eau-de-toilette-75ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "0085715323491",
+   "slug": "guess-seductive-noir-women-body-mist-125ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6294015156096",
+   "slug": "hamidi-maison-luxe-patchouli-imperial-parfum-110ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423222047955",
+   "slug": "issey-miyake-a-drop-dissey-eau-de-parfum-50ml-gift-set-with-2-x-50ml-hand-cream-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423222090715",
+   "slug": "issey-miyake-leau-dissey-pour-homme-vetiver-eau-de-toilette-intense-50ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423478515857",
+   "slug": "issey-miyake-leau-dissey-rose-rose-eau-de-parfum-intense-50ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423222105860",
+   "slug": "issey-miyake-leau-dissey-solar-violet-eau-de-toilette-intense-50ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423473131359",
+   "slug": "issey-miyake-leau-super-majeure-dissey-eau-de-toilette-intense-50ml-gift-set-with-100ml-shower-gel-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460082174",
+   "slug": "jimmy-choo-man-ice-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3386460133814",
+   "slug": "karl-lagerfeld-fleur-de-pivoine-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460115551",
+   "slug": "karl-lagerfeld-karl-new-york-mercer-street-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872423398",
+   "slug": "kenzo-homme-eau-de-parfum-110ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872421554",
+   "slug": "kenzo-homme-eau-de-toilette-intense-110ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3274872421547",
+   "slug": "kenzo-homme-eau-de-toilette-intense-60ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3474636977307",
+   "slug": "loreal-professionnel-serie-expert-pro-longer-10-in-1-cream-150ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3614228228749",
+   "slug": "lacoste-eau-de-lacoste-l1212-pour-lui-french-panache-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "7640111501466",
+   "slug": "lalique-amethyst-eclat-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3454960020917",
+   "slug": "lalique-le-parfum-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3605530931663",
+   "slug": "lancome-bocage-deodorant-roll-on-50ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3614274380392",
+   "slug": "lancome-o-zenith-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362348108",
+   "slug": "lattafa-pride-gift-set-collection-no1-eau-de-parfum-5-x-20ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290362348078",
+   "slug": "lattafa-pride-gift-set-collection-no2-eau-de-parfum-5-x-20ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6299800200312",
+   "slug": "louis-cardin-compassion-eau-de-parfum-90ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6299800204334",
+   "slug": "louis-cardin-credible-musk-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6299800203184",
+   "slug": "louis-cardin-endless-eau-de-parfum-50ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6299800200985",
+   "slug": "louis-cardin-la-viola-homme-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6299800201470",
+   "slug": "louis-cardin-lumination-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6299800202590",
+   "slug": "louis-cardin-white-gold-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290362343196",
+   "slug": "maison-alhambra-pacific-blue-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6290362349167",
+   "slug": "maison-alhambra-sugar-me-creme-brulee-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6290362340584",
+   "slug": "maison-alhambra-victorioso-heroic-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "0850050174301",
+   "slug": "michael-kors-gorgeous-eau-de-parfum-100ml-gift-set-with-body-lotion-shower-gel-and-10ml-spray-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "3386460146081",
+   "slug": "mont-blanc-explorer-platinum-eau-de-parfum-200ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "8011003826711",
+   "slug": "moschino-fresh-couture-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3423478925557",
+   "slug": "narciso-rodriguez-for-her-eau-de-toilette-30ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3423222121976",
+   "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "3137370207016",
+   "slug": "nina-ricci-lair-du-temps-eau-de-toilette-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "3137370352914",
+   "slug": "nina-ricci-nina-rose-garden-eau-de-toilette-50ml-fix20261227",
+   "only": [
+    "main"
+   ]
+  },
+  {
+   "barcode": "6291105875080",
+   "slug": "orchid-aperol-spritz-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874441",
+   "slug": "orchid-black-white-collection-element-n06-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "main",
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874427",
+   "slug": "orchid-black-and-white-collection-element-no-03-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874458",
+   "slug": "orchid-black-and-white-collection-element-no-09-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874434",
+   "slug": "orchid-black-and-white-collection-element-no04-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  },
+  {
+   "barcode": "6291105874472",
+   "slug": "orchid-dreamy-day-eau-de-parfum-100ml-fix20261227",
+   "only": [
+    "box"
+   ]
+  }
+ ]
+}
