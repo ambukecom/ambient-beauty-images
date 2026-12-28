@@ -25899,5 +25899,75 @@
   "verdict": "ok",
   "issue": "",
   "reason": "Photos checked 28/12: correct product, clean cut-out"
+ },
+ "8719134194470": {
+  "media": [
+   "76518897975636"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Rituals The Ritual of Sakura Shimmering Body Spray 150ml"
+ },
+ "0810912037472": {
+  "media": [
+   "76518898041172"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Sol de Janeiro Body Badalada Vitamin-Infused Body Lotion 400ml"
+ },
+ "0851604006697": {
+  "media": [
+   "76518898073940"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Sol de Janeiro Bom Dia Bright Body Cream 240ml"
+ },
+ "0810912034778": {
+  "media": [
+   "76518898106708"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Sol de Janeiro Bom Dia Bright Body Scrub 220g"
+ },
+ "0810912030619": {
+  "media": [
+   "76518898205012"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Sol de Janeiro Bum Bum Body Scrub 220g"
+ },
+ "0810912032019": {
+  "media": [
+   "76518898237780"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Sol de Janeiro Brazilian Bum Bum Cream 240ml"
+ },
+ "0810912033191": {
+  "media": [
+   "76518898303316"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean",
+  "date": "28/12/2026",
+  "title": "Sol de Janeiro Bum Bum Body Firmeza Oil 100ml"
  }
 }
