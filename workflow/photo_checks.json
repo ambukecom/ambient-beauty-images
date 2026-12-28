@@ -4787,12 +4787,14 @@
  "0085715961051": {
   "media": [
    "76230446711124",
-   "76230446743892"
+   "76230446743892",
+   "76354863890772",
+   "76354863923540"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Rechecked 17/12: main + box uploaded – correct product, clean cut-out",
-  "date": "17/12/2026",
+  "reason": "Merged multi-variant gift set: each variant has its own main + box robot photos, all checked 28/12 – correct sets, clean cut-outs",
+  "date": "28/12/2026",
   "title": "DKNY Be Delicious Eau de Parfum 100ml Gift Set"
  },
  "3534886898095": {
@@ -12059,13 +12061,15 @@
  },
  "3614273955485": {
   "media": [
+   "76381760553300",
+   "76398378549588",
    "76498134991188",
    "76498135023956"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Rechecked 27/12: new main + box – correct and clean",
-  "date": "27/12/2026",
+  "reason": "Merged multi-variant gift set: each variant has its own main + box robot photos, all checked 28/12 – correct sets, clean cut-outs",
+  "date": "28/12/2026",
   "title": "Diesel Only The Brave Eau de Toilette 125ml Gift Set with 2 x 75ml Shower Gel"
  },
  "0022548427026": {
@@ -18122,12 +18126,14 @@
  "8011003900213": {
   "media": [
    "76382829543764",
-   "76382829576532"
+   "76382829576532",
+   "76382831509844",
+   "76398378713428"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "24/12/2026",
+  "reason": "Merged multi-variant gift set: each variant has its own main + box robot photos, all checked 28/12 – correct sets, clean cut-outs",
+  "date": "28/12/2026",
   "title": "DSquared² Icon Pour Femme Eau de Parfum 100ml Gift Set with Shower Gel and Body Lotion"
  },
  "8011003845583": {
@@ -19147,13 +19153,15 @@
  },
  "0085715961198": {
   "media": [
+   "76230500221268",
+   "76313679692116",
    "76398707048788",
    "76398707081556"
   ],
   "verdict": "ok",
   "issue": "",
-  "reason": "Photos checked: correct product, clean cut-out",
-  "date": "24/12/2026",
+  "reason": "Merged multi-variant gift set: each variant has its own main + box robot photos, all checked 28/12 – correct sets, clean cut-outs",
+  "date": "28/12/2026",
   "title": "DKNY Be Delicious Fresh Blossom Eau de Parfum 100ml Gift Set with Body Mist and Pouch"
  },
  "8011003862740": {
@@ -25749,5 +25757,147 @@
   "reason": "Main photo checked 27/12: correct product, clean cut-out (no box photo in folder)",
   "date": "27/12/2026",
   "title": "Louis Cardin Impression's Deodorant Spray 200ml"
+ },
+ "6299800204808": {
+  "media": [
+   "76512508510548"
+  ],
+  "date": "28/12/2026",
+  "title": "Louis Cardin Pink Sapphire Body Mist 250ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "6299800205225": {
+  "media": [
+   "76512508543316"
+  ],
+  "date": "28/12/2026",
+  "title": "Louis Cardin Rose Vanilla Body Mist 250ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "6299800205218": {
+  "media": [
+   "76512508576084"
+  ],
+  "date": "28/12/2026",
+  "title": "Louis Cardin Timeless Dreams Body Mist 250ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "3595471024640": {
+  "media": [
+   "76512508608852",
+   "76512508641620"
+  ],
+  "date": "28/12/2026",
+  "title": "Mercedes-Benz Lilac Vanilla Scented Candle 180g",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 28/12: correct product, clean cut-out"
+ },
+ "3595471024626": {
+  "media": [
+   "76512508674388"
+  ],
+  "date": "28/12/2026",
+  "title": "Mercedes-Benz Sandalwood Scented Candle 180g",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "5056528405365": {
+  "media": [
+   "76512508707156"
+  ],
+  "date": "28/12/2026",
+  "title": "Missguided Babe Heat Body Mist 220ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "5056528425073": {
+  "media": [
+   "76512508739924"
+  ],
+  "date": "28/12/2026",
+  "title": "Missguided Babe Night Body Mist 220ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "5056528417115": {
+  "media": [
+   "76512508772692"
+  ],
+  "date": "28/12/2026",
+  "title": "Missguided Babe Spirit Body Mist 220ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "5030805002881": {
+  "media": [
+   "76512508805460"
+  ],
+  "date": "28/12/2026",
+  "title": "Molton Brown Delicious Rhubarb & Rose Bath & Shower Gel 300ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "3386460153775": {
+  "media": [
+   "76512508870996"
+  ],
+  "date": "28/12/2026",
+  "title": "Mont Blanc Explorer Extreme Deodorant Stick 75g",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "0679602283168": {
+  "media": [
+   "76512508903764"
+  ],
+  "date": "28/12/2026",
+  "title": "Police Instinct Deodorant Spray 200ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "8719134221640": {
+  "media": [
+   "76512508936532"
+  ],
+  "date": "28/12/2026",
+  "title": "Rituals Amsterdam Collection Body Lotion Mousse 150ml",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "8719134152760": {
+  "media": [
+   "76512508969300"
+  ],
+  "date": "28/12/2026",
+  "title": "Rituals The Ritual of Karma Softening Body Scrub 300g",
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "Only one photo attached – the one attached is correct and clean"
+ },
+ "8719134152517": {
+  "media": [
+   "76512509002068",
+   "76512509034836"
+  ],
+  "date": "28/12/2026",
+  "title": "Rituals The Ritual of Karma Shimmering Body Oil 100ml",
+  "verdict": "ok",
+  "issue": "",
+  "reason": "Photos checked 28/12: correct product, clean cut-out"
  }
 }
