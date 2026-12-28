@@ -1,0 +1,11 @@
+Pierre Cardin Pour Femme L'Intense Body Lotion 150ml | 52 150
+Police Instinct Deodorant Spray 200ml | 57 151
+Rituals Amsterdam Collection Body Lotion Mousse 150ml | 53 155
+Rituals Amsterdam Collection Body Mist 50ml | 58 154
+Rituals Amsterdam Collection Body Scrub 200ml | 53 154
+Rituals Amsterdam Collection Foaming Shower Gel 200ml | 53 152
+Rituals Amsterdam Collection Kitchen Hand Balm 175ml | 52 151
+Rituals The Ritual of Karma Softening Body Scrub 300g | 53 151
+Rituals The Ritual of Karma Shimmering Body Oil 100ml | 53 147
+Rituals The Ritual of Sakura 24h Anti-Perspirant Spray 150ml | 60 141
+productSet mutation: mutation($i1:ProductSetInput!,$i2:ProductSetInput!,$i3:ProductSetInput!,$i4:ProductSetInput!,$i5:ProductSetInput!,$i6:ProductSetInput!,$i7:ProductSetInput!,$i8:ProductSetInput!,$i9:ProductSetInput!,$i10:ProductSetInput!){p1: productSet(synchronous:true, input:$i1){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p2: productSet(synchronous:true, input:$i2){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p3: productSet(synchronous:true, input:$i3){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p4: productSet(synchronous:true, input:$i4){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p5: productSet(synchronous:true, input:$i5){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p6: productSet(synchronous:true, input:$i6){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p7: productSet(synchronous:true, input:$i7){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p8: productSet(synchronous:true, input:$i8){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p9: productSet(synchronous:true, input:$i9){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } } p10: productSet(synchronous:true, input:$i10){ product{ id variants(first:1){nodes{id inventoryItem{id}}} } userErrors{ field message } }}
