@@ -1,0 +1,370 @@
+{
+  "job_id": "2026-12-28-b2-photos",
+  "items": [
+    {
+      "barcode": "6299800204808",
+      "slug": "louis-cardin-pink-sapphire-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.75,
+          "product_share_of_source": 0.13,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800204808/louis-cardin-pink-sapphire-body-mist-250ml.jpg",
+          "path": "images/6299800204808/louis-cardin-pink-sapphire-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800204808"
+      ]
+    },
+    {
+      "barcode": "6299800205225",
+      "slug": "louis-cardin-rose-vanilla-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205225/louis-cardin-rose-vanilla-body-mist-250ml.jpg",
+          "path": "images/6299800205225/louis-cardin-rose-vanilla-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800205225"
+      ]
+    },
+    {
+      "barcode": "6299800205218",
+      "slug": "louis-cardin-timeless-dreams-body-mist-250ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6299800205218/louis-cardin-timeless-dreams-body-mist-250ml.jpg",
+          "path": "images/6299800205218/louis-cardin-timeless-dreams-body-mist-250ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 6299800205218"
+      ]
+    },
+    {
+      "barcode": "3595471024640",
+      "slug": "mercedes-benz-lilac-vanilla-scented-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.46,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471024640/mercedes-benz-lilac-vanilla-scented-candle-180g.jpg",
+          "path": "images/3595471024640/mercedes-benz-lilac-vanilla-scented-candle-180g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.04,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471024640/mercedes-benz-lilac-vanilla-scented-candle-180g-with-box.jpg",
+          "path": "images/3595471024640/mercedes-benz-lilac-vanilla-scented-candle-180g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3595471024626",
+      "slug": "mercedes-benz-sandalwood-scented-candle-180g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.46,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3595471024626/mercedes-benz-sandalwood-scented-candle-180g.jpg",
+          "path": "images/3595471024626/mercedes-benz-sandalwood-scented-candle-180g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3595471024626"
+      ]
+    },
+    {
+      "barcode": "5056528405365",
+      "slug": "missguided-babe-heat-body-mist-220ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056528405365/missguided-babe-heat-body-mist-220ml.jpg",
+          "path": "images/5056528405365/missguided-babe-heat-body-mist-220ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056528405365"
+      ]
+    },
+    {
+      "barcode": "5056528425073",
+      "slug": "missguided-babe-night-body-mist-220ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.1,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056528425073/missguided-babe-night-body-mist-220ml.jpg",
+          "path": "images/5056528425073/missguided-babe-night-body-mist-220ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056528425073"
+      ]
+    },
+    {
+      "barcode": "5056528417115",
+      "slug": "missguided-babe-spirit-body-mist-220ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.16,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056528417115/missguided-babe-spirit-body-mist-220ml.jpg",
+          "path": "images/5056528417115/missguided-babe-spirit-body-mist-220ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056528417115"
+      ]
+    },
+    {
+      "barcode": "5030805002881",
+      "slug": "molton-brown-delicious-rhubarb-rose-bath-shower-gel-300ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5030805002881/molton-brown-delicious-rhubarb-rose-bath-shower-gel-300ml.jpg",
+          "path": "images/5030805002881/molton-brown-delicious-rhubarb-rose-bath-shower-gel-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5030805002881"
+      ]
+    },
+    {
+      "barcode": "3386460153775",
+      "slug": "mont-blanc-explorer-extreme-deodorant-stick-75g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.96,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460153775/mont-blanc-explorer-extreme-deodorant-stick-75g.jpg",
+          "path": "images/3386460153775/mont-blanc-explorer-extreme-deodorant-stick-75g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3386460153775"
+      ]
+    },
+    {
+      "barcode": "0679602283168",
+      "slug": "police-instinct-deodorant-spray-200ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602283168/police-instinct-deodorant-spray-200ml.jpg",
+          "path": "images/0679602283168/police-instinct-deodorant-spray-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0679602283168"
+      ]
+    },
+    {
+      "barcode": "8719134221640",
+      "slug": "rituals-amsterdam-collection-body-lotion-mousse-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134221640/rituals-amsterdam-collection-body-lotion-mousse-150ml.jpg",
+          "path": "images/8719134221640/rituals-amsterdam-collection-body-lotion-mousse-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8719134221640"
+      ]
+    },
+    {
+      "barcode": "8719134162738",
+      "slug": "rituals-amsterdam-collection-body-mist-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 3.96,
+          "product_share_of_source": 0.03,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134162738/rituals-amsterdam-collection-body-mist-50ml.jpg",
+          "path": "images/8719134162738/rituals-amsterdam-collection-body-mist-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1536x1536",
+          "method": "white-background cut-out",
+          "upscale": 1.19,
+          "product_share_of_source": 0.38,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134162738/rituals-amsterdam-collection-body-mist-50ml-with-box.jpg",
+          "path": "images/8719134162738/rituals-amsterdam-collection-body-mist-50ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "8719134150872",
+      "slug": "rituals-amsterdam-collection-body-scrub-200ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.37,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134150872/rituals-amsterdam-collection-body-scrub-200ml.jpg",
+          "path": "images/8719134150872/rituals-amsterdam-collection-body-scrub-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8719134150872"
+      ]
+    },
+    {
+      "barcode": "8719134155617",
+      "slug": "rituals-amsterdam-collection-foaming-shower-gel-200ml",
+      "images": {
+        "main": {
+          "source_px": "1965x1965",
+          "method": "white-background cut-out",
+          "upscale": 2.08,
+          "product_share_of_source": 0.09,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134155617/rituals-amsterdam-collection-foaming-shower-gel-200ml.jpg",
+          "path": "images/8719134155617/rituals-amsterdam-collection-foaming-shower-gel-200ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8719134155617"
+      ]
+    },
+    {
+      "barcode": "8719134164145",
+      "slug": "rituals-amsterdam-collection-kitchen-hand-balm-175ml",
+      "images": {
+        "main": {
+          "source_px": "1880x1880",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134164145/rituals-amsterdam-collection-kitchen-hand-balm-175ml.jpg",
+          "path": "images/8719134164145/rituals-amsterdam-collection-kitchen-hand-balm-175ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8719134164145"
+      ]
+    },
+    {
+      "barcode": "8719134152760",
+      "slug": "rituals-the-ritual-of-karma-softening-body-scrub-300g",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.61,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134152760/rituals-the-ritual-of-karma-softening-body-scrub-300g.jpg",
+          "path": "images/8719134152760/rituals-the-ritual-of-karma-softening-body-scrub-300g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8719134152760"
+      ]
+    },
+    {
+      "barcode": "8719134152517",
+      "slug": "rituals-the-ritual-of-karma-shimmering-body-oil-100ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134152517/rituals-the-ritual-of-karma-shimmering-body-oil-100ml.jpg",
+          "path": "images/8719134152517/rituals-the-ritual-of-karma-shimmering-body-oil-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1300x1300",
+          "method": "white-background cut-out",
+          "upscale": 1.48,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134152517/rituals-the-ritual-of-karma-shimmering-body-oil-100ml-with-box.jpg",
+          "path": "images/8719134152517/rituals-the-ritual-of-karma-shimmering-body-oil-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8719134163681",
+      "slug": "rituals-the-ritual-of-sakura-24h-anti-perspirant-spray-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8719134163681/rituals-the-ritual-of-sakura-24h-anti-perspirant-spray-150ml.jpg",
+          "path": "images/8719134163681/rituals-the-ritual-of-sakura-24h-anti-perspirant-spray-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8719134163681"
+      ]
+    }
+  ]
+}
