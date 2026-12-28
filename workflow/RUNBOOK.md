@@ -155,8 +155,8 @@ are uploaded, bad ones stay in Picture Fixes with the new reason.
 5. For each item, per photo (main / box):
    - Good → it replaces the product's current photo of the same kind: detach the old one with
      `fileUpdate(files:[{id:<media id>, referencesToRemove:["<product gid>"]}])` (the file stays in Shopify's
-     Files library; nothing is deleted), then attach the new one (main first, then with-box) with the
-     `productUpdate … media:` call from step 6.
+     Files library; nothing is deleted), then attach the new one (main first, then with-box; **gift sets:
+     with-box first, then main, and finish with step 6d**) with the `productUpdate … media:` call from step 6.
    - Bad or missing → do not attach it; keep whatever is there now.
 6. Record every product you looked at in `workflow/photo_checks.json` (see step 6c for the format) using the
    product's media ids **after** your changes, and write the row's K, e.g.
@@ -180,6 +180,7 @@ A folder is **ready** when the user has renamed it to the **barcode only** and p
 5. Attach with `productUpdate(product:{id}, media:$v)` (`CreateMediaInput`: originalSource = raw GitHub URL
    `https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/<bc>/<file>`,
    alt text = product title [+ " with box"], mediaContentType IMAGE).
+   Order: main, then with-box. **Gift sets: with-box, then main** (step 6d).
 6. Update worksheet Y note (replace "Awaiting photos." with "Photos attached dd/MM." or the reason
    for rejection), Daily Plan M (`attached` / `rejected – reason`). Write rejection reasons short and
    specific (which photo, what is wrong): they become the "What's wrong" text in Picture Fixes.
@@ -187,6 +188,23 @@ A folder is **ready** when the user has renamed it to the **barcode only** and p
    after attaching, so step 6c does not check it twice.
 A folder not yet renamed is simply not ready: leave it for a later run.
 Skip products handled in step 6a in this run.
+
+## Step 6d – gift sets: box photo first (owner's rule, 28 Dec 2026; every run, straight after steps 6a and 6)
+On every gift set the photo showing the box is the FIRST picture and the main photo is the second. If a gift set
+has no box photo, the main photo stays first. All other products keep main first, then with-box.
+- Gift set = product type `Gift Set`, or the title says "Gift Set" / "Set" for several items sold together.
+- Box photo = file name contains `-with-box`, or the alt text ends "with box".
+1. For each gift set whose photos were attached or replaced in this run, wait until its new media are READY, then read
+   `media(first:20){nodes{id alt status preview{image{url}}}}` and `variants(first:20){nodes{id title media(first:1){nodes{id}}}}`.
+2. Listing with ONE variant: if a box photo exists and is not first, move it:
+   `productReorderMedia(id:<product gid>, moves:[{id:<box media gid>, newPosition:"0"}]){mediaUserErrors{message}}`
+   (positions start at 0).
+3. Listing with SEVERAL variants (merged gift sets): each variant has its own block of photos. Never move a box photo to
+   position 0 of the whole listing unless it belongs to the first variant. Put it at the start of ITS variant's block
+   (box, then main), and set it as that variant's photo with
+   `productVariantsBulkUpdate(productId, variants:[{id, mediaId}])`. A replaced photo goes back into the same block.
+4. Read the order back and fix anything wrong. Moving photos does not change the media ids, so
+   `photo_checks.json` and Picture Fixes are not affected. Never delete a photo in this step.
 
 ## Step 6c – check the photos already on non-live drafts (every run, after step 6)
 Every DRAFT or UNLISTED product the workflow created must have its attached photos checked once, and again
