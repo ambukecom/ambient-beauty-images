@@ -1,0 +1,318 @@
+{
+  "job_id": "2026-12-29-b2-photos",
+  "items": [
+    {
+      "barcode": "8886467015588",
+      "slug": "lifebuoy-professional-antibacterial-hand-wipes-150-sheets",
+      "images": {
+        "main": {
+          "source_px": "1162x1162",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8886467015588/lifebuoy-professional-antibacterial-hand-wipes-150-sheets.jpg",
+          "path": "images/8886467015588/lifebuoy-professional-antibacterial-hand-wipes-150-sheets.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8886467015588"
+      ]
+    },
+    {
+      "barcode": "3607346891964",
+      "slug": "pierre-cardin-pour-femme-lintense-body-lotion-150ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607346891964/pierre-cardin-pour-femme-lintense-body-lotion-150ml.jpg",
+          "path": "images/3607346891964/pierre-cardin-pour-femme-lintense-body-lotion-150ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3607346891964"
+      ]
+    },
+    {
+      "barcode": "0810912032576",
+      "slug": "sol-de-janeiro-brazilian-crush-cheirosa-62-perfume-mist-90ml",
+      "images": {
+        "main": {
+          "source_px": "1650x1650",
+          "method": "white-background cut-out",
+          "upscale": 1.25,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912032576/sol-de-janeiro-brazilian-crush-cheirosa-62-perfume-mist-90ml.jpg",
+          "path": "images/0810912032576/sol-de-janeiro-brazilian-crush-cheirosa-62-perfume-mist-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912032576"
+      ]
+    },
+    {
+      "barcode": "0810912032248",
+      "slug": "sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912032248/sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-240ml.jpg",
+          "path": "images/0810912032248/sol-de-janeiro-cheirosa-68-beija-flor-perfume-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912032248"
+      ]
+    },
+    {
+      "barcode": "5055193548070",
+      "slug": "sunkissed-skin-protecting-miracle-balm-40ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.53,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193548070/sunkissed-skin-protecting-miracle-balm-40ml.jpg",
+          "path": "images/5055193548070/sunkissed-skin-protecting-miracle-balm-40ml.jpg"
+        },
+        "box": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055193548070/sunkissed-skin-protecting-miracle-balm-40ml-with-box.jpg",
+          "path": "images/5055193548070/sunkissed-skin-protecting-miracle-balm-40ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5013692271721",
+      "slug": "umbro-motion-shower-gel-300ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.92,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692271721/umbro-motion-shower-gel-300ml.jpg",
+          "path": "images/5013692271721/umbro-motion-shower-gel-300ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692271721"
+      ]
+    },
+    {
+      "barcode": "0815940026764",
+      "slug": "whatever-it-takes-pink-whiff-of-freesia-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940026764/whatever-it-takes-pink-whiff-of-freesia-body-mist-240ml.jpg",
+          "path": "images/0815940026764/whatever-it-takes-pink-whiff-of-freesia-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940026764"
+      ]
+    },
+    {
+      "barcode": "0815940026818",
+      "slug": "whatever-it-takes-pink-whiff-of-lotus-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940026818/whatever-it-takes-pink-whiff-of-lotus-body-mist-240ml.jpg",
+          "path": "images/0815940026818/whatever-it-takes-pink-whiff-of-lotus-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940026818"
+      ]
+    },
+    {
+      "barcode": "0815940026757",
+      "slug": "whatever-it-takes-pink-whiff-of-orchid-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940026757/whatever-it-takes-pink-whiff-of-orchid-body-mist-240ml.jpg",
+          "path": "images/0815940026757/whatever-it-takes-pink-whiff-of-orchid-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940026757"
+      ]
+    },
+    {
+      "barcode": "0815940026795",
+      "slug": "whatever-it-takes-pink-whiff-of-rose-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.41,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940026795/whatever-it-takes-pink-whiff-of-rose-body-mist-240ml.jpg",
+          "path": "images/0815940026795/whatever-it-takes-pink-whiff-of-rose-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940026795"
+      ]
+    },
+    {
+      "barcode": "0815940026832",
+      "slug": "whatever-it-takes-pink-whiff-of-white-musk-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940026832/whatever-it-takes-pink-whiff-of-white-musk-body-mist-240ml.jpg",
+          "path": "images/0815940026832/whatever-it-takes-pink-whiff-of-white-musk-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940026832"
+      ]
+    },
+    {
+      "barcode": "0815940027143",
+      "slug": "whatever-it-takes-serena-williams-breath-of-passion-flower-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.43,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940027143/whatever-it-takes-serena-williams-breath-of-passion-flower-body-mist-240ml.jpg",
+          "path": "images/0815940027143/whatever-it-takes-serena-williams-breath-of-passion-flower-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940027143"
+      ]
+    },
+    {
+      "barcode": "0815940027129",
+      "slug": "whatever-it-takes-serena-williams-flame-of-the-forest-body-mist-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.42,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0815940027129/whatever-it-takes-serena-williams-flame-of-the-forest-body-mist-240ml.jpg",
+          "path": "images/0815940027129/whatever-it-takes-serena-williams-flame-of-the-forest-body-mist-240ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0815940027129"
+      ]
+    },
+    {
+      "barcode": "5056179307766",
+      "slug": "woods-of-windsor-lavender-nourishing-hand-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.08,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179307766/woods-of-windsor-lavender-nourishing-hand-cream-75ml.jpg",
+          "path": "images/5056179307766/woods-of-windsor-lavender-nourishing-hand-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179307766"
+      ]
+    },
+    {
+      "barcode": "5056179307810",
+      "slug": "woods-of-windsor-lily-of-the-valley-hand-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179307810/woods-of-windsor-lily-of-the-valley-hand-cream-75ml.jpg",
+          "path": "images/5056179307810/woods-of-windsor-lily-of-the-valley-hand-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179307810"
+      ]
+    },
+    {
+      "barcode": "5056179307773",
+      "slug": "woods-of-windsor-true-rose-hand-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.08,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5056179307773/woods-of-windsor-true-rose-hand-cream-75ml.jpg",
+          "path": "images/5056179307773/woods-of-windsor-true-rose-hand-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5056179307773"
+      ]
+    },
+    {
+      "barcode": "4035773088746",
+      "slug": "yardley-imperial-jasmine-soap-100g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.54,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4035773088746/yardley-imperial-jasmine-soap-100g.jpg",
+          "path": "images/4035773088746/yardley-imperial-jasmine-soap-100g.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 4035773088746"
+      ]
+    }
+  ]
+}
