@@ -78,7 +78,7 @@ BRAND_COL = {
     "Asdaaf": "668571599188", "DSquared²": "742161580372", "Flavia": "742161613140", "Geparlys Parfums": "742161645908", "Giorgio Beverly Hills": "742161678676", "Hayari": "742161711444", "Hollister": "742161744212", "Iceberg": "742161776980", "Izod": "742161809748", "Jacques Bogart": "742161842516", "Just Jack": "742161875284", "Missguided": "742161908052",
     "AXIS-Y": "742254215508", "Avène": "742254248276", "Bioderma": "742254281044", "Bondi Sands": "742254313812", "Mixsoon": "742254346580", "Montana": "742254379348", "Nina Ricci": "742254412116", "Orchid": "742254444884", "Oscar de la Renta": "742254477652", "Paloma Picasso": "742254510420", "Paul Smith": "742254543188", "Pepe Jeans": "742254575956", "Prime Collection": "742254608724", "Princesse Marina de Bourbon": "742254641492", "Replay": "742254674260", "The Olphactory": "742254707028", "The Woods Collection": "742254739796", "Zadig & Voltaire": "742254772564", "Biodance": "715683725652",
     "Chloé": "742030049620", "Clean Reserve": "742030082388", "Cristiano Ronaldo": "669660840276",
-    "Whatever It Takes": "742754222420", "Hair Proud": "742277185876", "Body Proud": "742277218644", "Lifebuoy": "742453346644", "Liu Jo": "742453379412", "Bait Al Bakhoor": "715894751572",
+    "Whatever It Takes": "742754222420", "Hair Proud": "742277185876", "Body Proud": "742277218644", "Lifebuoy": "742453346644", "Liu Jo": "742453379412", "Bait Al Bakhoor": "715894751572", "Woods of Windsor": "742771917140",
 }
 
 EMIR_COL = "719543861588"  # Emir brand page (vendor stays Paris Corner)
