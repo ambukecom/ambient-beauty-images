@@ -14,6 +14,7 @@ and report at the end.
 | Shopify store | `f1d55c-f7.myshopify.com` (Admin GraphQL 2026-10) |
 | Image robot repo | GitHub `ambukecom/ambient-beauty-images` (needs push access) |
 | Listing helpers | `workflow/lib.py` in that repo |
+| Merged Listings Tracker (Google Sheet) | `1YATCunI42iChEBwmyhndKxSlnKB1q9LInUTqmefr9Vs` (step M; helper `workflow/merge_listings.py`) |
 
 Supplier Vs Website tabs: `Fragrance / Skincare / Haircare / Makeup / Bath and Body Clean Variant`
 (B Brand, C Product name, D Form, E Size, F Unit, G Gender, H Barcode, I Price £, J Compare-at £, K Stock Qty),
@@ -33,6 +34,92 @@ I Status, J Photos now, K Last run result). Built by `workflow/picture_fixes.py`
    attach `ambukecom/ambient-beauty-images` with push access and clone it. `git pull` first.
    Work in `runs/<yyyy-mm-dd>-b<batch>/` inside the repo (commit it at the end).
 3. Read the `Daily Plan` tab.
+
+## Step M – merged listings: add a size / shade to a listing that already exists (owner, 30 Dec 2026)
+The owner favourites extra sizes and shades of products that are already on the website. Such an item is **never drafted as a
+new product**. It becomes an extra variant of the existing listing, and that listing's title and description are updated
+to cover every size or shade.
+
+**Tracker:** Google Sheet `Merged Listings Tracker`, id `1YATCunI42iChEBwmyhndKxSlnKB1q9LInUTqmefr9Vs`, tab `Tracker` (row 1 = headers, columns A–S):
+A Beauty Fort code, B Barcode, C Joins this listing, D New size or shade, E Type (Size / Shade / Option), F Shopify product ID,
+G Shopify link, H Supplier product name, I Supplier stock, J Supplier price £, K Stage, L Plan date, M Drive folder, N Photos,
+O Completed on, P Variant ID, Q Found by, R Note, S Last updated.
+Only these stages exist: `Waiting for stock file`, `Waiting for photos`, `Photos need fixing`, `Completed`, `On hold - eBay`,
+`Needs decision`, `Skipped`. Change only cells of the row you are working on; never delete, sort or reorder rows. The owner may
+change K by hand: a held row changed to `Waiting for stock file` means "go ahead".
+
+### M1 – recognise merges (every run, BEFORE step 1 chooses or step 2 validates anything)
+1. Read `Tracker!A1:S`. Fill B, H, I, J of rows with an empty barcode by looking A up in `Stockfile Import` column A (Stock Code)
+   -> I Barcode (first one, as text), J Name, G Stock Level, H Price.
+2. For every item in the five Clean Variant tabs: find its barcode in the tracker (ignore leading zeros). Not there? Run
+   `merge_listings.detect(...)`: website = `Pre-Claude Listings` (D supplier name, F product ID) + `Drafts Stock and Price Changes`
+   (B, E; skip rows with status ARCHIVED or no product ID); ebay = column A of `eBay Listings` in the sheet `Ebay Listings Automation`
+   (`1JYFyKPzAOEzKfRIg2RRrjRlJQhERz2gPf8IMo9lD6Ig`) where C = Listed. Anything but `new` / `duplicate` gets a tracker row
+   (Q = `Draft run <date> b<n>`): merge -> `Waiting for stock file`, hold -> `On hold - eBay`, decide -> `Needs decision` with the reason in R.
+3. The tracker wins over step 1 and step 2: an item whose tracker stage is `On hold - eBay`, `Needs decision` or `Skipped` is
+   **not planned, not drafted and not added to Website Stock**. Never draft it as a separate listing.
+   A tracker item is also not a "duplicate" in the sense of step 1 because a sibling size exists.
+
+### M2 – put merges in the day's plan
+Items at `Waiting for stock file` that are now in a Clean Variant tab are planned like any other item (same 10 per batch, same
+category rule) with the same empty Drive folder `<barcode> - <Clean Variant product name>`, so the pictures job and the owner
+handle photos as usual. Daily Plan row: J `planned`, K the existing product ID, N `MERGE: add <option> to <listing title>`.
+Tracker: K `Waiting for photos`, L date, M folder link. In the item's own batch do steps M3 only; **skip steps 3, 4 and 5**
+(no research, no new description, no draft) and set Daily Plan J to `merge – waiting for photos`.
+
+### M3 – live checks (when planning, and again right before pushing)
+Read the target: `product(id){id title handle status tags productType descriptionHtml seo{title description} options{id name optionValues{id name}}
+variants(first:100){nodes{id title price barcodes(first:3){nodes{value}} inventoryItem{id} media(first:1){nodes{id}}}} media(first:100){nodes{id alt}}}`.
+Do not push, and set the stage with the reason in R, when:
+- the product is gone or ARCHIVED, or has the tag `sync-hold` -> `Needs decision`;
+- it is now Listed on eBay -> `On hold - eBay`, unless the owner moved the row out of hold himself (note in R);
+- brand, name, concentration, gender or edition differ from the new item (check the barcode's own product name too) -> `Needs decision`;
+- the size / shade or the barcode is already on the listing -> `Skipped`.
+
+### M4 – photos
+Ready folders are found and processed exactly as in step 6 (robot, contact sheet, same quality standard), with
+slug `<handle>-<option>` (e.g. `...-50ml`). The size on the photo must be the new size. **Nothing is added to the listing until at least the
+main photo is good**, so customers never see a size without its own picture. Bad photos: tracker K `Photos need fixing`, N the
+reason, R what to do; Daily Plan M the reason; try again on a later run when the folder's files have changed.
+
+### M5 – add it to the listing
+Do not run this step between hh:00 and hh:12 at 00, 09 and 17 UK time (stock sync). One listing at a time, new options of the same listing together:
+1. Save the product as read in M3 to `runs/<run>/merge-backup-<product id>.json` (commit it).
+2. Copy: `merge_listings.merged_copy(product, all options, kind, fragrance)`. It changes only size / shade details. Fix every entry in `check` by
+   hand (e.g. "the 250ml bottle lasts" -> "the bottle lasts") without adding new claims. Never rewrite the scent, notes, ingredients or tone.
+   Shade and option names: spell and capitalise them as in the supplier stockfile Name (tracker column D is only a guide).
+   Wording: sizes in full ("50ml") for fragrances; "shades" for makeup and hair colour; "options" for everything else.
+3. If the listing has only `Title / Default Title`: `productOptionUpdate(productId, option:{id, name:"Size"}, optionValuesToUpdate:[{id, name:"<current size>"}],
+   variantStrategy: LEAVE_AS_IS)`. This keeps the existing variant, its ID, price and stock. An existing `Size` / `Shade` / `Scent` option is reused.
+4. `productVariantsBulkCreate(productId, strategy: PRESERVE_STANDALONE_VARIANT, variants:[{optionValues:[{optionName, name}], price, barcodes:[{value}],
+   inventoryItem:{tracked:true}, inventoryQuantities:[{locationId: LOC, availableQuantity: qty}]}])` – price and quantity from the Clean Variant tab,
+   no compare-at price. Then `productUpdate(product:{id}, media:[main, with-box])` (alt = merged title + option [+ " with box"]), wait until READY.
+5. `productVariantsBulkUpdate`: set `mediaId` on the new variant (its main photo; gift sets: box photo) and on the old variant if it had none.
+6. `productOptionsReorder` smallest to largest (`merge_listings.order`), and `productReorderMedia` so each option's photos sit together in the same order.
+7. `productUpdate(product:{id, title, descriptionHtml, seo:{title, description}})` (send seo title and description together). Never send handle, status,
+   vendor, productType or tags: the web address and live / draft state stay as they are. Add the variant's Google fields as `lib.metafields` does.
+8. Read the product back. Check: old variants kept their ID, barcode, price and stock; the new variant has the right barcode, price, stock and
+   photo; title and description are as sent. If anything is wrong, fix it, or restore from the backup and set `Needs decision`.
+
+### M6 – connect it to the stock and price sync (required for every merged variant)
+Merged listings are tracked per variant in `Pre-Claude Listings`, never in `Drafts Stock and Price Changes`: that sync reads only a product's
+first variant and would put one size's stock and price on another.
+1. Add one `Pre-Claude Listings` row per new variant after the last filled row, explicit range A:T: A `Yes`, B barcode (text), C supplier code,
+   D supplier stockfile Name, E `<merged title> – <option>`, F product ID, G variant ID, H inventory item ID (F–H as text), I blank, J `Exact`,
+   K supplier stock, L qty, M supplier price, N price, O–P blank, Q product status, R `Yes`, S blank, T `<dd/MM/yyyy>: size merged into one listing`.
+2. If the listing's existing variant is tracked in `Drafts Stock and Price Changes`: give it its own `Pre-Claude Listings` row first (same
+   format, its own IDs, current price and stock), read that back, then clear **only E (product ID)** of its Drafts row and write P
+   `<dd/MM/yyyy>: moved to Pre-Claude Listings (merged)`. The sync skips rows without a product ID. Do not clear anything else.
+3. Every variant ID of the listing must now appear exactly once across the two tabs. Check this by reading both back.
+4. Append the supplier Name + qty to `Website Stock`, and a `Products` row as in step 5 (title `<merged title> – <option>`, status `done`,
+   X = the listing's link, Y `Merged into existing listing <id>.`). No `Drafts Stock and Price Changes` row.
+5. Daily Plan: J `merged`, L worksheet row, M `attached`. Tracker: K `Completed`, N `Attached`, O date, P variant ID, S now.
+6. Record the photos in `photo_checks.json` under the new barcode.
+Merged listings stay inactive on eBay: never create or change anything in Marketplace Connect.
+
+### M7 – report
+In the step 7 message add one line: merges completed (listing + size), waiting for photos, photos to fix, new holds or decisions, and the
+tracker's total completed out of total.
 
 ## Step 1 – the day's plan (batch 1 creates it for all 40)
 If the Daily Plan has **no rows for today**, create the plan now for this batch **and every later batch
@@ -270,6 +357,7 @@ whenever they change. `workflow/photo_checks.json` remembers each check:
 ## Safety rules
 - Every photo is reviewed before it is attached, including photos the owner ticked in Picture Fixes.
 - Create **drafts only**. Never set a product ACTIVE, never delete products, never edit products that
-  this workflow did not create.
+  this workflow did not create. **One exception, step M (owner, 30 Dec 2026):** an item in the Merged Listings Tracker may be added to the
+  existing listing named there, live or not, following M3–M6 exactly. Nothing else on a live listing may be changed.
 - Never overwrite existing sheet rows; append, or update only the specific cells named above.
 - If Shopify or Sheets errors persist after a retry, stop that item, record it, and continue with the rest.
