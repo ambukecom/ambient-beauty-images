@@ -1,0 +1,819 @@
+{
+  "job_id": "2026-12-31-b2-merges",
+  "items": [
+    {
+      "barcode": "8028713150029",
+      "slug": "acqua-di-parma-colonia-club-eau-de-cologne-50ml-men-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.24,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8028713150029/acqua-di-parma-colonia-club-eau-de-cologne-50ml-men-100ml.jpg",
+          "path": "images/8028713150029/acqua-di-parma-colonia-club-eau-de-cologne-50ml-men-100ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8028713150029"
+      ]
+    },
+    {
+      "barcode": "8411061701041",
+      "slug": "antonio-banderas-the-secret-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.11,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061701041/antonio-banderas-the-secret-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/8411061701041/antonio-banderas-the-secret-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1181x1181",
+          "method": "white-background cut-out",
+          "upscale": 1.71,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061701041/antonio-banderas-the-secret-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/8411061701041/antonio-banderas-the-secret-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0641628002719",
+      "slug": "elemis-pro-collagen-marine-cream-50ml-unisex-100ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.15,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628002719/elemis-pro-collagen-marine-cream-50ml-unisex-100ml.jpg",
+          "path": "images/0641628002719/elemis-pro-collagen-marine-cream-50ml-unisex-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.25,
+          "product_share_of_source": 0.03,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0641628002719/elemis-pro-collagen-marine-cream-50ml-unisex-100ml-with-box.jpg",
+          "path": "images/0641628002719/elemis-pro-collagen-marine-cream-50ml-unisex-100ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "box: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "0887167485471",
+      "slug": "estee-lauder-advanced-night-repair-synchronized-multi-recovery-complex-50ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.3,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0887167485471/estee-lauder-advanced-night-repair-synchronized-multi-recovery-complex-50ml-women-30ml.jpg",
+          "path": "images/0887167485471/estee-lauder-advanced-night-repair-synchronized-multi-recovery-complex-50ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.6,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0887167485471/estee-lauder-advanced-night-repair-synchronized-multi-recovery-complex-50ml-women-30ml-with-box.jpg",
+          "path": "images/0887167485471/estee-lauder-advanced-night-repair-synchronized-multi-recovery-complex-50ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084037348",
+      "slug": "aveda-color-control-conditioner-200ml-1000ml",
+      "images": {
+        "main": {
+          "source_px": "1172x1172",
+          "method": "white-background cut-out",
+          "upscale": 1.51,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084037348/aveda-color-control-conditioner-200ml-1000ml.jpg",
+          "path": "images/0018084037348/aveda-color-control-conditioner-200ml-1000ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084037348"
+      ]
+    },
+    {
+      "barcode": "0018084998106",
+      "slug": "aveda-shampure-nurturing-conditioner-250ml-1000ml",
+      "images": {
+        "main": {
+          "source_px": "1350x1350",
+          "method": "white-background cut-out",
+          "upscale": 11.75,
+          "product_share_of_source": 0.01,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084998106/aveda-shampure-nurturing-conditioner-250ml-1000ml.jpg",
+          "path": "images/0018084998106/aveda-shampure-nurturing-conditioner-250ml-1000ml.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result",
+        "no box photo in folder 0018084998106"
+      ]
+    },
+    {
+      "barcode": "7640171196237",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g-la-nuit-nairobi",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.77,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171196237/lalique-figuier-amalfi-scented-candle-190g-la-nuit-nairobi.jpg",
+          "path": "images/7640171196237/lalique-figuier-amalfi-scented-candle-190g-la-nuit-nairobi.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.3,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171196237/lalique-figuier-amalfi-scented-candle-190g-la-nuit-nairobi-with-box.jpg",
+          "path": "images/7640171196237/lalique-figuier-amalfi-scented-candle-190g-la-nuit-nairobi-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171199016",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g-le-soleil-chiang-mai",
+      "images": {
+        "main": {
+          "source_px": "1250x1250",
+          "method": "white-background cut-out",
+          "upscale": 1.71,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171199016/lalique-figuier-amalfi-scented-candle-190g-le-soleil-chiang-mai.jpg",
+          "path": "images/7640171199016/lalique-figuier-amalfi-scented-candle-190g-le-soleil-chiang-mai.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.06,
+          "product_share_of_source": 0.55,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171199016/lalique-figuier-amalfi-scented-candle-190g-le-soleil-chiang-mai-with-box.jpg",
+          "path": "images/7640171199016/lalique-figuier-amalfi-scented-candle-190g-le-soleil-chiang-mai-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548386231",
+      "slug": "aramis-eau-de-toilette-110ml-240ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.82,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548386231/aramis-eau-de-toilette-110ml-240ml.jpg",
+          "path": "images/0022548386231/aramis-eau-de-toilette-110ml-240ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.75,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548386231/aramis-eau-de-toilette-110ml-240ml-with-box.jpg",
+          "path": "images/0022548386231/aramis-eau-de-toilette-110ml-240ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015171303",
+      "slug": "armaf-club-de-nuit-man-eau-de-toilette-105ml-10ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.56,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015171303/armaf-club-de-nuit-man-eau-de-toilette-105ml-10ml.jpg",
+          "path": "images/6294015171303/armaf-club-de-nuit-man-eau-de-toilette-105ml-10ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.5,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015171303/armaf-club-de-nuit-man-eau-de-toilette-105ml-10ml-with-box.jpg",
+          "path": "images/6294015171303/armaf-club-de-nuit-man-eau-de-toilette-105ml-10ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274142334",
+      "slug": "lancome-genifique-ultimate-serum-50ml-unisex-100ml",
+      "images": {
+        "main": {
+          "source_px": "714x714",
+          "method": "white-background cut-out",
+          "upscale": 2.68,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274142334/lancome-genifique-ultimate-serum-50ml-unisex-100ml.jpg",
+          "path": "images/3614274142334/lancome-genifique-ultimate-serum-50ml-unisex-100ml.jpg"
+        },
+        "box": {
+          "source_px": "990x990",
+          "method": "white-background cut-out",
+          "upscale": 2.54,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274142334/lancome-genifique-ultimate-serum-50ml-unisex-100ml-with-box.jpg",
+          "path": "images/3614274142334/lancome-genifique-ultimate-serum-50ml-unisex-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0018084037430",
+      "slug": "aveda-smooth-infusion-anti-frizz-shampoo-200ml-1000ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0018084037430/aveda-smooth-infusion-anti-frizz-shampoo-200ml-1000ml.jpg",
+          "path": "images/0018084037430/aveda-smooth-infusion-anti-frizz-shampoo-200ml-1000ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0018084037430"
+      ]
+    },
+    {
+      "barcode": "5060150182105",
+      "slug": "color-wow-color-security-shampoo-250ml-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060150182105/color-wow-color-security-shampoo-250ml-75ml.jpg",
+          "path": "images/5060150182105/color-wow-color-security-shampoo-250ml-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060150182105"
+      ]
+    },
+    {
+      "barcode": "0716170141367",
+      "slug": "bobbi-brown-lip-pencil-115g-beige-nude",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.34,
+          "product_share_of_source": 0.05,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170141367/bobbi-brown-lip-pencil-115g-beige-nude.jpg",
+          "path": "images/0716170141367/bobbi-brown-lip-pencil-115g-beige-nude.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.32,
+          "product_share_of_source": 0.29,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170141367/bobbi-brown-lip-pencil-115g-beige-nude-with-box.jpg",
+          "path": "images/0716170141367/bobbi-brown-lip-pencil-115g-beige-nude-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0716170311173",
+      "slug": "bobbi-brown-long-wear-cream-shadow-stick-16g-bronze-bellini",
+      "images": {
+        "main": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.27,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170311173/bobbi-brown-long-wear-cream-shadow-stick-16g-bronze-bellini.jpg",
+          "path": "images/0716170311173/bobbi-brown-long-wear-cream-shadow-stick-16g-bronze-bellini.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170311173"
+      ]
+    },
+    {
+      "barcode": "7640171198736",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g-les-vendanges-saint-emilion",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.55,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171198736/lalique-figuier-amalfi-scented-candle-190g-les-vendanges-saint-emilion.jpg",
+          "path": "images/7640171198736/lalique-figuier-amalfi-scented-candle-190g-les-vendanges-saint-emilion.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.57,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171198736/lalique-figuier-amalfi-scented-candle-190g-les-vendanges-saint-emilion-with-box.jpg",
+          "path": "images/7640171198736/lalique-figuier-amalfi-scented-candle-190g-les-vendanges-saint-emilion-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171196626",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g-figuier-amalfi-600g",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.71,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171196626/lalique-figuier-amalfi-scented-candle-190g-figuier-amalfi-600g.jpg",
+          "path": "images/7640171196626/lalique-figuier-amalfi-scented-candle-190g-figuier-amalfi-600g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171196626/lalique-figuier-amalfi-scented-candle-190g-figuier-amalfi-600g-with-box.jpg",
+          "path": "images/7640171196626/lalique-figuier-amalfi-scented-candle-190g-figuier-amalfi-600g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460066082",
+      "slug": "boucheron-quatre-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.75,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066082/boucheron-quatre-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/3386460066082/boucheron-quatre-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460066082/boucheron-quatre-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/3386460066082/boucheron-quatre-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460114356",
+      "slug": "boucheron-serpent-boheme-eau-de-parfum-30ml-4-5ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 4.13,
+          "product_share_of_source": 0.03,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114356/boucheron-serpent-boheme-eau-de-parfum-30ml-4-5ml.jpg",
+          "path": "images/3386460114356/boucheron-serpent-boheme-eau-de-parfum-30ml-4-5ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.6,
+          "product_share_of_source": 0.37,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460114356/boucheron-serpent-boheme-eau-de-parfum-30ml-4-5ml-with-box.jpg",
+          "path": "images/3386460114356/boucheron-serpent-boheme-eau-de-parfum-30ml-4-5ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "3614226905789",
+      "slug": "burberry-for-men-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.63,
+          "product_share_of_source": 0.5,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614226905789/burberry-for-men-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/3614226905789/burberry-for-men-eau-de-toilette-100ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614226905789"
+      ]
+    },
+    {
+      "barcode": "5060150182273",
+      "slug": "color-wow-dream-coat-supernatural-spray-200ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.05,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060150182273/color-wow-dream-coat-supernatural-spray-200ml-50ml.jpg",
+          "path": "images/5060150182273/color-wow-dream-coat-supernatural-spray-200ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060150182273"
+      ]
+    },
+    {
+      "barcode": "5060150185373",
+      "slug": "color-wow-dream-coat-supernatural-spray-200ml-500ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060150185373/color-wow-dream-coat-supernatural-spray-200ml-500ml.jpg",
+          "path": "images/5060150185373/color-wow-dream-coat-supernatural-spray-200ml-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060150185373"
+      ]
+    },
+    {
+      "barcode": "0716170226217",
+      "slug": "bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond-38-neutral-sand",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 2.17,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0716170226217/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond-38-neutral-sand.jpg",
+          "path": "images/0716170226217/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond-38-neutral-sand.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0716170226217"
+      ]
+    },
+    {
+      "barcode": "3380810482416",
+      "slug": "clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-107c",
+      "images": {
+        "main": {
+          "source_px": "851x851",
+          "method": "white-background cut-out",
+          "upscale": 2.25,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482416/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-107c.jpg",
+          "path": "images/3380810482416/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-107c.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482416/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-107c-with-box.jpg",
+          "path": "images/3380810482416/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-107c-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171197975",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g-neroli-casablanca-600g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.59,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171197975/lalique-figuier-amalfi-scented-candle-190g-neroli-casablanca-600g.jpg",
+          "path": "images/7640171197975/lalique-figuier-amalfi-scented-candle-190g-neroli-casablanca-600g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.8,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171197975/lalique-figuier-amalfi-scented-candle-190g-neroli-casablanca-600g-with-box.jpg",
+          "path": "images/7640171197975/lalique-figuier-amalfi-scented-candle-190g-neroli-casablanca-600g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171196619",
+      "slug": "lalique-figuier-amalfi-scented-candle-190g-santal-goa-600g",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.94,
+          "product_share_of_source": 0.58,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171196619/lalique-figuier-amalfi-scented-candle-190g-santal-goa-600g.jpg",
+          "path": "images/7640171196619/lalique-figuier-amalfi-scented-candle-190g-santal-goa-600g.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.65,
+          "product_share_of_source": 0.82,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171196619/lalique-figuier-amalfi-scented-candle-190g-santal-goa-600g-with-box.jpg",
+          "path": "images/7640171196619/lalique-figuier-amalfi-scented-candle-190g-santal-goa-600g-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616302020652",
+      "slug": "burberry-goddess-edp-50ml-100ml",
+      "images": {
+        "main": {
+          "source_px": "1592x1592",
+          "method": "white-background cut-out",
+          "upscale": 1.21,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302020652/burberry-goddess-edp-50ml-100ml.jpg",
+          "path": "images/3616302020652/burberry-goddess-edp-50ml-100ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.84,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302020652/burberry-goddess-edp-50ml-100ml-with-box.jpg",
+          "path": "images/3616302020652/burberry-goddess-edp-50ml-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616300892428",
+      "slug": "burberry-her-london-dream-edp-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.44,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616300892428/burberry-her-london-dream-edp-100ml-30ml.jpg",
+          "path": "images/3616300892428/burberry-her-london-dream-edp-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.19,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616300892428/burberry-her-london-dream-edp-100ml-30ml-with-box.jpg",
+          "path": "images/3616300892428/burberry-her-london-dream-edp-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0783320419485",
+      "slug": "bvlgari-man-rain-essence-eau-de-parfum-100ml-60ml",
+      "images": {
+        "main": {
+          "source_px": "810x810",
+          "method": "white-background cut-out",
+          "upscale": 2.52,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320419485/bvlgari-man-rain-essence-eau-de-parfum-100ml-60ml.jpg",
+          "path": "images/0783320419485/bvlgari-man-rain-essence-eau-de-parfum-100ml-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.26,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320419485/bvlgari-man-rain-essence-eau-de-parfum-100ml-60ml-with-box.jpg",
+          "path": "images/0783320419485/bvlgari-man-rain-essence-eau-de-parfum-100ml-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0783320416118",
+      "slug": "bvlgari-man-terrae-essence-eau-de-parfum-100ml-60ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320416118/bvlgari-man-terrae-essence-eau-de-parfum-100ml-60ml.jpg",
+          "path": "images/0783320416118/bvlgari-man-terrae-essence-eau-de-parfum-100ml-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0783320416118/bvlgari-man-terrae-essence-eau-de-parfum-100ml-60ml-with-box.jpg",
+          "path": "images/0783320416118/bvlgari-man-terrae-essence-eau-de-parfum-100ml-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0850056933551",
+      "slug": "olaplex-no4-fine-bond-maintenance-shampoo-250ml-1000ml",
+      "images": {
+        "main": {
+          "source_px": "1690x1690",
+          "method": "white-background cut-out",
+          "upscale": 1.14,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850056933551/olaplex-no4-fine-bond-maintenance-shampoo-250ml-1000ml.jpg",
+          "path": "images/0850056933551/olaplex-no4-fine-bond-maintenance-shampoo-250ml-1000ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0850056933551"
+      ]
+    },
+    {
+      "barcode": "0850018802451",
+      "slug": "olaplex-no5-bond-maintenance-conditioner-250ml-1000ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 1.98,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0850018802451/olaplex-no5-bond-maintenance-conditioner-250ml-1000ml.jpg",
+          "path": "images/0850018802451/olaplex-no5-bond-maintenance-conditioner-250ml-1000ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0850018802451"
+      ]
+    },
+    {
+      "barcode": "3380810482546",
+      "slug": "clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-116-5w",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.26,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3380810482546/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-116-5w.jpg",
+          "path": "images/3380810482546/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-116-5w.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3380810482546"
+      ]
+    },
+    {
+      "barcode": "6290360597225",
+      "slug": "lattafa-asad-room-spray-300ml-mohra-450ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.78,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360597225/lattafa-asad-room-spray-300ml-mohra-450ml.jpg",
+          "path": "images/6290360597225/lattafa-asad-room-spray-300ml-mohra-450ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.11,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6290360597225/lattafa-asad-room-spray-300ml-mohra-450ml-with-box.jpg",
+          "path": "images/6290360597225/lattafa-asad-room-spray-300ml-mohra-450ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3360373048861",
+      "slug": "cacharel-eden-edp-50ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.92,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360373048861/cacharel-eden-edp-50ml-30ml.jpg",
+          "path": "images/3360373048861/cacharel-eden-edp-50ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.84,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360373048861/cacharel-eden-edp-50ml-30ml-with-box.jpg",
+          "path": "images/3360373048861/cacharel-eden-edp-50ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274026498",
+      "slug": "cacharel-ella-ella-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1032x1032",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274026498/cacharel-ella-ella-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/3614274026498/cacharel-ella-ella-eau-de-parfum-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1313x1313",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274026498/cacharel-ella-ella-eau-de-parfum-100ml-30ml-with-box.jpg",
+          "path": "images/3614274026498/cacharel-ella-ella-eau-de-parfum-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    }
+  ]
+}
