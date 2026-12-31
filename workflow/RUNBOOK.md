@@ -60,6 +60,16 @@ change K by hand: a held row changed to `Waiting for stock file` means "go ahead
    **not planned, not drafted and not added to Website Stock**. Never draft it as a separate listing.
    A tracker item is also not a "duplicate" in the sense of step 1 because a sibling size exists.
 
+### M1b – eBay holds the owner has disabled (owner, 31 Dec 2026)
+The owner asked for every eBay-held size to be merged too, once its eBay listing is switched off in Marketplace Connect
+(this session cannot reach Marketplace Connect). Google Sheet `eBay listings to disable before merging sizes (31 Dec 2026)`,
+id `1F1n_rgphj99pnfJDg8cAkR9nAV6L_ZxCgcboKy-kpe8`, tab `eBay to disable`: A owner writes `Yes`, B Shopify product, F product ID, H tracker rows.
+Every run: for each row with A = `Yes`, set every tracker row in H that is still `On hold - eBay` to `Waiting for photos`
+(L date, R `<date>: owner disabled the eBay listing in Marketplace Connect`, S now; the Drive folder in M already exists) and append its
+Daily Plan row (B `extra`, J `merge – waiting for photos`, K product ID) unless the barcode is already planned. From then on it is an ordinary merge
+(M3–M6); in M3 the "now Listed on eBay" check is skipped for these rows because the owner moved them out of hold.
+Drive folders for all 373 remaining merge and eBay-hold items were created on 31/12/2026 (tracker column M).
+
 ### M2 – put merges in the day's plan
 Items at `Waiting for stock file` that are now in a Clean Variant tab are planned like any other item (same 10 per batch, same
 category rule) with the same empty Drive folder `<barcode> - <Clean Variant product name>`, so the pictures job and the owner
