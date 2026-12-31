@@ -1,0 +1,157 @@
+{
+ "id": "gid://shopify/Product/16010673422676",
+ "title": "Cacharel Ella Ella Eau de Parfum 100ml",
+ "handle": "cacharel-ella-ella-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Cacharel",
+  "Eau De Parfum",
+  "Women"
+ ],
+ "vendor": "Cacharel",
+ "productType": "Women's Fragrance",
+ "descriptionHtml": "<p>Sunny coconut and jasmine over warm vanilla and patchouli.</p>\n<p>Cacharel Ella Ella Eau de Parfum 100ml is a sunny floral gourmand for women. Coconut and bergamot open creamy and bright. Jasmine and orange blossom form a white floral heart, and patchouli and Bourbon vanilla give a warm, earthy base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Coconut, Bergamot</li>\n<li>\n<strong>Heart:</strong> Jasmine, Orange Blossom</li>\n<li>\n<strong>Base:</strong> Patchouli, Bourbon Vanilla</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Cacharel</li>\n<li>\n<strong>Product Name:</strong> Ella Ella</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Gourmand · Chypre</li>\n<li>\n<strong>Best For:</strong> Spring, summer and daytime</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Sunny start:</strong> coconut and bergamot.</li>\n<li>\n<strong>Floral heart:</strong> jasmine and orange blossom.</li>\n<li>\n<strong>Warm finish:</strong> patchouli and vanilla.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Ella Ella smell like?</h3><p>Coconut and bergamot, then jasmine and orange blossom, over patchouli and Bourbon vanilla.</p>\n<h3>Who is it for?</h3><p>It is a women's fragrance.</p>\n<h3>When should I wear it?</h3><p>Warm days and daytime.</p>",
+ "seo": {
+  "title": "Cacharel Ella Ella Eau de Parfum 100ml – Women's Floral Gourmand",
+  "description": "Shop Cacharel Ella Ella 100ml Eau de Parfum for women. A sunny floral gourmand with coconut, bergamot, jasmine, patchouli and vanilla. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18552558977364",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14127041184084",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58542350270804",
+    "title": "Default Title",
+    "price": "46.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3614274026511"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59546675970388"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75601863311700",
+    "alt": "Cacharel Ella Ella Eau de Parfum 100ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/cacharel-ella-ella-eau-de-parfum-100ml-fix20261127.jpg?v=1795804541"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/75601863344468",
+    "alt": "Cacharel Ella Ella Eau de Parfum 100ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/cacharel-ella-ella-eau-de-parfum-100ml-fix20261127-with-box.jpg?v=1795804541"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Cacharel Ella Ella Eau de Parfum 100ml – Women's Floral Gourmand"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Cacharel Ella Ella 100ml Eau de Parfum for women. A sunny floral gourmand with coconut, bergamot, jasmine, patchouli and vanilla. Free UK delivery."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-11-28T15:58:32Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/cacharel-ella-ella-eau-de-parfum-100ml-fix20261127.jpg?v=1795804541'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573286740\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652383224148\",\"gid://shopify/Metaobject/513199505748\",\"gid://shopify/Metaobject/652383256916\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/148512866644\",\"gid://shopify/Metaobject/652383486292\",\"gid://shopify/Metaobject/652383453524\",\"gid://shopify/Metaobject/652353536340\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   },
+   {
+    "namespace": "seoant_structured",
+    "key": "faq_data",
+    "type": "json",
+    "value": "[{\"question\":\"What does Ella Ella smell like?\",\"answer\":\"Coconut and bergamot first, then jasmine and orange blossom, finishing with patchouli and bourbon vanilla.\"},{\"question\":\"Is it for women?\",\"answer\":\"Yes, it is a women's fragrance.\"}]"
+   }
+  ]
+ }
+}

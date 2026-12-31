@@ -1,0 +1,157 @@
+{
+ "id": "gid://shopify/Product/16013074792788",
+ "title": "Antonio Banderas The Secret Eau de Toilette 100ml",
+ "handle": "antonio-banderas-the-secret-eau-de-toilette-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Antonio Banderas",
+  "Eau De Toilette",
+  "Men"
+ ],
+ "vendor": "Antonio Banderas",
+ "productType": "Men's Fragrance",
+ "descriptionHtml": "<p>Grapefruit and mint over apple liqueur and cinnamon with leather and vanilla.</p>\n<p>Antonio Banderas The Secret Eau de Toilette 100ml is a fresh, spicy fragrance for men. Grapefruit, bergamot and mint open zesty and minty. Apple liqueur accord, cinnamon, cardamom and pepper form a boozy, spicy heart, and leather, musk, vanilla and tonka bean give a warm, smooth base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Grapefruit, Bergamot, Mint</li>\n<li>\n<strong>Heart:</strong> Apple Liqueur Accord, Cinnamon, Cardamom, Pepper</li>\n<li>\n<strong>Base:</strong> Leather, Musk, Vanilla, Tonka Bean</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Antonio Banderas</li>\n<li>\n<strong>Product Name:</strong> The Secret</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Fresh · Spicy · Leather</li>\n<li>\n<strong>Best For:</strong> All seasons, evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Zesty start:</strong> grapefruit and mint.</li>\n<li>\n<strong>Spiced heart:</strong> apple liqueur and cinnamon.</li>\n<li>\n<strong>Warm finish:</strong> leather and vanilla.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does The Secret smell like?</h3><p>Grapefruit, bergamot and mint, then apple liqueur, cinnamon, cardamom and pepper, over leather, musk, vanilla and tonka.</p>\n<h3>Is it a men's fragrance?</h3><p>Yes. It is made for men.</p>\n<h3>Is it good for nights out?</h3><p>Yes. It is warm and spicy.</p>",
+ "seo": {
+  "title": "Antonio Banderas The Secret Eau de Toilette 100ml – Men's Spicy",
+  "description": "Shop Antonio Banderas The Secret 100ml EDT for men. A fresh, spicy scent with grapefruit, mint, apple liqueur, cinnamon and leather. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18555451277652",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14136671863124",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58557771809108",
+    "title": "Default Title",
+    "price": "25.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 0,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "8411061080641"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59562166878548"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75486737629524",
+    "alt": "Antonio Banderas The Secret Eau de Toilette 100ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/antonio-banderas-the-secret-eau-de-toilette-100ml.jpg?v=1795480695"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/75486737662292",
+    "alt": "Antonio Banderas The Secret Eau de Toilette 100ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/antonio-banderas-the-secret-eau-de-toilette-100ml-with-box.jpg?v=1795480695"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Antonio Banderas The Secret Eau de Toilette 100ml – Men's Spicy"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Antonio Banderas The Secret 100ml EDT for men. A fresh, spicy scent with grapefruit, mint, apple liqueur, cinnamon and leather. Free UK delivery."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-11-25T01:11:41Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/antonio-banderas-the-secret-eau-de-toilette-100ml.jpg?v=1795480695'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156862804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353405268\",\"gid://shopify/Metaobject/652383289684\",\"gid://shopify/Metaobject/652383355220\",\"gid://shopify/Metaobject/652383387988\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/148512932180\",\"gid://shopify/Metaobject/652353536340\",\"gid://shopify/Metaobject/652383519060\",\"gid://shopify/Metaobject/652383453524\",\"gid://shopify/Metaobject/652383420756\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   },
+   {
+    "namespace": "seoant_structured",
+    "key": "faq_data",
+    "type": "json",
+    "value": "[{\"question\":\"What does The Secret smell like?\",\"answer\":\"Grapefruit, bergamot and mint first, then apple liqueur accord, cinnamon, cardamom and pepper, finishing with leather, musk, vanilla and tonka bean.\"},{\"question\":\"Is it for men?\",\"answer\":\"Yes, it is a men's fragrance.\"}]"
+   }
+  ]
+ }
+}

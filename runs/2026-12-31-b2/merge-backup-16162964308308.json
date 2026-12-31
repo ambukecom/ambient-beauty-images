@@ -1,0 +1,131 @@
+{
+ "id": "gid://shopify/Product/16162964308308",
+ "title": "Color Wow Color Security Shampoo 250ml",
+ "handle": "color-wow-color-security-shampoo-250ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Color Wow",
+  "Colour Protection",
+  "Coloured Hair",
+  "Haircare",
+  "new-arrival",
+  "Shampoo",
+  "Silicone-Free",
+  "Sulphate-Free",
+  "Unisex"
+ ],
+ "vendor": "Color Wow",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A sulphate-free, residue-free shampoo that leaves nothing behind – gentle cleansers, wheat protein and keratin to help keep colour vibrant.</p><p>Color Wow Color Security Shampoo 250ml is a unisex, sulphate-free shampoo for all hair types, especially colour-treated hair, and is suitable for extensions. It is designed to be completely residue-free: there are no silicones, conditioners, thickeners or anti-frizz agents to cling to the hair, so it rinses clean and leaves hair feeling light. Gentle sulphate-free cleansers such as sodium cocoyl isethionate lift away dirt and oil, while hydrolysed wheat protein, hydrolysed keratin and vitamin E care for the hair. Color Wow says it helps prevent colour fade even after 20 washes.</p><h2>Key Ingredients</h2><ul><li><strong>Sulphate-free cleansers:</strong> including sodium cocoyl isethionate, for a gentle, clean lather.</li><li><strong>Hydrolysed wheat protein and keratin:</strong> help care for and strengthen the hair.</li><li><strong>Vitamin E (tocopheryl acetate):</strong> an antioxidant conditioning ingredient.</li></ul><h2>How to Use</h2><ul><li>Massage a coin-sized amount into wet hair to form a lather.</li><li>Rinse thoroughly, and repeat for best results.</li><li>Follow with Color Security Conditioner. Avoid contact with eyes; if contact occurs, rinse well with water.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Color Wow</li><li><strong>Product Name:</strong> Color Security Shampoo</li><li><strong>Product Type:</strong> Sulphate-free colour-protecting shampoo</li><li><strong>Volume:</strong> 250ml / 8.5 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> All hair types, including coloured hair and extensions</li><li><strong>Free From:</strong> Sulphates and silicones</li><li><strong>Best For:</strong> Regular washing of colour-treated hair</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Truly residue-free:</strong> no silicones or conditioning agents left behind to weigh hair down or dull colour.</li><li><strong>Kind to colour:</strong> sulphate-free cleansing that helps your shade stay vibrant for longer.</li><li><strong>Light, clean feel:</strong> hair feels fresh and bouncy rather than coated.</li><li><strong>Extension-friendly:</strong> suitable for hair extensions as well as natural hair.</li></ul><h2>Frequently Asked Questions</h2><h3>Why does a residue-free shampoo matter for coloured hair?</h3><p>Silicones and conditioning agents in many shampoos can build up and dull hair. This formula rinses away completely, leaving colour looking clear and hair feeling light.</p><h3>Is it sulphate-free?</h3><p>Yes. It uses gentle sulphate-free cleansers and is also silicone-free.</p><h3>Can I use it on extensions?</h3><p>Yes. It is suitable for all hair types, including extensions.</p>",
+ "seo": {
+  "title": "Color Wow Color Security Shampoo 250ml – Sulphate-Free Colour Care",
+  "description": "Shop Color Wow Color Security Shampoo 250ml, a sulphate-free, residue-free shampoo that helps keep hair colour from fading. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726322667860",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627921232212",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59115133600084",
+    "title": "Default Title",
+    "price": "25.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 2,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "5060150185106"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60124403106132"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76378943553876",
+    "alt": "Color Wow Color Security Shampoo 250ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/color-wow-color-security-shampoo-250ml-v2.jpg?v=1798068702"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Color Wow Color Security Shampoo 250ml, a sulphate-free, residue-free shampoo that helps keep hair colour from fading. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Color Wow Color Security Shampoo 250ml – Sulphate-Free Colour Care"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-29T14:44:52Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/color-wow-color-security-shampoo-250ml-v2.jpg?v=1798068702'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "543615"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959790420\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "suitable-for-hair-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959855956\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

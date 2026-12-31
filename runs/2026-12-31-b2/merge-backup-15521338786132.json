@@ -1,0 +1,149 @@
+{
+ "id": "gid://shopify/Product/15521338786132",
+ "title": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex 50ml",
+ "handle": "estee-lauder-advanced-night-repair-synchronized-multi-recovery-complex-50ml-women",
+ "status": "ACTIVE",
+ "tags": [
+  "Estee Lauder",
+  "Face Serum",
+  "Women"
+ ],
+ "vendor": "Estée Lauder",
+ "productType": "Skincare",
+ "descriptionHtml": "<p>The iconic overnight serum that helps skin look smoother, more radiant and renewed by morning.</p>\n<p>Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex 50ml is a lightweight serum that supports skin's natural night-time renewal. Powered by Estée Lauder's Chronolux™ Power Signal Technology, it helps reduce the look of fine lines, boost radiance and strengthen the moisture barrier. Hyaluronic acid adds deep, plumping hydration, while antioxidants help defend against everyday environmental stress. Its fast-absorbing texture layers easily under moisturiser.</p>\n<h2>Key Ingredients</h2>\n<ul>\n<li>\n<strong>Chronolux™ Power Signal Technology:</strong> supports skin's visible renewal and recovery</li>\n<li>\n<strong>Hyaluronic Acid:</strong> deep, long-lasting hydration that plumps and smooths</li>\n<li>\n<strong>Antioxidants:</strong> help defend against free radicals linked to premature ageing</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Estée Lauder</li>\n<li>\n<strong>Product Name:</strong> Advanced Night Repair Synchronized Multi-Recovery Complex</li>\n<li>\n<strong>Product Type:</strong> Face Serum</li>\n<li>\n<strong>Volume:</strong> 50ml / 1.7 fl oz</li>\n<li>\n<strong>Skin Type:</strong> All skin types</li>\n<li>\n<strong>Best For:</strong> Fine lines, dullness, dehydration</li>\n</ul>\n<h2>How to Use</h2>\n<p>Apply a few drops to clean skin in the evening, smoothing over face and neck, then follow with your moisturiser. It can also be used in the morning before moisturiser and SPF.</p>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>A skincare icon:</strong> one of the best-known repair serums, trusted for decades.</li>\n<li>\n<strong>Wakes up your skin:</strong> helps skin look smoother, fresher and more radiant.</li>\n<li>\n<strong>Lightweight texture:</strong> absorbs quickly and sits well under creams and makeup.</li>\n<li>\n<strong>Generous 50ml:</strong> a long-lasting bottle that makes a luxurious gift.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>Can I use Advanced Night Repair in the morning?</h3><p>Yes. Although designed for night, it can be used morning and evening under moisturiser; always add SPF in the day.</p>\n<h3>Is it suitable for sensitive skin?</h3><p>It is formulated for all skin types; if your skin is very reactive, patch test first.</p>\n<h3>Do I still need a moisturiser?</h3><p>Yes. Apply the serum first, then your moisturiser to seal in hydration.</p>",
+ "seo": {
+  "title": "Estée Lauder Advanced Night Repair Serum 50ml – Overnight Repair",
+  "description": "Shop Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex 50ml. Iconic overnight serum with hyaluronic acid. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17966741815636",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/12085765210452",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56157754786132",
+    "title": "Default Title",
+    "price": "81.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/57053188096340"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70675402686804",
+    "alt": "Estée Lauder Advanced Night Repair Synchronized Multi Recovery Complex 50ml For Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Estee-Lauder-Advanced-Night-Repair-Synchronized-Multi-Recovery-Complex-50ml-for-women.jpg?v=1781864055"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70675411992916",
+    "alt": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex 50ml For Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/estee-lauder-013808et_02.webp?v=1781864070"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70675413074260",
+    "alt": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex 50ml For Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/s-l1600_76c2442e-ce26-4ecd-8071-ea6e1131520d.webp?v=1781864071"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex 50ml. Iconic overnight serum with hyaluronic acid. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Estée Lauder Advanced Night Repair Serum 50ml – Overnight Repair"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-06-19T16:46:53Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Estee-Lauder-Advanced-Night-Repair-Synchronized-Multi-Recovery-Complex-50ml-for-women.jpg?v=1781864055'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mc-facebook",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "567"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "567"
+   },
+   {
+    "namespace": "shopify",
+    "key": "occasion",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573221204\",\"gid://shopify/Metaobject/124573253972\",\"gid://shopify/Metaobject/124573188436\",\"gid://shopify/Metaobject/124573155668\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "season",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573876564\",\"gid://shopify/Metaobject/124573909332\",\"gid://shopify/Metaobject/124573942100\",\"gid://shopify/Metaobject/124573974868\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573286740\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "string",
+    "value": "Brand New"
+   }
+  ]
+ }
+}

@@ -1,0 +1,132 @@
+{
+ "id": "gid://shopify/Product/16162964996436",
+ "title": "Olaplex No.5 Bond Maintenance Conditioner 250ml",
+ "handle": "olaplex-no5-bond-maintenance-conditioner-250ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Bond Maintenance",
+  "Colour Safe",
+  "Conditioner",
+  "Haircare",
+  "new-arrival",
+  "No.5",
+  "Olaplex",
+  "Repair",
+  "Strengthening",
+  "Unisex"
+ ],
+ "vendor": "Olaplex",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A concentrated reparative conditioner that strengthens hair and hydrates without heaviness for shinier, more manageable lengths.</p><p>Olaplex No.5 Bond Maintenance Conditioner 250ml is a unisex daily conditioner and the partner to No.4 Bond Maintenance Shampoo. Its highly concentrated formula with patented Olaplex Bond Building Technology helps strengthen hair and reduce breakage, while nourishing and hydrating without weighing it down. Panthenol, glycerin and hydrolysed hyaluronic acid help replenish moisture, and plant oils including avocado and grape seed add softness and shine. Used regularly, it helps reduce split ends, frizz and flyaways, leaving hair shinier, healthier-looking and easier to manage.</p><h2>Key Ingredients</h2><ul><li><strong>Olaplex Bond Building Technology:</strong> patented technology that helps strengthen hair and reduce breakage.</li><li><strong>Panthenol and glycerin:</strong> help hydrate and soften.</li><li><strong>Hydrolysed hyaluronic acid:</strong> helps hair hold on to moisture.</li><li><strong>Avocado and grape seed oils:</strong> nourishing plant oils for softness and shine.</li></ul><h2>How to Use</h2><ul><li>After shampooing, squeeze out excess water.</li><li>Apply evenly and work through the hair, focusing on mid-lengths and ends.</li><li>Leave on for 1–3 minutes, then rinse thoroughly.</li><li>Use as often as you condition.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Olaplex</li><li><strong>Product Name:</strong> No.5 Bond Maintenance Conditioner</li><li><strong>Product Type:</strong> Reparative, strengthening conditioner</li><li><strong>Volume:</strong> 250ml / 8.5 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> All hair types; ideal for medium to coarse and damaged hair</li><li><strong>Used With:</strong> No.4 Bond Maintenance Shampoo</li><li><strong>Best For:</strong> Daily strengthening and hydration</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Stronger every wash:</strong> bond-building care helps reduce breakage over time.</li><li><strong>Smooth and manageable:</strong> helps tame frizz, flyaways and split ends.</li><li><strong>Hydration without weight:</strong> nourishes and detangles without leaving hair heavy.</li><li><strong>A little goes a long way:</strong> the concentrated formula makes the 250ml bottle last.</li></ul><h2>Frequently Asked Questions</h2><h3>Is No.5 suitable for fine hair?</h3><p>It works on all hair types, but if your hair is fine and goes flat easily, the lighter No.5 Fine Bond Maintenance Conditioner may suit you better.</p><h3>Can I use it every day?</h3><p>Yes. It is a daily conditioner – use it as often as you condition your hair.</p><h3>Do I need to use No.4 shampoo with it?</h3><p>It works best as part of the No.4 and No.5 routine, but you can use it after any shampoo.</p>",
+ "seo": {
+  "title": "Olaplex No.5 Bond Maintenance Conditioner 250ml – Strengthening",
+  "description": "Shop Olaplex No.5 Bond Maintenance Conditioner 250ml, a reparative conditioner that strengthens, hydrates and reduces breakage, frizz and split ends."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726323552596",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627924279636",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59115141136724",
+    "title": "Default Title",
+    "price": "28.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0850018802659"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60124410642772"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76378943619412",
+    "alt": "Olaplex No.5 Bond Maintenance Conditioner 250ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/olaplex-no5-bond-maintenance-conditioner-250ml-v2.jpg?v=1798068702"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Olaplex No.5 Bond Maintenance Conditioner 250ml, a reparative conditioner that strengthens, hydrates and reduces breakage, frizz and split ends."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Olaplex No.5 Bond Maintenance Conditioner 250ml – Strengthening"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-29T14:44:46Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/olaplex-no5-bond-maintenance-conditioner-250ml-v2.jpg?v=1798068702'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "543616"
+   },
+   {
+    "namespace": "shopify",
+    "key": "conditioner-effect",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/660039237972\",\"gid://shopify/Metaobject/186961592660\",\"gid://shopify/Metaobject/186961658196\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959364436\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

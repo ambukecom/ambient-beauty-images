@@ -1,0 +1,152 @@
+{
+ "id": "gid://shopify/Product/16157549625684",
+ "title": "Bvlgari Man Rain Essence Eau de Parfum 100ml",
+ "handle": "bvlgari-man-rain-essence-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Bvlgari",
+  "Eau De Parfum",
+  "Men",
+  "new-arrival"
+ ],
+ "vendor": "Bvlgari",
+ "productType": "Men's Fragrance",
+ "descriptionHtml": "<p>A clean, airy freshness of green tea and orange that softens into white lotus, musk and smooth guaiac wood.</p><p>Bvlgari Man Rain Essence Eau de Parfum 100ml is a fresh woody musk fragrance for men, created by Alberto Morillas and launched in 2023. It opens with a cool splash of green tea brightened by juicy orange, capturing the clean feeling of air after rainfall. At the heart, delicate white lotus is wrapped in soft musk, giving the scent a watery, almost weightless quality. It dries down to a gentle base of amber and guaiac wood that adds quiet warmth without losing its freshness. As an eau de parfum it wears smoothly through the day.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Green Tea, Orange</li><li><strong>Heart:</strong> White Lotus, Musk</li><li><strong>Base:</strong> Amber, Guaiac Wood</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Bvlgari</li><li><strong>Product Name:</strong> Man Rain Essence</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 100ml / 3.4 fl oz</li><li><strong>Gender:</strong> Men</li><li><strong>Fragrance Family:</strong> Fresh · Woody · Musky</li><li><strong>Best For:</strong> Daytime, the office and warm-weather days, spring and summer</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Clean, rain-fresh feel:</strong> green tea and lotus give a calm, freshly washed impression.</li><li><strong>Soft and easy to wear:</strong> musk and guaiac wood keep it smooth rather than sharp or sporty.</li><li><strong>Perfect for warmer days:</strong> light enough for summer, polished enough for work.</li><li><strong>A sculpted, refillable bottle:</strong> a clear flacon with brushed silver tones that can be refilled with the Bvlgari refill.</li></ul><h2>Frequently Asked Questions</h2><h3>How does Rain Essence capture the idea of rain?</h3><p>Green tea and white lotus create a cool, watery freshness reminiscent of air after a shower, while soft musk keeps the effect clean and gentle.</p><h3>When is the best time to wear it?</h3><p>It shines on warm spring and summer days and in the office, where its fresh, understated character feels effortless.</p><h3>Is it a good gift for someone who likes fresh scents?</h3><p>Yes. It is an easy, crowd-pleasing fresh fragrance, and the sleek Bvlgari bottle makes it a smart present.</p>",
+ "seo": {
+  "title": "Bvlgari Man Rain Essence Eau de Parfum 100ml – Men's Fresh Woody",
+  "description": "Shop Bvlgari Man Rain Essence 100ml Eau de Parfum for men: fresh woody musk with green tea, white lotus, amber and guaiac wood. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18719967150420",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14608883548500",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59091502661972",
+    "title": "Default Title",
+    "price": "65.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 4,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0783320419461"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60100634771796"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76354935914836",
+    "alt": "Bvlgari Man Rain Essence Eau de Parfum 100ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-rain-essence-eau-de-parfum-100ml-fix20261223.jpg?v=1798010416"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76354935947604",
+    "alt": "Bvlgari Man Rain Essence Eau de Parfum 100ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-rain-essence-eau-de-parfum-100ml-fix20261223-with-box.jpg?v=1798010416"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Bvlgari Man Rain Essence Eau de Parfum 100ml – Men's Fresh Woody"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Bvlgari Man Rain Essence 100ml Eau de Parfum for men: fresh woody musk with green tea, white lotus, amber and guaiac wood. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-24T18:24:27Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-rain-essence-eau-de-parfum-100ml-fix20261223.jpg?v=1798010416'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156862804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652383355220\",\"gid://shopify/Metaobject/652353438036\",\"gid://shopify/Metaobject/652353470804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652383519060\",\"gid://shopify/Metaobject/652353601876\",\"gid://shopify/Metaobject/148512866644\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   }
+  ]
+ }
+}

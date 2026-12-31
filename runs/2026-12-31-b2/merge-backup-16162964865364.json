@@ -1,0 +1,132 @@
+{
+ "id": "gid://shopify/Product/16162964865364",
+ "title": "Olaplex No.4 Fine Bond Maintenance Shampoo 250ml",
+ "handle": "olaplex-no4-fine-bond-maintenance-shampoo-250ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Bond Maintenance",
+  "Fine Hair",
+  "Haircare",
+  "new-arrival",
+  "No.4 Fine",
+  "Olaplex",
+  "Shampoo",
+  "Unisex",
+  "Vegan",
+  "Volumising"
+ ],
+ "vendor": "Olaplex",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A weightless volumising shampoo for fine hair that strengthens, cleanses away build-up and lifts at the root.</p><p>Olaplex No.4 Fine Bond Maintenance Shampoo 250ml is a unisex volumising shampoo made for fine to medium hair. Its concentrated, ultra-light formula gently cleanses without stripping and removes build-up, which helps lift hair at the roots for fuller, bouncier volume. At the same time it reinforces the hair's bonds to strengthen, repair everyday damage and help prevent future breakage. Hydrators such as glycerin, panthenol and sodium hyaluronate keep hair soft rather than dry. The formula is vegan, colour safe and free from sulphates, silicones and parabens.</p><h2>Key Ingredients</h2><ul><li><strong>Olaplex bond technology:</strong> helps strengthen and protect fine hair against damage.</li><li><strong>Gentle cleansers:</strong> coconut-derived cleansing agents remove build-up without stripping.</li><li><strong>Glycerin, panthenol and sodium hyaluronate:</strong> lightweight hydrators for soft, manageable hair.</li></ul><h2>How to Use</h2><ul><li>Emulsify a small amount between your hands.</li><li>Apply to wet hair and lather thoroughly.</li><li>Rinse well and follow with No.5 Fine Bond Maintenance Conditioner. Avoid contact with eyes.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Olaplex</li><li><strong>Product Name:</strong> No.4 Fine Bond Maintenance Shampoo</li><li><strong>Product Type:</strong> Volumising, strengthening shampoo</li><li><strong>Volume:</strong> 250ml / 8.5 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> Fine to medium hair</li><li><strong>Scent:</strong> Sparkling citrus with grapefruit zest and sugared mint</li><li><strong>Best For:</strong> Everyday volume and strength for fine hair</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Lift that lasts:</strong> clears away build-up so fine hair looks fuller and bouncier at the root.</li><li><strong>Strength for delicate hair:</strong> bond-building care helps fine hair resist breakage.</li><li><strong>Concentrated:</strong> a small amount lathers well, so the 250ml bottle goes a long way.</li><li><strong>Clean and colour safe:</strong> vegan, sulphate-free and suitable for coloured and chemically treated hair.</li></ul><h2>Frequently Asked Questions</h2><h3>How is No.4 Fine different from the regular No.4 shampoo?</h3><p>No.4 Fine is a lighter, volumising version made for fine to medium hair, focusing on lift and body as well as strength.</p><h3>Is it safe for coloured hair?</h3><p>Yes. It is colour safe and suitable for chemically treated hair, and it is sulphate-free.</p><h3>Which conditioner should I use with it?</h3><p>Pair it with No.5 Fine Bond Maintenance Conditioner, its lightweight volumising partner.</p>",
+ "seo": {
+  "title": "Olaplex No.4 Fine Bond Maintenance Shampoo 250ml – Fine Hair Volume",
+  "description": "Shop Olaplex No.4 Fine Bond Maintenance Shampoo 250ml, a vegan volumising shampoo for fine hair that strengthens and lifts at the root without stripping."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726323388756",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627923657044",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59115139236180",
+    "title": "Default Title",
+    "price": "29.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0850056933575"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60124408742228"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76398709735764",
+    "alt": "Olaplex No.4 Fine Bond Maintenance Shampoo 250ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/olaplex-no4-fine-bond-maintenance-shampoo-250ml-fix20261224.jpg?v=1798139944"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Olaplex No.4 Fine Bond Maintenance Shampoo 250ml, a vegan volumising shampoo for fine hair that strengthens and lifts at the root without stripping."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Olaplex No.4 Fine Bond Maintenance Shampoo 250ml – Fine Hair Volume"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-29T14:42:20Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/olaplex-no4-fine-bond-maintenance-shampoo-250ml-fix20261224.jpg?v=1798139944'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "543615"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959790420\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "suitable-for-hair-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/660165460308\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

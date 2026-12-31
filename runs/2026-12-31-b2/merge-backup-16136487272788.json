@@ -1,0 +1,153 @@
+{
+ "id": "gid://shopify/Product/16136487272788",
+ "title": "Bobbi Brown Long-Wear Cream Shadow Stick 1.6g – Bronze",
+ "handle": "bobbi-brown-long-wear-cream-shadow-stick-16g-bronze",
+ "status": "ACTIVE",
+ "tags": [
+  "Bobbi Brown",
+  "Bronze",
+  "Cream Shadow Stick",
+  "Eyeshadow",
+  "Long-Wear",
+  "Makeup",
+  "new-arrival",
+  "Unisex",
+  "Waterproof"
+ ],
+ "vendor": "Bobbi Brown",
+ "productType": "Makeup",
+ "descriptionHtml": "<p>Swipe-and-go bronze eyeshadow in a creamy, waterproof stick – warm colour that stays put without creasing.</p><p>Bobbi Brown Long-Wear Cream Shadow Stick 1.6g in Bronze is a cream eyeshadow in an easy twist-up stick, made for anyone who wants fast, polished eye colour. The smooth, creamy formula glides straight onto the lid and blends out with a fingertip – no brush or tugging needed. Once set, it is waterproof and resists creasing and smudging, so the warm bronze colour keeps looking fresh through long days and nights out. Wear it as a quick all-over wash of colour, smudge it along the lash line, or use it as a base under powder shadows.</p><h2>How to Use</h2><ul>\n<li>Swipe the stick across the eyelid.</li>\n<li>Blend quickly with your fingertips before it sets.</li>\n<li>Build up a second layer for more depth, or use it as a base under powder eyeshadow.</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Bobbi Brown</li>\n<li>\n<strong>Product Name:</strong> Long-Wear Cream Shadow Stick</li>\n<li>\n<strong>Shade:</strong> Bronze</li>\n<li>\n<strong>Product Type:</strong> Cream eyeshadow stick</li>\n<li>\n<strong>Weight:</strong> 1.6g</li>\n<li>\n<strong>Gender:</strong> Unisex</li>\n<li>\n<strong>Formula:</strong> Waterproof, crease-resistant, long-wear</li>\n<li>\n<strong>Best For:</strong> Quick everyday eye looks, travel and evenings out; all skin tones</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Effortless application:</strong> swipe on and blend with your fingers – no brushes required.</li>\n<li>\n<strong>Stays put:</strong> a waterproof, long-wear formula that resists creasing and smudging.</li>\n<li>\n<strong>Warm, flattering colour:</strong> a bronze shade that adds instant warmth and definition to the eyes.</li>\n<li>\n<strong>Perfect for travel:</strong> a slim stick that slips easily into a make-up bag.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>How do I apply a cream shadow stick?</h3><p>Swipe it directly onto the lid, then blend with your fingertips while it is still creamy. It sets quickly, so blend straight away.</p><h3>Will it crease on oily lids?</h3><p>It is designed to be long-wearing and crease-resistant once set. If your lids are very oily, a thin layer of eye primer underneath can help.</p><h3>Can I use it as an eyeshadow base?</h3><p>Yes – it works well as a base under powder shadows, intensifying their colour and helping them last longer.</p>",
+ "seo": {
+  "title": "Bobbi Brown Long-Wear Cream Shadow Stick 1.6g – Bronze",
+  "description": "Shop Bobbi Brown Long-Wear Cream Shadow Stick 1.6g in Bronze. A waterproof, crease-resistant cream eyeshadow stick that blends with your fingertips."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18696151433556",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14532289626452",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59008080478548",
+    "title": "Default Title",
+    "price": "25.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0716170311197"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60016124461396"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76246103130452",
+    "alt": "Bobbi Brown Long-Wear Cream Shadow Stick 1.6g – Bronze",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-16g-bronze.jpg?v=1797575522"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76364746031444",
+    "alt": "Bobbi Brown Long-Wear Cream Shadow Stick 1.6g in Bronze – shade and formula card: warm bronze shimmer, waterproof cream eyeshadow",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-1-6g-bronze-key-ingredients-card.jpg?v=1798028752"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76364746064212",
+    "alt": "Bobbi Brown Long-Wear Cream Shadow Stick Bronze 1.6g on a warm glowing backdrop – waterproof, crease-resistant cream eyeshadow",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-1-6g-bronze-ingredients-explosion.jpg?v=1798028752"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76364746096980",
+    "alt": "Why you'll love Bobbi Brown Cream Shadow Stick Bronze: easy finger blending, waterproof long wear, warm colour, travel-friendly stick",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-1-6g-bronze-why-you-will-love-it.jpg?v=1798028753"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76364746129748",
+    "alt": "Close-up of the Bobbi Brown Long-Wear Cream Shadow Stick in Bronze, 1.6g twist-up eyeshadow stick",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-1-6g-bronze-close-up.jpg?v=1798028752"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76364746162516",
+    "alt": "Bobbi Brown Long-Wear Cream Shadow Stick Bronze 1.6g unisex cream eyeshadow on a travertine pedestal",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-1-6g-bronze-for-everyone-studio.jpg?v=1798028752"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Bobbi Brown Long-Wear Cream Shadow Stick 1.6g – Bronze"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Bobbi Brown Long-Wear Cream Shadow Stick 1.6g in Bronze. A waterproof, crease-resistant cream eyeshadow stick that blends with your fingertips."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-23T04:49:36Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-cream-shadow-stick-16g-bronze.jpg?v=1797575522'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "477"
+   }
+  ]
+ }
+}

@@ -1,0 +1,190 @@
+{
+ "id": "gid://shopify/Product/16052027621716",
+ "title": "Armaf Club de Nuit Man Eau de Toilette 105ml",
+ "handle": "armaf-club-de-nuit-man-eau-de-toilette-105ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Armaf",
+  "Eau De Toilette",
+  "Men",
+  "new-arrival"
+ ],
+ "vendor": "Armaf",
+ "productType": "Men's Fragrance",
+ "descriptionHtml": "<p>A cool, minty citrus opening that turns into warm cinnamon, clove and leather.</p><p>Armaf Club de Nuit Man Eau de Toilette 105ml is a spicy, leathery fragrance for men from the Dubai house Armaf. It opens with a fresh flash of mandarin, grapefruit and mint, then quickly warms through a heart of cinnamon, clove, pepper and ginger. The dry-down is deep and masculine, with amber, patchouli, spices and a smooth leather accord.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Mandarin, Mint, Grapefruit</li>\n<li>\n<strong>Heart:</strong> Cinnamon, Clove, Pepper, Ginger</li>\n<li>\n<strong>Base:</strong> Amber, Patchouli, Spices, Leather</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Armaf</li>\n<li>\n<strong>Product Name:</strong> Club de Nuit Man</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 105ml / 3.5 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Spicy · Woody · Leather</li>\n<li>\n<strong>Best For:</strong> Evenings and cooler months; autumn and winter</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Hot and cold contrast:</strong> crisp mint and citrus give way to a heart of warming spices.</li>\n<li>\n<strong>Grown-up finish:</strong> leather, amber and patchouli give the base a confident, masculine depth.</li>\n<li>\n<strong>Evening ready:</strong> its spice and leather feel right for nights out and colder weather.</li>\n<li>\n<strong>Generous bottle:</strong> 105ml of a classic from one of the best-known Dubai fragrance houses.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>Is this Club de Nuit Intense Man?</h3><p>No. This barcode is the original Club de Nuit Man Eau de Toilette, with a minty citrus opening and a spicy leather base. Club de Nuit Intense Man is a different fragrance.</p><h3>What does Club de Nuit Man smell like?</h3><p>Fresh mandarin, grapefruit and mint at first, then warm cinnamon, clove, pepper and ginger, settling into amber, patchouli and leather.</p><h3>How long does it last?</h3><p>As an Eau de Toilette it is lighter than an Eau de Parfum; expect a moderate wear that you can refresh during the day, with the spicy leather base lingering longest on skin and clothes.</p>",
+ "seo": {
+  "title": "Armaf Club de Nuit Man Eau de Toilette 105ml – Men's Spicy",
+  "description": "Shop Armaf Club de Nuit Man 105ml Eau de Toilette for men. A spicy leather scent with mandarin, mint, cinnamon, clove and amber. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18601486909780",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14296736891220",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58746307281236",
+    "title": "Default Title",
+    "price": "28.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6294015151596"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59752274231636"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75864397873492",
+    "alt": "Armaf Club de Nuit Man Eau de Toilette 105ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-eau-de-toilette-105ml.jpg?v=1796431197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/75864397906260",
+    "alt": "Armaf Club de Nuit Man Eau de Toilette 105ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-eau-de-toilette-105ml-with-box.jpg?v=1796431197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76251507229012",
+    "alt": "Armaf Club de Nuit Man Eau de Toilette 105ml scent notes card: mandarin, mint, cinnamon, clove, ginger, leather and amber",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-edt-105ml-scent-notes-card.jpg?v=1797597342"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76251507261780",
+    "alt": "Armaf Club de Nuit Man EDT 105ml bottle with mandarin, mint, cinnamon, ginger and amber bursting around it",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-edt-105ml-ingredients-explosion.jpg?v=1797597342"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76251507294548",
+    "alt": "Why you'll love Armaf Club de Nuit Man EDT: a minty citrus opening turning into warm spice and leather",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-edt-105ml-why-you-will-love-it.jpg?v=1797597342"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76251507327316",
+    "alt": "Armaf Club de Nuit Man Eau de Toilette 105ml, spicy leather men's fragrance on a black stone pedestal",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-edt-105ml-for-him-studio.jpg?v=1797597342"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Armaf Club de Nuit Man Eau de Toilette 105ml – Men's Spicy"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Armaf Club de Nuit Man 105ml Eau de Toilette for men. A spicy leather scent with mandarin, mint, cinnamon, clove and amber. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-05T06:20:16Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/armaf-club-de-nuit-man-eau-de-toilette-105ml.jpg?v=1796431197'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156862804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353405268\",\"gid://shopify/Metaobject/652353438036\",\"gid://shopify/Metaobject/652383387988\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/148512932180\",\"gid://shopify/Metaobject/652353536340\",\"gid://shopify/Metaobject/652353601876\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   },
+   {
+    "namespace": "seoant_structured",
+    "key": "faq_data",
+    "type": "json",
+    "value": "[{\"question\":\"Is this Club de Nuit Intense Man?\",\"answer\":\"No. This barcode is the original Club de Nuit Man Eau de Toilette, with a minty citrus opening and a spicy leather base. Club de Nuit Intense Man is a different fragrance.\"},{\"question\":\"What does Club de Nuit Man smell like?\",\"answer\":\"Fresh mandarin, grapefruit and mint at first, then warm cinnamon, clove, pepper and ginger, settling into amber, patchouli and leather.\"},{\"question\":\"How long does it last?\",\"answer\":\"As an Eau de Toilette it is lighter than an Eau de Parfum; expect a moderate wear that you can refresh during the day, with the spicy leather base lingering longest on skin and clothes.\"}]"
+   }
+  ]
+ }
+}

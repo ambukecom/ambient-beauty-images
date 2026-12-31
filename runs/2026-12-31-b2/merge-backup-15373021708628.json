@@ -1,0 +1,129 @@
+{
+ "id": "gid://shopify/Product/15373021708628",
+ "title": "Burberry Goddess Eau de Parfum 50ml Refillable",
+ "handle": "burberry-goddess-edp-50ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Burberry",
+  "Eau De Parfum",
+  "Women"
+ ],
+ "vendor": "Burberry",
+ "productType": "Women's Fragrance",
+ "descriptionHtml": "<p>Layered vanilla with a lift of lavender and cacao.</p>\n<p>Burberry Goddess Eau de Parfum 50ml Refillable is a modern gourmand fragrance for women. Vanilla, lavender, cacao and ginger open creamy with an aromatic, gently spiced edge. Vanilla caviar forms a deeper, smoother heart, and vanilla absolute gives a warm, enveloping finish. Vanilla runs through every stage, from the opening to the heart and base, which is what gives the scent its richness.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Vanilla, Lavender, Cacao, Ginger</li>\n<li>\n<strong>Heart:</strong> Vanilla Caviar</li>\n<li>\n<strong>Base:</strong> Vanilla Absolute</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Burberry</li>\n<li>\n<strong>Product Name:</strong> Goddess</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 50ml / 1.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Gourmand · Aromatic · Vanilla</li>\n<li>\n<strong>Best For:</strong> Autumn, winter and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Refillable bottle:</strong> top it up rather than replace it.</li>\n<li>\n<strong>Rich and addictive:</strong> creamy depth for special occasions.</li>\n<li>\n<strong>Evening glamour:</strong> ideal for date nights.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Goddess smell like?</h3><p>Creamy vanilla with lavender, cacao and ginger, deepening into vanilla caviar and vanilla absolute.</p>\n<h3>Is the bottle refillable?</h3><p>Yes. This 50ml bottle is refillable.</p>\n<h3>When should I wear it?</h3><p>Evenings and cooler weather.</p>",
+ "seo": {
+  "title": "Burberry Goddess EDP 50ml Refillable – Women's Vanilla Gourmand",
+  "description": "Shop Burberry Goddess 50ml EDP for women in a refillable bottle. A rich vanilla gourmand with lavender, cacao and ginger. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17790120165716",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11463840694612",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/55588605362516",
+    "title": "Default Title",
+    "price": "73.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 0,
+    "barcodes": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56429686030676"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/69299694469460",
+    "alt": "Burberry Goddess perfume bottle and packaging on a gold background",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/burberry-goddess-edp-50ml-1.jpg?v=1781631363"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/69299694502228",
+    "alt": "Burberry Goddess perfume bottle with gold cap on a white background",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/OIP_d59a5489-dc42-41a5-917c-599b32186a83.webp?v=1781631355"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Burberry Goddess 50ml EDP for women in a refillable bottle. A rich vanilla gourmand with lavender, cacao and ginger. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Burberry Goddess EDP 50ml Refillable – Women's Vanilla Gourmand"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-04-20T19:16:09Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/burberry-goddess-edp-50ml-1.jpg?v=1776712388'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "occasion",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573221204\",\"gid://shopify/Metaobject/124573253972\",\"gid://shopify/Metaobject/124573188436\",\"gid://shopify/Metaobject/124573155668\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "season",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573876564\",\"gid://shopify/Metaobject/124573909332\",\"gid://shopify/Metaobject/124573942100\",\"gid://shopify/Metaobject/124573974868\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573286740\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "string",
+    "value": "Brand New"
+   }
+  ]
+ }
+}

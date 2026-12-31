@@ -1,0 +1,148 @@
+{
+ "id": "gid://shopify/Product/15532964872532",
+ "title": "Lancôme Génifique Ultimate Serum 50ml",
+ "handle": "lancome-genifique-ultimate-serum-50ml-unisex",
+ "status": "ACTIVE",
+ "tags": [
+  "Face Moisturisers",
+  "Face Serum",
+  "Lancôme",
+  "Unisex"
+ ],
+ "vendor": "Lancôme",
+ "productType": "Skincare",
+ "descriptionHtml": "<p>Youth-activating care that strengthens the skin barrier.</p>\n<p>Lancôme Génifique Ultimate Serum 50ml is a youth-activating serum that helps strengthen the skin barrier, boost hydration and promote a smoother, more radiant complexion. Its light, silky texture absorbs quickly without a greasy residue, so it layers easily under moisturiser and make-up.</p>\n<h2>Key Ingredients</h2>\n<ul>\n<li>\n<strong>Beta-Glucan-CM:</strong> supports barrier recovery and visible renewal.</li>\n<li>\n<strong>Hyaluronic acid:</strong> deep hydration for plumper-looking skin.</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Lancôme</li>\n<li>\n<strong>Product Name:</strong> Génifique Ultimate Serum</li>\n<li>\n<strong>Product Type:</strong> Serum</li>\n<li>\n<strong>Size:</strong> 50ml</li>\n</ul>\n<h2>How to Use</h2>\n<p>Apply morning and evening to cleansed face and neck, before moisturiser.</p>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Stronger skin:</strong> barrier support.</li>\n<li>\n<strong>Hydration:</strong> hyaluronic acid.</li>\n<li>\n<strong>Radiance:</strong> smoother, brighter-looking skin.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>When should I use it?</h3><p>Morning and evening, before moisturiser.</p>\n<h3>Which skin types does it suit?</h3><p>All skin types, including dull, dehydrated and age-concerned skin.</p>\n<h3>What are the key ingredients?</h3><p>Beta-Glucan-CM and hyaluronic acid.</p>",
+ "seo": {
+  "title": "Lancôme Génifique Ultimate Serum 50ml – Youth-Activating Serum",
+  "description": "Shop Lancôme Génifique Ultimate Serum 50ml. A youth-activating serum with Beta-Glucan-CM and hyaluronic acid to strengthen and hydrate. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17979309195604",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/12110324400468",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56181957656916",
+    "title": "Default Title",
+    "price": "83.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3614274142358"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/57078528147796"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70753538015572",
+    "alt": "Lancôme Génifique Ultimate Serum 50ml For Men and Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Lancome-Genifique-Ultimate-Serum-50ml-for-unisex.jpg?v=1782212036"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70753538048340",
+    "alt": "Lancôme Génifique Ultimate Serum 50ml For Men and Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/s-l960_4e4a3afa-227a-4f60-9c6e-a8a4e4d46944.webp?v=1782212034"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70753538081108",
+    "alt": "Lancôme Génifique Ultimate Serum 50ml For Men and Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/s-l1600_fad69709-a7fc-47e4-9ecb-b096c4b6337b.webp?v=1782212034"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Lancôme Génifique Ultimate Serum 50ml. A youth-activating serum with Beta-Glucan-CM and hyaluronic acid to strengthen and hydrate. Free UK delivery."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Lancôme Génifique Ultimate Serum 50ml – Youth-Activating Serum"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-10-15T13:25:00Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Lancome-Genifique-Ultimate-Serum-50ml-for-unisex.jpg?v=1782212036'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mc-facebook",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "567"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "567"
+   },
+   {
+    "namespace": "shopify",
+    "key": "occasion",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573221204\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "season",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573876564\",\"gid://shopify/Metaobject/124573909332\",\"gid://shopify/Metaobject/124573942100\",\"gid://shopify/Metaobject/124573974868\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

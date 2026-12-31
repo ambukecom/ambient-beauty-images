@@ -1,0 +1,139 @@
+{
+ "id": "gid://shopify/Product/15498845487444",
+ "title": "Acqua di Parma Colonia C.L.U.B. Eau de Cologne 50ml",
+ "handle": "acqua-di-parma-colonia-club-eau-de-cologne-50ml-men",
+ "status": "ACTIVE",
+ "tags": [
+  "Acqua Di Parma",
+  "Eau De Cologne",
+  "Men"
+ ],
+ "vendor": "Acqua di Parma",
+ "productType": "Men's Fragrance",
+ "descriptionHtml": "<p>Bergamot, lemon and two peppers over shiso and rosemary with musk and cedar.</p>\n<p>Acqua di Parma Colonia C.L.U.B. Eau de Cologne 50ml is a fresh, modern cologne for men. Bergamot, lemon, black pepper and pink pepper open zesty and peppery. Shiso and rosemary form a green herbal heart, and musk and cedar give a clean, soft base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Bergamot, Lemon, Black Pepper, Pink Pepper</li>\n<li>\n<strong>Heart:</strong> Shiso, Rosemary</li>\n<li>\n<strong>Base:</strong> Musk, Cedar</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Acqua di Parma</li>\n<li>\n<strong>Product Name:</strong> Colonia C.L.U.B.</li>\n<li>\n<strong>Concentration:</strong> Eau de Cologne (EDC)</li>\n<li>\n<strong>Volume:</strong> 50ml / 1.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Citrus · Aromatic · Musky</li>\n<li>\n<strong>Best For:</strong> Spring, summer and daytime</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Zesty start:</strong> bergamot, lemon and pepper.</li>\n<li>\n<strong>Herbal heart:</strong> shiso and rosemary.</li>\n<li>\n<strong>Clean finish:</strong> musk and cedar.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Colonia C.L.U.B. smell like?</h3><p>Bergamot, lemon, black pepper and pink pepper, then shiso and rosemary, over musk and cedar.</p>\n<h3>Is it a men's fragrance?</h3><p>Yes. It is made for men.</p>\n<h3>Is it good for the office?</h3><p>Yes. It is fresh and clean.</p>",
+ "seo": {
+  "title": "Acqua di Parma Colonia C.L.U.B. EDC 50ml – Men's Citrus",
+  "description": "Shop Acqua di Parma Colonia C.L.U.B. 50ml Eau de Cologne for men. A fresh cologne with bergamot, lemon, pepper, shiso, rosemary and musk. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17937929503060",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11997525606740",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56067897786708",
+    "title": "Default Title",
+    "price": "52.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "8028713150012"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56956642165076"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70508525388116",
+    "alt": "Acqua di Parma Colonia C.L.U.B. Eau de Cologne 50ml For Men",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Acqua-di-Parma-Colonia-C.L.U.B.-Eau-de-Cologne-50ml-for-men.jpg?v=1781085697"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70508525420884",
+    "alt": "Acqua di Parma Colonia C.L.U.B. Eau de Cologne 50ml For Men",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/cc.jpg?v=1781085697"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Acqua di Parma Colonia C.L.U.B. 50ml Eau de Cologne for men. A fresh cologne with bergamot, lemon, pepper, shiso, rosemary and musk. Free UK delivery."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Acqua di Parma Colonia C.L.U.B. EDC 50ml – Men's Citrus"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-06-10T23:51:22Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Acqua-di-Parma-Colonia-C.L.U.B.-Eau-de-Cologne-50ml-for-men.jpg?v=1781085697'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "occasion",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573221204\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "season",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573909332\",\"gid://shopify/Metaobject/124573942100\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156862804\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "479"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "string",
+    "value": "new"
+   }
+  ]
+ }
+}

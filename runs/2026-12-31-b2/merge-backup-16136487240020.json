@@ -1,0 +1,112 @@
+{
+ "id": "gid://shopify/Product/16136487240020",
+ "title": "Bobbi Brown Lip Pencil 1.15g – Beige",
+ "handle": "bobbi-brown-lip-pencil-115g-beige",
+ "status": "DRAFT",
+ "tags": [
+  "Beige",
+  "Bobbi Brown",
+  "Lip Liner",
+  "Lip Pencil",
+  "Long-Lasting",
+  "Makeup",
+  "new-arrival",
+  "Unisex"
+ ],
+ "vendor": "Bobbi Brown",
+ "productType": "Makeup",
+ "descriptionHtml": "<p>A velvety, long-lasting lip liner in a soft beige – the easy way to sculpt and define your lips.</p><p>Bobbi Brown Lip Pencil 1.15g in Beige is a creamy, long-wearing lip liner for everyone, designed to give lips a precise, defined shape. Its velvety texture glides on smoothly to trace the natural lip line, and it helps keep lipstick and gloss neatly in place so colour does not bleed or feather. Use it on its own as an all-over neutral lip colour, or layer it under your favourite lipstick or gloss for a fuller, longer-lasting finish.</p><h2>How to Use</h2><ul>\n<li>Sharpen to a fine point.</li>\n<li>Follow the natural outline of your lips, before or after lipstick.</li>\n<li>For longer wear, fill in the whole lip as a base for lipstick or gloss.</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Bobbi Brown</li>\n<li>\n<strong>Product Name:</strong> Lip Pencil</li>\n<li>\n<strong>Shade:</strong> Beige</li>\n<li>\n<strong>Product Type:</strong> Lip liner pencil</li>\n<li>\n<strong>Weight:</strong> 1.15g</li>\n<li>\n<strong>Gender:</strong> Unisex</li>\n<li>\n<strong>Finish:</strong> Velvety</li>\n<li>\n<strong>Best For:</strong> Defining lips every day and helping lipstick last longer</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Precise definition:</strong> sculpts and shapes the lips with a smooth, controlled line.</li>\n<li>\n<strong>No more feathering:</strong> helps keep lipstick and gloss exactly where you put it.</li>\n<li>\n<strong>Velvety comfort:</strong> a soft, creamy texture that feels comfortable on the lips.</li>\n<li>\n<strong>Works with everything:</strong> layers beautifully with other lip colours or wears alone.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>Can I wear Lip Pencil on its own?</h3><p>Yes. Fill in the whole lip for a soft, velvety neutral colour, or just line the lips for subtle definition.</p><h3>Will it stop my lipstick bleeding?</h3><p>That is what it is made for – lining the lips before lipstick helps keep the colour crisp at the edges and stops it feathering.</p><h3>What shade is Beige?</h3><p>Beige is a soft, neutral lip liner shade. Shades can look different on each skin tone, so it is worth trying it on the lips before a special occasion.</p>",
+ "seo": {
+  "title": "Bobbi Brown Lip Pencil 1.15g – Beige Velvety Lip Liner",
+  "description": "Shop Bobbi Brown Lip Pencil 1.15g in Beige. A long-lasting, velvety lip liner that defines lips and stops lipstick feathering. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18696151400788",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14532289593684",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59008080445780",
+    "title": "Default Title",
+    "price": "23.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 3,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0716170141480"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60016124428628"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76354860450132",
+    "alt": "Bobbi Brown Lip Pencil 1.15g – Beige with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-lip-pencil-115g-beige-fix20261223-with-box.jpg?v=1798010307"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Bobbi Brown Lip Pencil 1.15g – Beige Velvety Lip Liner"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Bobbi Brown Lip Pencil 1.15g in Beige. A long-lasting, velvety lip liner that defines lips and stops lipstick feathering. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-17T00:25:27Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url=''> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "477"
+   }
+  ]
+ }
+}

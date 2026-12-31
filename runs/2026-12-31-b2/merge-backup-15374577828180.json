@@ -1,0 +1,133 @@
+{
+ "id": "gid://shopify/Product/15374577828180",
+ "title": "Cacharel Eden Eau de Parfum 50ml",
+ "handle": "cacharel-eden-edp-50ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Cacharel",
+  "Eau De Parfum",
+  "Women"
+ ],
+ "vendor": "Cacharel",
+ "productType": "Women's Fragrance",
+ "descriptionHtml": "<p>Juicy peach and citrus with a lush, watery floral heart.</p>\n<p>Cacharel Eden Eau de Parfum 50ml is a fruity floral green fragrance for women. Peach, bergamot, mandarin orange and lemon open juicy and bright. Water lily, mimosa, tuberose, melon, lotus, pineapple, jasmine, lily-of-the-valley and rose form a lush floral and aquatic heart, and patchouli, black locust, sandalwood, cedar and tonka bean give a smooth, earthy woody finish.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Peach, Bergamot, Mandarin Orange, Lemon</li>\n<li>\n<strong>Heart:</strong> Water Lily, Mimosa, Tuberose, Melon, Lotus, Pineapple, Jasmine, Lily-of-the-Valley, Rose</li>\n<li>\n<strong>Base:</strong> Patchouli, Black Locust, Sandalwood, Cedar, Tonka Bean</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Cacharel</li>\n<li>\n<strong>Product Name:</strong> Eden</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 50ml / 1.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Fruity · Floral · Green</li>\n<li>\n<strong>Best For:</strong> Spring, summer and daytime</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Distinctive:</strong> unlike everyday florals.</li>\n<li>\n<strong>Garden-fresh:</strong> green and watery.</li>\n<li>\n<strong>Statement daytime:</strong> memorable for casual and special outings.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Eden smell like?</h3><p>Peach and citrus, then water lily, mimosa, tuberose, melon and other florals, over patchouli, sandalwood, cedar and tonka bean.</p>\n<h3>How is it different from Cacharel Anaïs Anaïs?</h3><p>Eden is fruitier and greener, with peach, melon and water lily over patchouli; Anaïs Anaïs is a soft, classic white floral.</p>\n<h3>When should I wear it?</h3><p>Spring and summer, for daytime and statement occasions.</p>",
+ "seo": {
+  "title": "Cacharel Eden Eau de Parfum 50ml – Women's Fruity Floral",
+  "description": "Shop Cacharel Eden 50ml Eau de Parfum for women. A fruity floral green scent with peach, water lily, mimosa, tuberose and patchouli. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17791820530004",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11468409536852",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/55593457353044",
+    "title": "Default Title",
+    "price": "32.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3360373048878"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56435111592276"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/69329866588500",
+    "alt": "Cacharel Eden Eau de Parfum Bottle",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/cacharel-eden-edp-50ml.jpg?v=1776934665"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/69329864425812",
+    "alt": "Cacharel Eden Eau de Parfum Bottle",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/dark-375x500.244.avif?v=1776934659"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Cacharel Eden 50ml Eau de Parfum for women. A fruity floral green scent with peach, water lily, mimosa, tuberose and patchouli. Free UK delivery."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Cacharel Eden Eau de Parfum 50ml – Women's Fruity Floral"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-04-21T18:21:25Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url=''> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "occasion",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573221204\",\"gid://shopify/Metaobject/124573253972\",\"gid://shopify/Metaobject/124573188436\",\"gid://shopify/Metaobject/124573155668\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "season",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573876564\",\"gid://shopify/Metaobject/124573909332\",\"gid://shopify/Metaobject/124573942100\",\"gid://shopify/Metaobject/124573974868\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573286740\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "string",
+    "value": "Brand New"
+   }
+  ]
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "id": "gid://shopify/Product/16162964439380",
+ "title": "Color Wow Dream Coat Supernatural Spray 200ml",
+ "handle": "color-wow-dream-coat-supernatural-spray-200ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Anti-Frizz",
+  "Anti-Humidity",
+  "Color Wow",
+  "Dream Coat",
+  "Hair Styling",
+  "Haircare",
+  "Heat Protection",
+  "new-arrival",
+  "Sleek Hair",
+  "Unisex"
+ ],
+ "vendor": "Color Wow",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A heat-activated, anti-humidity spray that gives raincoat-like protection against frizz – for sleek, glossy hair that holds up in the dampest weather.</p><p>Color Wow Dream Coat Supernatural Spray 200ml is a unisex anti-frizz treatment spray for all hair types, especially dry, frizz-prone or colour-treated hair, and it is suitable for extensions and keratin-treated hair. Its polymer technology is activated by the heat of a blow-dry, wrapping each strand in a moisture-wicking barrier that keeps humidity out, so hair stays smooth and sleek even in very humid conditions. The finish is glossy without weight or greasiness, it includes built-in heat protection, and the effect lasts through several washes – Color Wow suggests reapplying every three to four shampoos. The formula also includes chamomile and calendula flower extracts, and it is vegan and sulphate-free.</p><h2>Key Ingredients</h2><ul><li><strong>Heat-activated polymers (polysilicone-29):</strong> form a humidity-repelling barrier on each strand.</li><li><strong>Glycerin:</strong> a moisturising humectant.</li><li><strong>Chamomile and calendula flower extracts:</strong> botanical extracts in the formula.</li></ul><h2>How to Use</h2><ul><li>Shampoo, condition and towel-dry.</li><li>Section hair and spray liberally on damp – not wet – hair.</li><li>Blow-dry with tension to activate the formula.</li><li>Apply other styling products after blow-drying if you like. For best results, reapply every three to four shampoos.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Color Wow</li><li><strong>Product Name:</strong> Dream Coat Supernatural Spray</li><li><strong>Product Type:</strong> Heat-activated anti-humidity spray</li><li><strong>Volume:</strong> 200ml / 6.8 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> All hair types, especially dry, frizzy or colour-treated; extension and keratin-safe</li><li><strong>Free From:</strong> Sulphates</li><li><strong>Best For:</strong> Sleek blow-dries that last – rainy days, holidays and humid summers</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Raincoat for your hair:</strong> a barrier that keeps humidity out so a smooth blow-dry stays smooth.</li><li><strong>Lasts beyond one wash:</strong> the effect carries through several shampoos.</li><li><strong>Glossy, never greasy:</strong> sleek shine without weighing hair down.</li><li><strong>Protects as you style:</strong> built-in heat protection for your blow-dry.</li></ul><h2>Frequently Asked Questions</h2><h3>Why do I need to blow-dry after spraying?</h3><p>The formula is heat-activated: blow-drying with tension seals the humidity-repelling barrier onto each strand.</p><h3>Can I use it on extensions or keratin-treated hair?</h3><p>Yes. It is suitable for extensions and keratin-treated hair, as well as colour-treated hair.</p><h3>Why are my roots greasy?</h3><p>Spray it on damp rather than wet or dry hair, and don't overload the roots – using it correctly gives a sleek finish without greasiness.</p>",
+ "seo": {
+  "title": "Color Wow Dream Coat Supernatural Spray 200ml – Anti-Frizz",
+  "description": "Shop Color Wow Dream Coat Supernatural Spray 200ml, a heat-activated anti-humidity spray for sleek, glossy, frizz-free hair. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726322831700",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627921559892",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59115133894996",
+    "title": "Default Title",
+    "price": "28.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "5060150185274"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60124403401044"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76377099501908",
+    "alt": "Color Wow Dream Coat Supernatural Spray 200ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/color-wow-dream-coat-supernatural-spray-200ml.jpg?v=1798063816"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Color Wow Dream Coat Supernatural Spray 200ml, a heat-activated anti-humidity spray for sleek, glossy, frizz-free hair. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Color Wow Dream Coat Supernatural Spray 200ml – Anti-Frizz"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-29T14:42:22Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/color-wow-dream-coat-supernatural-spray-200ml.jpg?v=1798063816'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "486"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

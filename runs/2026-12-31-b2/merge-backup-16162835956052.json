@@ -1,0 +1,137 @@
+{
+ "id": "gid://shopify/Product/16162835956052",
+ "title": "Aveda Shampure Nurturing Conditioner 250ml",
+ "handle": "aveda-shampure-nurturing-conditioner-250ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Aveda",
+  "Conditioner",
+  "Detangling",
+  "Haircare",
+  "new-arrival",
+  "Shampure",
+  "Silicone-Free",
+  "Unisex",
+  "Vegan"
+ ],
+ "vendor": "Aveda",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A light daily conditioner with Abyssinian oil that detangles and adds shine, wrapped in Aveda's calming aroma of 25 flower and plant essences.</p><p>Aveda Shampure Nurturing Conditioner 250ml is a unisex daily conditioner, best for fine to medium hair that wants softness without weight. It detangles and adds shine while giving lightweight, long-lasting nourishment, so lengths feel smooth rather than coated. Abyssinian seed oil leads the formula, supported by coconut oil and shea butter, and it is silicone-free. Its signature calming scent blends 25 flower and plant essences, including lavender, petitgrain and ylang-ylang.</p><h2>Key Ingredients</h2><ul><li><strong>Abyssinian (crambe abyssinica) seed oil:</strong> the hero oil, for lightweight nourishment and shine.</li><li><strong>Coconut oil:</strong> helps soften and condition.</li><li><strong>Shea butter:</strong> adds smoothness to the lengths.</li></ul><h2>How to Use</h2><ul><li>After shampooing with Shampure Nurturing Shampoo, smooth through wet hair, focusing on the lengths and ends.</li><li>Leave on for a couple of minutes.</li><li>Rinse thoroughly.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Aveda</li><li><strong>Product Name:</strong> Shampure Nurturing Conditioner</li><li><strong>Product Type:</strong> Daily nourishing conditioner</li><li><strong>Volume:</strong> 250ml / 8.5 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> Best for fine to medium hair</li><li><strong>Aroma:</strong> Calming blend of 25 flower and plant essences</li><li><strong>Best For:</strong> Everyday conditioning and easy detangling</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Weightless softness:</strong> nourishes without flattening fine or medium hair.</li><li><strong>A calming ritual:</strong> the signature Shampure aroma turns a quick rinse into a moment of calm.</li><li><strong>Silicone-free shine:</strong> detangles and adds gloss without silicones.</li><li><strong>Thoughtful formula:</strong> vegan, cruelty free and largely naturally derived.</li></ul><h2>Frequently Asked Questions</h2><h3>Will it weigh my hair down?</h3><p>No – it is designed for light daily conditioning and is best for fine to medium hair.</p><h3>What does it smell like?</h3><p>It has Aveda's calming Shampure aroma of 25 flower and plant essences, with notes such as lavender, petitgrain and ylang-ylang.</p><h3>Is it silicone-free?</h3><p>Yes. It conditions with Abyssinian oil, coconut oil and shea butter instead of silicones.</p>",
+ "seo": {
+  "title": "Aveda Shampure Nurturing Conditioner 250ml – Fine to Medium Hair",
+  "description": "Shop Aveda Shampure Nurturing Conditioner 250ml, a vegan, silicone-free daily conditioner that detangles and adds shine with a calming aroma."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726179406164",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627547742548",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59114568974676",
+    "title": "Default Title",
+    "price": "23.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 2,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0018084998083"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60123838480724"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76379129315668",
+    "alt": "Aveda Shampure Nurturing Conditioner 250ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-shampure-nurturing-conditioner-250ml-v2.jpg?v=1798069411"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Aveda Shampure Nurturing Conditioner 250ml, a vegan, silicone-free daily conditioner that detangles and adds shine with a calming aroma."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Aveda Shampure Nurturing Conditioner 250ml – Fine to Medium Hair"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-29T14:45:17Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-shampure-nurturing-conditioner-250ml-v2.jpg?v=1798069411'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "543616"
+   },
+   {
+    "namespace": "shopify",
+    "key": "conditioner-effect",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186961592660\",\"gid://shopify/Metaobject/186961658196\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959364436\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "suitable-for-hair-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/660165460308\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "id": "gid://shopify/Product/16114525602132",
+ "title": "Bvlgari Man Terrae Essence Eau de Parfum 100ml",
+ "handle": "bvlgari-man-terrae-essence-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Bvlgari",
+  "Eau De Parfum",
+  "Men",
+  "new-arrival"
+ ],
+ "vendor": "Bvlgari",
+ "productType": "Men's Fragrance",
+ "descriptionHtml": "<p>A warm, earthy woody vetiver – sunny citron over smoky vetiver, grounded by Bvlgari's own Terrae accord.</p><p>Bvlgari Man Terrae Essence Eau de Parfum 100ml is a men's fragrance created by master perfumer Alberto Morillas and launched in 2021 as part of the BVLGARI Man collection. Its name means 'of the earth', and the scent delivers exactly that: it opens with a bright, sun-warmed citron before turning deeper and drier. In the heart, two vetivers – one smoky, one earthy – meet powdery orris, giving the fragrance its rich, rooty character. The dry-down rests on the exclusive Terrae accord and resinous styrax, a warm, soil-like finish that feels instinctive and grounded.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Citron</li>\n<li>\n<strong>Heart:</strong> Vetiver, Orris</li>\n<li>\n<strong>Base:</strong> Terrae Accord, Styrax</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Bvlgari</li>\n<li>\n<strong>Product Name:</strong> Man Terrae Essence</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Woody · Vetiver · Earthy</li>\n<li>\n<strong>Best For:</strong> Autumn and winter; office, dinners and evenings</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Earth in a bottle:</strong> a genuinely earthy vetiver scent, built around an accord created exclusively for Bvlgari.</li>\n<li>\n<strong>Refined, not rugged:</strong> citron brightness and smooth orris keep the earthiness polished enough for the office.</li>\n<li>\n<strong>Made for cooler months:</strong> warm and woody, at its best in autumn and winter.</li>\n<li>\n<strong>A luxury gift:</strong> a statement Bvlgari bottle for the man who prefers quiet, sophisticated scents.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Bvlgari Man Terrae Essence smell like?</h3><p>Like warm earth after sunshine: a fresh burst of citron, then dry, smoky vetiver and soft iris, settling into a rich, resinous and slightly mineral woody base.</p><h3>Who would like Terrae Essence?</h3><p>Men who enjoy natural, woody scents such as vetiver and cedar rather than sweet or aquatic fragrances – it is understated but distinctive.</p><h3>When is the best time to wear it?</h3><p>Its warm woody vetiver character suits autumn and winter best, and it is versatile enough for the office, dinners and evenings out.</p>",
+ "seo": {
+  "title": "Bvlgari Man Terrae Essence Eau de Parfum 100ml – Men's Woody",
+  "description": "Shop Bvlgari Man Terrae Essence 100ml Eau de Parfum for men. A warm, earthy woody vetiver fragrance with citron, orris and styrax by Alberto Morillas."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18672256516436",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14493288235348",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58962819154260",
+    "title": "Default Title",
+    "price": "57.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0783320416101"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59970646802772"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76193359266132",
+    "alt": "Bvlgari Man Terrae Essence Eau de Parfum 100ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-eau-de-parfum-100ml.jpg?v=1797402622"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76193359298900",
+    "alt": "Bvlgari Man Terrae Essence Eau de Parfum 100ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-eau-de-parfum-100ml-with-box.jpg?v=1797402621"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76258415804756",
+    "alt": "Bvlgari Man Terrae Essence Eau de Parfum 100ml scent notes card – woody earthy vetiver fragrance for men with notes of citron, vetiver, orris, Terrae accord and styrax",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-edp-100ml-scent-notes-card.jpg?v=1797622350"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76258415837524",
+    "alt": "Bvlgari Man Terrae Essence Eau de Parfum 100ml bottle surrounded by its key notes: Citron, Vetiver, Orris and Styrax",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-edp-100ml-ingredients-explosion.jpg?v=1797622350"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76258415870292",
+    "alt": "Why you'll love Bvlgari Man Terrae Essence – an earthy Terrae accord, smoky vetiver and a sunny citron opening",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-edp-100ml-why-you-will-love-it.jpg?v=1797622351"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76258415903060",
+    "alt": "Bvlgari Man Terrae Essence Eau de Parfum 100ml for men displayed on a dark brown travertine stone pedestal with citron and vetiver",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-edp-100ml-for-him-studio.jpg?v=1797622350"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Bvlgari Man Terrae Essence Eau de Parfum 100ml – Men's Woody"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Bvlgari Man Terrae Essence 100ml Eau de Parfum for men. A warm, earthy woody vetiver fragrance with citron, orris and styrax by Alberto Morillas."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-18T15:37:53Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bvlgari-man-terrae-essence-eau-de-parfum-100ml.jpg?v=1797402622'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156862804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353438036\",\"gid://shopify/Metaobject/652353372500\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353601876\",\"gid://shopify/Metaobject/652353536340\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   }
+  ]
+ }
+}

@@ -1,0 +1,192 @@
+{
+ "id": "gid://shopify/Product/16155921514836",
+ "title": "Boucheron Quatre Eau de Parfum 100ml",
+ "handle": "boucheron-quatre-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Boucheron",
+  "Eau De Parfum",
+  "new-arrival",
+  "Women"
+ ],
+ "vendor": "Boucheron",
+ "productType": "Women's Fragrance",
+ "descriptionHtml": "<p>Radiant and joyful – bitter orange and green mandarin over a bouquet of rose and jasmine, resting on soft woods and musk.</p><p>Boucheron Quatre Eau de Parfum 100ml is a luminous floral fruity fragrance for women, launched in 2015 and named after Boucheron's celebrated Quatre ring. It opens with a sparkling, slightly bitter citrus of orange and green mandarin, lifted by a tart touch of currant. The heart blooms into a feminine bouquet of rose and jasmine, fresh rather than heavy. A clean base of cedarwood, blond woods and musk gives the florals a smooth, glowing finish. Just as the ring layers four bands into one design, the scent layers citrus, flowers and woods into a bright, elegant whole.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Bitter Orange, Green Mandarin, Currant</li>\n<li>\n<strong>Heart:</strong> Rose, Jasmine</li>\n<li>\n<strong>Base:</strong> Cedarwood, Blond Woods, Musk</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Boucheron</li>\n<li>\n<strong>Product Name:</strong> Quatre</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Fruity · Woody</li>\n<li>\n<strong>Best For:</strong> Daytime, celebrations and gifting, spring and summer</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Inspired by fine jewellery:</strong> a fragrance that echoes the house's iconic Quatre ring.</li>\n<li>\n<strong>Bright, modern florals:</strong> rose and jasmine made fresh and sparkling by citrus and currant.</li>\n<li>\n<strong>Easy elegance:</strong> polished enough for occasions, light enough for everyday.</li>\n<li>\n<strong>A beautiful gift:</strong> a name and a house with real jewellery heritage make it feel special to give.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Boucheron Quatre smell like?</h3><p>Bright and fresh at first – bitter orange, green mandarin and currant – then softly floral with rose and jasmine, finishing clean and woody with cedar and musk.</p><h3>Is this the women's Quatre or Quatre Pour Homme?</h3><p>This is the original women's Quatre Eau de Parfum from 2015. Quatre Pour Homme, Quatre en Bleu, Quatre Iconic and Quatre Absolu de Nuit are separate fragrances.</p><h3>When is the best time to wear it?</h3><p>Its radiant citrus and florals shine in spring and summer and in the daytime, but it is elegant enough for celebrations all year round.</p>",
+ "seo": {
+  "title": "Boucheron Quatre Eau de Parfum 100ml – Women's Floral Fruity",
+  "description": "Shop Boucheron Quatre 100ml Eau de Parfum for women: a radiant floral fruity scent of bitter orange, rose, jasmine and cedar. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18717860823380",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14601018671444",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59082666672468",
+    "title": "Default Title",
+    "price": "46.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3386460066075"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60091718861140"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76498133385556",
+    "alt": "Boucheron Quatre Eau de Parfum 100ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-fix20261227b4.jpg?v=1798398009"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76498133418324",
+    "alt": "Boucheron Quatre Eau de Parfum 100ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-fix20261227b4-with-box.jpg?v=1798398009"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356298080596",
+    "alt": "Boucheron Quatre Eau de Parfum 100ml for women scent notes card: bitter orange, currant, rose, jasmine, cedarwood and musk",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-scent-notes-card.jpg?v=1798013608"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356298113364",
+    "alt": "Boucheron Quatre Eau de Parfum 100ml with bitter orange, currant, rose, jasmine and cedarwood ingredients",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-ingredients-explosion.jpg?v=1798013608"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356298146132",
+    "alt": "Why you'll love Boucheron Quatre Eau de Parfum 100ml, a bright floral fruity women's fragrance",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-why-you-will-love-it.jpg?v=1798013608"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356298178900",
+    "alt": "Close-up of the Boucheron Quatre Eau de Parfum 100ml bottle and box with its ring-inspired design",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-close-up.jpg?v=1798013608"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356298211668",
+    "alt": "Boucheron Quatre Eau de Parfum 100ml for women on a marble pedestal with rose and jasmine",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-for-her-studio.jpg?v=1798013608"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Boucheron Quatre Eau de Parfum 100ml – Women's Floral Fruity"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Boucheron Quatre 100ml Eau de Parfum for women: a radiant floral fruity scent of bitter orange, rose, jasmine and cedar. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-23T04:26:19Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-quatre-eau-de-parfum-100ml-with-box.jpg?v=1797986563'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573286740\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652383224148\",\"gid://shopify/Metaobject/652383256916\",\"gid://shopify/Metaobject/652353438036\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/148512866644\",\"gid://shopify/Metaobject/652383551828\",\"gid://shopify/Metaobject/652383486292\",\"gid://shopify/Metaobject/652383420756\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   }
+  ]
+ }
+}

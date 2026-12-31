@@ -1,0 +1,263 @@
+{
+ "id": "gid://shopify/Product/16139793367380",
+ "title": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml",
+ "handle": "bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond",
+ "status": "ACTIVE",
+ "tags": [
+  "Bobbi Brown",
+  "Foundation",
+  "Liquid Foundation",
+  "Long-Wear",
+  "Makeup",
+  "Matte",
+  "new-arrival",
+  "Skin Long-Wear Weightless",
+  "SPF15",
+  "Unisex",
+  "Women"
+ ],
+ "vendor": "Bobbi Brown",
+ "productType": "Makeup",
+ "descriptionHtml": "<p>A weightless, long-wearing liquid foundation with a breathable matte finish and SPF15.</p>\n<p>Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml is a long-wear liquid foundation with buildable medium-to-full coverage and a breathable, matte finish. Bobbi Brown says it lasts up to 16 hours. Mineral powders help control oil and shine and soften the look of pores, while the formula resists sweat and humidity and is made not to crease or streak. Shea butter and glycerin help keep the skin comfortable, and SPF15 adds everyday sun protection.</p>\n<h2>Choose Your Shade</h2>\n<ul>\n<li><strong>Warm Porcelain:</strong> (W-016) very light, with a warm, yellow undertone.</li>\n<li><strong>Golden Natural:</strong> (W-058) medium, with a warm, golden undertone.</li>\n<li><strong>Almond:</strong> (C-084, formerly 7) dark brown with a red, cool undertone. This is not the same as Golden Almond (W-088).</li>\n</ul>\n<h2>Key Ingredients</h2><ul>\n<li>\n<strong>Mineral powders:</strong> help absorb oil and keep shine under control.</li>\n<li>\n<strong>Shea butter:</strong> a nourishing emollient for comfortable wear.</li>\n<li>\n<strong>Glycerin:</strong> a humectant that helps hold moisture in the skin.</li>\n<li>\n<strong>SPF15:</strong> everyday protection from octinoxate and titanium dioxide.</li>\n</ul><h2>How to Use</h2><ul>\n<li>Apply to clean, moisturised skin.</li>\n<li>Use a sponge, brush or your fingertips, working outwards from the centre of the face.</li>\n<li>Add a second thin layer where you want more coverage.</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Bobbi Brown</li>\n<li>\n<strong>Product Name:</strong> Skin Long-Wear Weightless Foundation SPF15</li>\n<li><strong>Shades:</strong> Warm Porcelain, Golden Natural and Almond</li><li>\n<strong>Volume:</strong> 30ml / 1 fl oz</li>\n<li>\n<strong>Gender:</strong> Unisex</li>\n<li>\n<strong>Coverage:</strong> Medium to full, buildable</li>\n<li>\n<strong>Finish:</strong> Matte</li>\n<li>\n<strong>Wear:</strong> Up to 16 hours (brand claim)</li>\n<li>\n<strong>Skin Type:</strong> Normal to oily</li>\n<li>\n<strong>Best For:</strong> Long days, warm weather and shine control, all year round</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Shine under control:</strong> a matte finish with mineral powders for normal to oily skin.</li>\n<li>\n<strong>Lasts the distance:</strong> up to 16 hours of wear that resists sweat and humidity.</li>\n<li>\n<strong>Feels weightless:</strong> a breathable texture that does not feel heavy or masky.</li>\n<li>\n<strong>Built-in SPF15:</strong> a little everyday sun protection in your base.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>Is it good for oily skin?</h3><p>Yes. It is designed for normal to oily skin: mineral powders help control oil and shine and give a long-lasting matte finish.</p><h3>Is this the newer Weightless Skin Foundation?</h3><p>No. This is the Skin Long-Wear Weightless Foundation SPF15 with a matte finish and up to 16 hours of wear; Bobbi Brown's newer Weightless Skin Foundation is a different formula.</p>\n<h3>How many shades are there?</h3><p>We stock three: Warm Porcelain, Golden Natural and Almond. Tap a shade to see its photos and price. Colours can look slightly different on screen and on your own skin.</p>",
+ "seo": {
+  "title": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml",
+  "description": "Shop Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml. A long-wear matte foundation with buildable coverage. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18700105744724",
+   "name": "Shade",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14699441717588",
+     "name": "Warm Porcelain"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14699441750356",
+     "name": "Golden Natural"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14699441783124",
+     "name": "Almond"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59195608629588",
+    "title": "Warm Porcelain",
+    "price": "24.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0716170184166"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60205468942676"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76354863333716"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "Warm Porcelain"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59195608662356",
+    "title": "Golden Natural",
+    "price": "23.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0716170184234"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60205468975444"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76354863235412"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "Golden Natural"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59023678406996",
+    "title": "Almond",
+    "price": "23.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 2,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0716170184050"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60032039125332"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76486875382100"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "Almond"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76354863333716",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml – Warm Porcelain with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-warm-porcelain-fix20261223-with-box.jpg?v=1798010308"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76354863235412",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml – Golden Natural",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-golden-natural-fix20261223.jpg?v=1798010307"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76354863268180",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml – Golden Natural with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-golden-natural-fix20261223-with-box.jpg?v=1798010307"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76486875382100",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml – Almond",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond-fix20261227.jpg?v=1798361567"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76362643800404",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml in Almond – matte liquid foundation for dark skin with mineral powders, shea butter and glycerin",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-weightless-spf15-almond-key-ingredients-card.jpg?v=1798025202"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76362643833172",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 Almond with shea butter and nuts flying around the bottle",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-weightless-spf15-almond-ingredients-explosion.jpg?v=1798025202"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76362643865940",
+    "alt": "Why you'll love Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 Almond – shine control, up to 16 hours wear, weightless feel, SPF15",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-weightless-spf15-almond-why-you-will-love-it.jpg?v=1798025202"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76362643898708",
+    "alt": "Close-up of Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 bottle in Almond, a dark brown shade with a red undertone",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-weightless-spf15-almond-close-up.jpg?v=1798025202"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76362643931476",
+    "alt": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml Almond unisex foundation on a travertine pedestal in a warm studio",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-long-wear-weightless-spf15-almond-for-everyone-studio.jpg?v=1798025202"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Bobbi Brown Skin Long-Wear Weightless Foundation SPF15 30ml. A long-wear matte foundation with buildable coverage. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-23T04:47:40Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/bobbi-brown-skin-long-wear-weightless-foundation-spf15-30ml-almond.jpg?v=1797853094'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959790420\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "477"
+   },
+   {
+    "namespace": "shopify",
+    "key": "color-pattern",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/720421486932\",\"gid://shopify/Metaobject/720421519700\",\"gid://shopify/Metaobject/720421552468\"]"
+   }
+  ]
+ }
+}

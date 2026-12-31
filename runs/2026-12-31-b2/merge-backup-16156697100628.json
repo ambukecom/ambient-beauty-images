@@ -1,0 +1,270 @@
+{
+ "id": "gid://shopify/Product/16156697100628",
+ "title": "Boucheron Serpent Bohème Eau de Parfum",
+ "handle": "boucheron-serpent-boheme-eau-de-parfum-30ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Boucheron",
+  "Eau De Parfum",
+  "new-arrival",
+  "Women"
+ ],
+ "vendor": "Boucheron",
+ "productType": "Women's Fragrance",
+ "descriptionHtml": "<p>A free-spirited floral chypre – juicy mandarin and blackcurrant over Turkish rose and jasmine, on a soft bed of musk and patchouli.</p><p>Boucheron Serpent Bohème Eau de Parfum is a floral chypre for women, launched in 2020 and created by perfumer Anne Flipo. It begins with a bright, fruity burst of mandarin and blackcurrant that feels playful and fresh. The heart unfolds into a romantic bouquet of Turkish rose, jasmine sambac and desert rose, feminine but never heavy. A chypre-style base of white musk, patchouli, labdanum and sandalwood gives it a smooth, slightly earthy elegance on skin. The scent takes its name from Boucheron's Serpent Bohème jewellery.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Mandarin, Blackcurrant</li>\n<li>\n<strong>Heart:</strong> Turkish Rose, Jasmine Sambac, Desert Rose</li>\n<li>\n<strong>Base:</strong> White Musk, Patchouli, Labdanum, Sandalwood</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Boucheron</li>\n<li>\n<strong>Product Name:</strong> Serpent Bohème</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 30ml and 50ml</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Chypre · Floral · Musky</li>\n<li>\n<strong>Best For:</strong> Everyday elegance, handbag top-ups and travel, all year round</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>A modern chypre:</strong> fruit and florals on top of earthy patchouli and labdanum, the classic chypre contrast made light and wearable.</li>\n<li>\n<strong>Rose with a twist:</strong> Turkish rose and jasmine sambac lifted by juicy blackcurrant.</li>\n<li>\n<strong>Jewellery inspiration:</strong> a fragrance named after Boucheron's Serpent Bohème jewellery collection.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What is a floral chypre?</h3><p>A chypre pairs fresh, bright top notes with an earthy, mossy-woody base. In Serpent Bohème, juicy mandarin and blackcurrant and a rose-jasmine heart sit on patchouli, labdanum, sandalwood and musk.</p><h3>Is Serpent Bohème suitable for daytime?</h3><p>Yes. It is fresh and fruity enough for daytime and the office, while the musky, patchouli base gives it enough depth for an evening out.</p><h3>Which size should I choose?</h3><p>30ml is the travel size, small enough for a handbag or hand luggage. 50ml is a handy everyday size that is easy to carry or keep at work. Tap a size to see its photos and price.</p><h3>Is the scent the same in every size?</h3><p>Yes. The fragrance is the same in 30ml and 50ml. Only the size of the bottle changes, so you can start small and move up later.</p><h3>How do I get the most from it?</h3><p>Spray it on clean, moisturised skin at your pulse points, such as the neck, wrists and inner elbows. Let it dry without rubbing, because rubbing makes the opening notes fade faster.</p><h3>How should I store it?</h3><p>Keep the bottle upright with its cap on, in a cool, dry place. Heat and direct sunlight can change how a fragrance smells over time.</p>",
+ "seo": {
+  "title": "Boucheron Serpent Bohème Eau de Parfum – Women's Floral",
+  "description": "Shop Boucheron Serpent Bohème Eau de Parfum for women: a floral chypre of mandarin, Turkish rose, jasmine and patchouli. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18718905401684",
+   "name": "Size",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14693001691476",
+     "name": "30ml"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14693001724244",
+     "name": "50ml"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59086102495572",
+    "title": "30ml",
+    "price": "19.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3386460114349"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60095170642260"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76348412002644"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Size",
+      "value": "30ml"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59189021147476",
+    "title": "50ml",
+    "price": "29.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 3,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3386460114332"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60198866452820"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76486875611476"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Size",
+      "value": "50ml"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76348412002644",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 30ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-eau-de-parfum-30ml-with-box.jpg?v=1797986563"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355458826580",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 30ml scent notes card: mandarin and blackcurrant, Turkish rose and jasmine sambac, white musk, patchouli and labdanum",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-30ml-scent-notes-card.jpg?v=1798011460"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355458859348",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 30ml and box with mandarin, blackcurrant, rose, jasmine and patchouli",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-30ml-ingredients-explosion.jpg?v=1798011460"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355458892116",
+    "alt": "Why you'll love Boucheron Serpent Bohème Eau de Parfum 30ml: a fruity floral chypre for women in a travel-friendly size",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-30ml-why-you-will-love-it.jpg?v=1798011460"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355458924884",
+    "alt": "Close-up of Boucheron Serpent Bohème Eau de Parfum 30ml, a floral chypre for women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-30ml-close-up.jpg?v=1798011460"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355458957652",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 30ml for women and box on a white marble pedestal with mandarin and labdanum",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-30ml-for-her-studio.jpg?v=1798011460"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76486875611476",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 50ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-eau-de-parfum-50ml-fix20261227.jpg?v=1798361567"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348411969876",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 50ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-eau-de-parfum-50ml-with-box.jpg?v=1797986563"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355187507540",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 50ml scent notes card: mandarin and blackcurrant, Turkish rose and jasmine sambac, patchouli, labdanum and sandalwood",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-50ml-scent-notes-card.jpg?v=1798011100"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355187540308",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 50ml with mandarin, blackcurrant, rose, jasmine, patchouli and sandalwood",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-50ml-ingredients-explosion.jpg?v=1798011100"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355187573076",
+    "alt": "Why you'll love Boucheron Serpent Bohème Eau de Parfum: a chic floral chypre for women from day to evening",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-50ml-why-you-will-love-it.jpg?v=1798011100"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76355187605844",
+    "alt": "Boucheron Serpent Bohème Eau de Parfum 50ml for women on a travertine pedestal with mandarin and labdanum",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-edp-50ml-for-her-studio.jpg?v=1798011100"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Boucheron Serpent Bohème Eau de Parfum – Women's Floral"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Boucheron Serpent Bohème Eau de Parfum for women: a floral chypre of mandarin, Turkish rose, jasmine and patchouli. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-23T04:28:07Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/boucheron-serpent-boheme-eau-de-parfum-30ml-with-box.jpg?v=1797986563'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573286740\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652383224148\",\"gid://shopify/Metaobject/652383256916\",\"gid://shopify/Metaobject/652353470804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/148512866644\",\"gid://shopify/Metaobject/652383551828\",\"gid://shopify/Metaobject/652383486292\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   }
+  ]
+ }
+}

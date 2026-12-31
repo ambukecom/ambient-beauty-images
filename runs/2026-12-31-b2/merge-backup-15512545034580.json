@@ -1,0 +1,154 @@
+{
+ "id": "gid://shopify/Product/15512545034580",
+ "title": "Elemis Pro-Collagen Marine Cream 50ml",
+ "handle": "elemis-pro-collagen-marine-cream-50ml-unisex",
+ "status": "ACTIVE",
+ "tags": [
+  "Elemis",
+  "Face Cream",
+  "Face Moisturisers",
+  "Unisex"
+ ],
+ "vendor": "Elemis",
+ "productType": "Skincare",
+ "descriptionHtml": "<p>A lightweight marine cream for firmer-looking skin.</p>\n<p>Elemis Pro-Collagen Marine Cream 50ml is a lightweight anti-ageing moisturiser with marine actives. It hydrates, helps reduce the look of fine lines and wrinkles and leaves skin smoother, firmer and more radiant, without heaviness.</p>\n<h2>Key Ingredients</h2>\n<ul>\n<li>\n<strong>Padina pavonica:</strong> Mediterranean algae that hydrates and plumps.</li>\n<li>\n<strong>Chlorella:</strong> green microalgae that supports firmness.</li>\n<li>\n<strong>Ginkgo biloba:</strong> antioxidant care against everyday stressors.</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Elemis</li>\n<li>\n<strong>Product Name:</strong> Pro-Collagen Marine Cream</li>\n<li>\n<strong>Product Type:</strong> Moisturiser</li>\n<li>\n<strong>Size:</strong> 50ml</li>\n</ul>\n<h2>How to Use</h2>\n<p>Smooth over cleansed face and neck morning and evening, using upward strokes.</p>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Smoother skin:</strong> softer-looking lines.</li>\n<li>\n<strong>Lasting hydration:</strong> plumper complexion.</li>\n<li>\n<strong>Light texture:</strong> no greasy finish.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>When do I use it?</h3><p>Morning and evening, after cleansing and serum.</p>\n<h3>Which skin types does it suit?</h3><p>All skin types.</p>\n<h3>Is it heavy?</h3><p>No. It is light and absorbs easily.</p>",
+ "seo": {
+  "title": "Elemis Pro-Collagen Marine Cream 50ml – Anti-Ageing Moisturiser",
+  "description": "Shop Elemis Pro-Collagen Marine Cream 50ml. An anti-ageing moisturiser with padina pavonica, chlorella and ginkgo for smoother skin. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17955379216724",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/12052878950740",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56118839476564",
+    "title": "Default Title",
+    "price": "71.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0641628002672"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/57012406976852"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70603644010836",
+    "alt": "Elemis Pro-Collagen Marine Cream 50ml For Men and Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Elemis-Pro-Collagen-Marine-Cream-50ml-for-unisex.jpg?v=1781573599"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70603644076372",
+    "alt": "Elemis Pro-Collagen Marine Cream 50ml For Men and Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/s-l960_bf936c81-e36d-4ee0-9356-3dde3e2d5917.webp?v=1781573598"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/70603644043604",
+    "alt": "Elemis Pro-Collagen Marine Cream 50ml For Men and Women",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/s-l960_1_b74aaf7f-89ec-4d56-80aa-6c1916075b67.webp?v=1781573598"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Elemis Pro-Collagen Marine Cream 50ml. An anti-ageing moisturiser with padina pavonica, chlorella and ginkgo for smoother skin. Free UK delivery."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Elemis Pro-Collagen Marine Cream 50ml – Anti-Ageing Moisturiser"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-06-20T01:29:04Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/Elemis-Pro-Collagen-Marine-Cream-50ml-for-unisex.jpg?v=1781573599'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mc-facebook",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "567"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "string",
+    "value": "567"
+   },
+   {
+    "namespace": "shopify",
+    "key": "occasion",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573221204\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "season",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/124573876564\",\"gid://shopify/Metaobject/124573909332\",\"gid://shopify/Metaobject/124573942100\",\"gid://shopify/Metaobject/124573974868\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "condition",
+    "type": "string",
+    "value": "Brand New"
+   }
+  ]
+ }
+}

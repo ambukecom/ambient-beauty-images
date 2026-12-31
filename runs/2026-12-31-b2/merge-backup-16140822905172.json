@@ -1,0 +1,416 @@
+{
+ "id": "gid://shopify/Product/16140822905172",
+ "title": "Clarins Skin Illusion Velvet Foundation 30ml",
+ "handle": "clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain",
+ "status": "ACTIVE",
+ "tags": [
+  "Clarins",
+  "Foundation",
+  "Liquid Foundation",
+  "Makeup",
+  "Matte",
+  "Natural Matte",
+  "new-arrival",
+  "Skin Illusion Velvet",
+  "Unisex",
+  "Women"
+ ],
+ "vendor": "Clarins",
+ "productType": "Makeup",
+ "descriptionHtml": "<p>Velvety, natural matte coverage that hydrates as it mattifies.</p>\n<p>Clarins Skin Illusion Velvet Foundation 30ml is a liquid foundation that blends into a smooth, velvety layer with a natural matte, bare-skin finish. It evens out skin tone and softens the look of imperfections without masking the skin. A Matte Optimizing Complex of manioc root, bamboo powder and silica helps control shine, and plant extracts keep the skin comfortable, with 24-hour hydration in Clarins' testing. In the shade names, C means cool, N means neutral and W means warm.</p>\n<h2>Choose Your Shade</h2>\n<ul>\n<li><strong>102.5C Porcelain:</strong> very light, with a cool, rosy undertone.</li>\n<li><strong>105N Nude:</strong> light to medium, with a neutral undertone.</li>\n<li><strong>108.5W Cashew:</strong> beige, with a warm, golden undertone.</li>\n<li><strong>114N Cappuccino:</strong> deep, with a neutral undertone.</li>\n</ul>\n<h2>Key Ingredients</h2><ul>\n<li>\n<strong>Matte Optimizing Complex:</strong> manioc root extract, bamboo powder and silica help control shine and blur imperfections.</li>\n<li>\n<strong>Plant extracts:</strong> including organic strawberry tree, leaf of life and white horehound.</li>\n<li>\n<strong>Anti-Pollution complex:</strong> Clarins' blend to help protect the skin from pollution.</li>\n</ul><h2>How to Use</h2><ul>\n<li>In the morning, after your skincare, apply a few drops to cleansed skin.</li>\n<li>Smooth outwards from the centre of the face towards the hairline, ears and neck with a foundation brush, sponge or fingertips (fingers give a sheerer finish).</li>\n<li>Add a second layer where you want more coverage.</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Clarins</li>\n<li>\n<strong>Product Name:</strong> Skin Illusion Velvet Foundation</li>\n<li><strong>Shades:</strong> 102.5C Porcelain, 105N Nude, 108.5W Cashew and 114N Cappuccino</li><li>\n<strong>Volume:</strong> 30ml / 1 fl oz</li>\n<li>\n<strong>Gender:</strong> Unisex</li>\n<li>\n<strong>Coverage:</strong> Light to medium, buildable</li>\n<li>\n<strong>Finish:</strong> Natural matte, bare-skin effect</li>\n<li>\n<strong>Skin Type:</strong> All skin types – normal, dry, combination and oily</li>\n<li>\n<strong>Best For:</strong> Everyday wear, the office and warm days, all year round</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Shine under control:</strong> a mattifying complex that keeps the T-zone fresh.</li>\n<li>\n<strong>Comfortable all day:</strong> hydrating plant extracts stop the matte finish feeling tight.</li>\n<li>\n<strong>Natural, skin-like result:</strong> light, buildable coverage that evens tone without a mask effect.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>Is it suitable for oily or combination skin?</h3><p>Yes. The Matte Optimizing Complex helps control shine, and Clarins lists it for oily and combination skin as well as normal and dry.</p><h3>Does it contain SPF?</h3><p>No, Skin Illusion Velvet has no SPF, so use your usual sunscreen underneath during the day.</p>\n<h3>How many shades are there?</h3><p>We stock four: 102.5C Porcelain, 105N Nude, 108.5W Cashew and 114N Cappuccino. Tap a shade to see its photos and price. Colours can look slightly different on screen and on your own skin.</p>",
+ "seo": {
+  "title": "Clarins Skin Illusion Velvet Foundation 30ml – Natural Matte",
+  "description": "Shop Clarins Skin Illusion Velvet Foundation 30ml. A natural matte liquid foundation that controls shine and hydrates. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18701259735380",
+   "name": "Shade",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14699467309396",
+     "name": "102.5C Porcelain"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14699467342164",
+     "name": "105N Nude"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14699467374932",
+     "name": "108.5W Cashew"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14699467407700",
+     "name": "114N Cappuccino"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59027003769172",
+    "title": "102.5C Porcelain",
+    "price": "25.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 4,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3380810482355"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60035468296532"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76313685197140"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "102.5C Porcelain"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59195646214484",
+    "title": "105N Nude",
+    "price": "28.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3380810482379"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60205506527572"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76251371405652"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "105N Nude"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59195646247252",
+    "title": "108.5W Cashew",
+    "price": "24.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 4,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3380810482447"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60205506560340"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76257853014356"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "108.5W Cashew"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59195646280020",
+    "title": "114N Cappuccino",
+    "price": "28.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 4,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "3380810482522"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60205506593108"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76313705742676"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Shade",
+      "value": "114N Cappuccino"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76313685197140",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 102.5C Porcelain",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-fix20261221.jpg?v=1797853070"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76313685229908",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 102.5C Porcelain with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-fix20261221-with-box.jpg?v=1797853070"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361935389012",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml in 102.5C Porcelain – key ingredients card with bamboo powder, manioc root and white horehound for a natural matte finish",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1025c-porcelain-key-ingredients-card.jpg?v=1798022436"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361935421780",
+    "alt": "Clarins Skin Illusion Velvet natural matte foundation 30ml 102.5C Porcelain with bamboo, manioc root and white horehound plant extracts",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1025c-porcelain-ingredients-explosion.jpg?v=1798022436"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361935454548",
+    "alt": "Close-up of Clarins Skin Illusion Velvet Foundation 30ml 102.5C Porcelain with four reasons to love this shine-controlling matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1025c-porcelain-why-you-will-love-it.jpg?v=1798022436"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361935487316",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml 102.5C Porcelain on a pale marble pedestal with manioc root, bamboo and white horehound – a matte foundation for her",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1025c-porcelain-for-her-studio.jpg?v=1798022436"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76251371405652",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 105N Nude",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-105n-nude.jpg?v=1797596811"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76251371438420",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 105N Nude with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-105n-nude-with-box.jpg?v=1797596812"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361894330708",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml in 105N Nude – key ingredients card with bamboo powder, manioc root and white horehound for a natural matte finish",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-105n-nude-key-ingredients-card.jpg?v=1798022195"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361894363476",
+    "alt": "Clarins Skin Illusion Velvet natural matte foundation 30ml 105N Nude with bamboo, manioc root and white horehound plant extracts",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-105n-nude-ingredients-explosion.jpg?v=1798022195"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361894396244",
+    "alt": "Close-up of Clarins Skin Illusion Velvet Foundation 30ml 105N Nude with four reasons to love this shine-controlling matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-105n-nude-why-you-will-love-it.jpg?v=1798022195"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361894429012",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml 105N Nude on a white marble pedestal with manioc root, bamboo and white horehound – a unisex natural matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-105n-nude-for-everyone-studio.jpg?v=1798022195"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76257853014356",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 108.5W Cashew",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-1085w-cashew.jpg?v=1797618931"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361822798164",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml in 108.5W Cashew – key ingredients card with bamboo powder, strawberry tree and white horehound for a natural matte finish",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1085w-cashew-key-ingredients-card.jpg?v=1798021896"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361822830932",
+    "alt": "Clarins Skin Illusion Velvet natural matte foundation 30ml 108.5W Cashew with bamboo, strawberry tree and white horehound plant extracts",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1085w-cashew-ingredients-explosion.jpg?v=1798021895"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361822863700",
+    "alt": "Close-up of Clarins Skin Illusion Velvet Foundation 30ml 108.5W Cashew with four reasons to love this shine-controlling matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1085w-cashew-why-you-will-love-it.jpg?v=1798021896"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361822896468",
+    "alt": "Detail close-up of the Clarins Skin Illusion Velvet Foundation 30ml 108.5W Cashew bottle and cap",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1085w-cashew-close-up.jpg?v=1798021896"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361822929236",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml 108.5W Cashew on a stone pedestal with strawberry tree berries and white horehound – a unisex natural matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-1085w-cashew-for-everyone-studio.jpg?v=1798021896"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76313705742676",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 114N Cappuccino",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino.jpg?v=1797853176"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76486876102996",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml – 114N Cappuccino with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-114n-cappuccino-fix20261227-with-box.jpg?v=1798361568"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361782788436",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml in 114N Cappuccino – key ingredients card with bamboo powder, strawberry tree and white horehound for a natural matte finish",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-114n-cappuccino-key-ingredients-card.jpg?v=1798021508"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361782821204",
+    "alt": "Clarins Skin Illusion Velvet natural matte foundation 30ml 114N Cappuccino with bamboo, strawberry tree and white horehound plant extracts",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-114n-cappuccino-ingredients-explosion.jpg?v=1798021508"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361782853972",
+    "alt": "Close-up of Clarins Skin Illusion Velvet Foundation 30ml 114N Cappuccino with four reasons to love this shine-controlling matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-114n-cappuccino-why-you-will-love-it.jpg?v=1798021509"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76361782886740",
+    "alt": "Clarins Skin Illusion Velvet Foundation 30ml 114N Cappuccino on a stone pedestal with strawberry tree berries and white horehound – a unisex natural matte foundation",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-114n-cappuccino-for-everyone-studio.jpg?v=1798021509"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Clarins Skin Illusion Velvet Foundation 30ml – Natural Matte"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Clarins Skin Illusion Velvet Foundation 30ml. A natural matte liquid foundation that controls shine and hydrates. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-23T04:47:39Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/clarins-skin-illusion-velvet-foundation-30ml-1025c-porcelain-fix20261221.jpg?v=1797853070'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959790420\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "477"
+   },
+   {
+    "namespace": "shopify",
+    "key": "color-pattern",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/720421093716\",\"gid://shopify/Metaobject/720421126484\",\"gid://shopify/Metaobject/720421159252\",\"gid://shopify/Metaobject/720421192020\"]"
+   }
+  ]
+ }
+}

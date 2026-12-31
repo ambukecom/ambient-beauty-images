@@ -11976,13 +11976,15 @@
  },
  "0716170141480": {
   "media": [
-   "76354860450132"
+   "76354860450132",
+   "76608675807572",
+   "76608675840340"
   ],
-  "date": "23/12/2026",
+  "date": "31/12/2026",
   "title": "Bobbi Brown Lip Pencil 1.15g – Beige",
-  "verdict": "one",
-  "issue": "Only one photo attached",
-  "reason": "Only the box photo is attached – no main photo in folder"
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)"
  },
  "0716170132273": {
   "media": [
@@ -26070,5 +26072,310 @@
   "reason": "Only the main photo is attached – box photo rejected: box photo cut-out broken – bottle's right glass rim erased in the lower half",
   "date": "30/12/2026",
   "title": "Afnan 9AM Dive Eau de Parfum 150ml"
+ },
+ "8028713150029": {
+  "media": [
+   "76608667353428"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Acqua di Parma Colonia C.L.U.B. Eau de Cologne – 100ml"
+ },
+ "8411061701041": {
+  "media": [
+   "76608667418964",
+   "76608667451732"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Antonio Banderas The Secret Eau de Toilette – 50ml"
+ },
+ "0641628002719": {
+  "media": [
+   "76608667484500"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "box photo cut-out broken (only a strip of the box left)",
+  "date": "31/12/2026",
+  "title": "Elemis Pro-Collagen Marine Cream – 100ml"
+ },
+ "0887167485471": {
+  "media": [
+   "76608667517268",
+   "76608667550036"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Estée Lauder Advanced Night Repair Synchronized Multi-Recovery Complex – 30ml"
+ },
+ "0018084037348": {
+  "media": [
+   "76608667615572"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Aveda Color Control Conditioner – 1000ml"
+ },
+ "7640171196237": {
+  "media": [
+   "76483115188564",
+   "76483115221332",
+   "76483115123028",
+   "76483115155796",
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lalique Voyage de Parfumeur Scented Candle – La Nuit Nairobi"
+ },
+ "7640171199016": {
+  "media": [
+   "76483115188564",
+   "76483115221332",
+   "76483115123028",
+   "76483115155796",
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lalique Voyage de Parfumeur Scented Candle – Le Soleil Chiang Mai"
+ },
+ "0022548386231": {
+  "media": [
+   "76608660865364",
+   "76608660898132"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Aramis Eau de Toilette – 240ml"
+ },
+ "6294015171303": {
+  "media": [
+   "76608668369236",
+   "76608668402004"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Armaf Club de Nuit Man Eau de Toilette – 10ml"
+ },
+ "3614274142334": {
+  "media": [
+   "76608675479892",
+   "76608675512660"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Lancôme Génifique Ultimate Serum – 100ml"
+ },
+ "0018084037430": {
+  "media": [
+   "76608675676500"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Aveda Smooth Infusion Anti-Frizz Shampoo – 1000ml"
+ },
+ "0716170141367": {
+  "media": [
+   "76354860450132",
+   "76608675807572",
+   "76608675840340"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Bobbi Brown Lip Pencil 1.15g – Nude"
+ },
+ "0716170311173": {
+  "media": [
+   "76608676135252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Bobbi Brown Long-Wear Cream Shadow Stick 1.6g – Bellini"
+ },
+ "7640171198736": {
+  "media": [
+   "76483115188564",
+   "76483115221332",
+   "76483115123028",
+   "76483115155796",
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lalique Voyage de Parfumeur Scented Candle – Les Vendanges Saint-Emilion"
+ },
+ "7640171196626": {
+  "media": [
+   "76483115188564",
+   "76483115221332",
+   "76483115123028",
+   "76483115155796",
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lalique Voyage de Parfumeur Scented Candle – Figuier Amalfi 600g"
+ },
+ "3614226905789": {
+  "media": [
+   "76608676200788"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Burberry for Men Eau de Toilette – 50ml"
+ },
+ "5060150182273": {
+  "media": [
+   "76608676364628"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Color Wow Dream Coat Supernatural Spray – 50ml"
+ },
+ "7640171197975": {
+  "media": [
+   "76483115188564",
+   "76483115221332",
+   "76483115123028",
+   "76483115155796",
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lalique Voyage de Parfumeur Scented Candle – Neroli Casablanca 600g"
+ },
+ "7640171196619": {
+  "media": [
+   "76483115188564",
+   "76483115221332",
+   "76483115123028",
+   "76483115155796",
+   "76483115057492",
+   "76483115090260"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lalique Voyage de Parfumeur Scented Candle – Santal Goa 600g"
+ },
+ "3616300892428": {
+  "media": [
+   "76608684327252"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "box photo cut-out broken (box text in fragments)",
+  "date": "31/12/2026",
+  "title": "Burberry Her London Dream Eau de Parfum – 30ml"
+ },
+ "0783320416118": {
+  "media": [
+   "76608684523860",
+   "76608684556628"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Bvlgari Man Terrae Essence Eau de Parfum – 60ml"
+ },
+ "0850056933551": {
+  "media": [
+   "76608684851540"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Olaplex No.4 Fine Bond Maintenance Shampoo – 1000ml"
+ },
+ "0850018802451": {
+  "media": [
+   "76608685048148"
+  ],
+  "verdict": "one",
+  "issue": "Only one photo attached",
+  "reason": "no box photo in folder",
+  "date": "31/12/2026",
+  "title": "Olaplex No.5 Bond Maintenance Conditioner – 1000ml"
+ },
+ "6290360597225": {
+  "media": [
+   "76483122725204",
+   "76483122266452",
+   "76498136236372",
+   "76483122528596",
+   "76483122200916",
+   "76498135286100"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "multi-variant draft: every attached photo is a robot image already checked good for its own variant (rechecked on contact sheet 31/12)",
+  "date": "31/12/2026",
+  "title": "Lattafa Air Freshener – Mohra 450ml"
+ },
+ "3360373048861": {
+  "media": [
+   "76608685310292",
+   "76608685343060"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Cacharel Eden Eau de Parfum – 30ml"
+ },
+ "3614274026498": {
+  "media": [
+   "76608685605204",
+   "76608685637972"
+  ],
+  "verdict": "ok",
+  "issue": "",
+  "reason": "",
+  "date": "31/12/2026",
+  "title": "Cacharel Ella Ella Eau de Parfum – 30ml"
  }
 }

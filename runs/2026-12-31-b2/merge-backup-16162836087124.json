@@ -1,0 +1,178 @@
+{
+ "id": "gid://shopify/Product/16162836087124",
+ "title": "Aveda Smooth Infusion Anti-Frizz Shampoo",
+ "handle": "aveda-smooth-infusion-anti-frizz-shampoo-200ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Anti-Frizz",
+  "Aveda",
+  "Haircare",
+  "new-arrival",
+  "Shampoo",
+  "Silicone-Free",
+  "Smooth Infusion",
+  "Sulphate-Free",
+  "Unisex",
+  "Vegan"
+ ],
+ "vendor": "Aveda",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A creamy, sulphate-free anti-frizz shampoo that cleanses and softens while a plant polymer shield helps hair repel humidity.</p>\n<p>Aveda Smooth Infusion Anti-Frizz Shampoo is a unisex smoothing shampoo and the first step of Aveda's Smooth Infusion frizz-control regimen. It cleanses, moisturises and softens, helping to reduce flyaways and keep humidity from puffing hair up. The sulphate-free formula gives a creamy rather than bubbly lather, and pairs a silicone-free plant polymer shield with Kalahari melon seed and tamanu oils. It suits all hair types and textures, including colour-treated and chemically processed hair.</p><h2>Key Ingredients</h2><ul><li><strong>Plant polymer shield:</strong> an invisible, silicone-free polymer that helps repel water and humidity.</li><li><strong>Kalahari melon seed oil:</strong> helps smooth and condition the hair cuticle.</li><li><strong>Tamanu oil:</strong> a botanical oil for softness and smoothness.</li></ul><h2>How to Use</h2><ul><li>Massage into wet hair from roots to ends.</li><li>Rinse thoroughly; on fine hair, use a little less product and more water.</li><li>Follow with Smooth Infusion Anti-Frizz Conditioner.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Aveda</li><li><strong>Product Name:</strong> Smooth Infusion Anti-Frizz Shampoo</li><li><strong>Product Type:</strong> Sulphate-free anti-frizz shampoo</li><li><strong>Volume:</strong> 50ml and 200ml</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> All hair types and textures, incl. colour-treated</li><li><strong>Aroma:</strong> Aveda pure-fume with Australian sandalwood, bergamot and palmarosa</li><li><strong>Best For:</strong> Daily washing for frizz-prone hair</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Sulphate-free cleanse:</strong> a creamy lather that cleans gently and leaves hair soft.</li><li><strong>Humidity helper:</strong> starts building smoothness from the very first step of your routine.</li><li><strong>Fits every texture:</strong> made for straight, wavy, curly and coily hair alike.</li></ul><h2>Frequently Asked Questions</h2><h3>Why doesn't it foam much?</h3><p>It is sulphate-free, so it creates a creamy lather rather than lots of bubbles – it is still cleansing effectively.</p><h3>Is it safe for colour-treated hair?</h3><p>Yes. Aveda states it is safe for colour-treated and chemically processed hair.</p><h3>Will it work on fine hair?</h3><p>Yes – use slightly less product and more water, and rinse thoroughly to keep fine hair light.</p>\n<h3>Which size should I choose?</h3><p>50ml is the travel size and an easy way to try it. 200ml is the full size for everyday use at home. Tap a size to see its photos and price.</p>",
+ "seo": {
+  "title": "Aveda Smooth Infusion Anti-Frizz Shampoo – Sulphate-Free",
+  "description": "Shop Aveda Smooth Infusion Anti-Frizz Shampoo in 50ml or 200ml. A vegan shampoo that softens hair and helps it repel humidity. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726179537236",
+   "name": "Size",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14698766041428",
+     "name": "50ml"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14698766074196",
+     "name": "200ml"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59194833666388",
+    "title": "50ml",
+    "price": "18.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0018084037409"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60204693913940"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76377074925908"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Size",
+      "value": "50ml"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59114569105748",
+    "title": "200ml",
+    "price": "28.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0018084037416"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60123838579028"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76377074467156"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Size",
+      "value": "200ml"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76377074925908",
+    "alt": "Aveda Smooth Infusion Anti-Frizz Shampoo 50ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-smooth-infusion-anti-frizz-shampoo-50ml.jpg?v=1798063653"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76377074467156",
+    "alt": "Aveda Smooth Infusion Anti-Frizz Shampoo 200ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-smooth-infusion-anti-frizz-shampoo-200ml.jpg?v=1798063652"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Aveda Smooth Infusion Anti-Frizz Shampoo in 50ml or 200ml. A vegan shampoo that softens hair and helps it repel humidity. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Aveda Smooth Infusion Anti-Frizz Shampoo – Sulphate-Free"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-29T14:46:12Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-smooth-infusion-anti-frizz-shampoo-50ml.jpg?v=1798063653'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "543615"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959790420\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "suitable-for-hair-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959855956\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   }
+  ]
+ }
+}

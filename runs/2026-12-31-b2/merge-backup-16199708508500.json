@@ -1,0 +1,492 @@
+{
+ "id": "gid://shopify/Product/16199708508500",
+ "title": "Lattafa Air Freshener 300ml",
+ "handle": "lattafa-asad-room-spray-300ml",
+ "status": "DRAFT",
+ "tags": [
+  "Air Freshener",
+  "Home Fragrance",
+  "Lattafa",
+  "new-arrival",
+  "Room Spray",
+  "Unisex"
+ ],
+ "vendor": "Lattafa",
+ "productType": "Home Fragrance",
+ "descriptionHtml": "<p>Arabian perfume for your home, in ten scents.</p>\n<p>Lattafa Air Freshener 300ml is a unisex room spray that brings the style of the Lattafa perfume house into your living space. A few sprays freshen the air and leave a rich, welcoming scent. Use it in living rooms, bedrooms and hallways, or for a quick refresh before guests arrive.</p>\n<h2>Choose Your Scent</h2>\n<ul>\n<li><strong>Affection:</strong> warm and inviting, with fruity brightness, creamy florals and soft musk.</li>\n<li><strong>Al Qiam Gold:</strong> saffron and raspberry over leather, oud and warm amber.</li>\n<li><strong>Ana Abiyedh:</strong> soft, clean and sweet, with gentle vanilla and musk.</li>\n<li><strong>Asad:</strong> black pepper, pineapple and tobacco, then coffee, over vanilla and amber.</li>\n<li><strong>Fakhar Men:</strong> fresh citrus and spice, a rose heart, and warm amber and woods.</li>\n<li><strong>Maahir:</strong> zesty lime and cool mint over herbs, black pepper and clean woods.</li>\n<li><strong>Maahir Black:</strong> dark, warm and rich, in an oriental style.</li>\n<li><strong>Mahasin Crystal:</strong> apple and blackcurrant, freesia and jasmine, and a soft vanilla-musk finish.</li>\n<li><strong>Ra'ed Luxe:</strong> watermelon and pineapple, spicy cinnamon, and sweet vanilla and amber.</li>\n<li><strong>Ramz Gold:</strong> fresh and fruity, softening into light florals.</li>\n</ul>\n<h2>How to Use</h2>\n<ul>\n<li>Shake well before use.</li>\n<li>Hold the can upright and spray into the centre of the room, about 30cm away from surfaces, and away from people, pets and food.</li>\n<li>Do not spray onto skin, fabrics, polished surfaces or near flames. Keep away from children and pets.</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li><strong>Brand:</strong> Lattafa</li>\n<li><strong>Product Type:</strong> Air freshener room spray</li>\n<li><strong>Volume:</strong> 300ml / 10.1 fl oz</li>\n<li><strong>Gender:</strong> Unisex</li>\n<li><strong>Scents:</strong> Affection, Al Qiam Gold, Ana Abiyedh, Asad, Fakhar Men, Maahir, Maahir Black, Mahasin Crystal, Ra'ed Luxe and Ramz Gold</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li><strong>Perfume for your home:</strong> rich, Arabian-style scents rather than a basic room spray.</li>\n<li><strong>Freshens fast:</strong> helps mask everyday odours in seconds.</li>\n<li><strong>Generous 300ml can:</strong> plenty of sprays for every room.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>How many scents are there?</h3><p>There are ten. Tap a scent to see its photos and price.</p>\n<h3>Is it a perfume I can wear?</h3><p>No. This is an air freshener for scenting rooms only. Do not spray it on your skin or clothes.</p>\n<h3>How much should I use?</h3><p>Two or three sprays into the middle of a room are usually enough. Add more in larger spaces.</p>\n",
+ "seo": {
+  "title": "Lattafa Air Freshener 300ml – 10 Arabian Room Scents",
+  "description": "Shop Lattafa Air Freshener 300ml in ten Arabian-style scents, including Asad, Maahir, Al Qiam Gold and Affection. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18764296880468",
+   "name": "Scent",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194136404",
+     "name": "Affection"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194169172",
+     "name": "Al Qiam Gold"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194201940",
+     "name": "Ana Abiyedh"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194234708",
+     "name": "Asad"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194267476",
+     "name": "Fakhar Men"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194300244",
+     "name": "Maahir"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194333012",
+     "name": "Maahir Black"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194365780",
+     "name": "Mahasin Crystal"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194398548",
+     "name": "Ra'ed Luxe"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700194431316",
+     "name": "Ramz Gold"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59196321890644",
+    "title": "Affection",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 3,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6298043161435"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182203732"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483122725204"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Affection"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321923412",
+    "title": "Al Qiam Gold",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6298043161442"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182236500"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483122266452"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Al Qiam Gold"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321956180",
+    "title": "Ana Abiyedh",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291107454399"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182269268"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76498136236372"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Ana Abiyedh"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59180472041812",
+    "title": "Asad",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6290362341031"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60190305583444"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483122528596"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Asad"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321988948",
+    "title": "Fakhar Men",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 4,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291108735145"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182302036"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483122200916"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Fakhar Men"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196322021716",
+    "title": "Maahir",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 0,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291108735152"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182334804"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76498135286100"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Maahir"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196322054484",
+    "title": "Maahir Black",
+    "price": "14.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291108735169"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182367572"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76498135384404"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Maahir Black"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196322087252",
+    "title": "Mahasin Crystal",
+    "price": "14.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291107456331"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182400340"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483115942228"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Mahasin Crystal"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196322120020",
+    "title": "Ra'ed Luxe",
+    "price": "14.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291108735183"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182433108"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76498135449940"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Ra'ed Luxe"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196322152788",
+    "title": "Ramz Gold",
+    "price": "13.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "6291108735190"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206182465876"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483115876692"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Ramz Gold"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76483122725204",
+    "alt": "Lattafa Affection Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-affection-air-freshener-300ml.jpg?v=1798356232"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483122266452",
+    "alt": "Lattafa Al Qiam Gold Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-al-qiam-gold-air-freshener-300ml.jpg?v=1798356232"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76498136236372",
+    "alt": "Lattafa Ana Abiyedh Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-ana-abiyedh-air-freshener-300ml-fix20261227b4.jpg?v=1798398013"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483122528596",
+    "alt": "Lattafa Asad Room Spray 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-asad-room-spray-300ml.jpg?v=1798356232"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483122200916",
+    "alt": "Lattafa Fakhar Men Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-fakhar-men-air-freshener-300ml.jpg?v=1798356232"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76498135286100",
+    "alt": "Lattafa Maahir Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-maahir-air-freshener-300ml-fix20261227b4.jpg?v=1798398011"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76498135384404",
+    "alt": "Lattafa Maahir Black Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-maahir-black-air-freshener-300ml-fix20261227b4.jpg?v=1798398012"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115942228",
+    "alt": "Lattafa Mahasin Crystal Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-mahasin-crystal-air-freshener-300ml.jpg?v=1798356200"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76498135449940",
+    "alt": "Lattafa Ra'ed Luxe Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-raed-luxe-air-freshener-300ml-fix20261227b4.jpg?v=1798398012"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115876692",
+    "alt": "Lattafa Ramz Gold Air Freshener 300ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lattafa-ramz-gold-air-freshener-300ml.jpg?v=1798356200"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Lattafa Air Freshener 300ml in ten Arabian-style scents, including Asad, Maahir, Al Qiam Gold and Affection. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Lattafa Air Freshener 300ml – 10 Arabian Room Scents"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-27T06:16:34Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url=''> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "592"
+   }
+  ]
+ }
+}

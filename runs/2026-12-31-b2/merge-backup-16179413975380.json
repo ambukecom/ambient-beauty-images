@@ -1,0 +1,523 @@
+{
+ "id": "gid://shopify/Product/16179413975380",
+ "title": "Lalique Voyage de Parfumeur Scented Candle 190g",
+ "handle": "lalique-figuier-amalfi-scented-candle-190g",
+ "status": "DRAFT",
+ "tags": [
+  "Candle",
+  "Home Fragrance",
+  "Lalique",
+  "new-arrival",
+  "Scented Candle",
+  "Voyage de Parfumeur",
+  "Women"
+ ],
+ "vendor": "Lalique",
+ "productType": "Home Fragrance",
+ "descriptionHtml": "<p>Luxury candles inspired by nine places around the world.</p>\n<p>Lalique Voyage de Parfumeur Scented Candle 190g is a home fragrance from Lalique, in a collection where each scent is inspired by a place. It comes in a Lalique-branded vessel that looks elegant on display. Travel from the fig trees of the Amalfi Coast to the temples of Bali, and choose the scent that suits your room.</p>\n<h2>Choose Your Scent</h2>\n<ul>\n<li><strong>Chili La Paz:</strong> warm, spicy and exotic, inspired by the chili pepper of Bolivia.</li>\n<li><strong>Figuier Amalfi:</strong> citrus blossom and fresh fig over dried fig and bay laurel.</li>\n<li><strong>Néroli Casablanca:</strong> bitter orange, neroli and orange blossom on a warm base.</li>\n<li><strong>Osmanthus Himalaya:</strong> osmanthus blossom and tea, warmed by patchouli, sandalwood and musk.</li>\n<li><strong>Peuplier Aspen:</strong> fresh, airy and woody, like mountain air in a poplar forest.</li>\n<li><strong>Safran Mashhad:</strong> precious saffron over warm woods and amber.</li>\n<li><strong>Santal Goa:</strong> creamy sandalwood with cardamom and earthy patchouli.</li>\n<li><strong>Vetiver Bali:</strong> fresh, smoky vetiver with pine needles, cedar and incense.</li>\n<li><strong>Yuzu Shikoku:</strong> yuzu, grapefruit and bergamot, softened by almond, musk and blond wood.</li>\n</ul>\n<h2>How to Use</h2>\n<ul>\n<li>Trim the wick to about 0.5cm and place the candle on a heat-safe, level surface.</li>\n<li>Burn for no more than 3 hours at a time.</li>\n<li>Never leave a burning candle unattended. Keep it away from draughts, children, pets and anything flammable.</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li><strong>Brand:</strong> Lalique</li>\n<li><strong>Collection:</strong> Voyage de Parfumeur</li>\n<li><strong>Product Type:</strong> Scented candle</li>\n<li><strong>Weight:</strong> 190g / 6.7 oz</li>\n<li><strong>Gender:</strong> Women</li>\n<li><strong>Scents:</strong> Chili La Paz, Figuier Amalfi, Néroli Casablanca, Osmanthus Himalaya, Peuplier Aspen, Safran Mashhad, Santal Goa, Vetiver Bali and Yuzu Shikoku</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li><strong>A scent with a story:</strong> each candle is inspired by a different place.</li>\n<li><strong>Lalique style:</strong> a branded vessel that looks beautiful on display.</li>\n<li><strong>Thoughtful gift:</strong> a luxury present for anyone who loves home fragrance.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>How many scents are there?</h3><p>There are nine. Tap a scent to see its photos and price.</p>\n<h3>Which scent should I choose?</h3><p>For fresh and bright, try Yuzu Shikoku or Néroli Casablanca. For green and fruity, try Figuier Amalfi. For warm and spicy, try Chili La Paz or Safran Mashhad. For woody, try Santal Goa, Vetiver Bali or Peuplier Aspen. For floral, try Osmanthus Himalaya.</p>\n",
+ "seo": {
+  "title": "Lalique Voyage de Parfumeur Candle 190g – 9 Scents",
+  "description": "Shop Lalique Voyage de Parfumeur Scented Candle 190g in nine scents, from Figuier Amalfi to Yuzu Shikoku and Santal Goa. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18743654154580",
+   "name": "Scent",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193251668",
+     "name": "Chili La Paz"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193284436",
+     "name": "Figuier Amalfi"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193317204",
+     "name": "Néroli Casablanca"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193349972",
+     "name": "Osmanthus Himalaya"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193382740",
+     "name": "Peuplier Aspen"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193415508",
+     "name": "Safran Mashhad"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193448276",
+     "name": "Santal Goa"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193481044",
+     "name": "Vetiver Bali"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/14700193513812",
+     "name": "Yuzu Shikoku"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59196321202516",
+    "title": "Chili La Paz",
+    "price": "39.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640171190105"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181515604"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483115188564"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Chili La Paz"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59150723678548",
+    "title": "Figuier Amalfi",
+    "price": "42.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640111497431"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60160297206100"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483115123028"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Figuier Amalfi"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321235284",
+    "title": "Néroli Casablanca",
+    "price": "42.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640111497424"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181548372"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483115057492"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Néroli Casablanca"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321268052",
+    "title": "Osmanthus Himalaya",
+    "price": "42.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640163971729"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181581140"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483114828116"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Osmanthus Himalaya"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321300820",
+    "title": "Peuplier Aspen",
+    "price": "38.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640111505938"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181613908"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483114762580"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Peuplier Aspen"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321333588",
+    "title": "Safran Mashhad",
+    "price": "39.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640163971071"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181646676"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483114697044"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Safran Mashhad"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321366356",
+    "title": "Santal Goa",
+    "price": "42.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640111497455"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181679444"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483114631508"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Santal Goa"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321399124",
+    "title": "Vetiver Bali",
+    "price": "39.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640111497400"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181712212"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483114402132"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Vetiver Bali"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/59196321431892",
+    "title": "Yuzu Shikoku",
+    "price": "39.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "7640163970302"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60206181744980"
+    },
+    "media": {
+     "nodes": [
+      {
+       "id": "gid://shopify/MediaImage/76483114336596"
+      }
+     ]
+    },
+    "selectedOptions": [
+     {
+      "name": "Scent",
+      "value": "Yuzu Shikoku"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76483115188564",
+    "alt": "Lalique Chili La Paz Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-chili-la-paz-scented-candle-190g.jpg?v=1798356199"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115221332",
+    "alt": "Lalique Chili La Paz Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-chili-la-paz-scented-candle-190g-with-box.jpg?v=1798356199"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115123028",
+    "alt": "Lalique Figuier Amalfi Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-figuier-amalfi-scented-candle-190g.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115155796",
+    "alt": "Lalique Figuier Amalfi Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-figuier-amalfi-scented-candle-190g-with-box.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115057492",
+    "alt": "Lalique Néroli Casablanca Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-neroli-casablanca-scented-candle-190g.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483115090260",
+    "alt": "Lalique Néroli Casablanca Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-neroli-casablanca-scented-candle-190g-with-box.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114828116",
+    "alt": "Lalique Osmanthus Himalaya Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-osmanthus-himalaya-scented-candle-190g.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114860884",
+    "alt": "Lalique Osmanthus Himalaya Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-osmanthus-himalaya-scented-candle-190g-with-box.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114762580",
+    "alt": "Lalique Peuplier Aspen Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-peuplier-aspen-scented-candle-190g.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114795348",
+    "alt": "Lalique Peuplier Aspen Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-peuplier-aspen-scented-candle-190g-with-box.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114697044",
+    "alt": "Lalique Safran Mashhad Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-safran-mashhad-scented-candle-190g.jpg?v=1798356197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114729812",
+    "alt": "Lalique Safran Mashhad Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-safran-mashhad-scented-candle-190g-with-box.jpg?v=1798356198"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114631508",
+    "alt": "Lalique Santal Goa Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-santal-goa-scented-candle-190g.jpg?v=1798356197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114664276",
+    "alt": "Lalique Santal Goa Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-santal-goa-scented-candle-190g-with-box.jpg?v=1798356197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114402132",
+    "alt": "Lalique Vetiver Bali Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-vetiver-bali-scented-candle-190g.jpg?v=1798356197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114434900",
+    "alt": "Lalique Vetiver Bali Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-vetiver-bali-scented-candle-190g-with-box.jpg?v=1798356197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114336596",
+    "alt": "Lalique Yuzu Shikoku Scented Candle 190g",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-yuzu-shikoku-scented-candle-190g.jpg?v=1798356197"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76483114369364",
+    "alt": "Lalique Yuzu Shikoku Scented Candle 190g with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/lalique-yuzu-shikoku-scented-candle-190g-with-box.jpg?v=1798356197"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Lalique Voyage de Parfumeur Scented Candle 190g in nine scents, from Figuier Amalfi to Yuzu Shikoku and Santal Goa. Free UK delivery over £40."
+   },
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Lalique Voyage de Parfumeur Candle 190g – 9 Scents"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-26T00:24:21Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url=''> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "588"
+   }
+  ]
+ }
+}

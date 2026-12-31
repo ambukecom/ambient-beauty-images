@@ -1,0 +1,184 @@
+{
+ "id": "gid://shopify/Product/16108143018324",
+ "title": "Aramis Eau de Toilette 110ml",
+ "handle": "aramis-eau-de-toilette-110ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Aramis",
+  "Eau De Toilette",
+  "Men",
+  "new-arrival"
+ ],
+ "vendor": "Aramis",
+ "productType": "Men's Fragrance",
+ "descriptionHtml": "<p>The original leather chypre – herbal artemisia and thyme over patchouli, rich leather and mossy woods.</p><p>Aramis Eau de Toilette 110ml is the brand's signature men's fragrance, a classic woody chypre first launched in 1966 and created by perfumer Bernard Chant. It opens with a sharp, aromatic burst of bergamot, bitter artemisia and thyme that feels confident and dry. The heart turns deeper and more sensual, with jasmine, earthy patchouli and herbal sage. Then the famous base takes over: smooth leather, green oakmoss and sandalwood that give Aramis its polished, unmistakably masculine signature and a warm trail that lingers.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Bergamot, artemisia, thyme</li>\n<li>\n<strong>Heart:</strong> Jasmine, patchouli, sage</li>\n<li>\n<strong>Base:</strong> Leather, oakmoss, sandalwood</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Aramis</li>\n<li>\n<strong>Product Name:</strong> Aramis</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 110ml / 3.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Woody · Chypre · Leather</li>\n<li>\n<strong>Best For:</strong> Evenings, the office and special occasions; autumn and winter</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>A true icon:</strong> one of the defining men's fragrances since the 1960s, still worn and loved today.</li>\n<li>\n<strong>Character with confidence:</strong> a bold leather-and-moss signature for men who like a scent with presence.</li>\n<li>\n<strong>Made for cooler days:</strong> its rich, mossy depth is at its best on autumn and winter days and evenings.</li>\n<li>\n<strong>A classic gift:</strong> the generous 110ml bottle is a reliable present for fathers, grandfathers and anyone who appreciates a timeless scent.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Aramis smell like?</h3><p>Like a well-worn leather armchair in a wood-panelled study: dry herbs and bergamot at first, then patchouli and sage, settling into smooth leather and mossy sandalwood.</p><h3>Is Aramis an old-fashioned scent?</h3><p>It is a classic rather than a trend – a chypre built on leather and oakmoss. Fans love it for exactly that: a refined, grown-up character that stands apart from today's sweet or aquatic scents.</p><h3>When is the best time to wear Aramis?</h3><p>It shines on cooler days and in the evening, in autumn and winter, and suits formal occasions and the office. Apply sparingly – its rich character goes a long way.</p>",
+ "seo": {
+  "title": "Aramis Eau de Toilette 110ml – Men's Woody Chypre Fragrance",
+  "description": "Shop Aramis Eau de Toilette 110ml for men. The classic 1966 woody chypre fragrance with bergamot, artemisia, patchouli, smooth leather and oakmoss."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18664857764180",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14472838218068",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58936990892372",
+    "title": "Default Title",
+    "price": "42.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0022548006719"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59944640840020"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76119723016532",
+    "alt": "Aramis Eau de Toilette 110ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-eau-de-toilette-110ml.jpg?v=1797229783"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76119723049300",
+    "alt": "Aramis Eau de Toilette 110ml with box",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-eau-de-toilette-110ml-with-box.jpg?v=1797229783"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76259283763540",
+    "alt": "Aramis Eau de Toilette 110ml for men scent notes card: bergamot, artemisia, thyme, jasmine, patchouli, sage, leather, oakmoss and sandalwood",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-edt-110ml-scent-notes-card.jpg?v=1797625954"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76259283796308",
+    "alt": "Aramis Eau de Toilette 110ml classic men's leather chypre surrounded by bergamot, thyme, sage, jasmine and oakmoss",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-edt-110ml-ingredients-explosion.jpg?v=1797625954"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76259283829076",
+    "alt": "Why you'll love Aramis Eau de Toilette 110ml: an iconic men's leather chypre with rich mossy woods",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-edt-110ml-why-you-will-love-it.jpg?v=1797625954"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76259283861844",
+    "alt": "Aramis Eau de Toilette 110ml for him on a black stone pedestal with bergamot, jasmine and sage",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-edt-110ml-for-him-studio.jpg?v=1797625954"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "string",
+    "value": "Aramis Eau de Toilette 110ml – Men's Woody Chypre Fragrance"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Aramis Eau de Toilette 110ml for men. The classic 1966 woody chypre fragrance with bergamot, artemisia, patchouli, smooth leather and oakmoss."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-18T15:37:43Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aramis-eau-de-toilette-110ml.jpg?v=1797229783'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156862804\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "age-group",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959888724\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353503572\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "dispenser-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/151079813460\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "olfactory-family",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353438036\",\"gid://shopify/Metaobject/652383387988\",\"gid://shopify/Metaobject/652383322452\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "fragrance",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/652353601876\",\"gid://shopify/Metaobject/148512932180\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "479"
+   }
+  ]
+ }
+}

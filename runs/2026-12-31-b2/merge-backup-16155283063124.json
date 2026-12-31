@@ -1,0 +1,177 @@
+{
+ "id": "gid://shopify/Product/16155283063124",
+ "title": "Aveda Color Control Conditioner 200ml",
+ "handle": "aveda-color-control-conditioner-200ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Aveda",
+  "Color Control",
+  "Colour Protection",
+  "Conditioner",
+  "Haircare",
+  "new-arrival",
+  "Silicone-Free",
+  "Unisex",
+  "Vegan"
+ ],
+ "vendor": "Aveda",
+ "productType": "Haircare",
+ "descriptionHtml": "<p>A silicone-free conditioner that helps colour-treated hair stay vibrant, soft and tangle-free – without the weight.</p><p>Aveda Color Control Conditioner 200ml is a unisex, plant-derived conditioner for colour-treated hair, made to fight colour fade and protect your shade wash after wash – for up to eight weeks, based on 24 washes. It conditions, detangles and helps seal the cuticle, leaving hair soft and silky without relying on silicones. Mineral magnets from rice and corn, bio-fermented arginine and sugar beet work alongside certified organic apricot seed oil, avocado oil, shea butter and coconut oil. It is 100% vegan and suits all hair types and textures that have been coloured, highlighted or chemically processed.</p><h2>Key Ingredients</h2><ul>\n<li>\n<strong>Mineral magnets from rice and corn:</strong> part of Aveda's colour-protecting technology.</li>\n<li>\n<strong>Bio-fermented arginine and sugar beet:</strong> plant-derived ingredients in the Color Control formula.</li>\n<li>\n<strong>Certified organic apricot seed oil:</strong> rich in omega-9 to help condition.</li>\n<li>\n<strong>Avocado oil, shea butter and coconut oil:</strong> nourishing plant oils and butters for softness.</li>\n</ul><h2>How to Use</h2><ul>\n<li>Use after Aveda Color Control Shampoo.</li>\n<li>Massage into wet hair from roots to ends.</li>\n<li>Rinse thoroughly.</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Aveda</li>\n<li>\n<strong>Product Name:</strong> Color Control Conditioner</li>\n<li>\n<strong>Product Type:</strong> Colour-protecting conditioner</li>\n<li>\n<strong>Volume:</strong> 200ml / 6.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Unisex</li>\n<li>\n<strong>Hair Type:</strong> Colour-treated hair of all types and textures</li>\n<li>\n<strong>Formula:</strong> 100% vegan, silicone-free</li>\n<li>\n<strong>Best For:</strong> Every wash after colouring, all year round</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Colour that lasts:</strong> helps protect your shade for up to eight weeks (based on 24 washes).</li>\n<li>\n<strong>Soft without silicones:</strong> silky, manageable hair without the weight.</li>\n<li>\n<strong>Detangles with ease:</strong> conditions and seals the cuticle for smoother hair.</li>\n<li>\n<strong>Vegan and plant-derived:</strong> Aveda's botanical approach in every bottle.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>Is it suitable for highlighted hair?</h3><p>Yes. It is made for colour-treated hair, including highlighted and chemically processed hair.</p><h3>Will it weigh down fine hair?</h3><p>It is silicone-free and designed to leave hair soft and silky without the weight of silicones, so it suits fine hair as well as thicker textures.</p><h3>Do I need the matching shampoo?</h3><p>Aveda recommends using it after Color Control Shampoo, massaged from roots to ends and rinsed, as part of its colour-care routine.</p>",
+ "seo": {
+  "title": "Aveda Color Control Conditioner 200ml",
+  "description": "Shop Aveda Color Control Conditioner 200ml, a vegan, silicone-free conditioner that protects hair colour and detangles. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18717091004756",
+   "name": "Title",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14598894420308",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59079403897172",
+    "title": "Default Title",
+    "price": "28.49",
+    "compareAtPrice": null,
+    "inventoryQuantity": 5,
+    "barcodes": {
+     "nodes": [
+      {
+       "value": "0018084037331"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60088409063764"
+    },
+    "media": {
+     "nodes": []
+    },
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76321273971028",
+    "alt": "Aveda Color Control Conditioner 200ml",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml.jpg?v=1797878022"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356440850772",
+    "alt": "Aveda Color Control Conditioner 200ml key ingredients card: apricot seed oil, avocado oil, shea butter, coconut oil and sugar beet",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml-scent-notes-card.jpg?v=1798014480"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356440883540",
+    "alt": "Aveda Color Control Conditioner 200ml with apricot, avocado, shea butter and coconut ingredients",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml-ingredients-explosion.jpg?v=1798014480"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356440916308",
+    "alt": "Why you'll love Aveda Color Control Conditioner 200ml, a vegan silicone-free conditioner for colour-treated hair",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml-why-you-will-love-it.jpg?v=1798014480"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356440949076",
+    "alt": "Close-up of the Aveda Color Control Conditioner 200ml bottle",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml-close-up.jpg?v=1798014480"
+    }
+   },
+   {
+    "id": "gid://shopify/MediaImage/76356440981844",
+    "alt": "Aveda Color Control Conditioner 200ml for colour-treated hair on a travertine pedestal with apricot and shea butter",
+    "status": "READY",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml-for-everyone-studio.jpg?v=1798014480"
+    }
+   }
+  ]
+ },
+ "metafields": {
+  "nodes": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Aveda Color Control Conditioner 200ml"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "string",
+    "value": "Shop Aveda Color Control Conditioner 200ml, a vegan, silicone-free conditioner that protects hair colour and detangles. Free UK delivery over £40."
+   },
+   {
+    "namespace": "judgeme",
+    "key": "badge",
+    "type": "string",
+    "value": "<div style='display:none' class='jdgm-prev-badge' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0'> <span class='jdgm-prev-badge__stars' data-score='0.00' tabindex='0' aria-label='0.00 stars' role='button'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> <span class='jdgm-prev-badge__text'> No reviews </span> </div>"
+   },
+   {
+    "namespace": "judgeme",
+    "key": "widget",
+    "type": "string",
+    "value": "<div class='jdgm-rev-widg' data-updated-at='2026-12-23T04:51:06Z' data-average-rating='0.00' data-number-of-reviews='0' data-number-of-questions='0' data-image-url='https://cdn.shopify.com/s/files/1/0839/6321/6212/files/aveda-color-control-conditioner-200ml.jpg?v=1797878022'> <style class='jdgm-temp-hiding-style'>.jdgm-rev-widg{ display: none }</style> <div class='jdgm-rev-widg__header'> <h2 class='jdgm-rev-widg__title'>Customer Reviews</h2>  <div class='jdgm-rev-widg__summary'> <div class='jdgm-rev-widg__summary-stars'> <span class='jdgm-rev-widg__summary-stars-img' aria-label='Average rating is 0.00 stars' role='img'> <span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span> </span> </div> <div class='jdgm-rev-widg__summary-text'>Be the first to write a review</div> </div> <a style='display: none' href='#' class='jdgm-write-rev-link' role='button'>Write a review</a> <div class='jdgm-histogram jdgm-temp-hidden'>  <div class='jdgm-histogram__row' data-rating='5' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 5 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='4' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 4 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='3' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 3 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='2' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 2 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row' data-rating='1' data-frequency='0' data-percentage='0'>  <div class='jdgm-histogram__star' role='button' aria-label=\"0% (0) reviews with 1 star rating\"  tabindex='0' ><span class='jdgm-star jdgm--on'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span><span class='jdgm-star jdgm--off'></span></div> <div class='jdgm-histogram__bar'> <div class='jdgm-histogram__bar-content' style='width: 0%;'> </div> </div> <div class='jdgm-histogram__percentage'>0%</div> <div class='jdgm-histogram__frequency'>(0)</div> </div>  <div class='jdgm-histogram__row jdgm-histogram__clear-filter' data-rating=null tabindex='0'></div> </div>     <div class='jdgm-rev-widg__sort-wrapper'></div> </div> <div class='jdgm-rev-widg__body'>  <div class='jdgm-rev-widg__reviews'></div> <div class='jdgm-paginate' data-per-page='5' data-url='https://api.judge.me/reviews/reviews_for_widget' style=\"display: none;\"></div>  </div> <div class='jdgm-rev-widg__paginate-spinner-wrapper'> <div class='jdgm-spinner'></div> </div> </div>"
+   },
+   {
+    "namespace": "shopify",
+    "key": "target-gender",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/140156961108\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "product-form",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959364436\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "suitable-for-hair-type",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186959855956\"]"
+   },
+   {
+    "namespace": "shopify",
+    "key": "conditioner-effect",
+    "type": "list.metaobject_reference",
+    "value": "[\"gid://shopify/Metaobject/186961559892\",\"gid://shopify/Metaobject/186961592660\"]"
+   },
+   {
+    "namespace": "mm-google-shopping",
+    "key": "google_product_category",
+    "type": "single_line_text_field",
+    "value": "543616"
+   }
+  ]
+ }
+}
