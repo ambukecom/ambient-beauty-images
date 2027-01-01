@@ -1,0 +1,94 @@
+{
+ "id": "gid://shopify/Product/16212410728788",
+ "title": "Sol de Janeiro Cheirosa '48 Perfume Mist 240ml",
+ "handle": "sol-de-janeiro-cheirosa-48-perfume-mist-240ml",
+ "status": "DRAFT",
+ "tags": [
+  "Bath & Body",
+  "Body Mist",
+  "Cheirosa 48",
+  "Fruity",
+  "Gourmand",
+  "new-arrival",
+  "Perfume Mist",
+  "Sol de Janeiro",
+  "Vegan",
+  "Women"
+ ],
+ "productType": "Bath & Body",
+ "vendor": "Sol de Janeiro",
+ "descriptionHtml": "<p>A juicy, tropical gourmand mist – guava nectar and coconut water melting into sunlit orchid and a soft vanilla cloud.</p><p>Sol de Janeiro Cheirosa '48 Perfume Mist 240ml is a women's all-over perfume mist in the brand's juicy gourmand scent. It opens like a glass of something tropical, with sweet guava nectar and cool coconut water, then brightens in the heart as sunlit orchid meets a twist of lemon and powdery orris. The dry-down turns soft and skin-close, with pink musk and a vanilla cloud that keeps the fruit cosy rather than sharp. Lighter than a perfume, it is made to be sprayed generously, and the 240ml bottle lasts through plenty of top-ups.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Guava Nectar, Coconut Water</li><li><strong>Heart:</strong> Sunlit Orchid, Lemon Twist, Wild Orris</li><li><strong>Base:</strong> Pink Musk, Vanilla Cloud</li></ul><h2>How to Use</h2><ul><li>Spritz all over the body, any time of day.</li><li>Top up whenever you want a fresh burst of scent.</li><li>For external use only. Flammable – keep away from heat and flames.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Sol de Janeiro</li><li><strong>Product Name:</strong> Cheirosa '48 Perfume Mist</li><li><strong>Product Type:</strong> Perfume mist</li><li><strong>Volume:</strong> 240ml / 8.1 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Fruity · Gourmand</li><li><strong>Formula:</strong> Vegan, cruelty-free</li><li><strong>Best For:</strong> Warm days, holidays and everyday wear</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Tropical in a spritz:</strong> guava and coconut water bring an instant holiday feeling.</li><li><strong>Sweet but soft:</strong> musk and vanilla round the fruit off so it never turns sugary.</li><li><strong>Spray-happy size:</strong> 240ml for generous, head-to-toe use.</li><li><strong>Vegan and cruelty-free:</strong> a feel-good formula to reach for every day.</li></ul><h2>Frequently Asked Questions</h2><h3>What does Cheirosa '48 smell like?</h3><p>Juicy and tropical: ripe guava and coconut water first, then bright orchid with a hint of lemon, settling into soft pink musk and vanilla.</p><h3>Is Cheirosa '48 a summer scent?</h3><p>It shines in warm weather and on holiday, but its creamy vanilla base makes it easy to wear all year.</p><h3>What can I layer it with?</h3><p>Its fruity-creamy character pairs well with a lightly scented or unscented body lotion, and with other Sol de Janeiro gourmand scents if you like a sweeter trail.</p>",
+ "seo": {
+  "title": "Sol de Janeiro Cheirosa '48 Perfume Mist 240ml | Guava",
+  "description": "Shop Sol de Janeiro Cheirosa '48 Perfume Mist 240ml, a juicy fruity gourmand of guava nectar, coconut water, orchid and vanilla. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18778020577620",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14713081463124",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59212077531476",
+    "title": "Default Title",
+    "price": "35.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "0810912035911"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60222039228756"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76529499439444",
+    "alt": "Sol de Janeiro Cheirosa '48 Perfume Mist 240ml",
+    "status": "READY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16163277832532",
+ "title": "Missguided Babe Dreams Eau de Parfum 80ml",
+ "handle": "missguided-babe-dreams-eau-de-parfum-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Missguided",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Missguided",
+ "descriptionHtml": "<p>A sweet, dreamy chypre – juicy red fruits and pink pepper over velvety rose and violet, resting on patchouli and vanilla.</p><p>Missguided Babe Dreams Eau de Parfum 80ml is a sweet chypre fragrance for women from the fashion brand's Babe collection, made for dreamy, feminine moments. It opens with sparkling bergamot, a pinch of pink pepper and a juicy red-fruit accord. The heart turns soft and romantic, with velvety rose framed by powdery orris and violet. It settles on a cushion of patchouli, rich amber and vanilla, which gives the chypre structure a warm, sweet finish that lives up to the 'dreams' in its name. As an eau de parfum, it gives good presence for an evening out.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Bergamot, Pink Pepper, Red Fruits</li><li><strong>Heart:</strong> Rose, Orris, Violet</li><li><strong>Base:</strong> Patchouli, Amber, Vanilla</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Missguided</li><li><strong>Product Name:</strong> Babe Dreams Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 80ml / 2.7 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Chypre · Floral · Sweet</li><li><strong>Best For:</strong> Date nights, evenings out and weekend plans – autumn and winter especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Powdery and pretty:</strong> orris and violet give the rose heart a soft, make-up-bag elegance.</li><li><strong>Sweet but grown-up:</strong> the patchouli-amber base keeps the sweetness polished rather than sugary.</li><li><strong>Statement bottle:</strong> the playful, can-inspired Babe bottle looks great on a dressing table.</li><li><strong>Affordable treat:</strong> a generous 80ml eau de parfum that makes an easy gift for a friend or sister.</li></ul><h2>Frequently Asked Questions</h2><h3>What does Babe Dreams smell like?</h3><p>Fruity and floral at first, with red fruits and a peppery sparkle, then powdery rose and violet, drying down to a warm, sweet patchouli-vanilla.</p><h3>Is Babe Dreams a chypre or a gourmand?</h3><p>Retailers describe it as a sweet chypre: the patchouli base gives it a chypre backbone, while the vanilla and amber add a softly sweet, almost gourmand warmth.</p><h3>Is it better for day or night?</h3><p>It works for both, but its powdery rose and warm base really come alive in the evening and in cooler months.</p>",
+ "seo": {
+  "title": "Missguided Babe Dreams Eau de Parfum 80ml – Women's Sweet Chypre",
+  "description": "Shop Missguided Babe Dreams 80ml Eau de Parfum for women. A sweet floral chypre with red fruits, rose, violet and vanilla. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726688358740",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14628920164692",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59117051511124",
+    "title": "Default Title",
+    "price": "28.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "5056528409998"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60126371676500"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76382834622804",
+    "alt": "Missguided Babe Dreams Eau de Parfum 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76382834655572",
+    "alt": "Missguided Babe Dreams Eau de Parfum 80ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76399454355796",
+    "alt": "Missguided Babe Dreams Eau de Parfum 80ml for women – scent notes card: bergamot, pink pepper, red fruits, rose, orris, violet, patchouli, amber and vanilla",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76399454388564",
+    "alt": "Missguided Babe Dreams Eau de Parfum 80ml bottle with red fruits, rose, violet, orris and vanilla bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76399454421332",
+    "alt": "Why you'll love Missguided Babe Dreams Eau de Parfum 80ml – a sweet, powdery rose chypre for date nights",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76399454454100",
+    "alt": "Missguided Babe Dreams Eau de Parfum 80ml for women on a pink marble pedestal with rose, violet and vanilla",
+    "status": "READY"
+   }
+  ]
+ }
+}

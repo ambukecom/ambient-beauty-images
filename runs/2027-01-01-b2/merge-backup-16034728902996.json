@@ -1,0 +1,112 @@
+{
+ "id": "gid://shopify/Product/16034728902996",
+ "title": "Salvatore Ferragamo Ferragamo Intense Leather Eau de Parfum 100ml",
+ "handle": "salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Men",
+  "Salvatore Ferragamo"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Salvatore Ferragamo",
+ "descriptionHtml": "<p>Mandarin and pink pepper over rich leather and oakmoss.</p>\n<p>Salvatore Ferragamo Ferragamo Intense Leather Eau de Parfum 100ml is a refined leather fragrance for men. Mandarin, pink pepper and clary sage open bright and spicy. Apple, lily of the valley and iris form a smooth, elegant heart, and leather, musk and oakmoss give a rich base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Mandarin, Pink Pepper, Clary Sage</li>\n<li>\n<strong>Heart:</strong> Apple, Lily of the Valley, Iris</li>\n<li>\n<strong>Base:</strong> Leather, Musk, Oakmoss</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Salvatore Ferragamo</li>\n<li>\n<strong>Product Name:</strong> Ferragamo Intense Leather</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Leather · Spicy</li>\n<li>\n<strong>Best For:</strong> Autumn, winter and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Spicy start:</strong> mandarin and pink pepper.</li>\n<li>\n<strong>Elegant heart:</strong> apple and iris.</li>\n<li>\n<strong>Rich finish:</strong> leather and oakmoss.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Intense Leather smell like?</h3><p>Mandarin, pink pepper and clary sage, then apple, lily of the valley and iris, over leather, musk and oakmoss.</p>\n<h3>Is it a men's fragrance?</h3><p>Yes. It is made for men.</p>\n<h3>Is the leather heavy?</h3><p>It is rich but refined, softened by iris and musk.</p>",
+ "seo": {
+  "title": "Salvatore Ferragamo Intense Leather EDP 100ml – Men's Leather",
+  "description": "Shop Salvatore Ferragamo Ferragamo Intense Leather 100ml Eau de Parfum. Mandarin and pink pepper over iris, leather and oakmoss. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18581073035604",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14223223226708",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58663499563348",
+    "title": "Default Title",
+    "price": "47.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8056860210853"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59668877082964"
+    },
+    "inventoryQuantity": 1,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75666838552916",
+    "alt": "Salvatore Ferragamo Ferragamo Intense Leather Eau de Parfum 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/75666838585684",
+    "alt": "Salvatore Ferragamo Ferragamo Intense Leather Eau de Parfum 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348404105556",
+    "alt": "Salvatore Ferragamo Intense Leather Eau de Parfum 100ml for men, scent notes card: mandarin, pink pepper and clary sage top, apple, lily of the valley and iris heart, leather, oakmoss and musk base",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348404138324",
+    "alt": "Ferragamo Intense Leather EDP bottle surrounded by mandarin, clary sage, apple, lily of the valley and iris",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348404171092",
+    "alt": "Why you'll love Salvatore Ferragamo Intense Leather EDP 100ml: a refined leather spicy men's fragrance for evenings",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348404203860",
+    "alt": "Salvatore Ferragamo Intense Leather Eau de Parfum 100ml on a leather pedestal, a leather fragrance for men",
+    "status": "READY"
+   }
+  ]
+ }
+}

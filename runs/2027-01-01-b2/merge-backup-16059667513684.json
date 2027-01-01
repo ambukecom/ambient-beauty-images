@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16059667513684",
+ "title": "Tommy Hilfiger Tommy New York Eau de Toilette 100ml",
+ "handle": "tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Men",
+  "new-arrival",
+  "Tommy Hilfiger"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Tommy Hilfiger",
+ "descriptionHtml": "<p>A fresh, spicy woody scent: lavender and sage, a buzz of cardamom and pink pepper, and dry cedar and vetiver.</p><p>Tommy Hilfiger Tommy New York Eau de Toilette 100ml is a woody aromatic fragrance for men, launched in 2025 as a tribute to the pace of New York. It opens crisp and clean with bergamot, lavender and herbal sage. The heart warms up with a lively spice blend of coriander, cardamom and pink pepper, deepened by resinous elemi and earthy patchouli, before it settles on a dry, modern base of cedarwood and vetiver that feels sharp and put-together.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Bergamot, Lavender, Sage</li>\n<li>\n<strong>Heart:</strong> Coriander, Cardamom, Pink Pepper, Elemi, Patchouli</li>\n<li>\n<strong>Base:</strong> Cedarwood, Vetiver</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Tommy Hilfiger</li>\n<li>\n<strong>Product Name:</strong> Tommy New York</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Woody · Aromatic · Spicy</li>\n<li>\n<strong>Best For:</strong> Work, city days and evenings; all year round</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Fresh with a kick:</strong> aromatic lavender and sage meet warm spices for a scent with real personality.</li>\n<li>\n<strong>Effortlessly smart:</strong> a clean woody finish that works with a suit as well as with jeans.</li>\n<li>\n<strong>Year-round wear:</strong> fresh enough for summer days, spicy enough for winter evenings.</li>\n<li>\n<strong>A new Tommy:</strong> a 2025 launch, paired with Tommy Girl New York – a great gift for couples.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Tommy New York smell like?</h3><p>Like a crisp morning in the city: fresh citrus and herbal lavender, a warm buzz of cardamom and pepper, and a dry, woody finish of cedar and vetiver.</p><h3>Is it like the original Tommy?</h3><p>It keeps Tommy's fresh, easy-going feel, but it is spicier and woodier than the classic 1995 Tommy, which is built around lavender, mint and apple.</p><h3>Is it suitable for the office?</h3><p>Yes. It is clean and well-mannered, with enough spice to stand out without overpowering a room.</p>",
+ "seo": {
+  "title": "Tommy Hilfiger Tommy New York Eau de Toilette 100ml – Men's Woody",
+  "description": "Shop Tommy Hilfiger Tommy New York 100ml Eau de Toilette for men. A woody aromatic with lavender, cardamom and cedar. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18609671864660",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14315850367316",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58768006021460",
+    "title": "Default Title",
+    "price": "29.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "7640496672140"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59774525342036"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75983534621012",
+    "alt": "Tommy Hilfiger Tommy New York Eau de Toilette 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/75983534653780",
+    "alt": "Tommy Hilfiger Tommy New York Eau de Toilette 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76250535199060",
+    "alt": "Tommy Hilfiger Tommy New York Eau de Toilette 100ml for men – scent notes card with bergamot, lavender, sage, cardamom, pink pepper, cedarwood and vetiver",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76250535231828",
+    "alt": "Tommy Hilfiger Tommy New York EDT 100ml surrounded by its key notes: lavender, sage, cardamom, pink pepper and cedarwood",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76250535264596",
+    "alt": "Why you'll love Tommy Hilfiger Tommy New York Eau de Toilette – a fresh, spicy woody men's fragrance for work and evenings",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76250535297364",
+    "alt": "Tommy Hilfiger Tommy New York 100ml men's woody aromatic fragrance on a black stone pedestal with cardamom and cedarwood",
+    "status": "READY"
+   }
+  ]
+ }
+}

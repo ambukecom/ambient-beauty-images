@@ -1,0 +1,88 @@
+{
+ "id": "gid://shopify/Product/15497480962388",
+ "title": "Jimmy Choo Fever Eau de Parfum 60ml",
+ "handle": "jimmy-choo-fever-eau-de-parfum-60ml-women",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Jimmy Choo",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Jimmy Choo",
+ "descriptionHtml": "<p>Juicy plum and litchi over vanilla orchid, coffee and hazelnut.</p>\n<p>Jimmy Choo Fever Eau de Parfum 60ml is a glamorous amber gourmand for women. Plum, litchi and grapefruit open juicy and sparkling. Heliotrope, vanilla orchid, jasmine and orange blossom form a creamy, powdery floral heart, and tonka bean, vanilla, benzoin, coffee, hazelnut and sandalwood give a rich, roasted, sweet base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Plum, Litchi, Grapefruit</li>\n<li>\n<strong>Heart:</strong> Heliotrope, Vanilla Orchid, Jasmine, Orange Blossom</li>\n<li>\n<strong>Base:</strong> Tonka Bean, Vanilla, Benzoin, Coffee, Hazelnut, Sandalwood</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Jimmy Choo</li>\n<li>\n<strong>Product Name:</strong> Fever</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 60ml / 2.0 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Amber · Gourmand · Fruity</li>\n<li>\n<strong>Best For:</strong> Autumn, winter and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Juicy start:</strong> plum and litchi.</li>\n<li>\n<strong>Sensual heart:</strong> vanilla orchid and jasmine.</li>\n<li>\n<strong>Indulgent finish:</strong> coffee, hazelnut and tonka.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Fever smell like?</h3><p>Plum, litchi and grapefruit, then heliotrope, vanilla orchid, jasmine and orange blossom, over tonka, vanilla, benzoin, coffee, hazelnut and sandalwood.</p>\n<h3>Is it a night-out scent?</h3><p>Yes. It is made for date nights, parties and dinners.</p>\n<h3>Is it very sweet?</h3><p>It is rich and gourmand, with coffee and hazelnut adding a roasted edge to the sweetness.</p>",
+ "seo": {
+  "title": "Jimmy Choo Fever Eau de Parfum 60ml – Women's Amber Gourmand",
+  "description": "Shop Jimmy Choo Fever 60ml Eau de Parfum for women. An amber gourmand with plum, litchi, vanilla orchid, coffee and tonka bean. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17936382034260",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11990637871444",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56062372643156",
+    "title": "Default Title",
+    "price": "39.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56950750478676"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70492760342868",
+    "alt": "Jimmy Choo Fever Eau de Parfum 60ml For Women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70492760277332",
+    "alt": "Jimmy Choo Fever Eau de Parfum 60ml For Women",
+    "status": "READY"
+   }
+  ]
+ }
+}

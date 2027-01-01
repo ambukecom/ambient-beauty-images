@@ -1,0 +1,85 @@
+{
+ "id": "gid://shopify/Product/15484585902420",
+ "title": "Versace Versense Eau de Toilette 100ml",
+ "handle": "versace-versense-eau-de-toilette-100ml-women",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Versace",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Versace",
+ "descriptionHtml": "<p>Mediterranean citrus and fig over jasmine and sandalwood.</p>\n<p>Versace Versense Eau de Toilette 100ml is a fresh floral woody fragrance for women. Bergamot, citruses, green mandarin, fig and pear open bright and juicy. Cardamom, lily, jasmine and narcissus form a graceful floral heart with a hint of spice, and Virginia cedar, musk, olive tree and sandalwood give a soft, warm base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Bergamot, Citruses, Green Mandarin, Fig, Pear</li>\n<li>\n<strong>Heart:</strong> Cardamom, Lily, Jasmine, Narcissus</li>\n<li>\n<strong>Base:</strong> Virginia Cedar, Musk, Olive Tree, Sandalwood</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Versace</li>\n<li>\n<strong>Product Name:</strong> Versense</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Woody · Fresh</li>\n<li>\n<strong>Best For:</strong> Spring, summer and daytime</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Nature-inspired:</strong> serene, Mediterranean freshness.</li>\n<li>\n<strong>Light and airy:</strong> an easy Eau de Toilette.</li>\n<li>\n<strong>Timeless:</strong> elegant without trying too hard.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Versense smell like?</h3><p>Bergamot, citrus, green mandarin, fig and pear, then cardamom, lily, jasmine and narcissus, over cedar, musk, olive tree and sandalwood.</p>\n<h3>Is it a light scent?</h3><p>Yes. As an Eau de Toilette it is fresh and airy, ideal for daytime.</p>\n<h3>Is it good for the office?</h3><p>Yes. It is clean and understated.</p>",
+ "seo": {
+  "title": "Versace Versense Eau de Toilette 100ml – Women's Floral Woody",
+  "description": "Shop Versace Versense 100ml Eau de Toilette for women. A fresh floral woody scent with bergamot, fig, jasmine and sandalwood. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17920179929428",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11917465715028",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/55994264060244",
+    "title": "Default Title",
+    "price": "65.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56874189848916"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "Brand New"
+      },
+      {
+       "key": "gender",
+       "value": "Women"
+      },
+      {
+       "key": "size_type",
+       "value": "Regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70325458698580",
+    "alt": "Versace Versense Eau de Toilette 100ml For Women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70325458731348",
+    "alt": "Versace Versense Eau de Toilette 100ml For Women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70325458633044",
+    "alt": "Versace Versense Eau de Toilette 100ml For Women",
+    "status": "READY"
+   }
+  ]
+ }
+}

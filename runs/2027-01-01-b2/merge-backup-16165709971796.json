@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16165709971796",
+ "title": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml",
+ "handle": "zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "new-arrival",
+  "Women",
+  "Zadig & Voltaire"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Zadig & Voltaire",
+ "descriptionHtml": "<p>A limited-edition musky floral – juicy cherry and pink pepper, a powdery violet and chestnut heart, and a soft sandalwood-musk finish.</p><p>Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml is a limited-edition women's fragrance from 2024, a flanker to the original This Is Her! built around the idea of self-liberation. It opens bright and fruity with cherry, mandarin and a spark of pink pepper. The heart turns softer and more intimate, with powdery violet, neroli and a gourmand touch of chestnut. It settles into a warm, smooth base of sandalwood, benzoin and musk, with a creamy, lipstick-like feel. As an eau de parfum, it wears with a close, sensual depth.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Cherry, Mandarin, Pink Pepper</li><li><strong>Heart:</strong> Chestnut, Neroli, Violet</li><li><strong>Base:</strong> Sandalwood, Benzoin, Musk</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Zadig & Voltaire</li><li><strong>Product Name:</strong> This Is Her! Unchained Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 50ml / 1.7 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Floral · Musky · Fruity</li><li><strong>Best For:</strong> Evenings, nights out and cosy days – autumn and winter especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>A limited edition:</strong> a special edition of This Is Her! – one to grab while it is available.</li><li><strong>Fruity meets powdery:</strong> cherry and mandarin give it a playful start before the violet and musk turn it soft and intimate.</li><li><strong>Statement bottle:</strong> a clear flacon wrapped in metallic chains with a metallic pink cap, showing off the pink juice.</li><li><strong>Lighter on the planet:</strong> the bottle uses 15% recycled glass and is lighter than the previous 50ml bottle.</li></ul><h2>Frequently Asked Questions</h2><h3>What does This Is Her! Unchained smell like?</h3><p>Fruity and lively at first with cherry and pink pepper, then powdery violet and chestnut, finishing warm and musky with sandalwood and benzoin.</p><h3>How is it different from the original This Is Her!?</h3><p>Unchained keeps the warm, sensual style of This Is Her! but adds a juicy cherry opening and a powdery violet heart for a softer, musky-floral character.</p><h3>Is Unchained a limited edition?</h3><p>Yes. It was launched in 2024 as a limited edition of This Is Her!, so availability may be limited.</p>",
+ "seo": {
+  "title": "Zadig & Voltaire This Is Her! Unchained EDP 50ml – Women's",
+  "description": "Shop Zadig & Voltaire This Is Her! Unchained 50ml Eau de Parfum for women. A musky floral with cherry, violet and sandalwood. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729570140500",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14640192782676",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59130505789780",
+    "title": "Default Title",
+    "price": "38.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3423222106768"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139965907284"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76403094683988",
+    "alt": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76486863126868",
+    "alt": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76479629853012",
+    "alt": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml scent notes card: cherry, mandarin and pink pepper top notes, chestnut, neroli and violet heart, sandalwood, benzoin and musk base",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76479629885780",
+    "alt": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml bottle with cherries, mandarins, chestnuts, neroli and violets bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76479629918548",
+    "alt": "Why you'll love Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml: a limited edition, a fruity-powdery scent, a chain-wrapped statement bottle and 15% recycled glass",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76479629951316",
+    "alt": "Zadig & Voltaire This Is Her! Unchained Eau de Parfum 50ml for women on a white marble pedestal in a studio with cherries, violets and chestnuts",
+    "status": "READY"
+   }
+  ]
+ }
+}

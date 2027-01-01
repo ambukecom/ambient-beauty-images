@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16162858565972",
+ "title": "Kate Spade Chérie Eau de Parfum 60ml",
+ "handle": "kate-spade-cherie-eau-de-parfum-60ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Kate Spade",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Kate Spade",
+ "descriptionHtml": "<p>A joyful, tangy-sweet floral – redcurrant and raspberry over sweet pea and jasmine, finished with cosy white musks.</p><p>Kate Spade Chérie Eau de Parfum 60ml is a playful women's fragrance inspired by enchanting adventure, mixing New York energy with Parisian romance – chérie means 'sweetheart' in French. It opens with a tangy burst of redcurrant, raspberry and mandarin. The heart is a bouquet of sweet pea, jasmine sambac and rose, soft and romantic. It settles on white woods, Ambrofix and musk, leaving a warm, optimistic trail that lingers close to the skin. As an eau de parfum, it has the depth to carry from morning into the evening.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Redcurrant, Raspberry, Mandarin</li><li><strong>Heart:</strong> Sweet Pea, Jasmine Sambac, Rose</li><li><strong>Base:</strong> White Woods, Ambrofix, Musk</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Kate Spade</li><li><strong>Product Name:</strong> Chérie Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 60ml / 2 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Floral · Fruity · Musky</li><li><strong>Best For:</strong> Everyday wear, dates and celebrations – spring and summer especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Fun and romantic:</strong> a fruity-floral that feels cheerful and flirty without being too sugary.</li><li><strong>Cosy finish:</strong> white woods and musk give the bright fruit a soft, comforting landing.</li><li><strong>Pop-art bottle:</strong> a bold, colourful bottle in hot pink and red with Kate Spade's signature stripes.</li><li><strong>A sweet gift:</strong> the name and the playful bottle make it a lovely present for a friend, partner or daughter.</li></ul><h2>Frequently Asked Questions</h2><h3>What does Chérie mean?</h3><p>Chérie is French for 'sweetheart' or 'dearest' – the fragrance blends New York spirit with a romantic Parisian feel.</p><h3>Is Chérie very sweet?</h3><p>It is fruity and bright, but the tangy redcurrant and the floral heart keep it fresh, and the musky woods stop it from feeling sugary.</p><h3>Which size is this?</h3><p>This is the 60ml (2 fl oz) Eau de Parfum spray – a mid-size bottle that is easy to keep on the dressing table.</p>",
+ "seo": {
+  "title": "Kate Spade Chérie Eau de Parfum 60ml – Women's Fruity Floral",
+  "description": "Shop Kate Spade Chérie 60ml Eau de Parfum for women. A joyful fruity floral with redcurrant, sweet pea, jasmine and musk. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726203294036",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627589882196",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59114616389972",
+    "title": "Default Title",
+    "price": "30.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3386460136341"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60123885896020"
+    },
+    "inventoryQuantity": 4,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76377076662612",
+    "alt": "Kate Spade Chérie Eau de Parfum 60ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76377076695380",
+    "alt": "Kate Spade Chérie Eau de Parfum 60ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76405310226772",
+    "alt": "Kate Spade Chérie Eau de Parfum 60ml women's fragrance scent notes: redcurrant, raspberry, mandarin, sweet pea, jasmine sambac, rose, white woods and musk",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76405310259540",
+    "alt": "Kate Spade Chérie 60ml perfume bottle with redcurrants, mandarin, sweet pea, jasmine and rose bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76405310292308",
+    "alt": "Why you'll love Kate Spade Chérie Eau de Parfum: a fun, romantic fruity floral for her with a cosy musky finish",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76405310325076",
+    "alt": "Kate Spade Chérie Eau de Parfum 60ml for women on a white marble pedestal with redcurrants, sweet pea and rose",
+    "status": "READY"
+   }
+  ]
+ }
+}

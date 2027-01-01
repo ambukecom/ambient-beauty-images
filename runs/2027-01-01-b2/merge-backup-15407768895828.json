@@ -1,0 +1,98 @@
+{
+ "id": "gid://shopify/Product/15407768895828",
+ "title": "Police To Be Tattooart for Man Eau de Toilette 125ml",
+ "handle": "police-to-be-tattooart-men-edt-125ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Men",
+  "Police"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Police",
+ "descriptionHtml": "<p>Black currant and cardamom over a warm tonka and amberwood base.</p>\n<p>Police To Be Tattooart for Man Eau de Toilette 125ml is a modern aromatic woody fragrance for men with fresh spice and warm amber depth. Black currant, lemon verbena and cardamom open fruity, crisp and lightly spicy. Lavender and clary sage form a clean aromatic heart, and tonka bean, ambroxan and amberwood give a smooth woody-amber dry-down with creamy sweetness.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Black Currant, Lemon Verbena, Cardamom</li>\n<li>\n<strong>Heart:</strong> Lavender, Clary Sage</li>\n<li>\n<strong>Base:</strong> Tonka Bean, Ambroxan, Amberwood</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Police</li>\n<li>\n<strong>Product Name:</strong> To Be Tattooart for Man</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 125ml / 4.2 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Aromatic · Woody · Amber</li>\n<li>\n<strong>Best For:</strong> All seasons, daily wear and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Versatile:</strong> fresh enough for the day, warm enough for evenings.</li>\n<li>\n<strong>Modern masculine:</strong> clean aromatics with a smooth amber finish.</li>\n<li>\n<strong>Big bottle:</strong> 125ml for regular wear.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does To Be Tattooart for Man smell like?</h3><p>Fruity black currant and citrus-herbal freshness with cardamom, then clean lavender, finishing warm, woody and slightly sweet.</p>\n<h3>Is this the men's or women's Tattooart?</h3><p>This is the men's version, an aromatic woody Eau de Toilette.</p>\n<h3>When can I wear it?</h3><p>All year, for daily wear, evenings and casual outings.</p>",
+ "seo": {
+  "title": "Police To Be Tattooart for Man EDT 125ml – Men's Aromatic Woody",
+  "description": "Shop Police To Be Tattooart for Man 125ml EDT. An aromatic woody scent with black currant, cardamom, lavender and tonka. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17831809450324",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11692343132500",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/55752694432084",
+    "title": "Default Title",
+    "price": "20.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56608309281108"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/69798365823316",
+    "alt": "Police To Be Tattooart Eau de Toilette 125ml For Men",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/69798365856084",
+    "alt": "Police To Be Tattooart Eau de Toilette 125ml For Men",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/69798365757780",
+    "alt": "Police To Be Tattooart Eau de Toilette 125ml For Men",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/69798365790548",
+    "alt": "Police To Be Tattooart Eau de Toilette 125ml For Men",
+    "status": "READY"
+   }
+  ]
+ }
+}

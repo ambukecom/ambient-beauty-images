@@ -1,0 +1,112 @@
+{
+ "id": "gid://shopify/Product/16035867230548",
+ "title": "Tommy Hilfiger Tommy Forever Eau de Toilette 100ml",
+ "handle": "tommy-hilfiger-tommy-forever-eau-de-toilette-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Men",
+  "Tommy Hilfiger"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Tommy Hilfiger",
+ "descriptionHtml": "<p>Lemon and ginger over lavender and sage, with clean woods and musk.</p>\n<p>Tommy Hilfiger Tommy Forever Eau de Toilette 100ml is a modern tribute to the original Tommy for men. Lemon, black pepper and ginger open zesty and lively. Lavender, cinnamon and sage form a classic aromatic heart, and patchouli, woods and musk give a clean, woody base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Lemon, Black Pepper, Ginger</li>\n<li>\n<strong>Heart:</strong> Lavender, Cinnamon, Sage</li>\n<li>\n<strong>Base:</strong> Patchouli, Woods, Musk</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Tommy Hilfiger</li>\n<li>\n<strong>Product Name:</strong> Tommy Forever</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Aromatic · Fougère</li>\n<li>\n<strong>Best For:</strong> All seasons, day and evening</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Zesty start:</strong> lemon, black pepper and ginger.</li>\n<li>\n<strong>Aromatic heart:</strong> lavender, cinnamon and sage.</li>\n<li>\n<strong>Clean finish:</strong> patchouli, woods and musk.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Tommy Forever smell like?</h3><p>Lemon, black pepper and ginger, then lavender, cinnamon and sage, over patchouli, woods and musk.</p>\n<h3>Is it a men's fragrance?</h3><p>Yes. It is made for men.</p>\n<h3>When can I wear it?</h3><p>All year, day or evening.</p>",
+ "seo": {
+  "title": "Tommy Hilfiger Tommy Forever EDT 100ml – Men's Aromatic",
+  "description": "Shop Tommy Hilfiger Tommy Forever 100ml Eau de Toilette for men. An aromatic fougère scent with lemon, black pepper and ginger. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18582309142868",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14227286851924",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58667698782548",
+    "title": "Default Title",
+    "price": "37.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "7640496671976"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59673088196948"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75709105963348",
+    "alt": "Tommy Hilfiger Tommy Forever Eau de Toilette 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/75709105996116",
+    "alt": "Tommy Hilfiger Tommy Forever Eau de Toilette 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348101263700",
+    "alt": "Tommy Hilfiger Tommy Forever Eau de Toilette 100ml for men, scent notes card: lemon, black pepper and ginger top, lavender, cinnamon and sage heart, patchouli, woods and musk base",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348101296468",
+    "alt": "Tommy Forever Eau de Toilette bottle surrounded by lemon, black pepper, ginger, lavender, cinnamon and sage ingredients",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348101329236",
+    "alt": "Why you'll love Tommy Hilfiger Tommy Forever EDT 100ml: an aromatic fougère men's fragrance for every season",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76348101362004",
+    "alt": "Tommy Hilfiger Tommy Forever Eau de Toilette 100ml on a black stone pedestal, an aromatic fragrance for men",
+    "status": "READY"
+   }
+  ]
+ }
+}

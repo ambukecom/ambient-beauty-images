@@ -1,0 +1,92 @@
+{
+ "id": "gid://shopify/Product/15393659257172",
+ "title": "Issey Miyake A Drop d'Issey Essentielle Eau de Parfum 50ml",
+ "handle": "issey-miyake-a-drop-dissey-essentielle-edp-50ml-women",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Issey Miyake",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Issey Miyake",
+ "descriptionHtml": "<p>Green leaves and lilac with a soft, watery calm.</p>\n<p>Issey Miyake A Drop d'Issey Essentielle Eau de Parfum 50ml is a fresh, minimalist, nature-inspired fragrance for women. Green leaves open crisp and clean. Aquatic notes and lilac form a light, watery floral heart, and magnolia and musk give a soft, gently warm base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Green Leaves</li>\n<li>\n<strong>Heart:</strong> Aquatic Notes, Lilac</li>\n<li>\n<strong>Base:</strong> Magnolia, Musk</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Issey Miyake</li>\n<li>\n<strong>Product Name:</strong> A Drop d'Issey Essentielle</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 50ml / 1.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Green · Aquatic · Floral</li>\n<li>\n<strong>Best For:</strong> Spring, summer and daytime</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Pure and minimal:</strong> a clean, natural scent.</li>\n<li>\n<strong>Calm and airy:</strong> light enough for the office.</li>\n<li>\n<strong>Skin-close finish:</strong> stays soft rather than loud.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Essentielle smell like?</h3><p>Green leaves, then aquatic notes and lilac, over magnolia and musk.</p>\n<h3>Is it suitable for the office?</h3><p>Yes. It is light, clean and calm.</p>\n<h3>When should I wear it?</h3><p>Warm days and daytime.</p>",
+ "seo": {
+  "title": "Issey Miyake A Drop d'Issey Essentielle EDP 50ml – Women's Green",
+  "description": "Shop Issey Miyake A Drop d'Issey Essentielle 50ml Eau de Parfum for women. A green aquatic floral with lilac, magnolia and musk. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17814344991060",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11549196845396",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/55669969224020",
+    "title": "Default Title",
+    "price": "25.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3423222010119"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56519119208788"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/69572693229908",
+    "alt": "Issey Miyake A Drop d'Issey Essentielle Eau de Parfum Bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/69572689428820",
+    "alt": "Issey Miyake A Drop d'Issey Essentielle Eau de Parfum Bottle",
+    "status": "READY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,92 @@
+{
+ "id": "gid://shopify/Product/15490266136916",
+ "title": "Lancôme Idôle Power L'Eau de Parfum Intense 100ml",
+ "handle": "lancome-idole-power-leau-de-parfum-intense-100ml-women",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Lancôme",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Lancôme",
+ "descriptionHtml": "<p>Crisp apple, May rose and creamy sandalwood.</p>\n<p>Lancôme Idôle Power L'Eau de Parfum Intense 100ml is a floral fruity fragrance for women. Apple opens crisp and juicy. May rose forms a velvety heart, and sandalwood gives a creamy, warm finish.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Apple</li>\n<li>\n<strong>Heart:</strong> May Rose</li>\n<li>\n<strong>Base:</strong> Sandalwood</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Lancôme</li>\n<li>\n<strong>Product Name:</strong> Idôle Power</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum Intense</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Fruity · Woody</li>\n<li>\n<strong>Best For:</strong> All year, day to evening</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Crisp start:</strong> apple.</li>\n<li>\n<strong>Rose heart:</strong> May rose.</li>\n<li>\n<strong>Creamy finish:</strong> sandalwood.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Idôle Power smell like?</h3><p>Apple, then May rose, over sandalwood.</p>\n<h3>Who is it for?</h3><p>It is a women's fragrance.</p>\n<h3>When should I wear it?</h3><p>Work, dinners and special occasions, all year.</p>",
+ "seo": {
+  "title": "Lancôme Idôle Power EDP Intense 100ml – Women's Floral Fruity",
+  "description": "Shop Lancôme Idôle Power L'Eau de Parfum Intense 100ml for women. Crisp apple, velvety May rose and creamy sandalwood. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17927304282452",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11948538921300",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56025507561812",
+    "title": "Default Title",
+    "price": "91.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3614274299229"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56908530123092"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70416766468436",
+    "alt": "Lancôme Idôle Power LEau de Parfum Bottle Intense",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70416792125780",
+    "alt": "Lancôme Idôle Power LEau de Parfum Bottle Intense",
+    "status": "READY"
+   }
+  ]
+ }
+}

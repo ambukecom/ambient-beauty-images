@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16139793039700",
+ "title": "Givenchy Irresistible Rose Velvet Eau de Parfum 80ml",
+ "handle": "givenchy-irresistible-rose-velvet-eau-de-parfum-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Givenchy",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Givenchy",
+ "descriptionHtml": "<p>A plush, powdery rose with a chypre edge – rose water and iris softened over warm white patchouli.</p><p>Givenchy Irresistible Rose Velvet Eau de Parfum 80ml is a floral chypre for women from the Irresistible collection, introduced in the UK in 2023. It opens with the green, slightly tart freshness of blackcurrant bud, lifted by pink pepper and neroli. The heart is all rose: rose and rose water are given a powdery texture by iris, which is where the velvet of the name comes from – a rose that feels soft and smooth rather than dewy. As it dries down, white patchouli and gentle woods wrap the rose in a warm, musky finish that stays close and elegant.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Blackcurrant Bud, Pink Pepper, Neroli</li>\n<li>\n<strong>Heart:</strong> Rose, Rose Water, Iris</li>\n<li>\n<strong>Base:</strong> White Patchouli, Woody Notes</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Givenchy</li>\n<li>\n<strong>Product Name:</strong> Irresistible Rose Velvet</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 80ml / 2.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Chypre · Musky</li>\n<li>\n<strong>Best For:</strong> Evenings, special occasions and gifting, autumn and winter</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Rose with texture:</strong> iris turns a fresh rose into something soft, powdery and grown-up.</li>\n<li>\n<strong>A little more depth:</strong> the patchouli base gives it a warmer, more evening-ready character than the classic Irresistible.</li>\n<li>\n<strong>Dressing-table worthy:</strong> a powder-pink lacquered bottle in a nude-pink box framed in rose metal.</li>\n<li>\n<strong>An easy gift:</strong> a refined rose that suits anyone who loves feminine florals with polish.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Irresistible Rose Velvet smell like?</h3><p>Like rose petals dusted with powder – a fresh, fruity blackcurrant start, a soft rose and iris heart, then a warm, musky patchouli finish.</p><h3>Is it more of a day or evening scent?</h3><p>It works for both, but its velvety rose and patchouli base feel especially at home in the evening and in the cooler months.</p><h3>How does it compare to the original Irresistible?</h3><p>It keeps the collection's rose signature, but iris and white patchouli make it softer, more powdery and a little deeper than the fresh, bright original.</p>",
+ "seo": {
+  "title": "Givenchy Irresistible Rose Velvet EDP 80ml – Women's Floral",
+  "description": "Shop Givenchy Irresistible Rose Velvet 80ml Eau de Parfum for women. A floral chypre of rose, iris and white patchouli. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18700105384276",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14546823446868",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59023676604756",
+    "title": "Default Title",
+    "price": "56.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3274872447561"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60032036962644"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76246100148564",
+    "alt": "Givenchy Irresistible Rose Velvet Eau de Parfum 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76246100181332",
+    "alt": "Givenchy Irresistible Rose Velvet Eau de Parfum 80ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319780143444",
+    "alt": "Givenchy Irresistible Rose Velvet Eau de Parfum 80ml for women – scent notes card: blackcurrant, pink pepper, neroli, rose, iris, white patchouli and woods",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319780176212",
+    "alt": "Givenchy Irresistible Rose Velvet Eau de Parfum 80ml bottle with exploding rose buds, iris, pink pepper and blackcurrant ingredients",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319780208980",
+    "alt": "Why you'll love Givenchy Irresistible Rose Velvet Eau de Parfum 80ml – powdery iris rose, warm patchouli base and powder-pink lacquered bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319780241748",
+    "alt": "Givenchy Irresistible Rose Velvet Eau de Parfum 80ml women's perfume on a pink travertine pedestal with rose buds and iris",
+    "status": "READY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16138962862420",
+ "title": "Escada Bali Paradise Eau de Toilette 100ml",
+ "handle": "escada-bali-paradise-eau-de-toilette-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Escada",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Escada",
+ "descriptionHtml": "<p>A tropical holiday in a bottle – juicy dragon fruit, exotic bird of paradise flower and creamy sandalwood.</p><p>Escada Bali Paradise Eau de Toilette 100ml is a limited-edition fruity floral for women from Escada's series of colourful summer escapes, created by perfumer Nathalie Lorson. It opens with a vivid, juicy dragon fruit accord, then blooms into the exotic floral heart of a bird of paradise flower accord. Smooth, creamy sandalwood warms the dry-down and keeps the brightness soft on the skin. As the name suggests, it is inspired by Bali: the scent and the orange sunset-gradient bottle with its bold red Escada monogram both evoke a tropical island sunset.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Dragon Fruit Accord</li>\n<li>\n<strong>Heart:</strong> Bird of Paradise Flower Accord</li>\n<li>\n<strong>Base:</strong> Sandalwood</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Escada</li>\n<li>\n<strong>Product Name:</strong> Bali Paradise</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Fruity · Floral</li>\n<li>\n<strong>Best For:</strong> Holidays, sunny days and summer weekends, spring and summer</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>Instant holiday mood:</strong> bright tropical fruit and flowers that feel like sunshine.</li>\n<li>\n<strong>Collectable limited edition:</strong> part of Escada's much-loved series of summer limited editions.</li>\n<li>\n<strong>Sunset-inspired bottle:</strong> radiant orange gradients and a red Escada monogram that brighten any shelf.</li>\n<li>\n<strong>Light and wearable:</strong> a fresh Eau de Toilette that is easy to wear all day in warm weather.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Bali Paradise smell like?</h3><p>Like a tropical fruit cocktail on a beach at sunset – juicy and exotic at first, then floral, finishing soft and creamy with sandalwood.</p><h3>Is Escada Bali Paradise a limited edition?</h3><p>Yes. It is one of Escada's limited-edition summer fragrances, so it is only available while stocks last.</p><h3>Is it good for summer?</h3><p>Very much so. Its juicy fruit and bright florals are made for holidays, hot days and sunny weekends.</p>",
+ "seo": {
+  "title": "Escada Bali Paradise Eau de Toilette 100ml – Women's Fruity",
+  "description": "Shop Escada Bali Paradise 100ml Eau de Toilette for women. A limited-edition fruity floral with dragon fruit, bird of paradise flower and sandalwood."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18699185258836",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14543269626196",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59020273058132",
+    "title": "Default Title",
+    "price": "31.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3616305187932"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60028438249812"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76238494040404",
+    "alt": "Escada Bali Paradise Eau de Toilette 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76238494073172",
+    "alt": "Escada Bali Paradise Eau de Toilette 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76255962366292",
+    "alt": "Escada Bali Paradise Eau de Toilette 100ml for women – scent notes card with dragon fruit, exotic flowers and sandalwood",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76255962399060",
+    "alt": "Escada Bali Paradise 100ml limited-edition perfume bottle with dragon fruit and pink tropical flowers bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76255962431828",
+    "alt": "Why you'll love Escada Bali Paradise Eau de Toilette 100ml – a juicy tropical fruity floral summer perfume for women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76255962464596",
+    "alt": "Escada Bali Paradise Eau de Toilette 100ml women's perfume on a travertine pedestal with dragon fruit and hibiscus",
+    "status": "READY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "gid://shopify/Product/16165655544148",
+ "title": "Nina Ricci Nina Fleur Eau de Toilette 80ml",
+ "handle": "nina-ricci-nina-fleur-eau-de-toilette-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "new-arrival",
+  "Nina Ricci",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Nina Ricci",
+ "descriptionHtml": "<p>A bright, blooming twist on Nina – crisp green apple and lemon, a sunny heart of orange blossom and neroli, and soft cedar musk.</p><p>Nina Ricci Nina Fleur Eau de Toilette 80ml is a fresh fruity floral for women, launched in 2022 by perfumer Olivier Cresp as a floral sister to the original Nina. It opens with juicy Granny Smith apple and a zesty lemon – Nina Ricci uses an upcycled lemon, made from fruit the food industry would otherwise discard. The heart blooms with orange blossom and neroli, giving it the bright, flowering character its name promises. It settles on cedar and white musk for a clean, gentle finish. The formula is vegan and made with 92% ingredients of natural origin.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Granny Smith Apple, Lemon</li><li><strong>Heart:</strong> Orange Blossom, Neroli</li><li><strong>Base:</strong> Cedar, White Musk</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Nina Ricci</li><li><strong>Product Name:</strong> Nina Fleur Eau de Toilette</li><li><strong>Concentration:</strong> Eau de Toilette (EDT)</li><li><strong>Volume:</strong> 80ml / 2.7 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Fruity · Floral · Citrus</li><li><strong>Best For:</strong> Spring and summer daytime, weekends and casual outings</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Nina in bloom:</strong> the playful apple spirit of Nina, made fresher and more floral.</li><li><strong>Clean and vegan:</strong> a vegan formula with 92% natural-origin ingredients and an upcycled lemon.</li><li><strong>Pretty floral bottle:</strong> the apple flacon dressed in a two-toned pink floral print inspired by Nina Ricci fashion.</li><li><strong>Easy everyday wear:</strong> a light, cheerful eau de toilette that suits warm days and casual plans.</li></ul><h2>Frequently Asked Questions</h2><h3>How is Nina Fleur different from the original Nina?</h3><p>Nina is sweeter, built around toffee apple and gardenia. Nina Fleur is fresher and more floral, pairing crisp green apple and lemon with orange blossom and neroli.</p><h3>Is Nina Fleur vegan?</h3><p>Yes. Nina Ricci describes Nina Fleur as a vegan eau de toilette made with 92% ingredients of natural origin.</p><h3>What does Nina Fleur smell like?</h3><p>Crisp and sunny: green apple and lemon up top, a bright orange blossom and neroli heart, and a soft cedar and white musk finish.</p>",
+ "seo": {
+  "title": "Nina Ricci Nina Fleur Eau de Toilette 80ml – Women's Fruity",
+  "description": "Shop Nina Ricci Nina Fleur 80ml Eau de Toilette for women. A fresh fruity floral with green apple, orange blossom and white musk. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729500770644",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14639799271764",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59129921306964",
+    "title": "Default Title",
+    "price": "46.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3137370357339"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139381031252"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76409053872468",
+    "alt": "Nina Ricci Nina Fleur Eau de Toilette 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76409053905236",
+    "alt": "Nina Ricci Nina Fleur Eau de Toilette 80ml with box",
+    "status": "READY"
+   }
+  ]
+ }
+}

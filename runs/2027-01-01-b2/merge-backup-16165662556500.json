@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16165662556500",
+ "title": "Pepe Jeans Addictive For Her Eau de Parfum 80ml",
+ "handle": "pepe-jeans-addictive-for-her-eau-de-parfum-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "new-arrival",
+  "Pepe Jeans",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Pepe Jeans",
+ "descriptionHtml": "<p>A creamy, fruity floral – juicy pear and mango, a heart of orange blossom and gardenia, and a soft milky-musk finish.</p><p>Pepe Jeans Addictive For Her Eau de Parfum 80ml is a modern women's fragrance from the cocktail-inspired Addictive duo. It opens with a bright, juicy mix of pear, mango and bergamot. The heart turns feminine and floral with orange blossom and gardenia, warmed by a touch of amber. It settles on a smooth, creamy base of sandalwood, milk musk and cedarwood – the soft, skin-like warmth that makes the scent so moreish and lives up to the 'Addictive' name. As an eau de parfum, it is made to stay with you from day into evening.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Pear, Mango, Bergamot</li><li><strong>Heart:</strong> Orange Blossom, Gardenia, Amber</li><li><strong>Base:</strong> Sandalwood, Milk Musk, Cedarwood</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Pepe Jeans</li><li><strong>Product Name:</strong> Addictive For Her Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 80ml / 2.7 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Fruity · Floral · Woody</li><li><strong>Best For:</strong> Day-to-night wear, dates and evenings out – all year round</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Fruity, creamy, easy to love:</strong> the fresh fruit opening melts into a soft, comforting musk that people tend to reach for again and again.</li><li><strong>Day to night:</strong> light enough for daytime yet warm enough for evenings out.</li><li><strong>Cocktail-inspired bottle:</strong> a dusty-rose bottle that looks lovely on a dressing table.</li><li><strong>A great-value gift:</strong> a stylish 80ml eau de parfum for anyone who loves sweet, feminine scents.</li></ul><h2>Frequently Asked Questions</h2><h3>What does Addictive For Her smell like?</h3><p>Juicy and bright at first with pear and mango, then softly floral with orange blossom and gardenia, drying down to a creamy, milky musk with sandalwood.</p><h3>Is it the same as Addictive Indulgence For Her?</h3><p>No. Addictive Indulgence For Her is a separate, more gourmand fragrance with chocolate, coffee and vanilla. This is the original Addictive For Her.</p><h3>Is it a good match for Addictive For Him?</h3><p>Yes. The two were created as a pair, so they make a natural his-and-hers gift.</p>",
+ "seo": {
+  "title": "Pepe Jeans Addictive For Her Eau de Parfum 80ml – Fruity Floral",
+  "description": "Shop Pepe Jeans Addictive For Her 80ml Eau de Parfum for women. A creamy fruity floral with pear, mango, gardenia and musk. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729508897108",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14639824208212",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59129953288532",
+    "title": "Default Title",
+    "price": "30.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8436611101126"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139413012820"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76403115163988",
+    "alt": "Pepe Jeans Addictive For Her Eau de Parfum 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76403115196756",
+    "alt": "Pepe Jeans Addictive For Her Eau de Parfum 80ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76494714929492",
+    "alt": "Pepe Jeans Addictive For Her Eau de Parfum 80ml for women – notes card: pear, mango, bergamot, orange blossom, gardenia, amber, sandalwood, milk musk, cedarwood",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76494714962260",
+    "alt": "Pepe Jeans Addictive For Her Eau de Parfum 80ml with pear, mango, bergamot, gardenia and amber",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76494714995028",
+    "alt": "Why you'll love Pepe Jeans Addictive For Her Eau de Parfum 80ml – creamy fruity floral for women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76494715027796",
+    "alt": "Pepe Jeans Addictive For Her Eau de Parfum 80ml women's perfume on a marble pedestal with pear and mango",
+    "status": "READY"
+   }
+  ]
+ }
+}

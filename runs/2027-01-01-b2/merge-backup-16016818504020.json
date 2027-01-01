@@ -1,0 +1,112 @@
+{
+ "id": "gid://shopify/Product/16016818504020",
+ "title": "Elizabeth Taylor Diamonds & Sapphires Eau de Toilette 100ml",
+ "handle": "elizabeth-taylor-diamonds-sapphires-eau-de-toilette-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Elizabeth Taylor",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Elizabeth Taylor",
+ "descriptionHtml": "<p>A sparkling floral classic from 1993.</p>\n<p>Elizabeth Taylor Diamonds &amp; Sapphires Eau de Toilette 100ml is a floral fruity fragrance for women, launched in 1993. Melon, peach, lily-of-the-valley, freesia and galbanum open fresh and bright. Jasmine, rose, ylang-ylang, rhubarb and spices form a lush, gently spiced heart, and amber, sandalwood, musk and vetiver give a warm base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Melon, Peach, Lily-of-the-Valley, Freesia, Galbanum</li>\n<li>\n<strong>Heart:</strong> Jasmine, Rose, Ylang-Ylang, Rhubarb, Spices</li>\n<li>\n<strong>Base:</strong> Amber, Sandalwood, Musk, Vetiver</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Elizabeth Taylor</li>\n<li>\n<strong>Product Name:</strong> Diamonds &amp; Sapphires</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 100ml / 3.4 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Fruity · Woody</li>\n<li>\n<strong>Best For:</strong> All seasons, day and evening</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Fresh start:</strong> melon and peach.</li>\n<li>\n<strong>Lush heart:</strong> jasmine and rose.</li>\n<li>\n<strong>Warm finish:</strong> amber and sandalwood.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Diamonds &amp; Sapphires smell like?</h3><p>Melon, peach, lily-of-the-valley, freesia and galbanum, then jasmine, rose, ylang-ylang and rhubarb, over amber, sandalwood, musk and vetiver.</p>\n<h3>Who is it for?</h3><p>It is a women's fragrance.</p>\n<h3>When can I wear it?</h3><p>All year, day or evening.</p>",
+ "seo": {
+  "title": "Elizabeth Taylor Diamonds & Sapphires EDT 100ml – Women's Floral",
+  "description": "Shop Elizabeth Taylor Diamonds & Sapphires 100ml Eau de Toilette. A 1993 floral classic with melon, peach, jasmine, rose and amber. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18559932694868",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14155006574932",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58582498804052",
+    "title": "Default Title",
+    "price": "22.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "0719346450409"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59587131375956"
+    },
+    "inventoryQuantity": 1,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75516806299988",
+    "alt": "Elizabeth Taylor Diamonds & Sapphires Eau de Toilette 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76387571564884",
+    "alt": "Elizabeth Taylor Diamonds and Sapphires Eau de Toilette 100ml scent notes card showing melon, peach, freesia, jasmine, rose, rhubarb, amber, sandalwood and vetiver",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76387571597652",
+    "alt": "Elizabeth Taylor Diamonds and Sapphires 100ml women's perfume with melon, peach, freesia, jasmine and rose bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76387571630420",
+    "alt": "Why you'll love Elizabeth Taylor Diamonds and Sapphires Eau de Toilette 100ml, a floral fruity fragrance for women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76387571663188",
+    "alt": "Close-up of Elizabeth Taylor Diamonds and Sapphires Eau de Toilette 100ml bottle and box for women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76387571695956",
+    "alt": "Elizabeth Taylor Diamonds and Sapphires Eau de Toilette 100ml for women on a white marble pedestal with fruity floral notes",
+    "status": "READY"
+   }
+  ]
+ }
+}

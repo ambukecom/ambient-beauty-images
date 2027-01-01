@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16139793072468",
+ "title": "Givenchy Very Irresistible Eau de Parfum 80ml",
+ "handle": "givenchy-very-irresistible-eau-de-parfum-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Givenchy",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Givenchy",
+ "descriptionHtml": "<p>A radiant, modern rose with a twist – a bouquet of roses lit up by star anise and warmed with vanilla.</p><p>Givenchy Very Irresistible Eau de Parfum 80ml is a floral aromatic perfume for women, the richer version of a Givenchy icon first created in 2003, now presented in a new faceted bottle. It opens with an unexpected spark of star anise, together with tangy blackcurrant bud and green violet leaf. A bouquet of roses blooms at the heart, freshened by magnolia leaf, giving the radiant, very feminine rose the line is famous for. The Eau de Parfum is deeper than the Eau de Toilette: patchouli and a sensual vanilla accord carry the rose into a warm, smooth drydown.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Star Anise, Blackcurrant Bud, Violet Leaf</li>\n<li>\n<strong>Heart:</strong> Rose Bouquet, Magnolia Leaf</li>\n<li>\n<strong>Base:</strong> Patchouli, Vanilla</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Givenchy</li>\n<li>\n<strong>Product Name:</strong> Very Irresistible</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 80ml / 2.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Aromatic</li>\n<li>\n<strong>Best For:</strong> Evenings out, celebrations and gifting, all year round</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>A signature rose:</strong> the Very Irresistible rose-and-star-anise contrast, made warmer and richer.</li>\n<li>\n<strong>Made for evenings:</strong> patchouli and vanilla give it a sensual depth for nights out and celebrations.</li>\n<li>\n<strong>A couture bottle:</strong> the redesigned faceted bottle with prismatic lines and violet-coloured lacquer.</li>\n<li>\n<strong>A classic to give:</strong> a well-loved Givenchy fragrance that makes a safe, elegant present.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does Very Irresistible Eau de Parfum smell like?</h3><p>Like a fresh bunch of roses with a hint of aniseed sparkle, settling into a warm, slightly sweet vanilla and patchouli glow.</p><h3>What is the difference between the Eau de Parfum and the Eau de Toilette?</h3><p>Both share the rose and star anise signature, but the Eau de Parfum adds patchouli and vanilla for a warmer, more intense and longer-lasting scent; the Eau de Toilette is fresher and lighter.</p><h3>Is this a new fragrance?</h3><p>No. It is the same Very Irresistible Eau de Parfum, now in Givenchy's new faceted bottle in violet lacquer.</p>",
+ "seo": {
+  "title": "Givenchy Very Irresistible Eau de Parfum 80ml – Women's Floral",
+  "description": "Shop Givenchy Very Irresistible 80ml Eau de Parfum for women. A floral aromatic scent of roses, star anise, patchouli and vanilla. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18700105417044",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14546823479636",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59023676637524",
+    "title": "Default Title",
+    "price": "56.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3274872485006"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60032036995412"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76246103261524",
+    "alt": "Givenchy Very Irresistible Eau de Parfum 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76313679987028",
+    "alt": "Givenchy Very Irresistible Eau de Parfum 80ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319706775892",
+    "alt": "Givenchy Very Irresistible Eau de Parfum 80ml for women – scent notes card: star anise, blackcurrant, violet leaf, rose, magnolia leaf, patchouli and vanilla",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319706808660",
+    "alt": "Givenchy Very Irresistible Eau de Parfum 80ml bottle with exploding star anise, rose petals, blackcurrants and vanilla ingredients",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319706841428",
+    "alt": "Why you'll love Givenchy Very Irresistible Eau de Parfum 80ml – radiant rose with star anise, warm patchouli-vanilla drydown and faceted couture bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76319706874196",
+    "alt": "Givenchy Very Irresistible Eau de Parfum 80ml women's perfume on a marble pedestal with rose and star anise",
+    "status": "READY"
+   }
+  ]
+ }
+}

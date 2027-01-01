@@ -1,0 +1,80 @@
+{
+ "id": "gid://shopify/Product/15492960158036",
+ "title": "Mugler Angel Fantasm Eau de Parfum 50ml",
+ "handle": "thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Thierry Mugler",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Thierry Mugler",
+ "descriptionHtml": "<p>Pineapple and coconut over Bourbon vanilla and amber.</p>\n<p>Mugler Angel Fantasm Eau de Parfum 50ml is a tropical gourmand fragrance for women. Pineapple and bergamot open juicy and sparkling. Coconut and tiare flower form a creamy, exotic heart, and patchouli, Bourbon vanilla and amber give a rich, golden base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Pineapple, Bergamot</li>\n<li>\n<strong>Heart:</strong> Coconut, Tiare Flower</li>\n<li>\n<strong>Base:</strong> Patchouli, Bourbon Vanilla, Amber</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Mugler</li>\n<li>\n<strong>Product Name:</strong> Angel Fantasm</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 50ml / 1.7 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Gourmand · Tropical · Amber</li>\n<li>\n<strong>Best For:</strong> Autumn, winter, evenings and holidays</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Tropical twist:</strong> a sunny take on the Angel style.</li>\n<li>\n<strong>Creamy florals:</strong> coconut and tiare flower feel warm and exotic.</li>\n<li>\n<strong>Addictive dry-down:</strong> vanilla and amber linger beautifully.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Angel Fantasm smell like?</h3><p>Pineapple and bergamot, then coconut and tiare flower, over patchouli, Bourbon vanilla and amber.</p>\n<h3>Is it like the original Angel?</h3><p>It keeps Mugler's gourmand style but adds a tropical twist of pineapple, coconut and tiare.</p>\n<h3>Who is it for?</h3><p>It is a women's fragrance.</p>",
+ "seo": {
+  "title": "Mugler Angel Fantasm Eau de Parfum 50ml – Women's Tropical",
+  "description": "Shop Mugler Angel Fantasm 50ml Eau de Parfum for women. A tropical gourmand with pineapple, coconut, tiare flower and Bourbon vanilla. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17930656678228",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11964774154580",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56037231657300",
+    "title": "Default Title",
+    "price": "49.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56923041235284"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "Brand New"
+      },
+      {
+       "key": "gender",
+       "value": "Women"
+      },
+      {
+       "key": "size_type",
+       "value": "Regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70445381386580",
+    "alt": "Mugler Angel Fantasm Eau de Parfum Bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70445381353812",
+    "alt": "Mugler Angel Fantasm Eau de Parfum Bottle",
+    "status": "READY"
+   }
+  ]
+ }
+}

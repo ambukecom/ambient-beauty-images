@@ -1,0 +1,112 @@
+{
+ "id": "gid://shopify/Product/16024140579156",
+ "title": "Lamborghini Invincibile Eau de Toilette 125ml",
+ "handle": "lamborghini-invincibile-eau-de-toilette-125ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Lamborghini",
+  "Men"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Lamborghini",
+ "descriptionHtml": "<p>Bold fruit and smoky woods, built for confidence.</p>\n<p>Lamborghini Invincibile Eau de Toilette 125ml is a woody fragrance for men. Bergamot, pineapple, apple and blackcurrant open bold and fruity. Birch, patchouli, jasmine and rose form a smoky heart, and ambergris, musk, oakmoss and vanilla give a warm finish.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Bergamot, Pineapple, Apple, Blackcurrant</li>\n<li>\n<strong>Heart:</strong> Birch, Patchouli, Jasmine, Rose</li>\n<li>\n<strong>Base:</strong> Ambergris, Musk, Oakmoss, Vanilla</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Lamborghini</li>\n<li>\n<strong>Product Name:</strong> Invincibile</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 125ml / 4.2 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Woody · Fruity</li>\n<li>\n<strong>Best For:</strong> Autumn, winter and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Bold start:</strong> pineapple and blackcurrant.</li>\n<li>\n<strong>Smoky heart:</strong> birch and patchouli.</li>\n<li>\n<strong>Warm finish:</strong> ambergris and vanilla.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Invincibile smell like?</h3><p>Bergamot, pineapple, apple and blackcurrant, then birch, patchouli, jasmine and rose, over ambergris, musk, oakmoss and vanilla.</p>\n<h3>Is it a men's fragrance?</h3><p>Yes. It is made for men.</p>\n<h3>When should I wear it?</h3><p>Evenings and cooler weather.</p>",
+ "seo": {
+  "title": "Lamborghini Invincibile Eau de Toilette 125ml – Men's Woody",
+  "description": "Shop Lamborghini Invincibile 125ml Eau de Toilette for men. Pineapple and blackcurrant over smoky birch, ambergris and vanilla. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18568815968596",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14186693394772",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58620926787924",
+    "title": "Default Title",
+    "price": "20.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "0856857007101"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59625852305748"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75634913902932",
+    "alt": "Lamborghini Invincibile Eau de Toilette 125ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/75634913935700",
+    "alt": "Lamborghini Invincibile Eau de Toilette 125ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76381069672788",
+    "alt": "Lamborghini Invincibile Eau de Toilette 125ml scent notes card: bergamot, pineapple and blackcurrant, birch, patchouli and rose, oakmoss, vanilla and musk",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76381069705556",
+    "alt": "Lamborghini Invincibile 125ml men's woody perfume with pineapple, blackcurrants, birch and roses bursting around the bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76381069738324",
+    "alt": "Why you'll love Lamborghini Invincibile Eau de Toilette: bold pineapple and blackcurrant, a smoky birch heart and a warm vanilla finish",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76381069771092",
+    "alt": "Lamborghini Invincibile Eau de Toilette 125ml for men on a slate pedestal with blackcurrants and birch",
+    "status": "READY"
+   }
+  ]
+ }
+}

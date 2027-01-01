@@ -1,0 +1,93 @@
+{
+ "id": "gid://shopify/Product/16165650891092",
+ "title": "Nina Ricci Nina Illusion Eau de Parfum 80ml",
+ "handle": "nina-ricci-nina-illusion-eau-de-parfum-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "new-arrival",
+  "Nina Ricci",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Nina Ricci",
+ "descriptionHtml": "<p>A playful, sparkling fruity chypre – a zing of pink pepper and yuzu, juicy raspberry with orange blossom, and a velvety patchouli-vanilla trail.</p><p>Nina Ricci Nina Illusion Eau de Parfum 80ml is a fruity floral chypre for women, created by perfumers Olivier Cresp and Nicolas Bonneville as a more grown-up chapter in the Nina story. It opens with a bright, tingling burst of pink pepper, lemon and yuzu. Raspberry and orange blossom then bloom at the heart, sweet and luminous without turning sugary. The drydown is where the 'Illusion' takes shape: a velvety patchouli and soft vanilla base gives the fruit a deeper, chypre-style polish, so the scent shifts from carefree to quietly sophisticated on the skin. As an eau de parfum, it has a fuller, longer-lasting presence than a light eau de toilette.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Pink Pepper, Lemon, Yuzu</li><li><strong>Heart:</strong> Orange Blossom, Raspberry</li><li><strong>Base:</strong> Patchouli, Vanilla</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Nina Ricci</li><li><strong>Product Name:</strong> Nina Illusion Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 80ml / 2.7 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Fruity · Floral · Chypre</li><li><strong>Best For:</strong> Daytime, brunches and evenings out – spring and summer especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Fruit with a twist:</strong> the patchouli base turns a cheerful raspberry-and-blossom scent into something more refined and modern.</li><li><strong>A bottle to keep:</strong> the iconic Nina apple in iridescent pink, finished with a green satin ribbon and a pink flower jewel that can be worn.</li><li><strong>Day-to-night easy:</strong> fresh enough for daytime yet warm enough at the base to carry into the evening.</li><li><strong>A charming gift:</strong> a pretty, collectable present for anyone who loves the Nina apple bottles.</li></ul><h2>Frequently Asked Questions</h2><h3>What does Nina Illusion smell like?</h3><p>Sparkling and fruity at first, with pink pepper and citrus, then sweet raspberry and orange blossom, settling into a smooth patchouli and vanilla finish.</p><h3>Is Nina Illusion sweeter than the original Nina?</h3><p>It shares the playful fruity Nina spirit, but its patchouli-led chypre base makes it feel deeper and less candied than the original eau de toilette.</p><h3>Can the flower jewel on the bottle be worn?</h3><p>Yes. Nina Ricci describes the ribbon and pink flower jewel as wearable – as a choker, bracelet or ring.</p>",
+ "seo": {
+  "title": "Nina Ricci Nina Illusion Eau de Parfum 80ml – Women's Fruity",
+  "description": "Shop Nina Ricci Nina Illusion 80ml Eau de Parfum for women. A fruity floral chypre with pink pepper, raspberry and patchouli. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729494970708",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14639783641428",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59129902170452",
+    "title": "Default Title",
+    "price": "61.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3137370361336"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139361861972"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76409054069076",
+    "alt": "Nina Ricci Nina Illusion Eau de Parfum 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76409054101844",
+    "alt": "Nina Ricci Nina Illusion Eau de Parfum 80ml with box",
+    "status": "READY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,85 @@
+{
+ "id": "gid://shopify/Product/15483240382804",
+ "title": "Roberto Cavalli Just Cavalli Wild Heart for Him Eau de Toilette 90ml",
+ "handle": "roberto-cavalli-just-cavalli-wild-heart-for-him-eau-de-toilette-90ml-men",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "Men",
+  "Roberto Cavalli"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Roberto Cavalli",
+ "descriptionHtml": "<p>Saffron and pepper over smoky tobacco and vetiver.</p>\n<p>Roberto Cavalli Just Cavalli Wild Heart for Him Eau de Toilette 90ml is a spicy woody fragrance for men. Saffron, boxwood and bergamot open with a mix of aromatic freshness and warm spice. Pepper, nutmeg and geranium form a rich, charismatic heart with a refined aromatic touch, and tobacco, amber, cedar and vetiver give a smoky, earthy base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Saffron, Boxwood, Bergamot</li>\n<li>\n<strong>Heart:</strong> Pepper, Nutmeg, Geranium</li>\n<li>\n<strong>Base:</strong> Tobacco, Amber, Cedar, Vetiver</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Roberto Cavalli</li>\n<li>\n<strong>Product Name:</strong> Just Cavalli Wild Heart for Him</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 90ml / 3.0 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Spicy · Woody · Aromatic</li>\n<li>\n<strong>Best For:</strong> Autumn, winter and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Bold character:</strong> warm spice and tobacco give it a confident, rugged feel.</li>\n<li>\n<strong>Evening ready:</strong> made for nights out, dinners and cooler weather.</li>\n<li>\n<strong>Partner scent:</strong> pairs with Wild Heart for Her as a gift for two.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Wild Heart for Him smell like?</h3><p>Saffron, boxwood and bergamot, then pepper, nutmeg and geranium, over tobacco, amber, cedar and vetiver.</p>\n<h3>Is it good for the office?</h3><p>It is warm and spicy, so it shines most in the evening. One or two sprays work for daytime.</p>\n<h3>Is it fresh or warm?</h3><p>Warm. The bergamot is brief, and tobacco and amber lead the dry-down.</p>",
+ "seo": {
+  "title": "Roberto Cavalli Wild Heart for Him EDT 90ml – Men's Spicy Woody",
+  "description": "Shop Roberto Cavalli Just Cavalli Wild Heart for Him 90ml EDT for men. A spicy woody scent with saffron, pepper and vetiver. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/17918575673684",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/11910523322708",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/55986458722644",
+    "title": "Default Title",
+    "price": "28.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": []
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/56865840628052"
+    },
+    "inventoryQuantity": 0,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "condition",
+       "value": "Brand New"
+      },
+      {
+       "key": "gender",
+       "value": "Men"
+      },
+      {
+       "key": "size_type",
+       "value": "Regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/70295493902676",
+    "alt": "Roberto Cavalli Just Cavalli Wild Heart for Him Eau De Toilette Bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70295493837140",
+    "alt": "Roberto Cavalli Just Cavalli Wild Heart for Him Eau De Toilette Bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/70295493869908",
+    "alt": "Roberto Cavalli Just Cavalli Wild Heart for Him Eau De Toilette Bottle",
+    "status": "READY"
+   }
+  ]
+ }
+}

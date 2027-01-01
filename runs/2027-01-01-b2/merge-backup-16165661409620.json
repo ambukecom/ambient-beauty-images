@@ -1,0 +1,93 @@
+{
+ "id": "gid://shopify/Product/16165661409620",
+ "title": "Paloma Picasso Eau de Parfum 100ml",
+ "handle": "paloma-picasso-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "new-arrival",
+  "Paloma Picasso",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Paloma Picasso",
+ "descriptionHtml": "<p>A bold, glamorous chypre icon – spicy coriander and bergamot, a rich bouquet of jasmine and hyacinth, and a deep patchouli-vetiver finish.</p><p>Paloma Picasso Eau de Parfum 100ml is the designer's signature women's fragrance, a powerful floral chypre first launched in 1984 and composed by perfumer Francis Bocris with Paloma Picasso herself. It opens with bergamot and neroli sharpened by fresh, spicy coriander and green angelica. The heart is lush and opulent, with jasmine, ylang-ylang and hyacinth giving a warm, almost honeyed floral richness. It dries down on earthy patchouli, smoky vetiver and amber – the classic chypre base that gives the scent its confident, sensual sillage. As an eau de parfum, it is rich and lasting, with the daring character the house is known for.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Bergamot, Neroli, Coriander, Angelica</li><li><strong>Heart:</strong> Jasmine, Ylang-Ylang, Hyacinth</li><li><strong>Base:</strong> Patchouli, Vetiver, Amber</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Paloma Picasso</li><li><strong>Product Name:</strong> Paloma Picasso Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 100ml / 3.4 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Chypre · Floral · Woody</li><li><strong>Best For:</strong> Evenings, dinners and special occasions – autumn and winter especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>A true 1980s icon:</strong> a daring, sophisticated chypre for women who love fragrances with personality.</li><li><strong>Opulent and sensual:</strong> spicy herbs, lush white flowers and dark woods create real depth and glamour.</li><li><strong>Evening elegance:</strong> made for dinners, the theatre and cold-weather nights when you want to be remembered.</li><li><strong>A gift with history:</strong> a thoughtful choice for anyone who loves classic, characterful perfumes from the golden age of chypres.</li></ul><h2>Frequently Asked Questions</h2><h3>What kind of fragrance is Paloma Picasso?</h3><p>It is a floral chypre: a bright, spicy citrus opening over jasmine, ylang-ylang and hyacinth, resting on a mossy, woody base of patchouli, vetiver and amber.</p><h3>Is Paloma Picasso a strong perfume?</h3><p>Yes – it is a bold, full-bodied eau de parfum with noticeable projection, so one or two sprays are usually enough.</p><h3>Is it suitable for everyday wear?</h3><p>It is best suited to evenings and cooler months; worn lightly, confident wearers also enjoy it as a dramatic daytime signature.</p>",
+ "seo": {
+  "title": "Paloma Picasso Eau de Parfum 100ml – Women's Floral Chypre",
+  "description": "Shop Paloma Picasso 100ml Eau de Parfum for women. A bold floral chypre with bergamot, jasmine, hyacinth and vetiver. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729507750228",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14639822831956",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59129951912276",
+    "title": "Default Title",
+    "price": "32.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3360370600192"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139411636564"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76409132319060",
+    "alt": "Paloma Picasso Eau de Parfum 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76409132351828",
+    "alt": "Paloma Picasso Eau de Parfum 100ml with box",
+    "status": "READY"
+   }
+  ]
+ }
+}

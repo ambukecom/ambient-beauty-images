@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16162835267924",
+ "title": "Embark Floral Oud Eau de Parfum 100ml",
+ "handle": "embark-floral-oud-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Embark",
+  "new-arrival",
+  "Unisex"
+ ],
+ "productType": "Unisex Fragrances",
+ "vendor": "Embark",
+ "descriptionHtml": "<p>A graceful meeting of flowers and oud – bright florals softened by the warm, woody depth of agarwood.</p><p>Embark Floral Oud Eau de Parfum 100ml is a unisex fragrance from the Embark Oud Range, made for anyone who wants oud with a lighter, more floral touch. It opens fresh and bright before a romantic floral heart comes through; the brand points to blossoms such as rose and carnation. Underneath, oud gives the flowers a smooth, woody warmth with soft earthy undertones, so the scent feels balanced rather than smoky or heavy. That pairing is the point of the name: florals keep the oud wearable, while the oud gives the bouquet depth. As an eau de parfum, it is made for steady, everyday wear.</p><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Embark</li><li><strong>Product Name:</strong> Floral Oud Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 100ml / 3.4 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Fragrance Family:</strong> Floral · Woody · Oud</li><li><strong>Best For:</strong> Everyday wear, the office and evenings out – all year round</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Oud made gentle:</strong> a soft introduction to oud for anyone who finds traditional oud too intense.</li><li><strong>Shareable:</strong> a unisex scent that suits him, her or both.</li><li><strong>Office to evening:</strong> polished enough for work, warm enough for dinner plans.</li><li><strong>Generous 100ml:</strong> a large bottle at a friendly price for daily spritzing.</li></ul><h2>Frequently Asked Questions</h2><h3>Is Floral Oud a heavy oud fragrance?</h3><p>No. The flowers lead and the oud adds warmth underneath, so it is softer and more wearable than a classic smoky oud.</p><h3>How is it different from Embark Marine Oud?</h3><p>Floral Oud pairs oud with blossoms for a romantic, woody feel, while Marine Oud pairs it with fresh sea-inspired notes for a cooler, breezier style.</p><h3>Can both men and women wear it?</h3><p>Yes. It is part of Embark's gender-neutral Oud Range and is made for everyone.</p>",
+ "seo": {
+  "title": "Embark Floral Oud Eau de Parfum 100ml – Unisex Floral Woody Oud",
+  "description": "Shop Embark Floral Oud 100ml Eau de Parfum, a unisex floral woody fragrance where soft blossoms meet warm, smooth oud. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726178652500",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627546038612",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59114566811988",
+    "title": "Default Title",
+    "price": "22.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8906096162320"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60123836318036"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "unisex"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76377119523156",
+    "alt": "Embark Floral Oud Eau de Parfum 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76377119555924",
+    "alt": "Embark Floral Oud Eau de Parfum 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402763530580",
+    "alt": "Embark Floral Oud Eau de Parfum 100ml unisex fragrance scent card: rose, carnation and oud agarwood",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402763563348",
+    "alt": "Embark Floral Oud 100ml perfume bottle with pink roses and carnations bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402763596116",
+    "alt": "Why you'll love Embark Floral Oud Eau de Parfum: a gentle unisex oud softened by romantic florals",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402763628884",
+    "alt": "Embark Floral Oud Eau de Parfum 100ml unisex fragrance on a travertine pedestal with pink rose and carnation",
+    "status": "READY"
+   }
+  ]
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "id": "gid://shopify/Product/15682035908948",
+ "title": "Diesel Loverdose Eau de Parfum 75ml",
+ "handle": "diesel-loverdose-eau-de-parfum-75ml-women",
+ "status": "DRAFT",
+ "tags": [
+  "Diesel",
+  "Eau De Parfum",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Diesel",
+ "descriptionHtml": "<p>Dark liquorice and white flowers wrapped in vanilla and amber.</p>\n<p>Diesel Loverdose Eau de Parfum 75ml is an amber vanilla fragrance for women. Star anise and mandarin orange open spicy-sweet and juicy. Liquorice, jasmine and gardenia form a dark, sweet and creamy floral heart, and vanilla, amber and woody notes give a warm, enveloping finish.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Star Anise, Mandarin Orange</li>\n<li>\n<strong>Heart:</strong> Liquorice, Jasmine, Gardenia</li>\n<li>\n<strong>Base:</strong> Vanilla, Amber, Woody Notes</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Diesel</li>\n<li>\n<strong>Product Name:</strong> Loverdose</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 75ml / 2.5 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Amber · Vanilla · Floral</li>\n<li>\n<strong>Best For:</strong> Autumn, winter and evenings</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Distinctive signature:</strong> sweet, with a darker, mysterious edge.</li>\n<li>\n<strong>Made for nights out:</strong> seductive at parties and dinners.</li>\n<li>\n<strong>Cosy warmth:</strong> a comforting trail in colder months.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does Loverdose smell like?</h3><p>Star anise and mandarin, then liquorice, jasmine and gardenia, over vanilla, amber and woody notes.</p>\n<h3>Is the liquorice strong?</h3><p>It is the signature of the heart, softened by creamy white florals and vanilla.</p>\n<h3>When should I wear it?</h3><p>Evenings and cooler weather.</p>",
+ "seo": {
+  "title": "Diesel Loverdose Eau de Parfum 75ml – Women's Amber Vanilla",
+  "description": "Shop Diesel Loverdose 75ml Eau de Parfum for women. An amber vanilla fragrance with star anise, liquorice, jasmine and gardenia. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18161034428756",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/12762086932820",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/56801947484500",
+    "title": "Default Title",
+    "price": "34.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3605521132499"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/57740487885140"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/72296588575060",
+    "alt": "Diesel Loverdose EDP 75ml For Women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/72296588476756",
+    "alt": "Diesel Loverdose EDP 75ml For Women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/72296588509524",
+    "alt": "Diesel Loverdose EDP 75ml For Women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/72296588542292",
+    "alt": "Diesel Loverdose EDP 75ml For Women",
+    "status": "READY"
+   }
+  ]
+ }
+}

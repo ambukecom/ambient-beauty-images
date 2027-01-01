@@ -1,0 +1,94 @@
+{
+ "id": "gid://shopify/Product/16163006021972",
+ "title": "Wella Professionals Ultimate Repair Conditioner 200ml",
+ "handle": "wella-professionals-ultimate-repair-conditioner-200ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Colour Safe",
+  "Conditioner",
+  "Damaged Hair",
+  "Haircare",
+  "new-arrival",
+  "Paraben-Free",
+  "Ultimate Repair",
+  "Unisex",
+  "Vegan",
+  "Wella"
+ ],
+ "productType": "Haircare",
+ "vendor": "Wella",
+ "descriptionHtml": "<p>A rich, creamy rinse-out conditioner whose AHA and omega-9 technology repairs damage while detangling in just 30 seconds.</p><p>Wella Professionals Ultimate Repair Conditioner 200ml is a unisex, deep-nourishing conditioner for hair damaged by colouring, heat or everyday wear. Wella's patented AHA and omega-9 technology works to strengthen and rebuild the hair from within while replenishing its outer barrier, so hair feels stronger, smoother and easier to comb. As part of the Ultimate Repair system it helps hair become up to 12 times smoother in 90 seconds, and used with the shampoo and Miracle Hair Rescue its moisture lasts up to four washes. The rich cream rinses clean without weighing hair down, is vegan, paraben-free and colour safe, and suits every hair type and texture.</p><h2>Key Ingredients</h2><ul><li><strong>AHA (malic acid):</strong> part of Wella's patented repair technology that helps rebuild the hair's strength.</li><li><strong>Omega-9 (oleic acid):</strong> nourishes and helps replenish the outer barrier of the hair.</li><li><strong>Squalane and amodimethicone:</strong> smooth the hair surface and help with detangling.</li></ul><h2>How to Use</h2><ul><li>After shampooing, apply to clean, damp hair, focusing on lengths and ends.</li><li>Leave on for 30 seconds (up to 3 minutes for extra care).</li><li>Rinse thoroughly.</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Wella Professionals</li><li><strong>Product Name:</strong> Ultimate Repair Conditioner</li><li><strong>Product Type:</strong> Deep-nourishing rinse-out conditioner</li><li><strong>Volume:</strong> 200ml / 6.8 fl oz</li><li><strong>Gender:</strong> Unisex</li><li><strong>Hair Type:</strong> All hair types and textures – fine to thick, straight to coily – especially damaged hair</li><li><strong>Free From:</strong> Parabens and animal-derived ingredients (vegan)</li><li><strong>Best For:</strong> Daily repair, detangling and smoothness</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Repair that works fast:</strong> 30 seconds is all it needs to start detangling and smoothing.</li><li><strong>Strength from within:</strong> patented AHA and omega-9 technology targets damage inside and out.</li><li><strong>Light, not limp:</strong> deep nourishment without weighing fine hair down.</li><li><strong>Gentle choice:</strong> vegan, paraben-free and safe for coloured hair.</li></ul><h2>Frequently Asked Questions</h2><h3>Is it suitable for fine hair?</h3><p>Yes. Wella states it suits all hair types and textures, including fine and oily hair, and it is designed to repair without weighing hair down.</p><h3>How long should I leave it on?</h3><p>30 seconds is enough for everyday use; leave it for up to 3 minutes when your hair needs extra care, then rinse thoroughly.</p><h3>What should I use it with?</h3><p>It is part of the Ultimate Repair system: wash with Ultimate Repair Shampoo first and follow with Miracle Hair Rescue for the longest-lasting moisture.</p>",
+ "seo": {
+  "title": "Wella Professionals Ultimate Repair Conditioner 200ml – Damaged Hair",
+  "description": "Shop Wella Professionals Ultimate Repair Conditioner 200ml, a creamy AHA and omega-9 formula that detangles, smooths and strengthens damaged hair."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726377161044",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14628107387220",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59115540185428",
+    "title": "Default Title",
+    "price": "27.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "4064666336152"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60124809789780"
+    },
+    "inventoryQuantity": 4,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "unisex"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76377048482132",
+    "alt": "Wella Professionals Ultimate Repair Conditioner 200ml",
+    "status": "READY"
+   }
+  ]
+ }
+}

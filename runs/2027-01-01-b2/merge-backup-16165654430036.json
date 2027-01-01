@@ -1,0 +1,93 @@
+{
+ "id": "gid://shopify/Product/16165654430036",
+ "title": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml",
+ "handle": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Narciso Rodriguez",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Narciso Rodriguez",
+ "descriptionHtml": "<p>A soft, luminous take on Narciso – airy orange blossom and clove blossom over cotton flower, white vetiver and a clean musk.</p><p>Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml is a bright, gentle women's fragrance from the Narciso collection, introduced in 2025. It opens with orange blossom and a delicate, faintly spicy clove blossom. The heart brings cotton flower and white vetiver around the house's signature musk, giving a calm, freshly laundered softness. It dries down on smooth woods for a clean, quiet finish. True to its name, Radiante is the lighter, glowing side of Narciso – less about depth and more about a luminous halo on the skin.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Clove Blossom, Orange Blossom</li><li><strong>Heart:</strong> Cotton Flower, White Vetiver, Musk</li><li><strong>Base:</strong> Woody Notes</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Narciso Rodriguez</li><li><strong>Product Name:</strong> Narciso Eau de Parfum Radiante</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 90ml / 3 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Floral · Woody · Musky</li><li><strong>Best For:</strong> Daytime, work and relaxed occasions – spring and summer especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>A gentle glow:</strong> a soft, radiant scent that feels calm and effortless to wear.</li><li><strong>Clean, not sweet:</strong> cotton flower, vetiver and musk keep it fresh and polished.</li><li><strong>Lilac-tinted bottle:</strong> the Narciso cube in clear glass with a pastel lilac tint.</li><li><strong>Generous 90ml:</strong> the largest size, ideal if this becomes your everyday signature.</li></ul><h2>Frequently Asked Questions</h2><h3>How is Narciso Radiante different from the original Narciso Eau de Parfum?</h3><p>Radiante is a lighter, brighter interpretation. It swaps the original's deeper woody-musky warmth for soft white blossoms, cotton flower and vetiver, giving a more luminous, airy feel.</p><h3>Does Narciso Radiante smell of musk?</h3><p>Yes, musk sits at its heart, as in every Narciso fragrance, but here it is clean and soft, framed by white flowers and vetiver.</p><h3>Is it suitable for wearing to work?</h3><p>Very much so. Its soft, clean character is understated enough for the office and easy to wear all day.</p>",
+ "seo": {
+  "title": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml – Women's",
+  "description": "Shop Narciso Rodriguez Narciso Radiante 90ml Eau de Parfum for women. A soft woody musk with orange blossom and cotton flower. Free UK delivery."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729499492692",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14639796388180",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59129917768020",
+    "title": "Default Title",
+    "price": "74.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "3423222121976"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139377492308"
+    },
+    "inventoryQuantity": 1,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76486111625556",
+    "alt": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76409053512020",
+    "alt": "Narciso Rodriguez Narciso Radiante Eau de Parfum 90ml with box",
+    "status": "READY"
+   }
+  ]
+ }
+}

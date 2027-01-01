@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16165663539540",
+ "title": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml",
+ "handle": "pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Toilette",
+  "new-arrival",
+  "Pepe Jeans",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Pepe Jeans",
+ "descriptionHtml": "<p>A juicy, holiday-mood fruity scent – pineapple and blueberry, tropical tiare flower and a sweet spun-sugar finish.</p><p>Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml is a playful, fruity women's fragrance launched in 2019, served in an orange-to-yellow ombré cocktail-glass bottle. It opens with a juicy splash of pineapple and blueberry, like the first sip of a summer cocktail. The heart turns sunny and floral with tiare flower and lemon blossom. It finishes sweet and soft on spun sugar, amber, sandalwood and musk. As an eau de toilette, it is light and easy to spritz throughout the day.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Pineapple, Blueberry</li><li><strong>Heart:</strong> Tiare Flower, Lemon Blossom</li><li><strong>Base:</strong> Spun Sugar, Amber, Sandalwood, Musk</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Pepe Jeans</li><li><strong>Product Name:</strong> Cocktail Edition For Her Eau de Toilette</li><li><strong>Concentration:</strong> Eau de Toilette (EDT)</li><li><strong>Volume:</strong> 80ml / 2.7 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Fruity · Floral · Gourmand</li><li><strong>Best For:</strong> Daytime, holidays and summer parties – spring and summer especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Summer in a glass:</strong> a carefree, fruity scent that brings holiday vibes to any day.</li><li><strong>Light and fun:</strong> a breezy eau de toilette you can reapply whenever you like.</li><li><strong>Sunset-ombré bottle:</strong> an orange and yellow cocktail-glass flacon full of personality.</li><li><strong>Easy gift:</strong> a cheerful choice for anyone who loves sweet, fruity fragrances.</li></ul><h2>Frequently Asked Questions</h2><h3>What does Cocktail Edition For Her smell like?</h3><p>Juicy and tropical: pineapple and blueberry first, then sunny tiare and lemon blossom, finishing sweet and soft with spun sugar and musk.</p><h3>Is it a summer fragrance?</h3><p>Yes. Its fruity, light character is best in warm weather and for daytime, holidays and outdoor parties.</p><h3>Is it the same as Pepe Jeans For Her?</h3><p>No. Pepe Jeans For Her is an eau de parfum with a creamier marshmallow-vanilla profile, while Cocktail Edition For Her is a lighter, fruitier eau de toilette.</p>",
+ "seo": {
+  "title": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml – Fruity",
+  "description": "Shop Pepe Jeans Cocktail Edition For Her 80ml Eau de Toilette for women. A juicy fruity scent with pineapple, tiare, spun sugar. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18729509880148",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14639825846612",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59129954926932",
+    "title": "Default Title",
+    "price": "31.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8436581942538"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60139414651220"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76403117982036",
+    "alt": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76403118014804",
+    "alt": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76492302123348",
+    "alt": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml scent notes card – pineapple and blueberry top notes, tiare flower and lemon blossom heart, spun sugar, amber and musk base",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76492302156116",
+    "alt": "Pepe Jeans Cocktail Edition For Her 80ml women's fruity fragrance with pineapple, tiare flower and spun sugar ingredients",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76492302188884",
+    "alt": "Why you'll love Pepe Jeans Cocktail Edition For Her Eau de Toilette – a juicy, holiday-mood fruity scent for women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76492302221652",
+    "alt": "Pepe Jeans Cocktail Edition For Her Eau de Toilette 80ml on a travertine pedestal with pineapple and tiare flowers – a summery women's fragrance",
+    "status": "READY"
+   }
+  ]
+ }
+}

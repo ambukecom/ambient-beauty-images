@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16162836185428",
+ "title": "Embark My Journey Kerala Eau de Parfum 100ml",
+ "handle": "embark-my-journey-kerala-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Embark",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Embark",
+ "descriptionHtml": "<p>A green, grounding escape to Kerala – zesty bergamot and juniper over grassy vetiver and soft sandalwood.</p><p>Embark My Journey Kerala Eau de Parfum 100ml is a fresh aromatic fragrance from Embark's Journey collection, listed here for women and inspired by Kerala's calm coastline and lush forests. It opens bright and clean with bergamot and the crisp, slightly resinous lift of juniper berry. At the heart, vetiver brings a green, grassy earthiness that recalls damp leaves and tropical greenery. It settles on a soft, woody base of sandalwood and patchouli, clean and quietly grounding. As an eau de parfum, it gives this natural, outdoorsy style lasting presence.</p><h2>Fragrance Notes</h2><ul><li><strong>Top:</strong> Bergamot, Juniper Berry</li><li><strong>Heart:</strong> Vetiver</li><li><strong>Base:</strong> Sandalwood, Patchouli</li></ul><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Embark</li><li><strong>Product Name:</strong> My Journey Kerala Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 100ml / 3.4 fl oz</li><li><strong>Gender:</strong> Women</li><li><strong>Fragrance Family:</strong> Aromatic · Fougère · Woody</li><li><strong>Best For:</strong> Daytime, relaxed weekends and outdoor plans – spring and summer especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Nature in a bottle:</strong> green, earthy and fresh, like a walk through the forest after rain.</li><li><strong>Clean and calming:</strong> a grounded, relaxed scent that never feels loud.</li><li><strong>Easy to share:</strong> the brand makes it 'For All', so it suits anyone who loves green fragrances.</li><li><strong>Perfect for downtime:</strong> made for weekends, nature walks and slow days.</li></ul><h2>Frequently Asked Questions</h2><h3>What does My Journey Kerala smell like?</h3><p>Bergamot and juniper first, then a green vetiver heart, finishing with sandalwood and patchouli – fresh, green and earthy.</p><h3>Is it a unisex fragrance?</h3><p>Embark presents the Journey collection as 'For All', so although it is listed here as a women's fragrance, its green aromatic style is easy for anyone to wear.</p><h3>When is the best time to wear it?</h3><p>It shines in the daytime and in warmer weather, especially for relaxed weekends and time outdoors.</p>",
+ "seo": {
+  "title": "Embark My Journey Kerala Eau de Parfum 100ml – Aromatic Fougère",
+  "description": "Shop Embark My Journey Kerala 100ml Eau de Parfum. A fresh aromatic fougère with bergamot, juniper, vetiver and sandalwood. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726179635540",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627547971924",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59114569204052",
+    "title": "Default Title",
+    "price": "21.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8906096160999"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60123838710100"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76382833901908",
+    "alt": "Embark My Journey Kerala Eau de Parfum 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76382833934676",
+    "alt": "Embark My Journey Kerala Eau de Parfum 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402888769876",
+    "alt": "Embark My Journey Kerala Eau de Parfum 100ml women's fragrance scent notes: bergamot, juniper berry, vetiver, sandalwood and patchouli",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402888802644",
+    "alt": "Embark My Journey Kerala 100ml perfume bottle with bergamot, juniper berries and patchouli leaves bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402888835412",
+    "alt": "Why you'll love Embark My Journey Kerala Eau de Parfum: a fresh, green and grounding aromatic woody scent",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76402888868180",
+    "alt": "Embark My Journey Kerala Eau de Parfum 100ml for women on a limestone pedestal with bergamot and juniper berries",
+    "status": "READY"
+   }
+  ]
+ }
+}

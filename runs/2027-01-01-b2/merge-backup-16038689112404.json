@@ -1,0 +1,112 @@
+{
+ "id": "gid://shopify/Product/16038689112404",
+ "title": "Carolina Herrera 212 Heroes Eau de Toilette 90ml",
+ "handle": "carolina-herrera-212-heroes-eau-de-toilette-90ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Carolina Herrera",
+  "Eau De Toilette",
+  "Men"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Carolina Herrera",
+ "descriptionHtml": "<p>Pear and ginger over sage with leather and musk, in the roller-skate bottle.</p>\n<p>Carolina Herrera 212 Heroes Eau de Toilette 90ml is the 2021 fragrance from the 212 line for men. Pear and ginger open juicy and zesty. Sage and geranium form a fresh green heart, and leather and musk give a modern base.</p>\n<h2>Fragrance Notes</h2>\n<ul>\n<li>\n<strong>Top:</strong> Pear, Ginger</li>\n<li>\n<strong>Heart:</strong> Sage, Geranium</li>\n<li>\n<strong>Base:</strong> Leather, Musk</li>\n</ul>\n<h2>Product Specifications</h2>\n<ul>\n<li>\n<strong>Brand:</strong> Carolina Herrera</li>\n<li>\n<strong>Product Name:</strong> 212 Heroes</li>\n<li>\n<strong>Concentration:</strong> Eau de Toilette (EDT)</li>\n<li>\n<strong>Volume:</strong> 90ml / 3.0 fl oz</li>\n<li>\n<strong>Gender:</strong> Men</li>\n<li>\n<strong>Fragrance Family:</strong> Fresh · Aromatic · Leather</li>\n<li>\n<strong>Best For:</strong> All seasons, daily wear</li>\n</ul>\n<h2>Why You'll Love It</h2>\n<ul>\n<li>\n<strong>Juicy start:</strong> pear and ginger.</li>\n<li>\n<strong>Green heart:</strong> sage and geranium.</li>\n<li>\n<strong>Modern finish:</strong> leather and musk.</li>\n</ul>\n<h2>Frequently Asked Questions</h2>\n<h3>What does 212 Heroes smell like?</h3><p>Pear and ginger, then sage and geranium, over leather and musk.</p>\n<h3>Is it a men's fragrance?</h3><p>Yes. It is made for men.</p>\n<h3>What is special about the bottle?</h3><p>It is shaped like a roller skate.</p>",
+ "seo": {
+  "title": "Carolina Herrera 212 Heroes Eau de Toilette 90ml – Men's Fresh",
+  "description": "Shop Carolina Herrera 212 Heroes 90ml Eau de Toilette for men. A fresh, modern scent with pear, ginger, sage, leather and musk. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18585342607700",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14236176253268",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/58675554222420",
+    "title": "Default Title",
+    "price": "60.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8411061972656"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/59680970441044"
+    },
+    "inventoryQuantity": 2,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/75666825347412",
+    "alt": "Carolina Herrera 212 Heroes Eau de Toilette 90ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76346316816724",
+    "alt": "Carolina Herrera 212 Heroes Eau de Toilette 90ml for men – scent notes card with pear, ginger, sage, geranium, leather and musk",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76346316849492",
+    "alt": "Carolina Herrera 212 Heroes 90ml roller-skate bottle with pear, sage and geranium bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76346316882260",
+    "alt": "Why you will love Carolina Herrera 212 Heroes – juicy pear and ginger, fresh green sage, modern leather base",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76346316915028",
+    "alt": "Close-up of the Carolina Herrera 212 Heroes Eau de Toilette 90ml roller-skate bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76346316947796",
+    "alt": "Carolina Herrera 212 Heroes Eau de Toilette 90ml for him on a concrete pedestal with pears and geranium",
+    "status": "READY"
+   }
+  ]
+ }
+}

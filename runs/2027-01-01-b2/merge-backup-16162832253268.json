@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16162832253268",
+ "title": "Embark My Time For Him Eau de Parfum 100ml",
+ "handle": "embark-my-time-for-him-eau-de-parfum-100ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Embark",
+  "Men",
+  "new-arrival"
+ ],
+ "productType": "Men's Fragrance",
+ "vendor": "Embark",
+ "descriptionHtml": "<p>A warm yet refreshing men's scent – a lively fresh opening settling into a confident woody base.</p><p>Embark My Time For Him Eau de Parfum 100ml is a fresh, woody fragrance for men from the Indian perfume house Embark, made to express strength, confidence and timeless elegance. It opens with vibrant, refreshing top notes that feel clean and uplifting. As it settles, deeper woody accords come through, giving the scent warmth and a steady, self-assured character. The result is a versatile fragrance that feels just as right in the daytime as it does in the evening. As an eau de parfum, it is made for lasting everyday wear.</p><h2>Product Specifications</h2><ul><li><strong>Brand:</strong> Embark</li><li><strong>Product Name:</strong> My Time For Him Eau de Parfum</li><li><strong>Concentration:</strong> Eau de Parfum (EDP)</li><li><strong>Volume:</strong> 100ml / 3.4 fl oz</li><li><strong>Gender:</strong> Men</li><li><strong>Fragrance Family:</strong> Fresh · Woody</li><li><strong>Best For:</strong> Daytime and evening wear – spring and summer especially</li></ul><h2>Why You'll Love It</h2><ul><li><strong>Fresh meets warm:</strong> a refreshing start with a woody depth that keeps it from feeling too light.</li><li><strong>Easy versatility:</strong> smart enough for work, relaxed enough for weekends and evenings.</li><li><strong>Full-size 100ml:</strong> plenty of fragrance for everyday signature wear.</li><li><strong>Simple gifting:</strong> a confident, approachable men's scent at an easy price.</li></ul><h2>Frequently Asked Questions</h2><h3>What kind of fragrance is My Time For Him?</h3><p>A fresh woody men's eau de parfum: a bright, refreshing opening followed by a warmer woody base.</p><h3>When is it best to wear?</h3><p>It is designed for both daytime and evening, and its fresh character makes it especially easy to wear in warmer weather.</p><h3>Is it a heavy fragrance?</h3><p>No. Its fresh, clean style keeps it light on the skin, while the woody base gives it staying power.</p>",
+ "seo": {
+  "title": "Embark My Time For Him Eau de Parfum 100ml – Men's Fresh Woody",
+  "description": "Shop Embark My Time For Him 100ml Eau de Parfum for men. A warm yet refreshing fresh woody scent for day and evening wear. Free UK delivery over £40."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18726175179092",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14627506323796",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59114524049748",
+    "title": "Default Title",
+    "price": "19.99",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "8906096161453"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60123793424724"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "gender",
+       "value": "male"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76377049039188",
+    "alt": "Embark My Time For Him Eau de Parfum 100ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76377049071956",
+    "alt": "Embark My Time For Him Eau de Parfum 100ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76401792188756",
+    "alt": "Embark My Time For Him Eau de Parfum 100ml men's fresh woody fragrance profile: fresh, clean opening and warm woody drydown",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76401792221524",
+    "alt": "Embark My Time For Him 100ml men's perfume bottle with cool ice cubes bursting around it",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76401792254292",
+    "alt": "Why you'll love Embark My Time For Him Eau de Parfum: a versatile fresh woody men's scent for day and evening",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76401792287060",
+    "alt": "Embark My Time For Him Eau de Parfum 100ml for men on a walnut pedestal with an ice cube in a warm studio",
+    "status": "READY"
+   }
+  ]
+ }
+}

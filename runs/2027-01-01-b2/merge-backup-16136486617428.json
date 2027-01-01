@@ -1,0 +1,113 @@
+{
+ "id": "gid://shopify/Product/16136486617428",
+ "title": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml",
+ "handle": "elizabeth-arden-5th-avenue-eau-de-parfum-125ml",
+ "status": "ACTIVE",
+ "tags": [
+  "Eau De Parfum",
+  "Elizabeth Arden",
+  "new-arrival",
+  "Women"
+ ],
+ "productType": "Women's Fragrance",
+ "vendor": "Elizabeth Arden",
+ "descriptionHtml": "<p>A sophisticated, classically feminine floral – lilac and magnolia, a bouquet of rose and tuberose, and a soft amber-vanilla finish.</p><p>Elizabeth Arden 5th Avenue is a 125ml Eau de Parfum for women, the house's celebrated 1996 floral inspired by the energy and elegance of New York's most famous avenue. It opens fresh and springlike with lilac, linden blossom, magnolia and lily of the valley, lifted by mandarin and bergamot. The heart is a generous floral bouquet of rose, violet, ylang-ylang, jasmine and tuberose, with a touch of peach and a gentle warmth of clove and nutmeg. It dries down to a smooth, powdery base of amber, musk, sandalwood, iris and vanilla – sweet, delicate and polished.</p><h2>Fragrance Notes</h2><ul>\n<li>\n<strong>Top:</strong> Lilac, Linden Blossom, Magnolia, Lily of the Valley, Mandarin, Bergamot</li>\n<li>\n<strong>Heart:</strong> Rose, Violet, Ylang-Ylang, Jasmine, Tuberose, Peach, Clove, Nutmeg</li>\n<li>\n<strong>Base:</strong> Amber, Musk, Sandalwood, Iris, Vanilla</li>\n</ul><h2>Product Specifications</h2><ul>\n<li>\n<strong>Brand:</strong> Elizabeth Arden</li>\n<li>\n<strong>Product Name:</strong> 5th Avenue</li>\n<li>\n<strong>Concentration:</strong> Eau de Parfum (EDP)</li>\n<li>\n<strong>Volume:</strong> 125ml / 4.2 fl oz</li>\n<li>\n<strong>Gender:</strong> Women</li>\n<li>\n<strong>Fragrance Family:</strong> Floral · Fresh</li>\n<li>\n<strong>Best For:</strong> Daytime, the office and elegant occasions; spring and summer</li>\n</ul><h2>Why You'll Love It</h2><ul>\n<li>\n<strong>A true modern classic:</strong> the original 5th Avenue, loved since 1996 for its refined, feminine character.</li>\n<li>\n<strong>Polished all day:</strong> a fresh floral that moves easily from the office to an elegant lunch or evening out.</li>\n<li>\n<strong>Generous 125ml bottle:</strong> a large size of a signature scent, ideal for everyday wear.</li>\n<li>\n<strong>Timeless gift:</strong> a sophisticated choice for mothers, friends and anyone who loves classic florals.</li>\n</ul><h2>Frequently Asked Questions</h2><h3>What does 5th Avenue smell like?</h3><p>Fresh, sweet and elegant: springtime lilac and magnolia first, then a full bouquet of rose, jasmine and tuberose with a hint of spice, softening into powdery iris, amber and vanilla.</p><h3>Is this the original 5th Avenue?</h3><p>Yes – this is the original 1996 5th Avenue Eau de Parfum, not 5th Avenue NYC or My 5th Avenue, which are separate fragrances.</p><h3>When is 5th Avenue best worn?</h3><p>Its fresh floral character suits daytime, work and spring and summer, while the soft amber and vanilla base keeps it elegant for special occasions too.</p>",
+ "seo": {
+  "title": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml – Women's Floral",
+  "description": "Shop Elizabeth Arden 5th Avenue 125ml Eau de Parfum for women. A classic fresh floral with lilac, magnolia, rose, tuberose, amber and vanilla."
+ },
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18696150778196",
+   "name": "Title",
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/14532286218580",
+     "name": "Default Title"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/59008077562196",
+    "title": "Default Title",
+    "price": "26.49",
+    "compareAtPrice": null,
+    "barcode": {
+     "nodes": [
+      {
+       "value": "0085805390600"
+      }
+     ]
+    },
+    "inventoryItem": {
+     "id": "gid://shopify/InventoryItem/60016120955220"
+    },
+    "inventoryQuantity": 5,
+    "media": {
+     "nodes": []
+    },
+    "metafields": {
+     "nodes": [
+      {
+       "key": "gender",
+       "value": "female"
+      },
+      {
+       "key": "age_group",
+       "value": "adult"
+      },
+      {
+       "key": "condition",
+       "value": "new"
+      },
+      {
+       "key": "size_type",
+       "value": "regular"
+      },
+      {
+       "key": "size_system",
+       "value": "UK"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "media": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/76226088829268",
+    "alt": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76226088862036",
+    "alt": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml with box",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76256865517908",
+    "alt": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml for women – scent notes card with lilac, magnolia, mandarin, rose, tuberose, jasmine, amber and vanilla",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76256865550676",
+    "alt": "Elizabeth Arden 5th Avenue 125ml women's eau de parfum with rose, jasmine, mandarin, amber and vanilla bursting around the bottle",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76256865583444",
+    "alt": "Why you'll love Elizabeth Arden 5th Avenue Eau de Parfum – a classic, elegant floral fragrance for women",
+    "status": "READY"
+   },
+   {
+    "id": "gid://shopify/MediaImage/76256865616212",
+    "alt": "Elizabeth Arden 5th Avenue Eau de Parfum 125ml on a marble pedestal with rose, jasmine and mandarin – a timeless floral perfume for her",
+    "status": "READY"
+   }
+  ]
+ }
+}
