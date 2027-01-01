@@ -1,0 +1,2816 @@
+{
+  "job_id": "2027-01-01-b2-merges",
+  "items": [
+    {
+      "barcode": "4064666336190",
+      "slug": "wella-professionals-ultimate-repair-conditioner-200ml-500ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.81,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4064666336190/wella-professionals-ultimate-repair-conditioner-200ml-500ml.jpg",
+          "path": "images/4064666336190/wella-professionals-ultimate-repair-conditioner-200ml-500ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 4064666336190"
+      ]
+    },
+    {
+      "barcode": "3423222106751",
+      "slug": "zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.94,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222106751/zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml-30ml.jpg",
+          "path": "images/3423222106751/zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.17,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222106751/zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml-30ml-with-box.jpg",
+          "path": "images/3423222106751/zadig-voltaire-this-is-her-unchained-eau-de-parfum-50ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222121969",
+      "slug": "narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.58,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222121969/narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-50ml.jpg",
+          "path": "images/3423222121969/narciso-rodriguez-narciso-radiante-eau-de-parfum-90ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222121969"
+      ]
+    },
+    {
+      "barcode": "3423222048457",
+      "slug": "zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.12,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222048457/zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/3423222048457/zadig-voltaire-this-is-him-vibes-of-freedom-eau-de-toilette-100ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222048457"
+      ]
+    },
+    {
+      "barcode": "8411061974759",
+      "slug": "carolina-herrera-212-heroes-eau-de-toilette-90ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.0,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061974759/carolina-herrera-212-heroes-eau-de-toilette-90ml-50ml.jpg",
+          "path": "images/8411061974759/carolina-herrera-212-heroes-eau-de-toilette-90ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.99,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061974759/carolina-herrera-212-heroes-eau-de-toilette-90ml-50ml-with-box.jpg",
+          "path": "images/8411061974759/carolina-herrera-212-heroes-eau-de-toilette-90ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0020714997298",
+      "slug": "clinique-happy-eau-de-parfum-50ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 81.9,
+          "product_share_of_source": 0.0,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714997298/clinique-happy-eau-de-parfum-50ml-30ml.jpg",
+          "path": "images/0020714997298/clinique-happy-eau-de-parfum-50ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.6,
+          "product_share_of_source": 0.95,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714997298/clinique-happy-eau-de-parfum-50ml-30ml-with-box.jpg",
+          "path": "images/0020714997298/clinique-happy-eau-de-parfum-50ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "0810912035935",
+      "slug": "sol-de-janeiro-cheirosa-48-perfume-mist-240ml-90ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912035935/sol-de-janeiro-cheirosa-48-perfume-mist-240ml-90ml.jpg",
+          "path": "images/0810912035935/sol-de-janeiro-cheirosa-48-perfume-mist-240ml-90ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912035935"
+      ]
+    },
+    {
+      "barcode": "3386460136358",
+      "slug": "kate-spade-cherie-eau-de-parfum-60ml-40ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.95,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460136358/kate-spade-cherie-eau-de-parfum-60ml-40ml.jpg",
+          "path": "images/3386460136358/kate-spade-cherie-eau-de-parfum-60ml-40ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.53,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460136358/kate-spade-cherie-eau-de-parfum-60ml-40ml-with-box.jpg",
+          "path": "images/3386460136358/kate-spade-cherie-eau-de-parfum-60ml-40ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096162337",
+      "slug": "embark-floral-oud-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096162337/embark-floral-oud-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/8906096162337/embark-floral-oud-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.56,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096162337/embark-floral-oud-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/8906096162337/embark-floral-oud-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3607345730899",
+      "slug": "roberto-cavalli-eau-de-parfum-75ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.32,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607345730899/roberto-cavalli-eau-de-parfum-75ml-50ml.jpg",
+          "path": "images/3607345730899/roberto-cavalli-eau-de-parfum-75ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.82,
+          "product_share_of_source": 0.87,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607345730899/roberto-cavalli-eau-de-parfum-75ml-50ml-with-box.jpg",
+          "path": "images/3607345730899/roberto-cavalli-eau-de-parfum-75ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061341803",
+      "slug": "carolina-herrera-212-men-eau-de-toilette-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061341803/carolina-herrera-212-men-eau-de-toilette-100ml-30ml.jpg",
+          "path": "images/8411061341803/carolina-herrera-212-men-eau-de-toilette-100ml-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8411061341803"
+      ]
+    },
+    {
+      "barcode": "3614274299212",
+      "slug": "lancome-idole-power-leau-de-parfum-intense-100ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274299212/lancome-idole-power-leau-de-parfum-intense-100ml-women-50ml.jpg",
+          "path": "images/3614274299212/lancome-idole-power-leau-de-parfum-intense-100ml-women-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274299212/lancome-idole-power-leau-de-parfum-intense-100ml-women-50ml-with-box.jpg",
+          "path": "images/3614274299212/lancome-idole-power-leau-de-parfum-intense-100ml-women-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370361121",
+      "slug": "nina-ricci-nina-illusion-eau-de-parfum-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 2.54,
+          "product_share_of_source": 0.09,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370361121/nina-ricci-nina-illusion-eau-de-parfum-80ml-50ml.jpg",
+          "path": "images/3137370361121/nina-ricci-nina-illusion-eau-de-parfum-80ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3137370361121"
+      ]
+    },
+    {
+      "barcode": "3423222086510",
+      "slug": "zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222086510/zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/3423222086510/zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222086510/zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/3423222086510/zadig-voltaire-this-is-her-zadig-dream-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003997008",
+      "slug": "versace-versense-eau-de-toilette-100ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 5.51,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003997008/versace-versense-eau-de-toilette-100ml-women-30ml.jpg",
+          "path": "images/8011003997008/versace-versense-eau-de-toilette-100ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003997008/versace-versense-eau-de-toilette-100ml-women-30ml-with-box.jpg",
+          "path": "images/8011003997008/versace-versense-eau-de-toilette-100ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5055654037501",
+      "slug": "missguided-babe-dreams-eau-de-parfum-80ml-10ml",
+      "images": {
+        "main": {
+          "source_px": "1422x1422",
+          "method": "white-background cut-out",
+          "upscale": 1.63,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5055654037501/missguided-babe-dreams-eau-de-parfum-80ml-10ml.jpg",
+          "path": "images/5055654037501/missguided-babe-dreams-eau-de-parfum-80ml-10ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5055654037501"
+      ]
+    },
+    {
+      "barcode": "8436611101089",
+      "slug": "pepe-jeans-addictive-for-her-eau-de-parfum-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.28,
+          "product_share_of_source": 0.4,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436611101089/pepe-jeans-addictive-for-her-eau-de-parfum-80ml-50ml.jpg",
+          "path": "images/8436611101089/pepe-jeans-addictive-for-her-eau-de-parfum-80ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.98,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436611101089/pepe-jeans-addictive-for-her-eau-de-parfum-80ml-50ml-with-box.jpg",
+          "path": "images/8436611101089/pepe-jeans-addictive-for-her-eau-de-parfum-80ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0719346265959",
+      "slug": "elizabeth-taylor-diamonds-sapphires-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "655x655",
+          "method": "white-background cut-out",
+          "upscale": 3.81,
+          "product_share_of_source": 0.1,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265959/elizabeth-taylor-diamonds-sapphires-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/0719346265959/elizabeth-taylor-diamonds-sapphires-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "655x655",
+          "method": "white-background cut-out",
+          "upscale": 3.55,
+          "product_share_of_source": 0.32,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0719346265959/elizabeth-taylor-diamonds-sapphires-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/0719346265959/elizabeth-taylor-diamonds-sapphires-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3423222090913",
+      "slug": "issey-miyake-a-drop-dissey-essentielle-edp-50ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.77,
+          "product_share_of_source": 0.92,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222090913/issey-miyake-a-drop-dissey-essentielle-edp-50ml-women-30ml.jpg",
+          "path": "images/3423222090913/issey-miyake-a-drop-dissey-essentielle-edp-50ml-women-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222090913"
+      ]
+    },
+    {
+      "barcode": "8906096161460",
+      "slug": "embark-my-time-for-him-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.78,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161460/embark-my-time-for-him-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/8906096161460/embark-my-time-for-him-eau-de-parfum-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.04,
+          "product_share_of_source": 0.23,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161460/embark-my-time-for-him-eau-de-parfum-100ml-30ml-with-box.jpg",
+          "path": "images/8906096161460/embark-my-time-for-him-eau-de-parfum-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460097345",
+      "slug": "jimmy-choo-fever-eau-de-parfum-60ml-women-40ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.53,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460097345/jimmy-choo-fever-eau-de-parfum-60ml-women-40ml.jpg",
+          "path": "images/3386460097345/jimmy-choo-fever-eau-de-parfum-60ml-women-40ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.78,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460097345/jimmy-choo-fever-eau-de-parfum-60ml-women-40ml-with-box.jpg",
+          "path": "images/3386460097345/jimmy-choo-fever-eau-de-parfum-60ml-women-40ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096161347",
+      "slug": "embark-my-journey-kerala-eau-de-parfum-100ml-15ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161347/embark-my-journey-kerala-eau-de-parfum-100ml-15ml.jpg",
+          "path": "images/8906096161347/embark-my-journey-kerala-eau-de-parfum-100ml-15ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.26,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161347/embark-my-journey-kerala-eau-de-parfum-100ml-15ml-with-box.jpg",
+          "path": "images/8906096161347/embark-my-journey-kerala-eau-de-parfum-100ml-15ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8056860210860",
+      "slug": "salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860210860/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/8056860210860/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.78,
+          "product_share_of_source": 0.78,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860210860/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/8056860210860/salvatore-ferragamo-ferragamo-intense-leather-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061120620",
+      "slug": "carolina-herrera-212-vip-black-eau-de-parfum-100ml-200ml",
+      "images": {
+        "main": {
+          "source_px": "930x930",
+          "method": "white-background cut-out",
+          "upscale": 3.19,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061120620/carolina-herrera-212-vip-black-eau-de-parfum-100ml-200ml.jpg",
+          "path": "images/8411061120620/carolina-herrera-212-vip-black-eau-de-parfum-100ml-200ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.94,
+          "product_share_of_source": 0.63,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061120620/carolina-herrera-212-vip-black-eau-de-parfum-100ml-200ml-with-box.jpg",
+          "path": "images/8411061120620/carolina-herrera-212-vip-black-eau-de-parfum-100ml-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872369481",
+      "slug": "givenchy-very-irresistible-eau-de-parfum-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.38,
+          "product_share_of_source": 0.15,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872369481/givenchy-very-irresistible-eau-de-parfum-80ml-50ml.jpg",
+          "path": "images/3274872369481/givenchy-very-irresistible-eau-de-parfum-80ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3274872369481"
+      ]
+    },
+    {
+      "barcode": "8056860211331",
+      "slug": "roberto-cavalli-just-cavalli-wild-heart-for-him-eau-de-toilette-90ml-men-30ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.0,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860211331/roberto-cavalli-just-cavalli-wild-heart-for-him-eau-de-toilette-90ml-men-30ml.jpg",
+          "path": "images/8056860211331/roberto-cavalli-just-cavalli-wild-heart-for-him-eau-de-toilette-90ml-men-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.91,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8056860211331/roberto-cavalli-just-cavalli-wild-heart-for-him-eau-de-toilette-90ml-men-30ml-with-box.jpg",
+          "path": "images/8056860211331/roberto-cavalli-just-cavalli-wild-heart-for-him-eau-de-toilette-90ml-men-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640496671983",
+      "slug": "tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1289x1289",
+          "method": "white-background cut-out",
+          "upscale": 1.33,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496671983/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/7640496671983/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.36,
+          "product_share_of_source": 0.3,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496671983/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/7640496671983/tommy-hilfiger-tommy-forever-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640171191669",
+      "slug": "lalique-soleil-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 3.36,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171191669/lalique-soleil-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/7640171191669/lalique-soleil-eau-de-parfum-100ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 7640171191669"
+      ]
+    },
+    {
+      "barcode": "8436581947489",
+      "slug": "pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.93,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947489/pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml-50ml.jpg",
+          "path": "images/8436581947489/pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947489/pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml-50ml-with-box.jpg",
+          "path": "images/8436581947489/pepe-jeans-cocktail-edition-for-her-eau-de-toilette-80ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616305187918",
+      "slug": "escada-bali-paradise-eau-de-toilette-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1597x1597",
+          "method": "white-background cut-out",
+          "upscale": 1.17,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305187918/escada-bali-paradise-eau-de-toilette-100ml-30ml.jpg",
+          "path": "images/3616305187918/escada-bali-paradise-eau-de-toilette-100ml-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616305187918"
+      ]
+    },
+    {
+      "barcode": "3423222086619",
+      "slug": "zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 3.02,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3423222086619/zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-30ml.jpg",
+          "path": "images/3423222086619/zadig-voltaire-this-is-her-undressed-eau-de-parfum-50ml-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3423222086619"
+      ]
+    },
+    {
+      "barcode": "7640496672379",
+      "slug": "tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.49,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672379/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/7640496672379/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.1,
+          "product_share_of_source": 0.53,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640496672379/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/7640496672379/tommy-hilfiger-tommy-new-york-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274076745",
+      "slug": "thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.57,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274076745/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-100ml.jpg",
+          "path": "images/3614274076745/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.68,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274076745/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-100ml-with-box.jpg",
+          "path": "images/3614274076745/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614229159035",
+      "slug": "marc-jacobs-daisy-edt-200ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.79,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614229159035/marc-jacobs-daisy-edt-200ml-women-30ml.jpg",
+          "path": "images/3614229159035/marc-jacobs-daisy-edt-200ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.39,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614229159035/marc-jacobs-daisy-edt-200ml-women-30ml-with-box.jpg",
+          "path": "images/3614229159035/marc-jacobs-daisy-edt-200ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3360373000159",
+      "slug": "paloma-picasso-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.54,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360373000159/paloma-picasso-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/3360373000159/paloma-picasso-eau-de-parfum-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.25,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360373000159/paloma-picasso-eau-de-parfum-100ml-30ml-with-box.jpg",
+          "path": "images/3360373000159/paloma-picasso-eau-de-parfum-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015110333",
+      "slug": "jenny-glow-peony-eau-de-parfum-80ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 5.8,
+          "product_share_of_source": 0.08,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015110333/jenny-glow-peony-eau-de-parfum-80ml-30ml.jpg",
+          "path": "images/6294015110333/jenny-glow-peony-eau-de-parfum-80ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.18,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015110333/jenny-glow-peony-eau-de-parfum-80ml-30ml-with-box.jpg",
+          "path": "images/6294015110333/jenny-glow-peony-eau-de-parfum-80ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872447547",
+      "slug": "givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-35ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.57,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872447547/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-35ml.jpg",
+          "path": "images/3274872447547/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-35ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.77,
+          "product_share_of_source": 0.57,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872447547/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-35ml-with-box.jpg",
+          "path": "images/3274872447547/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-35ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370357322",
+      "slug": "nina-ricci-nina-fleur-eau-de-toilette-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.56,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370357322/nina-ricci-nina-fleur-eau-de-toilette-80ml-50ml.jpg",
+          "path": "images/3137370357322/nina-ricci-nina-fleur-eau-de-toilette-80ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.0,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370357322/nina-ricci-nina-fleur-eau-de-toilette-80ml-50ml-with-box.jpg",
+          "path": "images/3137370357322/nina-ricci-nina-fleur-eau-de-toilette-80ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060523017584",
+      "slug": "ted-baker-w-eau-de-toilette-30ml-women-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060523017584/ted-baker-w-eau-de-toilette-30ml-women-75ml.jpg",
+          "path": "images/5060523017584/ted-baker-w-eau-de-toilette-30ml-women-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5060523017584"
+      ]
+    },
+    {
+      "barcode": "0085805390501",
+      "slug": "elizabeth-arden-5th-avenue-eau-de-parfum-125ml-75ml",
+      "images": {
+        "main": {
+          "source_px": "1100x1100",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805390501/elizabeth-arden-5th-avenue-eau-de-parfum-125ml-75ml.jpg",
+          "path": "images/0085805390501/elizabeth-arden-5th-avenue-eau-de-parfum-125ml-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.71,
+          "product_share_of_source": 0.26,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805390501/elizabeth-arden-5th-avenue-eau-de-parfum-125ml-75ml-with-box.jpg",
+          "path": "images/0085805390501/elizabeth-arden-5th-avenue-eau-de-parfum-125ml-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0856857007118",
+      "slug": "lamborghini-invincibile-eau-de-toilette-125ml-75ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.97,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007118/lamborghini-invincibile-eau-de-toilette-125ml-75ml.jpg",
+          "path": "images/0856857007118/lamborghini-invincibile-eau-de-toilette-125ml-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0856857007118"
+      ]
+    },
+    {
+      "barcode": "0679602160100",
+      "slug": "police-to-be-tattooart-men-edt-125ml-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.31,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602160100/police-to-be-tattooart-men-edt-125ml-75ml.jpg",
+          "path": "images/0679602160100/police-to-be-tattooart-men-edt-125ml-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1024x1024",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.61,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602160100/police-to-be-tattooart-men-edt-125ml-75ml-with-box.jpg",
+          "path": "images/0679602160100/police-to-be-tattooart-men-edt-125ml-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8007376047068",
+      "slug": "revlon-nutri-color-filters-3-in-1-cream-240ml-1011-intense-silver-740-light-copper",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.76,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8007376047068/revlon-nutri-color-filters-3-in-1-cream-240ml-1011-intense-silver-740-light-copper.jpg",
+          "path": "images/8007376047068/revlon-nutri-color-filters-3-in-1-cream-240ml-1011-intense-silver-740-light-copper.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 8007376047068"
+      ]
+    },
+    {
+      "barcode": "3605521132437",
+      "slug": "diesel-loverdose-eau-de-parfum-75ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.17,
+          "product_share_of_source": 0.6,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3605521132437/diesel-loverdose-eau-de-parfum-75ml-women-50ml.jpg",
+          "path": "images/3605521132437/diesel-loverdose-eau-de-parfum-75ml-women-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3605521132437"
+      ]
+    },
+    {
+      "barcode": "3607342522619",
+      "slug": "marc-jacobs-dot-edp-100ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.79,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342522619/marc-jacobs-dot-edp-100ml-women-50ml.jpg",
+          "path": "images/3607342522619/marc-jacobs-dot-edp-100ml-women-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342522619/marc-jacobs-dot-edp-100ml-women-50ml-with-box.jpg",
+          "path": "images/3607342522619/marc-jacobs-dot-edp-100ml-women-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0020714080303",
+      "slug": "clinique-happy-for-men-cologne-spray-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.08,
+          "product_share_of_source": 0.9,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714080303/clinique-happy-for-men-cologne-spray-100ml-50ml.jpg",
+          "path": "images/0020714080303/clinique-happy-for-men-cologne-spray-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1150x1150",
+          "method": "white-background cut-out",
+          "upscale": 1.45,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0020714080303/clinique-happy-for-men-cologne-spray-100ml-50ml-with-box.jpg",
+          "path": "images/0020714080303/clinique-happy-for-men-cologne-spray-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805758745",
+      "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805758745/elizabeth-arden-sunflowers-eau-de-toilette-100ml-30ml.jpg",
+          "path": "images/0085805758745/elizabeth-arden-sunflowers-eau-de-toilette-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.8,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805758745/elizabeth-arden-sunflowers-eau-de-toilette-100ml-30ml-with-box.jpg",
+          "path": "images/0085805758745/elizabeth-arden-sunflowers-eau-de-toilette-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460149235",
+      "slug": "lacoste-l1212-rose-eau-de-parfum-100ml-35ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 2.89,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460149235/lacoste-l1212-rose-eau-de-parfum-100ml-35ml.jpg",
+          "path": "images/3386460149235/lacoste-l1212-rose-eau-de-parfum-100ml-35ml.jpg"
+        },
+        "box": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 1.96,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460149235/lacoste-l1212-rose-eau-de-parfum-100ml-35ml-with-box.jpg",
+          "path": "images/3386460149235/lacoste-l1212-rose-eau-de-parfum-100ml-35ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3360372009443",
+      "slug": "guy-laroche-drakkar-noir-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.45,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360372009443/guy-laroche-drakkar-noir-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/3360372009443/guy-laroche-drakkar-noir-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.06,
+          "product_share_of_source": 0.78,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360372009443/guy-laroche-drakkar-noir-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/3360372009443/guy-laroche-drakkar-noir-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640233342039",
+      "slug": "elie-saab-elixir-love-eau-de-parfum-100ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233342039/elie-saab-elixir-love-eau-de-parfum-100ml-women-30ml.jpg",
+          "path": "images/7640233342039/elie-saab-elixir-love-eau-de-parfum-100ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.59,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233342039/elie-saab-elixir-love-eau-de-parfum-100ml-women-30ml-with-box.jpg",
+          "path": "images/7640233342039/elie-saab-elixir-love-eau-de-parfum-100ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274506167",
+      "slug": "viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-100ml",
+      "images": {
+        "main": {
+          "source_px": "1400x1400",
+          "method": "white-background cut-out",
+          "upscale": 1.99,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274506167/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-100ml.jpg",
+          "path": "images/3614274506167/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1400x1400",
+          "method": "white-background cut-out",
+          "upscale": 1.4,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274506167/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-100ml-with-box.jpg",
+          "path": "images/3614274506167/viktor-rolf-flowerbomb-pretty-peony-eau-de-parfum-50ml-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096162351",
+      "slug": "embark-marine-oud-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.38,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096162351/embark-marine-oud-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/8906096162351/embark-marine-oud-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.76,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096162351/embark-marine-oud-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/8906096162351/embark-marine-oud-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872390669",
+      "slug": "kenzo-leau-kenzo-pour-femme-edt-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.74,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872390669/kenzo-leau-kenzo-pour-femme-edt-100ml-30ml.jpg",
+          "path": "images/3274872390669/kenzo-leau-kenzo-pour-femme-edt-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.38,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872390669/kenzo-leau-kenzo-pour-femme-edt-100ml-30ml-with-box.jpg",
+          "path": "images/3274872390669/kenzo-leau-kenzo-pour-femme-edt-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3360372009627",
+      "slug": "guy-laroche-fidji-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 4.22,
+          "product_share_of_source": 0.1,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360372009627/guy-laroche-fidji-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/3360372009627/guy-laroche-fidji-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3360372009627/guy-laroche-fidji-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/3360372009627/guy-laroche-fidji-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616306096196",
+      "slug": "hugo-boss-boss-bottled-beyond-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1585x1585",
+          "method": "white-background cut-out",
+          "upscale": 2.6,
+          "product_share_of_source": 0.08,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616306096196/hugo-boss-boss-bottled-beyond-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/3616306096196/hugo-boss-boss-bottled-beyond-eau-de-parfum-100ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3616306096196"
+      ]
+    },
+    {
+      "barcode": "3614274266818",
+      "slug": "ysl-y-le-parfum-200ml-60ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.18,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274266818/ysl-y-le-parfum-200ml-60ml.jpg",
+          "path": "images/3614274266818/ysl-y-le-parfum-200ml-60ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3614274266818"
+      ]
+    },
+    {
+      "barcode": "7640233342558",
+      "slug": "elie-saab-lhomme-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.5,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233342558/elie-saab-lhomme-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/7640233342558/elie-saab-lhomme-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.64,
+          "product_share_of_source": 0.81,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233342558/elie-saab-lhomme-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/7640233342558/elie-saab-lhomme-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640233340004",
+      "slug": "elie-saab-le-parfum-edp-90ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.23,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233340004/elie-saab-le-parfum-edp-90ml-30ml.jpg",
+          "path": "images/7640233340004/elie-saab-le-parfum-edp-90ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233340004/elie-saab-le-parfum-edp-90ml-30ml-with-box.jpg",
+          "path": "images/7640233340004/elie-saab-le-parfum-edp-90ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096161354",
+      "slug": "embark-my-story-for-her-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161354/embark-my-story-for-her-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/8906096161354/embark-my-story-for-her-eau-de-parfum-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.75,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161354/embark-my-story-for-her-eau-de-parfum-100ml-30ml-with-box.jpg",
+          "path": "images/8906096161354/embark-my-story-for-her-eau-de-parfum-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061954331",
+      "slug": "carolina-herrera-chic-for-men-eau-de-toilette-100ml-60ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.87,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061954331/carolina-herrera-chic-for-men-eau-de-toilette-100ml-60ml.jpg",
+          "path": "images/8411061954331/carolina-herrera-chic-for-men-eau-de-toilette-100ml-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.85,
+          "product_share_of_source": 0.65,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061954331/carolina-herrera-chic-for-men-eau-de-toilette-100ml-60ml-with-box.jpg",
+          "path": "images/8411061954331/carolina-herrera-chic-for-men-eau-de-toilette-100ml-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0679602156141",
+      "slug": "police-to-be-super-pure-edt-125ml-unisex-40ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.02,
+          "product_share_of_source": 0.52,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0679602156141/police-to-be-super-pure-edt-125ml-unisex-40ml.jpg",
+          "path": "images/0679602156141/police-to-be-super-pure-edt-125ml-unisex-40ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0679602156141"
+      ]
+    },
+    {
+      "barcode": "0085805114435",
+      "slug": "elizabeth-arden-red-door-eau-de-toilette-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.52,
+          "product_share_of_source": 0.13,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805114435/elizabeth-arden-red-door-eau-de-toilette-100ml-30ml.jpg",
+          "path": "images/0085805114435/elizabeth-arden-red-door-eau-de-toilette-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.42,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805114435/elizabeth-arden-red-door-eau-de-toilette-100ml-30ml-with-box.jpg",
+          "path": "images/0085805114435/elizabeth-arden-red-door-eau-de-toilette-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3439600037937",
+      "slug": "thierry-mugler-cologne-run-free-eau-de-toilette-100ml-10ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.23,
+          "product_share_of_source": 0.16,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3439600037937/thierry-mugler-cologne-run-free-eau-de-toilette-100ml-10ml.jpg",
+          "path": "images/3439600037937/thierry-mugler-cologne-run-free-eau-de-toilette-100ml-10ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.2,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3439600037937/thierry-mugler-cologne-run-free-eau-de-toilette-100ml-10ml-with-box.jpg",
+          "path": "images/3439600037937/thierry-mugler-cologne-run-free-eau-de-toilette-100ml-10ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872479746",
+      "slug": "givenchy-irresistible-nude-velvet-eau-de-parfum-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 6.08,
+          "product_share_of_source": 0.02,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872479746/givenchy-irresistible-nude-velvet-eau-de-parfum-80ml-50ml.jpg",
+          "path": "images/3274872479746/givenchy-irresistible-nude-velvet-eau-de-parfum-80ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result",
+        "no box photo in folder 3274872479746"
+      ]
+    },
+    {
+      "barcode": "3607342221161",
+      "slug": "marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-75ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.39,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342221161/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-75ml.jpg",
+          "path": "images/3607342221161/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-75ml.jpg"
+        },
+        "box": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.49,
+          "product_share_of_source": 0.32,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3607342221161/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-75ml-with-box.jpg",
+          "path": "images/3607342221161/marc-jacobs-daisy-eau-so-fresh-eau-de-toilette-125ml-75ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616303459659",
+      "slug": "chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.83,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303459659/chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml-30ml.jpg",
+          "path": "images/3616303459659/chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.72,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616303459659/chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml-30ml-with-box.jpg",
+          "path": "images/3616303459659/chloe-nomade-jasmin-naturel-eau-de-parfum-intense-50ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "4064941178620",
+      "slug": "kylie-jenner-cosmic-intense-edp-100ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.43,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4064941178620/kylie-jenner-cosmic-intense-edp-100ml-women-50ml.jpg",
+          "path": "images/4064941178620/kylie-jenner-cosmic-intense-edp-100ml-women-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.64,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4064941178620/kylie-jenner-cosmic-intense-edp-100ml-women-50ml-with-box.jpg",
+          "path": "images/4064941178620/kylie-jenner-cosmic-intense-edp-100ml-women-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274085525",
+      "slug": "thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-25ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.88,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274085525/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-25ml.jpg",
+          "path": "images/3614274085525/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-25ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.71,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274085525/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-25ml-with-box.jpg",
+          "path": "images/3614274085525/thierry-mugler-angel-fantasm-eau-de-parfum-50ml-women-25ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872404281",
+      "slug": "kenzo-flower-edt-50ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 8.87,
+          "product_share_of_source": 0.03,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872404281/kenzo-flower-edt-50ml-women-30ml.jpg",
+          "path": "images/3274872404281/kenzo-flower-edt-50ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 5.44,
+          "product_share_of_source": 0.05,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872404281/kenzo-flower-edt-50ml-women-30ml-with-box.jpg",
+          "path": "images/3274872404281/kenzo-flower-edt-50ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "0085805268749",
+      "slug": "elizabeth-arden-green-tea-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.97,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805268749/elizabeth-arden-green-tea-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/0085805268749/elizabeth-arden-green-tea-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.3,
+          "product_share_of_source": 0.27,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805268749/elizabeth-arden-green-tea-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/0085805268749/elizabeth-arden-green-tea-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872447554",
+      "slug": "givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.2,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872447554/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-50ml.jpg",
+          "path": "images/3274872447554/givenchy-irresistible-rose-velvet-eau-de-parfum-80ml-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3274872447554"
+      ]
+    },
+    {
+      "barcode": "3614272865242",
+      "slug": "giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-100ml-men-200ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.89,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614272865242/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-100ml-men-200ml.jpg",
+          "path": "images/3614272865242/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-100ml-men-200ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.81,
+          "product_share_of_source": 0.9,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614272865242/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-100ml-men-200ml-with-box.jpg",
+          "path": "images/3614272865242/giorgio-armani-acqua-di-gio-profondo-eau-de-parfum-100ml-men-200ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274139327",
+      "slug": "diesel-only-the-brave-edp-50ml-35ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.01,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274139327/diesel-only-the-brave-edp-50ml-35ml.jpg",
+          "path": "images/3614274139327/diesel-only-the-brave-edp-50ml-35ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274139327/diesel-only-the-brave-edp-50ml-35ml-with-box.jpg",
+          "path": "images/3614274139327/diesel-only-the-brave-edp-50ml-35ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616305187925",
+      "slug": "escada-bali-paradise-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1499x1499",
+          "method": "white-background cut-out",
+          "upscale": 1.25,
+          "product_share_of_source": 0.31,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305187925/escada-bali-paradise-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/3616305187925/escada-bali-paradise-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.58,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616305187925/escada-bali-paradise-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/3616305187925/escada-bali-paradise-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460137553",
+      "slug": "jimmy-choo-rose-passion-eau-de-parfum-40ml-women-60ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.0,
+          "product_share_of_source": 0.47,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460137553/jimmy-choo-rose-passion-eau-de-parfum-40ml-women-60ml.jpg",
+          "path": "images/3386460137553/jimmy-choo-rose-passion-eau-de-parfum-40ml-women-60ml.jpg"
+        },
+        "box": {
+          "source_px": "587x587",
+          "method": "white-background cut-out",
+          "upscale": 3.39,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460137553/jimmy-choo-rose-passion-eau-de-parfum-40ml-women-60ml-with-box.jpg",
+          "path": "images/3386460137553/jimmy-choo-rose-passion-eau-de-parfum-40ml-women-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8011003852680",
+      "slug": "dsquared2-red-wood-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "880x880",
+          "method": "white-background cut-out",
+          "upscale": 2.6,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003852680/dsquared2-red-wood-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/8011003852680/dsquared2-red-wood-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.06,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8011003852680/dsquared2-red-wood-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/8011003852680/dsquared2-red-wood-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3349668594603",
+      "slug": "paco-rabanne-fame-eau-de-parfum-150ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668594603/paco-rabanne-fame-eau-de-parfum-150ml-women-30ml.jpg",
+          "path": "images/3349668594603/paco-rabanne-fame-eau-de-parfum-150ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.18,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668594603/paco-rabanne-fame-eau-de-parfum-150ml-women-30ml-with-box.jpg",
+          "path": "images/3349668594603/paco-rabanne-fame-eau-de-parfum-150ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715962348",
+      "slug": "dkny-24-7-electric-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1920x1920",
+          "method": "white-background cut-out",
+          "upscale": 1.35,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715962348/dkny-24-7-electric-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/0085715962348/dkny-24-7-electric-eau-de-parfum-100ml-30ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0085715962348"
+      ]
+    },
+    {
+      "barcode": "0088300178315",
+      "slug": "calvin-klein-euphoria-men-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.56,
+          "product_share_of_source": 0.19,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300178315/calvin-klein-euphoria-men-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/0088300178315/calvin-klein-euphoria-men-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.82,
+          "product_share_of_source": 0.49,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0088300178315/calvin-klein-euphoria-men-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/0088300178315/calvin-klein-euphoria-men-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0022548420140",
+      "slug": "tommy-hilfiger-impact-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.41,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548420140/tommy-hilfiger-impact-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/0022548420140/tommy-hilfiger-impact-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.58,
+          "product_share_of_source": 0.74,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0022548420140/tommy-hilfiger-impact-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/0022548420140/tommy-hilfiger-impact-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3439600055740",
+      "slug": "thierry-mugler-amen-rubber-flask-eau-de-toilette-100ml-men-50ml",
+      "images": {
+        "main": {
+          "source_px": "1080x1080",
+          "method": "white-background cut-out",
+          "upscale": 1.72,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3439600055740/thierry-mugler-amen-rubber-flask-eau-de-toilette-100ml-men-50ml.jpg",
+          "path": "images/3439600055740/thierry-mugler-amen-rubber-flask-eau-de-toilette-100ml-men-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.66,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3439600055740/thierry-mugler-amen-rubber-flask-eau-de-toilette-100ml-men-50ml-with-box.jpg",
+          "path": "images/3439600055740/thierry-mugler-amen-rubber-flask-eau-de-toilette-100ml-men-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3349668594412",
+      "slug": "paco-rabanne-fame-eau-de-parfum-150ml-women-80ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.48,
+          "product_share_of_source": 0.42,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668594412/paco-rabanne-fame-eau-de-parfum-150ml-women-80ml.jpg",
+          "path": "images/3349668594412/paco-rabanne-fame-eau-de-parfum-150ml-women-80ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.62,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668594412/paco-rabanne-fame-eau-de-parfum-150ml-women-80ml-with-box.jpg",
+          "path": "images/3349668594412/paco-rabanne-fame-eau-de-parfum-150ml-women-80ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872404113",
+      "slug": "kenzo-flower-edp-100ml-refillable-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 5.17,
+          "product_share_of_source": 0.03,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872404113/kenzo-flower-edp-100ml-refillable-women-30ml.jpg",
+          "path": "images/3274872404113/kenzo-flower-edp-100ml-refillable-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 2.04,
+          "product_share_of_source": 0.12,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872404113/kenzo-flower-edp-100ml-refillable-women-30ml-with-box.jpg",
+          "path": "images/3274872404113/kenzo-flower-edp-100ml-refillable-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": [
+        "main: product is tiny in the source photo, check the result"
+      ]
+    },
+    {
+      "barcode": "7640171198194",
+      "slug": "lalique-soleil-eau-de-parfum-100ml-15ml",
+      "images": {
+        "main": {
+          "source_px": "1425x1425",
+          "method": "white-background cut-out",
+          "upscale": 1.41,
+          "product_share_of_source": 0.18,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640171198194/lalique-soleil-eau-de-parfum-100ml-15ml.jpg",
+          "path": "images/7640171198194/lalique-soleil-eau-de-parfum-100ml-15ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 7640171198194"
+      ]
+    },
+    {
+      "barcode": "0737052238050",
+      "slug": "hugo-boss-orange-edt-75ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052238050/hugo-boss-orange-edt-75ml-women-30ml.jpg",
+          "path": "images/0737052238050/hugo-boss-orange-edt-75ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.89,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052238050/hugo-boss-orange-edt-75ml-women-30ml-with-box.jpg",
+          "path": "images/0737052238050/hugo-boss-orange-edt-75ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3349668617159",
+      "slug": "paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.8,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668617159/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-30ml.jpg",
+          "path": "images/3349668617159/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.86,
+          "product_share_of_source": 0.39,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668617159/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-30ml-with-box.jpg",
+          "path": "images/3349668617159/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0856857007125",
+      "slug": "lamborghini-invincibile-eau-de-toilette-125ml-40ml",
+      "images": {
+        "main": {
+          "source_px": "1326x1326",
+          "method": "white-background cut-out",
+          "upscale": 1.35,
+          "product_share_of_source": 0.5,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007125/lamborghini-invincibile-eau-de-toilette-125ml-40ml.jpg",
+          "path": "images/0856857007125/lamborghini-invincibile-eau-de-toilette-125ml-40ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.3,
+          "product_share_of_source": 0.45,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0856857007125/lamborghini-invincibile-eau-de-toilette-125ml-40ml-with-box.jpg",
+          "path": "images/0856857007125/lamborghini-invincibile-eau-de-toilette-125ml-40ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5060426151798",
+      "slug": "sarah-jessica-parker-nyc-eau-de-parfum-100ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.78,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426151798/sarah-jessica-parker-nyc-eau-de-parfum-100ml-women-30ml.jpg",
+          "path": "images/5060426151798/sarah-jessica-parker-nyc-eau-de-parfum-100ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.9,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5060426151798/sarah-jessica-parker-nyc-eau-de-parfum-100ml-women-30ml-with-box.jpg",
+          "path": "images/5060426151798/sarah-jessica-parker-nyc-eau-de-parfum-100ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0874034013677",
+      "slug": "clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1020x1020",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.24,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013677/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/0874034013677/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.7,
+          "product_share_of_source": 0.8,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013677/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/0874034013677/clean-reserve-h2eau-nectarine-petal-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3386460025522",
+      "slug": "jimmy-choo-eau-de-toilette-100ml-women-40ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.63,
+          "product_share_of_source": 0.34,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460025522/jimmy-choo-eau-de-toilette-100ml-women-40ml.jpg",
+          "path": "images/3386460025522/jimmy-choo-eau-de-toilette-100ml-women-40ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.69,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3386460025522/jimmy-choo-eau-de-toilette-100ml-women-40ml-with-box.jpg",
+          "path": "images/3386460025522/jimmy-choo-eau-de-toilette-100ml-women-40ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0874034013660",
+      "slug": "clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1005x1005",
+          "method": "white-background cut-out",
+          "upscale": 2.41,
+          "product_share_of_source": 0.25,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013660/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/0874034013660/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.8,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0874034013660/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/0874034013660/clean-reserve-h2eau-musk-noir-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8436581947038",
+      "slug": "pepe-jeans-bright-eau-de-parfum-80ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.33,
+          "product_share_of_source": 0.29,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947038/pepe-jeans-bright-eau-de-parfum-80ml-30ml.jpg",
+          "path": "images/8436581947038/pepe-jeans-bright-eau-de-parfum-80ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.24,
+          "product_share_of_source": 0.21,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436581947038/pepe-jeans-bright-eau-de-parfum-80ml-30ml-with-box.jpg",
+          "path": "images/8436581947038/pepe-jeans-bright-eau-de-parfum-80ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "6294015136869",
+      "slug": "jenny-glow-u4a-eau-de-parfum-80ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.57,
+          "product_share_of_source": 0.23,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015136869/jenny-glow-u4a-eau-de-parfum-80ml-30ml.jpg",
+          "path": "images/6294015136869/jenny-glow-u4a-eau-de-parfum-80ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.35,
+          "product_share_of_source": 0.56,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/6294015136869/jenny-glow-u4a-eau-de-parfum-80ml-30ml-with-box.jpg",
+          "path": "images/6294015136869/jenny-glow-u4a-eau-de-parfum-80ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3414202000626",
+      "slug": "davidoff-cool-water-aftershave-lotion-125ml-75ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.79,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3414202000626/davidoff-cool-water-aftershave-lotion-125ml-75ml.jpg",
+          "path": "images/3414202000626/davidoff-cool-water-aftershave-lotion-125ml-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3414202000626"
+      ]
+    },
+    {
+      "barcode": "8906096160654",
+      "slug": "embark-my-passion-for-her-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 2.05,
+          "product_share_of_source": 0.11,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096160654/embark-my-passion-for-her-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/8906096160654/embark-my-passion-for-her-eau-de-parfum-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.73,
+          "product_share_of_source": 0.36,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096160654/embark-my-passion-for-her-eau-de-parfum-100ml-30ml-with-box.jpg",
+          "path": "images/8906096160654/embark-my-passion-for-her-eau-de-parfum-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3614274299205",
+      "slug": "lancome-idole-power-leau-de-parfum-intense-100ml-women-25ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.03,
+          "product_share_of_source": 0.46,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274299205/lancome-idole-power-leau-de-parfum-intense-100ml-women-25ml.jpg",
+          "path": "images/3614274299205/lancome-idole-power-leau-de-parfum-intense-100ml-women-25ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.65,
+          "product_share_of_source": 0.76,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3614274299205/lancome-idole-power-leau-de-parfum-intense-100ml-women-25ml-with-box.jpg",
+          "path": "images/3614274299205/lancome-idole-power-leau-de-parfum-intense-100ml-women-25ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805757847",
+      "slug": "elizabeth-arden-sunflowers-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.45,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805757847/elizabeth-arden-sunflowers-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/0085805757847/elizabeth-arden-sunflowers-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1583x1583",
+          "method": "white-background cut-out",
+          "upscale": 1.16,
+          "product_share_of_source": 0.67,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805757847/elizabeth-arden-sunflowers-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/0085805757847/elizabeth-arden-sunflowers-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061896259",
+      "slug": "carolina-herrera-212-men-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "846x846",
+          "method": "white-background cut-out",
+          "upscale": 2.38,
+          "product_share_of_source": 0.37,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061896259/carolina-herrera-212-men-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/8411061896259/carolina-herrera-212-men-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "AI cut-out (birefnet-general)",
+          "upscale": 1.73,
+          "product_share_of_source": 0.73,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061896259/carolina-herrera-212-men-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/8411061896259/carolina-herrera-212-men-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370180333",
+      "slug": "nina-ricci-nina-eau-de-toilette-80ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1320x1320",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.51,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370180333/nina-ricci-nina-eau-de-toilette-80ml-50ml.jpg",
+          "path": "images/3137370180333/nina-ricci-nina-eau-de-toilette-80ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.85,
+          "product_share_of_source": 0.52,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370180333/nina-ricci-nina-eau-de-toilette-80ml-50ml-with-box.jpg",
+          "path": "images/3137370180333/nina-ricci-nina-eau-de-toilette-80ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0737052238081",
+      "slug": "hugo-boss-orange-edt-75ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.2,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052238081/hugo-boss-orange-edt-75ml-women-50ml.jpg",
+          "path": "images/0737052238081/hugo-boss-orange-edt-75ml-women-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.5,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0737052238081/hugo-boss-orange-edt-75ml-women-50ml-with-box.jpg",
+          "path": "images/0737052238081/hugo-boss-orange-edt-75ml-women-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085715000019",
+      "slug": "guess-seductive-homme-edt-150ml-men-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.02,
+          "product_share_of_source": 0.56,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715000019/guess-seductive-homme-edt-150ml-men-50ml.jpg",
+          "path": "images/0085715000019/guess-seductive-homme-edt-150ml-men-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 0.95,
+          "product_share_of_source": 0.47,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715000019/guess-seductive-homme-edt-150ml-men-50ml-with-box.jpg",
+          "path": "images/0085715000019/guess-seductive-homme-edt-150ml-men-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370072744",
+      "slug": "nina-ricci-lair-du-temps-eau-de-toilette-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.39,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370072744/nina-ricci-lair-du-temps-eau-de-toilette-100ml-30ml.jpg",
+          "path": "images/3137370072744/nina-ricci-lair-du-temps-eau-de-toilette-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.47,
+          "product_share_of_source": 0.31,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370072744/nina-ricci-lair-du-temps-eau-de-toilette-100ml-30ml-with-box.jpg",
+          "path": "images/3137370072744/nina-ricci-lair-du-temps-eau-de-toilette-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "5013692272414",
+      "slug": "umbro-balance-alcohol-free-anti-perspirant-roll-on-50ml-action",
+      "images": {
+        "main": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.22,
+          "product_share_of_source": 0.33,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/5013692272414/umbro-balance-alcohol-free-anti-perspirant-roll-on-50ml-action.jpg",
+          "path": "images/5013692272414/umbro-balance-alcohol-free-anti-perspirant-roll-on-50ml-action.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 5013692272414"
+      ]
+    },
+    {
+      "barcode": "3605521132376",
+      "slug": "diesel-loverdose-eau-de-parfum-75ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.04,
+          "product_share_of_source": 0.48,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3605521132376/diesel-loverdose-eau-de-parfum-75ml-women-30ml.jpg",
+          "path": "images/3605521132376/diesel-loverdose-eau-de-parfum-75ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.82,
+          "product_share_of_source": 0.69,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3605521132376/diesel-loverdose-eau-de-parfum-75ml-women-30ml-with-box.jpg",
+          "path": "images/3605521132376/diesel-loverdose-eau-de-parfum-75ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096161248",
+      "slug": "embark-my-passion-for-him-eau-de-parfum-100ml-15ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.28,
+          "product_share_of_source": 0.12,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161248/embark-my-passion-for-him-eau-de-parfum-100ml-15ml.jpg",
+          "path": "images/8906096161248/embark-my-passion-for-him-eau-de-parfum-100ml-15ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.48,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161248/embark-my-passion-for-him-eau-de-parfum-100ml-15ml-with-box.jpg",
+          "path": "images/8906096161248/embark-my-passion-for-him-eau-de-parfum-100ml-15ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8906096161613",
+      "slug": "embark-my-freedom-for-him-eau-de-parfum-100ml-30ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.91,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161613/embark-my-freedom-for-him-eau-de-parfum-100ml-30ml.jpg",
+          "path": "images/8906096161613/embark-my-freedom-for-him-eau-de-parfum-100ml-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.83,
+          "product_share_of_source": 0.75,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8906096161613/embark-my-freedom-for-him-eau-de-parfum-100ml-30ml-with-box.jpg",
+          "path": "images/8906096161613/embark-my-freedom-for-him-eau-de-parfum-100ml-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3137370343127",
+      "slug": "nina-ricci-lair-du-paradis-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "900x900",
+          "method": "white-background cut-out",
+          "upscale": 2.87,
+          "product_share_of_source": 0.28,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370343127/nina-ricci-lair-du-paradis-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/3137370343127/nina-ricci-lair-du-paradis-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 3.77,
+          "product_share_of_source": 0.04,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3137370343127/nina-ricci-lair-du-paradis-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/3137370343127/nina-ricci-lair-du-paradis-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061123911",
+      "slug": "carolina-herrera-212-sexy-eau-de-parfum-100ml-60ml",
+      "images": {
+        "main": {
+          "source_px": "960x960",
+          "method": "white-background cut-out",
+          "upscale": 5.18,
+          "product_share_of_source": 0.05,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061123911/carolina-herrera-212-sexy-eau-de-parfum-100ml-60ml.jpg",
+          "path": "images/8411061123911/carolina-herrera-212-sexy-eau-de-parfum-100ml-60ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.68,
+          "product_share_of_source": 0.81,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061123911/carolina-herrera-212-sexy-eau-de-parfum-100ml-60ml-with-box.jpg",
+          "path": "images/8411061123911/carolina-herrera-212-sexy-eau-de-parfum-100ml-60ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "4064941111504",
+      "slug": "kylie-jenner-cosmic-edp-100ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 4.1,
+          "product_share_of_source": 0.04,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/4064941111504/kylie-jenner-cosmic-edp-100ml-women-50ml.jpg",
+          "path": "images/4064941111504/kylie-jenner-cosmic-edp-100ml-women-50ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 4064941111504"
+      ]
+    },
+    {
+      "barcode": "0085715568007",
+      "slug": "oscar-de-la-renta-oscar-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.09,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715568007/oscar-de-la-renta-oscar-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/0085715568007/oscar-de-la-renta-oscar-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 0.88,
+          "product_share_of_source": 0.75,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085715568007/oscar-de-la-renta-oscar-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/0085715568007/oscar-de-la-renta-oscar-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8436611101072",
+      "slug": "pepe-jeans-addictive-for-him-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "1200x1200",
+          "method": "white-background cut-out",
+          "upscale": 1.62,
+          "product_share_of_source": 0.35,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436611101072/pepe-jeans-addictive-for-him-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/8436611101072/pepe-jeans-addictive-for-him-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.86,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8436611101072/pepe-jeans-addictive-for-him-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/8436611101072/pepe-jeans-addictive-for-him-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8411061865613",
+      "slug": "carolina-herrera-212-sexy-men-eau-de-toilette-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "910x910",
+          "method": "white-background cut-out",
+          "upscale": 2.33,
+          "product_share_of_source": 0.36,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061865613/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-50ml.jpg",
+          "path": "images/8411061865613/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1500x1500",
+          "method": "white-background cut-out",
+          "upscale": 1.6,
+          "product_share_of_source": 0.34,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8411061865613/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-50ml-with-box.jpg",
+          "path": "images/8411061865613/carolina-herrera-212-sexy-men-eau-de-toilette-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805466619",
+      "slug": "elizabeth-arden-true-love-eau-de-toilette-100ml-3-7ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.19,
+          "product_share_of_source": 0.43,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805466619/elizabeth-arden-true-love-eau-de-toilette-100ml-3-7ml.jpg",
+          "path": "images/0085805466619/elizabeth-arden-true-love-eau-de-toilette-100ml-3-7ml.jpg"
+        },
+        "box": {
+          "source_px": "1254x1254",
+          "method": "white-background cut-out",
+          "upscale": 1.67,
+          "product_share_of_source": 0.1,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805466619/elizabeth-arden-true-love-eau-de-toilette-100ml-3-7ml-with-box.jpg",
+          "path": "images/0085805466619/elizabeth-arden-true-love-eau-de-toilette-100ml-3-7ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "8052464891313",
+      "slug": "salvatore-ferragamo-signorina-eau-de-parfum-100ml-women-30ml",
+      "images": {
+        "main": {
+          "source_px": "1273x1273",
+          "method": "white-background cut-out",
+          "upscale": 1.26,
+          "product_share_of_source": 0.85,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464891313/salvatore-ferragamo-signorina-eau-de-parfum-100ml-women-30ml.jpg",
+          "path": "images/8052464891313/salvatore-ferragamo-signorina-eau-de-parfum-100ml-women-30ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.81,
+          "product_share_of_source": 0.51,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/8052464891313/salvatore-ferragamo-signorina-eau-de-parfum-100ml-women-30ml-with-box.jpg",
+          "path": "images/8052464891313/salvatore-ferragamo-signorina-eau-de-parfum-100ml-women-30ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3274872468993",
+      "slug": "givenchy-irresistible-very-floral-eau-de-parfum-80ml-35ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.92,
+          "product_share_of_source": 0.17,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3274872468993/givenchy-irresistible-very-floral-eau-de-parfum-80ml-35ml.jpg",
+          "path": "images/3274872468993/givenchy-irresistible-very-floral-eau-de-parfum-80ml-35ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 3274872468993"
+      ]
+    },
+    {
+      "barcode": "3349668617166",
+      "slug": "paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-50ml",
+      "images": {
+        "main": {
+          "source_px": "1800x1800",
+          "method": "white-background cut-out",
+          "upscale": 1.76,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668617166/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-50ml.jpg",
+          "path": "images/3349668617166/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 2.13,
+          "product_share_of_source": 0.29,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3349668617166/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-50ml-with-box.jpg",
+          "path": "images/3349668617166/paco-rabanne-lady-million-royal-eau-de-parfum-80ml-women-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0085805785147",
+      "slug": "elizabeth-arden-beauty-eau-de-parfum-100ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2048x2048",
+          "method": "white-background cut-out",
+          "upscale": 1.12,
+          "product_share_of_source": 0.22,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805785147/elizabeth-arden-beauty-eau-de-parfum-100ml-50ml.jpg",
+          "path": "images/0085805785147/elizabeth-arden-beauty-eau-de-parfum-100ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1600x1600",
+          "method": "white-background cut-out",
+          "upscale": 1.5,
+          "product_share_of_source": 0.43,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0085805785147/elizabeth-arden-beauty-eau-de-parfum-100ml-50ml-with-box.jpg",
+          "path": "images/0085805785147/elizabeth-arden-beauty-eau-de-parfum-100ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "3616302681082",
+      "slug": "hugo-boss-boss-the-scent-le-parfum-him-50ml-men-100ml",
+      "images": {
+        "main": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.9,
+          "product_share_of_source": 0.32,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302681082/hugo-boss-boss-the-scent-le-parfum-him-50ml-men-100ml.jpg",
+          "path": "images/3616302681082/hugo-boss-boss-the-scent-le-parfum-him-50ml-men-100ml.jpg"
+        },
+        "box": {
+          "source_px": "1578x1578",
+          "method": "white-background cut-out",
+          "upscale": 1.1,
+          "product_share_of_source": 0.82,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/3616302681082/hugo-boss-boss-the-scent-le-parfum-him-50ml-men-100ml-with-box.jpg",
+          "path": "images/3616302681082/hugo-boss-boss-the-scent-le-parfum-him-50ml-men-100ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "7640233340028",
+      "slug": "elie-saab-le-parfum-edp-90ml-50ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.59,
+          "product_share_of_source": 0.21,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233340028/elie-saab-le-parfum-edp-90ml-50ml.jpg",
+          "path": "images/7640233340028/elie-saab-le-parfum-edp-90ml-50ml.jpg"
+        },
+        "box": {
+          "source_px": "1000x1000",
+          "method": "white-background cut-out",
+          "upscale": 1.66,
+          "product_share_of_source": 0.77,
+          "source_file": "box.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/7640233340028/elie-saab-le-parfum-edp-90ml-50ml-with-box.jpg",
+          "path": "images/7640233340028/elie-saab-le-parfum-edp-90ml-50ml-with-box.jpg"
+        }
+      },
+      "problems": []
+    },
+    {
+      "barcode": "0810912038356",
+      "slug": "sol-de-janeiro-rosa-charmosa-dewy-body-cream-75ml",
+      "images": {
+        "main": {
+          "source_px": "2000x2000",
+          "method": "white-background cut-out",
+          "upscale": 1.93,
+          "product_share_of_source": 0.14,
+          "source_file": "main.jpg",
+          "url": "https://raw.githubusercontent.com/ambukecom/ambient-beauty-images/main/images/0810912038356/sol-de-janeiro-rosa-charmosa-dewy-body-cream-75ml.jpg",
+          "path": "images/0810912038356/sol-de-janeiro-rosa-charmosa-dewy-body-cream-75ml.jpg"
+        }
+      },
+      "problems": [
+        "no box photo in folder 0810912038356"
+      ]
+    }
+  ]
+}
